@@ -1,6 +1,6 @@
 {
  "version": 1,
- "source": "Read by eye from the official Leonida map poster (rockstargames.com/VI/media). Approximate. Names: English unless Rockstar publishes an official translation (rockstargames.com/VI/<locale>/only-in-leonida).",
+ "source": "Read by eye from the official Leonida map poster (rockstargames.com/VI/media). Approximate. Names: as the game shows them where a player has read them on the in-game map (nameFrom: game), else the official translation by Rockstar (rockstargames.com/VI/<locale>/only-in-leonida), else English.",
  "areas": [
   {
    "id": "mariana",
@@ -13,7 +13,7 @@
    "r": 0.0927,
    "name": {
     "en": "Mariana County",
-    "ru": "Mariana County",
+    "ru": "округ Мариана",
     "es": "Mariana County",
     "zh": "Mariana County"
    },
@@ -25,7 +25,10 @@
    ],
    "ls": "xl",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "vice-dale",
@@ -38,7 +41,7 @@
    "r": 0.0713,
    "name": {
     "en": "Vice-Dale County",
-    "ru": "Vice-Dale County",
+    "ru": "округ Вайс-Дейл",
     "es": "Vice-Dale County",
     "zh": "Vice-Dale County"
    },
@@ -52,7 +55,10 @@
    ],
    "ls": "xl",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "kelly",
@@ -65,7 +71,7 @@
    "r": 0.0927,
    "name": {
     "en": "Kelly County",
-    "ru": "Kelly County",
+    "ru": "округ Келли",
     "es": "Kelly County",
     "zh": "Kelly County"
    },
@@ -79,7 +85,10 @@
    ],
    "ls": "xl",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "leonard",
@@ -92,7 +101,7 @@
    "r": 0.0784,
    "name": {
     "en": "Leonard County",
-    "ru": "Leonard County",
+    "ru": "округ Леонард",
     "es": "Leonard County",
     "zh": "Leonard County"
    },
@@ -106,7 +115,10 @@
    ],
    "ls": "xl",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "lummox",
@@ -286,7 +298,7 @@
    "r": 0.0143,
    "name": {
     "en": "Mile Zero Air Station",
-    "ru": "Mile Zero Air Station",
+    "ru": "авиационная база Нулевая миля",
     "es": "Mile Zero Air Station",
     "zh": "Mile Zero Air Station"
    },
@@ -301,7 +313,10 @@
    ],
    "ls": "l",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "southwind",
@@ -2065,7 +2080,7 @@
    "r": 0.0107,
    "name": {
     "en": "Tola Bay",
-    "ru": "Tola Bay",
+    "ru": "залив Тола",
     "es": "Tola Bay",
     "zh": "Tola Bay"
    },
@@ -2077,7 +2092,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "leonida-straits",

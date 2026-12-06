@@ -71,16 +71,20 @@ export async function loadLayer(id) {
 
 function hash(s) { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
 
-// `mine`: the player's own game coordinates per item id, they win over everything.
-export function rebuildPoints(mine) {
+// The player's own corrections win over everything: `mine` = game coordinates per item id,
+// `moved` = a spot they picked on the map ({ pos: [u, v], world: [x, y] } per item id).
+export function rebuildPoints(mine, moved) {
   if (mine) db.mine = mine; mine = db.mine || {};
+  if (moved) db.moved = moved; moved = db.moved || {};
   const { w, h } = CONFIG.map.ref;
   const n = db.items.length;
   db.xs = new Float32Array(n); db.ys = new Float32Array(n); db.layerOf = new Uint8Array(n); db.placed = new Uint8Array(n);
   // group unplaced items per anchor for a tidy spiral
   const groups = new Map();
   for (const it of db.items) {
-    db.layerOf[it._i] = it._layer; it._byGame = null; it._byArea = false;
+    db.layerOf[it._i] = it._layer; it._byGame = null; it._byArea = false; it._byPlayer = false;
+    const mv = moved[it.id];
+    if (!hasXY(mine[it.id]) && mv && Array.isArray(mv.pos)) { db.xs[it._i] = mv.pos[0] * w; db.ys[it._i] = mv.pos[1] * h; db.placed[it._i] = 1; it._approx = false; it._byPlayer = true; continue; }
     const g = hasXY(mine[it.id]) ? mine[it.id] : hasXY(it.game) ? it.game : null;
     if (g) { const [u, v] = frame.toUV(g.x, g.y); db.xs[it._i] = u * w; db.ys[it._i] = v * h; db.placed[it._i] = 1; it._approx = false; it._byGame = g === it.game ? 'data' : 'mine'; continue; }
     if (Array.isArray(it.pos)) { db.xs[it._i] = it.pos[0] * w; db.ys[it._i] = it.pos[1] * h; db.placed[it._i] = 1; it._approx = it.posQuality !== 'exact'; continue; }

@@ -11,10 +11,18 @@
   },
   "uw-gun-nut-sms-01": {
    "pos": [
-    0.5458,
-    0.8438
+    0.54689,
+    0.85096
    ],
-   "basis": "collector house in south / south-east Key Lento"
+   "map": "game",
+   "world": [
+    -2890,
+    -6578
+   ],
+   "basis": {
+    "en": "beach house on the sand of the south-east shore of Key Lento (a player reported it is on the beach, not by the road)",
+    "ru": "пляжный домик на песке юго-восточного берега Key Lento (игрок сообщил: он на пляже, а не у дороги)"
+   }
   },
   "uw-assassin-nipper-38": {
    "pos": [

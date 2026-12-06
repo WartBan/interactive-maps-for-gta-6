@@ -129,6 +129,16 @@ OFFICIAL = {
  'mount-kalaga': {'ru': 'парк «Гора Калага»', 'es': 'Mount Kalaga', 'zh': '卡拉加山'},
  'leonida-keys': {'ru': 'Леонида-Кис', 'es': 'Cayos de Leonida', 'zh': '雷奥奈达礁岛群'},
 }
+# Names as the game itself shows them on its Russian map, read by the player in game
+# (2026-12-06). The game wins over the website where both exist.
+IN_GAME = {
+ 'mariana': {'ru': 'округ Мариана'},
+ 'vice-dale': {'ru': 'округ Вайс-Дейл'},
+ 'kelly': {'ru': 'округ Келли'},
+ 'leonard': {'ru': 'округ Леонард'},
+ 'tola-bay': {'ru': 'залив Тола'},
+ 'mile-zero-air-station': {'ru': 'авиационная база Нулевая миля'},
+}
 # Where the printed label sits when it is not at the anchor, and label size class.
 # Long, thin islands: markers are spread along their spine instead of a circle (reference px).
 LINES = {'key-lento': (1465, 3289, 1681, 3040), 'corsair-key': (1776, 2986, 1964, 2663), 'abismo-key': (1075, 3411, 1354, 3376)}
@@ -141,16 +151,18 @@ A.append(('leonida-keys', 'region', 'mariana', 1030, 3120, 0, ('Leonida Keys', '
 out = []
 for (i, kind, county, x, y, r, names, aliases) in A:
     en = names[0]
-    names = (en, OFFICIAL.get(i, {}).get('ru', en), OFFICIAL.get(i, {}).get('es', en), OFFICIAL.get(i, {}).get('zh', en))
+    nm = {**OFFICIAL.get(i, {}), **IN_GAME.get(i, {})}
+    names = (en, nm.get('ru', en), nm.get('es', en), nm.get('zh', en))
     lx, ly = LABEL_AT.get(i, (x, y))
     extra = {'label': i not in NO_LABEL, 'labelAt': [round(lx / W, 4), round(ly / H, 4)],
              'ls': 'xl' if kind in ('county', 'region') else ('l' if i in BIG else 's'),
-             'cover': kind != 'region', 'official': i in OFFICIAL}
+             'cover': kind != 'region', 'official': i in OFFICIAL or i in IN_GAME}
+    if i in IN_GAME: extra['nameFrom'] = {lang: 'game' for lang in IN_GAME[i]}
     if i in LINES:
         x0, y0, x1, y1 = LINES[i]; extra['line'] = [round(x0 / W, 4), round(y0 / H, 4), round(x1 / W, 4), round(y1 / H, 4)]
     out.append({'id': i, 'kind': kind, 'county': county, 'anchor': [round(x / W, 4), round(y / H, 4)], 'r': round(r / W, 4),
                 'name': dict(zip(['en', 'ru', 'es', 'zh'], names)), 'aliases': aliases, **extra})
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 with open(os.path.join(root, 'data', 'areas.json'), 'w', encoding='utf-8') as f:
-    json.dump({'version': 1, 'source': 'Read by eye from the official Leonida map poster (rockstargames.com/VI/media). Approximate. Names: English unless Rockstar publishes an official translation (rockstargames.com/VI/<locale>/only-in-leonida).', 'areas': out}, f, ensure_ascii=False, indent=1)
+    json.dump({'version': 1, 'source': 'Read by eye from the official Leonida map poster (rockstargames.com/VI/media). Approximate. Names: as the game shows them where a player has read them on the in-game map (nameFrom: game), else the official translation by Rockstar (rockstargames.com/VI/<locale>/only-in-leonida), else English.', 'areas': out}, f, ensure_ascii=False, indent=1)
 print(len(out), 'areas')

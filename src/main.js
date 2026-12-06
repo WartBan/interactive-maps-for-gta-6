@@ -23,7 +23,7 @@ const stage = it => stageOf(it, S().chapter, lastDone());
 const mName = m => missionName(m, getLang());
 // a placement note: plain text, or one per language
 const basisText = b => (b && typeof b === 'object' ? (b[getLang()] || b.en || '') : (b || ''));
-let map, mask = null, results, checkList, pickingStart = false, mapSourceId = null;
+let map, mask = null, results, checkList, pickingStart = false, mapSourceId = null, movingId = null;
 
 // ---------------- boot ----------------
 (async function boot() {
@@ -110,7 +110,7 @@ async function buildMask() {
 
 // ---------------- points & filters ----------------
 function syncPoints() {
-  rebuildPoints(S().game);
+  rebuildPoints(S().game, S().moved || {});
   map.setPoints(db.xs, db.ys, db.layerOf);
   map.setStyles(db.layers.map(L => ({ color: L.color, glyph: L.glyph })));
   refilter();
@@ -178,9 +178,9 @@ function wireUI() {
   if (!['car', 'boat'].includes(S().transport)) S().transport = 'car';
   $('transport').onchange = e => { store.set({ transport: e.target.value }); replan(); };
   $('replan').onclick = () => replan();
-  $('pickStart').onclick = () => { pickingStart = true; $('pickHint').hidden = false; };
+  $('pickStart').onclick = () => { pickingStart = true; movingId = null; $('pickHint').textContent = t('routes.pickHint'); $('pickHint').hidden = false; };
   $('routeClose').onclick = () => { store.set({ activeRoute: null }); map.setRoute(null); $('routeActive').hidden = true; saveHash(); };
-  addEventListener('keydown', e => { if (e.key === 'Escape') { closeCard(); pickingStart = false; $('pickHint').hidden = true; } });
+  addEventListener('keydown', e => { if (e.key === 'Escape') { closeCard(); pickingStart = false; movingId = null; $('pickHint').hidden = true; } });
 }
 async function showIO(text, msgKey) {
   const io = $('io'); io.hidden = false; io.value = text; io.dataset.mode = 'export'; io.select();
@@ -345,6 +345,12 @@ function chapterShort(it) {
 // ---------------- map events ----------------
 function wireMap() {
   map.onPick = (i, sx, sy) => {
+    if (movingId) { // the player puts a marker where the item really is
+      const [x, y] = map.toWorld(sx, sy), id = movingId; movingId = null; $('pickHint').hidden = true;
+      const u = x / CONFIG.map.ref.w, v = y / CONFIG.map.ref.h, [gx, gy] = frame.toWorld(u, v);
+      store.set({ moved: { ...(S().moved || {}), [id]: { pos: [+u.toFixed(5), +v.toFixed(5)], world: [Math.round(gx), Math.round(gy)] } } }, true);
+      syncPoints(); const it = db.byId.get(id); if (it) openCard(it, true); return;
+    }
     if (pickingStart) {
       const [x, y] = map.toWorld(sx, sy); pickingStart = false; $('pickHint').hidden = true;
       store.set({ start: [x / CONFIG.map.ref.w, y / CONFIG.map.ref.h] }); replan(); return;
@@ -400,7 +406,7 @@ function openCard(it, noFly) {
     const add = (k, v) => { if (v) dl.append(el('dt', null, t(k)), el('dd', null, v)); };
     add('card.where', [areaName(it.area, getLang()), tx.where].filter(Boolean).join(' — '));
     add('card.when', tx.when); add('card.stage', it.stage && it.stage.note ? (it.stage.note[getLang()] || it.stage.note.en) : ''); add('card.how', tx.how); add('card.deadline', tx.deadline || deadlineText(it)); add('card.ifMissed', tx.ifMissed); add('card.note', tx.note);
-    add('card.pos', !db.placed[it._i] ? t('pos.none') : it._byGame ? t(it._byGame === 'mine' ? 'pos.mine' : 'pos.game') : it.posQuality === 'shot' ? t('pos.shot', { b: basisText(it._basis) }) : it._byArea ? (it._anchor === 'county' ? t('pos.county', { c: areaName(it.county, getLang()) }) : t('pos.area', { a: areaName(it.area, getLang()) })) : it.posQuality === 'exact' ? t('pos.exact') : it._basis ? t(it._basisMap === 'game' ? 'pos.basisGame' : 'pos.basis', { b: basisText(it._basis) }) : t('pos.approx'));
+    add('card.pos', !db.placed[it._i] ? t('pos.none') : it._byPlayer ? t('pos.moved') : it._byGame ? t(it._byGame === 'mine' ? 'pos.mine' : 'pos.game') : it.posQuality === 'shot' ? t('pos.shot', { b: basisText(it._basis) }) : it._byArea ? (it._anchor === 'county' ? t('pos.county', { c: areaName(it.county, getLang()) }) : t('pos.area', { a: areaName(it.area, getLang()) })) : it.posQuality === 'exact' ? t('pos.exact') : it._basis ? t(it._basisMap === 'game' ? 'pos.basisGame' : 'pos.basis', { b: basisText(it._basis) }) : t('pos.approx'));
     if (tx.fallback) add('card.lang', t('card.fallback'));
     card.append(dl);
     const src = el('div', 'src'); src.append(el('div', 'lay', t('card.sources')));
@@ -426,6 +432,8 @@ function openCard(it, noFly) {
   mk(s.found[it.id] ? 'card.unfound' : 'card.found', !!s.found[it.id], () => setFound(it, !S().found[it.id]), !s.found[it.id]);
   mk('card.here', !!s.here[it.id], () => { store.toggle('here', it.id); openCard(it, true); });
   mk('card.notHere', !!s.notHere[it.id], () => { store.toggle('notHere', it.id); openCard(it, true); });
+  mk('card.move', false, () => { movingId = it.id; pickingStart = false; $('pickHint').textContent = t('card.moveHint'); $('pickHint').hidden = false; $('card').hidden = true; });
+  if ((s.moved || {})[it.id]) mk('card.unmove', false, () => { const m = { ...(S().moved || {}) }; delete m[it.id]; store.set({ moved: m }, true); syncPoints(); openCard(it, true); });
   mk('card.addRoute', false, () => addToMyRoute(it));
   mk('card.link', false, async () => { const u = location.href.split('#')[0] + '#' + hashString({ m: it.id }); try { await navigator.clipboard.writeText(u); } catch (e) { /* ignore */ } });
   card.append(acts);

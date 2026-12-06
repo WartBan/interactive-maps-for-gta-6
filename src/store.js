@@ -5,7 +5,7 @@ import { CONFIG } from '../config.js';
 const DEFAULTS = {
   lang: null, chapter: 1, spoiler: 'blur', onlyAvail: false, hideFound: false,
   layers: ['unique-weapons', 'missables', 'cards'],
-  found: {}, notHere: {}, here: {}, game: {},
+  found: {}, notHere: {}, here: {}, game: {}, moved: {},
   routes: {}, activeRoute: null, transport: 'car', start: null, baseMap: 'game',
   // last story mission finished, per chapter (the site's author is past Buck Me in chapter 1)
   lastMission: { 1: 'Buck Me' },
@@ -71,11 +71,12 @@ export const store = {
     this.s = { ...structuredClone(DEFAULTS), ...o.progress }; this.persist();
     for (const f of this.subs) f({ all: true });
   },
-  // Corrections a player made locally ("found it here", "not here", game coords),
+  // Corrections a player made locally ("found it here", "not here", game coords, markers moved
+  // to where the item really is: [u, v] in the reference frame plus game metres),
   // exported as a JSON patch someone can attach to a GitHub issue or pull request.
   exportCorrections() {
-    const { here, notHere, game } = this.s;
-    return JSON.stringify({ app: 'interactive-maps-gta6', kind: 'corrections', v: 1, at: new Date().toISOString(), here, notHere, game }, null, 1);
+    const { here, notHere, game, moved } = this.s;
+    return JSON.stringify({ app: 'interactive-maps-gta6', kind: 'corrections', v: 2, at: new Date().toISOString(), here, notHere, game, moved }, null, 1);
   }
 };
 

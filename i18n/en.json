@@ -246,5 +246,9 @@
   "remind.during": "During:",
   "remind.after": "Right after:",
   "remind.none": "Nothing of the kind is noted for the chapter's remaining missions.",
-  "pos.basisGame": "Approximate: placed by hand on the in-game map from the guides' description — \"{b}\". Not checked in game."
+  "pos.basisGame": "Approximate: placed by hand on the in-game map from the guides' description — \"{b}\". Not checked in game.",
+  "card.move": "Move",
+  "card.unmove": "Back to the guides' spot",
+  "card.moveHint": "Click the map where the item really is (Esc cancels)",
+  "pos.moved": "Placed by you. To put the spot on the site for everyone, send \"My marker corrections\" from the More tab."
 }
