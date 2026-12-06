@@ -1,0 +1,3532 @@
+{
+ "layer": "secrets",
+ "version": 1,
+ "items": [
+  {
+   "id": "sec-mandy-dark-secrets",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": "jason",
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Mandy's dark secrets",
+     "where": "Mandy's light-blue bungalow on Peach Palm Drive, Key Lento",
+     "how": "In the Pipework job the clog in her sink turns out to be a cut-off finger. Come back later: her car trunk holds a cleaver, bleach, tape and shears, and a grave-sized patch of fresh dirt sits behind the house.",
+     "note": "The game never says outright that Mandy kills anyone. TheGamer: the trunk and the grave show up on a return visit."
+    },
+    "ru": {
+     "title": "Тёмные секреты Мэнди",
+     "where": "Голубое бунгало Мэнди на Peach Palm Drive, Key Lento",
+     "how": "В задании Pipework засор в её раковине оказывается отрезанным пальцем. Вернитесь позже: в багажнике её машины тесак, отбеливатель, скотч и секатор, а за домом — свежая земля размером с могилу.",
+     "note": "Игра прямо не говорит, что Мэнди кого-то убивает. По TheGamer, багажник и могила появляются при повторном визите."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/drugs-and-darker-encounters/mandy-s-secrets/"
+    },
+    {
+     "name": "TheGamer",
+     "url": "https://www.thegamer.com/grand-theft-auto-6-gta-all-easter-eggs-secrets-location-guide/"
+    }
+   ]
+  },
+  {
+   "id": "sec-mandy-naked-neighbour",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": "jason",
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Mandy films her naked neighbour",
+     "where": "Outside Mandy's house, Key Lento",
+     "how": "After the mission Buck Me, walk up to Mandy while she records her neighbour dancing with nothing on. She invites you in, talks about putting herself first and then goes off to take a bath.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Мэнди снимает голого соседа",
+     "where": "У дома Мэнди, Key Lento",
+     "how": "После миссии Buck Me подойдите к Мэнди, когда она снимает на телефон соседа, танцующего без одежды. Она зовёт в дом, рассуждает о том, что выбирает себя, и уходит принимать ванну.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/romance-and-nudity/mandy-s-naked-neighbour/"
+    }
+   ]
+  },
+  {
+   "id": "sec-sharleen-gary-gator",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Ms. Sharleen's yard sale and Gary the gator",
+     "where": "Front-yard sale near Shirley's house, Key Lento",
+     "how": "In daytime, after Island Dreams, stop by Ms. Sharleen's stall. Her pet alligator Gary wears a cowboy hat; you can try to pet him (at your own risk) and buy second-hand sunglasses, shirts and shoes.",
+     "note": "Fextralife calls it the Sale Yard event and also mentions a locked shed."
+    },
+    "ru": {
+     "title": "Распродажа мисс Шарлин и аллигатор Гэри",
+     "where": "Распродажа во дворе рядом с домом Ширли, Key Lento",
+     "how": "Днём, после Island Dreams, загляните к прилавку мисс Шарлин. Её ручной аллигатор Гэри носит ковбойскую шляпу; его можно попробовать погладить (на свой риск) и купить поношенные очки, футболки и обувь.",
+     "note": "Fextralife называет это событием Sale Yard и упоминает запертый сарай."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/ms-sharleen-and-gary/"
+    },
+    {
+     "name": "Fextralife GTA 6 Wiki",
+     "url": "https://gta6.wiki.fextralife.com/All_Secrets_and_Easter_Eggs_in_GTA_6"
+    }
+   ]
+  },
+  {
+   "id": "sec-spiderweb-coquette-party-house",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "hidden-item",
+   "text": {
+    "en": {
+     "title": "Spider-Man car (Spiderweb Coquette)",
+     "where": "Locked garage behind a trashed party house on Dolphin Drive, north-east Key Lento, east of the gas station",
+     "how": "Take the outside stairs to the upstairs living room and read the date on the framed photo of the car (9/23/19). Type 092319 on the garage keypad; the car inside is unlocked and ready to drive.",
+     "note": "Gfinity: registering it costs $8,750. One guide puts the house just north of Manatee's Rest, so it may be the same house as the VR gamer's house."
+    },
+    "ru": {
+     "title": "Машина Человека-паука (Spiderweb Coquette)",
+     "where": "Запертый гараж за разгромленным домом после вечеринки на Dolphin Drive, северо-восток Key Lento, восточнее заправки",
+     "how": "Поднимитесь по наружной лестнице в гостиную на втором этаже и посмотрите дату на фото машины в рамке (9/23/19). Введите 092319 на кодовом замке гаража — машина открыта, можно уезжать.",
+     "note": "По Gfinity, регистрация стоит $8,750. Один гайд ставит дом чуть севернее Manatee's Rest — возможно, это тот же дом, что и дом VR-геймера."
+    }
+   },
+   "src": [
+    {
+     "name": "Gfinity",
+     "url": "https://www.gfinityesports.com/article/gta-6-how-to-find-the-spider-man-car-spiderweb-coquette"
+    },
+    {
+     "name": "GamesFuze",
+     "url": "https://gamesfuze.com/locations/gta-6-spiderweb-coquette-car-location-and-garage-code/"
+    }
+   ]
+  },
+  {
+   "id": "sec-vr-gamer-house",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "hidden-item",
+   "text": {
+    "en": {
+     "title": "The VR gamer's house",
+     "where": "House north-west of Manatee's Rest, Key Lento",
+     "how": "Break in: who is home changes between visits (a VR gamer, a naked older couple, or a man tied to the bed after a date robbed him). Crack the safe next to the bed and take the unique car from the garage.",
+     "note": "About $1,100 and a luxury watch in the safe. The garage car can only be taken when the gamer is home."
+    },
+    "ru": {
+     "title": "Дом VR-геймера",
+     "where": "Дом к северо-западу от Manatee's Rest, Key Lento",
+     "how": "Проникните в дом: жильцы меняются от визита к визиту (VR-геймер, голая пожилая пара или мужчина, привязанный к кровати после ограбления на свидании). Вскройте сейф у кровати и заберите уникальную машину из гаража.",
+     "note": "В сейфе около $1,100 и дорогие часы. Машину из гаража можно взять, только когда дома геймер."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/crimes-and-cops/the-vr-gamer-s-house/"
+    }
+   ]
+  },
+  {
+   "id": "sec-jimmy-drunken-sailor",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "quest",
+   "text": {
+    "en": {
+     "title": "Jimmy the drunken sailor",
+     "where": "Car park of The Cheeky Mutineer bar, Key Lento",
+     "how": "Between 2 and 4 AM, after Buck Me, a drunk sailor asks for money. Pay or refuse and tail him: he drops his speargun while relieving himself by the terrace, or you can pay for his ride home. Once he has sailed off you can scan and take his boat.",
+     "note": "Rewards: Arras Bullhead speargun and his boat."
+    },
+    "ru": {
+     "title": "Пьяный моряк Джимми",
+     "where": "Парковка бара The Cheeky Mutineer, Key Lento",
+     "how": "С 2 до 4 ночи, после Buck Me, пьяный моряк просит денег. Дайте или откажите и идите за ним: он роняет гарпунное ружьё, справляя нужду у террасы, или оплатите ему дорогу домой. Когда он уплывёт, его лодку можно отсканировать и забрать.",
+     "note": "Награды: гарпунное ружьё Arras Bullhead и его лодка."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/florida-man-moments/jimmy-the-drunken-sailor/"
+    }
+   ]
+  },
+  {
+   "id": "sec-alans-missing-wife",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": "jason",
+   "kind": "quest",
+   "text": {
+    "en": {
+     "title": "Alan's missing wife",
+     "where": "Alan's broken-down car near Grouper Lane / Sunbelt Hwy; his wife is at a red pickup on the north end of Key Lento",
+     "how": "Early in the game Alan asks you to find his wife Janet. Ask around the bars, then find her partying at the red pickup; she refuses to come home.",
+     "note": "Alan pays $300 whatever the outcome."
+    },
+    "ru": {
+     "title": "Пропавшая жена Алана",
+     "where": "Сломанная машина Алана у Grouper Lane / Sunbelt Hwy; жена — у красного пикапа на северной оконечности Key Lento",
+     "how": "В начале игры Алан просит найти его жену Джанет. Расспросите людей в барах и найдите её на вечеринке у красного пикапа; домой она не хочет.",
+     "note": "Алан платит $300 при любом исходе."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/romance-and-nudity/alan-s-missing-wife/"
+    }
+   ]
+  },
+  {
+   "id": "sec-gasoline-bathtub",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Gasoline bathtub",
+     "where": "Key Lento 247 Gas (one of four possible spots)",
+     "how": "A smoking man fills a bathtub in his truck bed with petrol while yelling at the clerk. Get too close and he sprays you; when he drives off he usually crashes in flames.",
+     "note": "A little cash can be picked up from the wreck."
+    },
+    "ru": {
+     "title": "Ванна с бензином",
+     "where": "Заправка Key Lento 247 Gas (одна из четырёх возможных точек)",
+     "how": "Курящий мужчина наливает бензин в ванну в кузове пикапа и орёт на продавца. Подойдёте слишком близко — обольёт вас; уезжая, он обычно разбивается в огне.",
+     "note": "В обломках можно найти немного денег."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/florida-man-moments/gasoline-bathtub/"
+    }
+   ]
+  },
+  {
+   "id": "sec-mobility-scooter-robber",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Granny on a scooter robs a tourist",
+     "where": "Outside Barnacle Beauties, Key Lento (one of two spots)",
+     "how": "An old woman on a mobility scooter mugs a tourist. Step in and she tries to rob you too; pull a weapon so she drops the wallet and crawls away, then hand the wallet back.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Бабушка на скутере грабит туриста",
+     "where": "У салона Barnacle Beauties, Key Lento (одна из двух точек)",
+     "how": "Старушка на электроскутере грабит туриста. Вмешаетесь — попробует ограбить и вас; достаньте оружие, она бросит кошелёк и медленно уедет, а кошелёк можно вернуть.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/florida-man-moments/mobility-scooter-robber/"
+    }
+   ]
+  },
+  {
+   "id": "sec-cop-car-dancer",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Drunk dancing on a police car",
+     "where": "Across the street from Key Lento Chihuahua Hotdogs",
+     "how": "After dark a drunk man dances on top of a patrol car while officers try to grab him. Chat with the cops; get too close and they turn on you.",
+     "note": "In one version he gets tased and arrested."
+    },
+    "ru": {
+     "title": "Пьяный танцует на полицейской машине",
+     "where": "Напротив Key Lento Chihuahua Hotdogs",
+     "how": "После наступления темноты пьяный танцует на крыше патрульной машины, а полицейские пытаются его снять. С копами можно поговорить; подойдёте слишком близко — займутся вами.",
+     "note": "В одном варианте его бьют электрошокером и арестовывают."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/crimes-and-cops/dancing-on-a-cop-car/"
+    }
+   ]
+  },
+  {
+   "id": "sec-wonder-whale-bros",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Bros on the Wonder Whale",
+     "where": "Roof of The Wonder Whale souvenir shop, Sunbelt Hwy, Key Lento",
+     "how": "Three drinking bros pose on the shop's whale roof; take their photo. One account says they keep acting up until an annoyed sailor fires a harpoon.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Парни на Wonder Whale",
+     "where": "Крыша сувенирного магазина The Wonder Whale, Sunbelt Hwy, Key Lento",
+     "how": "Трое выпивающих парней позируют на крыше-ките; сфотографируйте их. По одному описанию, они буянят, пока раздражённый моряк не выстрелит из гарпуна.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/on-the-road-and-at-sea/bros-on-the-wonder-whale/"
+    }
+   ]
+  },
+  {
+   "id": "sec-finbuster-pitch",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "quest",
+   "text": {
+    "en": {
+     "title": "The Finbuster sales pitch",
+     "where": "Fishing waters off Key Lento (also off Vice Beach)",
+     "how": "While fishing from a boat, inventor Larry Fry may pull up beside you to sell his $10,000 Finbuster, an EMP that stuns fish, and let you test it.",
+     "note": "Seems random. One account says it ends with the device blowing up and bodies to hide."
+    },
+    "ru": {
+     "title": "Реклама Finbuster",
+     "where": "Рыболовные воды у Key Lento (также у Vice Beach)",
+     "how": "Когда рыбачите с лодки, изобретатель Ларри Фрай может подплыть и предложить свой Finbuster за $10,000 — ЭМИ-прибор, оглушающий рыбу, — и дать его испытать.",
+     "note": "Похоже на случайное событие. По одному описанию, всё кончается взрывом прибора и трупами, которые надо спрятать."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/on-the-road-and-at-sea/the-finbuster-pitch/"
+    }
+   ]
+  },
+  {
+   "id": "sec-shark-vs-cocaine-boat",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "shoreless-keys",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Shark vs cocaine boat",
+     "where": "Open water off the Shoeless Keys",
+     "how": "A shark rams a smugglers' boat, it explodes and the shark drags the driver under. Hook the floating packages with your boat's harpoon while the shark circles.",
+     "note": "About $1,200-1,600 worth of packages. No fixed pin."
+    },
+    "ru": {
+     "title": "Акула против кокаинового катера",
+     "where": "Открытое море у Shoeless Keys",
+     "how": "Акула атакует катер контрабандистов, он взрывается, а водителя акула утаскивает под воду. Подцепите плавающие пакеты гарпуном своей лодки, пока акула кружит рядом.",
+     "note": "Пакетов примерно на $1,200-1,600. Точной точки нет."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/shark-vs-cocaine-boat/"
+    }
+   ]
+  },
+  {
+   "id": "sec-leviathan-skeleton",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "bobcat-key",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Leviathan skeleton",
+     "where": "Seabed just west of Bobcat Key's sand spit, north-west of Watson Bay",
+     "how": "Bring scuba gear and dive down to the bones of a giant sea monster: ribcage, wing-like fins and a toothed skull.",
+     "note": "Gfinity suggests going in daylight. Graffiti claiming the Leviathan is real is in a storage room near Southwind (Dexerto). Fextralife also lists deep-sea skeletons near Abismo Key."
+    },
+    "ru": {
+     "title": "Скелет Левиафана",
+     "where": "Морское дно сразу к западу от песчаной косы Bobcat Key, северо-западнее Watson Bay",
+     "how": "Возьмите акваланг и нырните к костям гигантского морского чудовища: грудная клетка, крыловидные плавники и зубастый череп.",
+     "note": "Gfinity советует нырять днём. Граффити «Левиафан существует» есть в кладовой у Southwind (Dexerto). Fextralife упоминает и глубоководные скелеты у Abismo Key."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/the-leviathan/"
+    },
+    {
+     "name": "Gfinity",
+     "url": "https://www.gfinityesports.com/article/gta-6-where-to-find-the-leviathan-giant-sea-monster-easter-egg-location"
+    },
+    {
+     "name": "Fextralife GTA 6 Wiki",
+     "url": "https://gta6.wiki.fextralife.com/All_Secrets_and_Easter_Eggs_in_GTA_6"
+    }
+   ]
+  },
+  {
+   "id": "sec-birds-arent-real-shrine",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "riquezas-keys",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "'Birds Aren't Real' shrine",
+     "where": "Fenced compound next to the radome on the Riquezas Keys",
+     "how": "Walk through the graffiti-covered yard: a hut ringed by plastic flamingos, a candle shrine under a sign saying birds are a hoax and an antlered skeleton. Shoot the flamingo stuffed with cocaine.",
+     "note": "Fextralife describes a bird-cult ritual with a wall clue in Watson Bay; it may be a different spot."
+    },
+    "ru": {
+     "title": "Святилище «Птицы не настоящие»",
+     "where": "Огороженная территория у радиолокационного купола на Riquezas Keys",
+     "how": "Осмотрите двор в граффити: хижина в кольце пластиковых фламинго, алтарь со свечами под вывеской о том, что птиц не существует, и скелет с рогами. Подстрелите фламинго, набитого кокаином.",
+     "note": "Fextralife описывает птичий культ с подсказкой на стене в Watson Bay — возможно, это другое место."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/cults-and-weirdos/birds-aren-t-real-shrine/"
+    }
+   ]
+  },
+  {
+   "id": "sec-sos-sendbeer-island",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "leonida-keys",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "SOS / #SendBeer island",
+     "where": "Tiny mangrove islet in the western waters of the Leonida Keys",
+     "how": "Land on the islet, read the huge SOS and #SendBeer laid out in debris, then pick up the dropped phone and watch the video its owners left.",
+     "note": "Placement differs: Beebom says west of the main Keys cluster, Fextralife says west of Watson Bay."
+    },
+    "ru": {
+     "title": "Остров SOS / #SendBeer",
+     "where": "Крошечный мангровый островок в западных водах Леонида-Кис",
+     "how": "Высадитесь на островке, прочитайте огромные SOS и #SendBeer, выложенные из мусора, затем подберите брошенный телефон и посмотрите оставленное видео.",
+     "note": "Место описывают по-разному: Beebom — к западу от основной группы островов, Fextralife — к западу от Watson Bay."
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom",
+     "url": "https://beebom.com/gta-6-easter-eggs/"
+    },
+    {
+     "name": "Fextralife GTA 6 Wiki",
+     "url": "https://gta6.wiki.fextralife.com/All_Secrets_and_Easter_Eggs_in_GTA_6"
+    }
+   ]
+  },
+  {
+   "id": "sec-rx-men-comic",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "reference",
+   "text": {
+    "en": {
+     "title": "RX-Men comic (X-Men parody)",
+     "where": "Magazine rack of the 24/7 store at the gas station in northern Key Lento",
+     "how": "Look for RX-Men issue #13, 'Paging Dr. Placebo!', where a team of medical superheroes fights a villain named Dr. Placebo.",
+     "note": "Red Bull and ConquestCapped: the comic also turns up in other shops and on TV."
+    },
+    "ru": {
+     "title": "Комикс RX-Men (пародия на X-Men)",
+     "where": "Стойка с журналами в магазине 24/7 на заправке на севере Key Lento",
+     "how": "Найдите выпуск RX-Men #13 «Paging Dr. Placebo!» — команда супергероев-медиков против злодея Dr. Placebo.",
+     "note": "По Red Bull и ConquestCapped, комикс встречается и в других магазинах, и по ТВ."
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom",
+     "url": "https://beebom.com/gta-6-easter-eggs/"
+    },
+    {
+     "name": "Fextralife GTA 6 Wiki",
+     "url": "https://gta6.wiki.fextralife.com/All_Secrets_and_Easter_Eggs_in_GTA_6"
+    },
+    {
+     "name": "Red Bull",
+     "url": "https://www.redbull.com/us-en/gta-6-easter-eggs"
+    },
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+    }
+   ]
+  },
+  {
+   "id": "sec-rad-dads-poster",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "reference",
+   "text": {
+    "en": {
+     "title": "Rad Dads 'Redemption' tour poster",
+     "where": "Notice board outside Three Sheets liquor store, Key Lento",
+     "how": "Read the gig poster for the band Rad Dads and their Redemption tour, a wink at Red Dead Redemption.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Афиша тура Rad Dads «Redemption»",
+     "where": "Доска объявлений у магазина Three Sheets, Key Lento",
+     "how": "Прочитайте афишу группы Rad Dads и их тура Redemption — отсылка к Red Dead Redemption.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-red-dead-redemption-2-easter-eggs/"
+    }
+   ]
+  },
+  {
+   "id": "sec-body-copy-fabien-larouche",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "jasons-house",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "reference",
+   "text": {
+    "en": {
+     "title": "Fabien LaRouche in Body Copy (GTA V)",
+     "where": "Patio table beside the weight bench on the deck of Jason's house, Key Lento",
+     "how": "Read page 3 of the Body Copy magazine: GTA V's yoga guru Fabien LaRouche now runs classes at a retirement home.",
+     "note": "Jason's house items are Chapter 1 only (ConquestCapped)."
+    },
+    "ru": {
+     "title": "Фабьен Ларуш в журнале Body Copy (GTA V)",
+     "where": "Столик на террасе у скамьи для жима, дом Джейсона, Key Lento",
+     "how": "Откройте третью страницу журнала Body Copy: йога-гуру Фабьен Ларуш из GTA V теперь ведёт занятия в доме престарелых.",
+     "note": "Предметы в доме Джейсона доступны только в главе 1 (ConquestCapped)."
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom",
+     "url": "https://beebom.com/gta-6-easter-eggs/"
+    },
+    {
+     "name": "Red Bull",
+     "url": "https://www.redbull.com/us-en/gta-6-easter-eggs"
+    },
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+    }
+   ]
+  },
+  {
+   "id": "sec-tenebrae-lux-console",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "jasons-house",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "reference",
+   "text": {
+    "en": {
+     "title": "Tenebrae Lux on the JoySystem",
+     "where": "Games console in the living room of Jason's house, Key Lento",
+     "how": "Play Tenebrae Lux on the console, a parody of Clair Obscur: Expedition 33 that Red Bull spots as early as Chapter 1.",
+     "note": "Beebom also sees a nod to The Lighthouse. Fextralife ties it to a longer puzzle ending at a bunker phone whose code changes per playthrough."
+    },
+    "ru": {
+     "title": "Tenebrae Lux на JoySystem",
+     "where": "Игровая приставка в гостиной дома Джейсона, Key Lento",
+     "how": "Запустите на приставке Tenebrae Lux — пародию на Clair Obscur: Expedition 33; Red Bull замечает её уже в главе 1.",
+     "note": "Beebom видит и отсылку к «Маяку». Fextralife связывает её с более длинной загадкой, ведущей к телефону в бункере; код меняется от прохождения к прохождению."
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom",
+     "url": "https://beebom.com/gta-6-easter-eggs/"
+    },
+    {
+     "name": "Red Bull",
+     "url": "https://www.redbull.com/us-en/gta-6-easter-eggs"
+    },
+    {
+     "name": "Fextralife GTA 6 Wiki",
+     "url": "https://gta6.wiki.fextralife.com/All_Secrets_and_Easter_Eggs_in_GTA_6"
+    }
+   ]
+  },
+  {
+   "id": "sec-mount-chiliad-bar-chat",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "leonida-keys",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "reference",
+   "text": {
+    "en": {
+     "title": "Jetpack bunker gossip (Mount Chiliad)",
+     "where": "Outside a bar during an early Chapter 1 job with Donnie and Brian (the bar is not named)",
+     "how": "Listen to two men by the bar door chatting about a bunker full of jetpacks hidden under a mountain, a nod to GTA V's Mount Chiliad mystery.",
+     "note": "Only heard during that mission."
+    },
+    "ru": {
+     "title": "Слухи о бункере с джетпаками (Mount Chiliad)",
+     "where": "У бара во время раннего задания главы 1 с Донни и Брайаном (бар не назван)",
+     "how": "Послушайте разговор двух мужчин у входа о бункере с джетпаками под горой — отсылка к тайне горы Чилиад из GTA V.",
+     "note": "Звучит только во время этой миссии."
+    }
+   },
+   "src": [
+    {
+     "name": "Red Bull",
+     "url": "https://www.redbull.com/us-en/gta-6-easter-eggs"
+    },
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+    }
+   ]
+  },
+  {
+   "id": "sec-assman-plate",
+   "layer": "secrets",
+   "county": "vice-dale",
+   "area": "hamlet",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "reference",
+   "text": {
+    "en": {
+     "title": "'ASS MAN' licence plate (Seinfeld)",
+     "where": "Police impound lot in Hamlet",
+     "how": "Check the plate on the red Phoenix you take out of the impound in an early Chapter 1 mission: ASS MAN, with a flamingo between the words, like Kramer's plate in Seinfeld.",
+     "note": "Beebom: Chapter 1, mission 5. Fextralife files it under the mission Unwanted Attention."
+    },
+    "ru": {
+     "title": "Номер «ASS MAN» (Seinfeld)",
+     "where": "Штрафстоянка полиции в Hamlet",
+     "how": "Посмотрите на номер красного Phoenix, который забираете со штрафстоянки в раннем задании главы 1: ASS MAN с фламинго между словами, как у Крамера в «Сайнфелде».",
+     "note": "Beebom: глава 1, миссия 5. Fextralife относит это к миссии Unwanted Attention."
+    }
+   },
+   "src": [
+    {
+     "name": "Red Bull",
+     "url": "https://www.redbull.com/us-en/gta-6-easter-eggs"
+    },
+    {
+     "name": "Beebom",
+     "url": "https://beebom.com/gta-6-easter-eggs/"
+    },
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+    },
+    {
+     "name": "Fextralife GTA 6 Wiki",
+     "url": "https://gta6.wiki.fextralife.com/All_Secrets_and_Easter_Eggs_in_GTA_6"
+    }
+   ]
+  },
+  {
+   "id": "sec-donnie-answering-machine",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "reference",
+   "text": {
+    "en": {
+     "title": "Message on Donnie's answering machine",
+     "where": "Donnie's trailer, southern Key Lento",
+     "how": "When you clear out Donnie's trailer in a story job, play the answering machine; Beebom counts the message among the game's Breaking Bad / Better Call Saul nods.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Сообщение на автоответчике Донни",
+     "where": "Трейлер Донни, юг Key Lento",
+     "how": "Когда по сюжету зачищаете трейлер Донни, включите автоответчик; Beebom относит это сообщение к отсылкам на «Во все тяжкие» / «Лучше звоните Солу».",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom",
+     "url": "https://beebom.com/gta-6-easter-eggs/"
+    }
+   ]
+  },
+  {
+   "id": "sec-key-lento-movie-poster",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "reference",
+   "text": {
+    "en": {
+     "title": "'The Key Lento' movie poster (Key Largo)",
+     "where": "Key Lento",
+     "how": "Look for a poster of a film called The Key Lento, a play on the 1948 classic Key Largo.",
+     "note": "The exact wall is not given."
+    },
+    "ru": {
+     "title": "Афиша фильма «The Key Lento» (Key Largo)",
+     "where": "Key Lento",
+     "how": "Найдите постер фильма The Key Lento — обыгрывание классики 1948 года «Ки-Ларго».",
+     "note": "Точное место не указано."
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom",
+     "url": "https://beebom.com/gta-6-easter-eggs/"
+    }
+   ]
+  },
+  {
+   "id": "sec-key-lento-wanted-billboard",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "'Wanted' billboard hotline",
+     "where": "Giant billboard beside the main highway through Key Lento",
+     "how": "The board shows a crude 'WANTED' joke and the number 1-999-BAD-GUYS; you can dial it on Jason's phone.",
+     "note": "Kotaku: the call only returns an invalid number. Brian's marina number (786-555-0109) shows his business name as caller ID."
+    },
+    "ru": {
+     "title": "Горячая линия на билборде «Wanted»",
+     "where": "Огромный билборд у главного шоссе через Key Lento",
+     "how": "На щите грубая шутка с «WANTED» и номер 1-999-BAD-GUYS; его можно набрать с телефона Джейсона.",
+     "note": "По Kotaku, звонок даёт только «неверный номер». Номер марины Брайана (786-555-0109) показывает название его фирмы."
+    }
+   },
+   "src": [
+    {
+     "name": "Kotaku",
+     "url": "https://kotaku.com/rockstar-even-gta-6s-universe-phone-numbers-and-qr-codes-2001002067"
+    }
+   ]
+  },
+  {
+   "id": "sec-swamp-witch",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "cottonmouth-lake",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "quest",
+   "text": {
+    "en": {
+     "title": "The Swamp Witch",
+     "where": "Eastern road through the Cottonmouth Lake swamp, Grassrivers",
+     "how": "At night follow the howling to a woman performing a ritual at the water. She talks about becoming one with the swamp and asks you to return in a few days; there are three meetings, and at the second she has you drink swamp water.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Болотная ведьма",
+     "where": "Восточная дорога через болото Cottonmouth Lake, Грассриверс",
+     "how": "Ночью идите на вой к женщине, проводящей ритуал у воды. Она говорит о слиянии с болотом и просит вернуться через несколько дней; встреч три, на второй она даёт выпить болотной воды.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/cults-and-weirdos/the-swamp-witch/"
+    }
+   ]
+  },
+  {
+   "id": "sec-mutant-crocodile",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "cottonmouth-lake",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Mutant crocodile",
+     "where": "South-eastern part of the Cottonmouth Lake swamp, at a radioactive waste dump",
+     "how": "Find the crocodile with a small extra hand growing between its legs.",
+     "note": "Also called the 'Chernobyl Croc'."
+    },
+    "ru": {
+     "title": "Крокодил-мутант",
+     "where": "Юго-восток болота Cottonmouth Lake, у свалки радиоактивных отходов",
+     "how": "Найдите крокодила с маленькой лишней лапой-рукой между ногами.",
+     "note": "Его также зовут «чернобыльским крокодилом»."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/mutant-crocodile/"
+    }
+   ]
+  },
+  {
+   "id": "sec-swallowed-influencer",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "pelican-valley",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Snake that swallowed an influencer",
+     "where": "Swamp on the south bank of the Pelican River, east of the Alligator Slaughterhouse",
+     "how": "Find a bloated giant snake that has swallowed a livestreamer. She can't be saved, but her phone lies next to it.",
+     "note": "Dexerto: anaconda and influencer; Fextralife: python and fisherwoman, near Watson Bay / Pelican River."
+    },
+    "ru": {
+     "title": "Змея, проглотившая блогершу",
+     "where": "Болото на южном берегу Pelican River, восточнее Alligator Slaughterhouse",
+     "how": "Найдите раздувшуюся огромную змею, проглотившую стримершу. Спасти её нельзя, но рядом лежит её телефон.",
+     "note": "Dexerto: анаконда и блогерша; Fextralife: питон и рыбачка, у Watson Bay / Pelican River."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/the-swallowed-influencer/"
+    },
+    {
+     "name": "Fextralife GTA 6 Wiki",
+     "url": "https://gta6.wiki.fextralife.com/All_Secrets_and_Easter_Eggs_in_GTA_6"
+    }
+   ]
+  },
+  {
+   "id": "sec-nudist-camp-pelican-valley",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "pelican-valley",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Off-grid nudist camp",
+     "where": "Camp north of the Sunrise RV Park, Pelican Valley",
+     "how": "Walk in fully dressed and the nudists pick a fight. A red bucket at the camp holds weed.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Лагерь нудистов",
+     "where": "Лагерь к северу от Sunrise RV Park, Pelican Valley",
+     "how": "Придёте одетым — нудисты полезут в драку. В красном ведре в лагере лежит травка.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/romance-and-nudity/nudist-camp/"
+    }
+   ]
+  },
+  {
+   "id": "sec-naked-sunbathers-watson-bay",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "watson-bay",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Naked kayak yoga",
+     "where": "Sandbar north-east of the NoFlusher Homestead, Watson Bay",
+     "how": "Three naked men with kayaks do yoga and sunbathe on the sandbar.",
+     "note": "Dexerto: the scene can also play out on other beaches."
+    },
+    "ru": {
+     "title": "Голая йога с каяками",
+     "where": "Песчаная отмель к северо-востоку от NoFlusher Homestead, Watson Bay",
+     "how": "Трое голых мужчин с каяками занимаются йогой и загорают на отмели.",
+     "note": "По Dexerto, сцена бывает и на других пляжах."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/romance-and-nudity/naked-sunbathers/"
+    }
+   ]
+  },
+  {
+   "id": "sec-deer-costume-hunter",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "watson-bay",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "quest",
+   "text": {
+    "en": {
+     "title": "Hunter in a deer costume",
+     "where": "Swamps in southern Watson Bay (one of seven spots)",
+     "how": "Head toward a gunshot: a hunter dressed as a deer has been shot by his friend. Load both into a vehicle and get the wounded man to the nearest hospital alive.",
+     "note": "Reward: a Laird 350 hunting rifle."
+    },
+    "ru": {
+     "title": "Охотник в костюме оленя",
+     "where": "Болота на юге Watson Bay (одна из семи точек)",
+     "how": "Идите на звук выстрела: друг подстрелил охотника, переодетого оленем. Посадите обоих в машину и довезите раненого до ближайшей больницы живым.",
+     "note": "Награда: охотничья винтовка Laird 350."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/florida-man-moments/hunter-in-a-deer-costume/"
+    }
+   ]
+  },
+  {
+   "id": "sec-loose-pet-tiger-hamlet",
+   "layer": "secrets",
+   "county": "vice-dale",
+   "area": "hamlet",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Loose pet tiger at the Kingfishers' hideout",
+     "where": "Kingfishers gang hideout, Hamlet",
+     "how": "An escaped pet tiger is mauling the gang. Shoot the tiger and then the Kingfishers who come running, or wait and clear the weakened hideout.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Сбежавший тигр в логове Kingfishers",
+     "where": "Логово банды Kingfishers, Hamlet",
+     "how": "Сбежавший домашний тигр терзает бандитов. Застрелите тигра, потом подоспевших Kingfishers, или подождите и зачистите ослабленное логово.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/loose-pet-tiger/"
+    }
+   ]
+  },
+  {
+   "id": "sec-gentrifier-wrestler",
+   "layer": "secrets",
+   "county": "vice-dale",
+   "area": "hamlet",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "The Gentrifier, backyard wrestler",
+     "where": "A trailer in Hamlet",
+     "how": "Keep knocking on the trailer door until the owner bursts out as the wrestling heel 'The Gentrifier' and drags you into a homemade ring for a button-prompt bout.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Gentrifier, дворовый рестлер",
+     "where": "Трейлер в Hamlet",
+     "how": "Стучите в дверь трейлера, пока хозяин не выскочит в образе рестлера-злодея «The Gentrifier» и не утащит вас на самодельный ринг — бой на нажатиях кнопок.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/florida-man-moments/the-gentrifier/"
+    },
+    {
+     "name": "Fextralife GTA 6 Wiki",
+     "url": "https://gta6.wiki.fextralife.com/All_Secrets_and_Easter_Eggs_in_GTA_6"
+    }
+   ]
+  },
+  {
+   "id": "sec-screaming-balcony-lady",
+   "layer": "secrets",
+   "county": "vice-dale",
+   "area": "hamlet",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Screaming balcony lady",
+     "where": "Second-floor balcony of a motel in Hamlet",
+     "how": "A woman hurls insults from the balcony. Insult her back, or go up to her room, where she shoves you and you can knock her down.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Крикливая дама на балконе",
+     "where": "Балкон второго этажа мотеля в Hamlet",
+     "how": "Женщина осыпает прохожих оскорблениями с балкона. Ответьте ей тем же или поднимитесь в номер — она толкнёт вас, а вы можете её свалить.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/florida-man-moments/screaming-balcony-lady/"
+    }
+   ]
+  },
+  {
+   "id": "sec-ghostbusters-parkland",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "capri",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "hidden-item",
+   "text": {
+    "en": {
+     "title": "Ghostbusters car (Ghosts Exposed Parkland)",
+     "where": "Halloween-decorated house at Fortuna St and Viola St, Capri",
+     "how": "Scan the ghost-painted Declasse Parkland wagon with WAiNK (it counts as a Leonida Curiosity and unlocks a spooky livery), then get in and drive away; the doors are open.",
+     "note": "Gfinity calls it Cadillac-like; registering it costs $10,000 unless you park it in a garage you own. Fextralife also mentions Halloween houses near Grassrivers."
+    },
+    "ru": {
+     "title": "Машина «Охотников за привидениями» (Ghosts Exposed Parkland)",
+     "where": "Дом с хэллоуинским декором на углу Fortuna St и Viola St, Capri",
+     "how": "Отсканируйте WAiNK универсал Declasse Parkland с привидениями (это Leonida Curiosity, открывает жуткую ливрею), затем садитесь и уезжайте — двери открыты.",
+     "note": "Gfinity описывает её как похожую на Cadillac; регистрация стоит $10,000, если не держать её в своём гараже. Fextralife упоминает и хэллоуинские дома у Грассриверс."
+    }
+   },
+   "src": [
+    {
+     "name": "Gfinity",
+     "url": "https://www.gfinityesports.com/article/gta-6-how-to-find-the-ghostbusters-ecto-1"
+    },
+    {
+     "name": "SportsDunia",
+     "url": "https://www.sportsdunia.com/gaming/gta-6-easter-eggs-list"
+    },
+    {
+     "name": "Fextralife GTA 6 Wiki",
+     "url": "https://gta6.wiki.fextralife.com/All_Secrets_and_Easter_Eggs_in_GTA_6"
+    }
+   ]
+  },
+  {
+   "id": "sec-capri-cops-kidnapping",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "capri",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 2,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "secret-mission",
+   "text": {
+    "en": {
+     "title": "Capri Cops: By Invitation Only",
+     "where": "Central plaza by the gold living statue, Capri",
+     "how": "After the cops hassle a street drummer and pick on your outfit, surrender to them with one or two stars. You wake in a cage at a hidden compound: break out, beat the corrupt officers, free the other prisoners and grab the shotgun from a squad car.",
+     "note": "Reward: CPD Moreland 850 shotgun. ConquestCapped: available after the Chapter 2 mission Coffee Break."
+    },
+    "ru": {
+     "title": "Копы Capri: By Invitation Only",
+     "where": "Центральная площадь у золотой живой статуи, Capri",
+     "how": "Когда полицейские пристанут к уличному барабанщику и к вашему виду, сдайтесь им с одной-двумя звёздами. Очнётесь в клетке на скрытой базе: сбегите, одолейте продажных копов, освободите пленников и заберите дробовик из патрульной машины.",
+     "note": "Награда: дробовик CPD Moreland 850. По ConquestCapped, доступно после миссии главы 2 Coffee Break."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/crimes-and-cops/by-invitation-only/"
+    },
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+    },
+    {
+     "name": "The Loadout",
+     "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+    }
+   ]
+  },
+  {
+   "id": "sec-exploding-beached-whale",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "capri",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Exploding beached whale",
+     "where": "Beach on the west coast near Capri",
+     "how": "Approach the washed-up whale carcass until it bursts, then pick the spilled drug packages off the sand.",
+     "note": "Dexerto lists the beach under Kelly County."
+    },
+    "ru": {
+     "title": "Взрывающийся выброшенный кит",
+     "where": "Пляж на западном побережье у Capri",
+     "how": "Подойдите к туше выброшенного кита — она лопнет; соберите высыпавшиеся на песок пакеты с наркотиками.",
+     "note": "Dexerto относит этот пляж к Kelly County."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/exploding-beached-whale/"
+    },
+    {
+     "name": "Fextralife GTA 6 Wiki",
+     "url": "https://gta6.wiki.fextralife.com/All_Secrets_and_Easter_Eggs_in_GTA_6"
+    }
+   ]
+  },
+  {
+   "id": "sec-bugstar-fumigation-house",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "capri",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "reference",
+   "text": {
+    "en": {
+     "title": "Fumigated house (Breaking Bad)",
+     "where": "Tented house in eastern Capri",
+     "how": "Find the house wrapped in a fumigation tent with a Bugstar van outside, echoing the pest-control cover from Breaking Bad.",
+     "note": "Grey Matter cement trucks, another nod, drive around at random (ConquestCapped)."
+    },
+    "ru": {
+     "title": "Дом под дезинсекцией (Breaking Bad)",
+     "where": "Дом под тентом на востоке Capri",
+     "how": "Найдите дом, накрытый тентом для дезинсекции, с фургоном Bugstar у входа — как прикрытие дезинсекторов из «Во все тяжкие».",
+     "note": "Бетономешалки Grey Matter — ещё одна отсылка — ездят случайно (ConquestCapped)."
+    }
+   },
+   "src": [
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+    },
+    {
+     "name": "Fextralife GTA 6 Wiki",
+     "url": "https://gta6.wiki.fextralife.com/All_Secrets_and_Easter_Eggs_in_GTA_6"
+    }
+   ]
+  },
+  {
+   "id": "sec-mud-stuck-tiger-van",
+   "layer": "secrets",
+   "county": "mariana",
+   "area": "abismo-key",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "disputed",
+   "char": null,
+   "kind": "quest",
+   "text": {
+    "en": {
+     "title": "Van stuck in the mud (tiger inside)",
+     "where": "Abismo Key (ConquestCapped); Dexerto puts it on muddy back roads in Emerald Springs",
+     "how": "Help two men push their van out of the mud for a small tip. Open the back doors instead and a stolen tiger leaps out, kills one of them and goes for you.",
+     "note": "Dexerto: $200 tip, six possible spots in Emerald Springs, Kelly County. ConquestCapped: Abismo Key."
+    },
+    "ru": {
+     "title": "Фургон в грязи (с тигром)",
+     "where": "Abismo Key (ConquestCapped); по Dexerto — грунтовки Emerald Springs",
+     "how": "Помогите двоим вытолкать фургон из грязи за небольшие чаевые. Если же открыть задние двери, выпрыгнет краденый тигр, убьёт одного из них и бросится на вас.",
+     "note": "Dexerto: $200 чаевых, шесть возможных точек в Emerald Springs, Kelly County. ConquestCapped: Abismo Key."
+    }
+   },
+   "src": [
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+    },
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/tiger-in-the-van/"
+    }
+   ]
+  },
+  {
+   "id": "sec-love-fist-starlet-motel",
+   "layer": "secrets",
+   "county": "kelly",
+   "area": "port-gellhorn",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "reference",
+   "text": {
+    "en": {
+     "title": "Love Fist sticker and hippo bin (Vice City)",
+     "where": "Starlet Motel, Port Gellhorn",
+     "how": "Look around the motel for a Love Fist sticker and a purple hippo-shaped trash can, both lifted from GTA Vice City.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Наклейка Love Fist и урна-бегемот (Vice City)",
+     "where": "Мотель Starlet, Порт-Геллхорн",
+     "how": "Поищите у мотеля наклейку Love Fist и фиолетовую урну в форме бегемота — обе из GTA Vice City.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Red Bull",
+     "url": "https://www.redbull.com/us-en/gta-6-easter-eggs"
+    },
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+    }
+   ]
+  },
+  {
+   "id": "sec-joysystem-game-horde",
+   "layer": "secrets",
+   "county": "kelly",
+   "area": "port-gellhorn",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "reference",
+   "text": {
+    "en": {
+     "title": "JoySystem game parodies at Game Horde",
+     "where": "Game Horde store, Port Gellhorn",
+     "how": "Browse the shelves for PlayStation-style JoySystem boxes spoofing Dark Souls 2, Death Stranding and The Last of Us.",
+     "note": "ConquestCapped also mentions Dark Souls parodies on game shelves without naming the store."
+    },
+    "ru": {
+     "title": "Пародии на игры JoySystem в Game Horde",
+     "where": "Магазин Game Horde, Порт-Геллхорн",
+     "how": "Осмотрите полки: коробки JoySystem в стиле PlayStation пародируют Dark Souls 2, Death Stranding и The Last of Us.",
+     "note": "ConquestCapped тоже упоминает пародии на Dark Souls на полках, но без названия магазина."
+    }
+   },
+   "src": [
+    {
+     "name": "TheGamer",
+     "url": "https://www.thegamer.com/grand-theft-auto-6-gta-all-easter-eggs-secrets-location-guide/"
+    }
+   ]
+  },
+  {
+   "id": "sec-jumbo-the-gator",
+   "layer": "secrets",
+   "county": "kelly",
+   "area": "port-gellhorn",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Jumbo the gator",
+     "where": "Gas station store near the Starlet Motel, Port Gellhorn",
+     "how": "While you're inside, an alligator strolls into the shop. The clerk greets it as Jumbo and asks you to feed it a hot dog.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Аллигатор Джамбо",
+     "where": "Магазин на заправке у мотеля Starlet, Порт-Геллхорн",
+     "how": "Пока вы внутри, в магазин заходит аллигатор. Продавец здоровается с ним как с Джамбо и просит угостить его хот-догом.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/jumbo-the-gator/"
+    }
+   ]
+  },
+  {
+   "id": "sec-bud-ufo-believer",
+   "layer": "secrets",
+   "county": "kelly",
+   "area": "port-gellhorn",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "myth",
+   "text": {
+    "en": {
+     "title": "Bud the UFO believer",
+     "where": "Country roads around Port Gellhorn (twelve possible spots)",
+     "how": "At night Bud shouts at the sky from his pickup. Meet him a second time, accept a beer and watch a satellite crash into a nearby hill, then follow him to the wreck.",
+     "note": "He mentions 'Area 69'."
+    },
+    "ru": {
+     "title": "Бад, верящий в НЛО",
+     "where": "Сельские дороги вокруг Порт-Геллхорна (двенадцать возможных точек)",
+     "how": "Ночью Бад кричит на небо из своего пикапа. При второй встрече возьмите пиво — на холм рядом падает спутник; идите за Бадом к обломкам.",
+     "note": "Он упоминает «Зону 69»."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/bud-the-ufo-believer/"
+    }
+   ]
+  },
+  {
+   "id": "sec-asthmatic-cashier",
+   "layer": "secrets",
+   "county": "kelly",
+   "area": "port-gellhorn",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "The asthmatic cashier",
+     "where": "A convenience store in Port Gellhorn",
+     "how": "Rob the store and the clerk has an asthma attack. Fetch his vape from the stockroom and he lets you leave with the till cash without calling the police.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Кассир-астматик",
+     "where": "Магазин у дома в Порт-Геллхорне",
+     "how": "Ограбьте магазин — у кассира начнётся приступ астмы. Принесите его вейп из подсобки, и он отдаст кассу, не вызывая полицию.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/crimes-and-cops/the-asthmatic-cashier/"
+    }
+   ]
+  },
+  {
+   "id": "sec-iguana-shooting-contest",
+   "layer": "secrets",
+   "county": "kelly",
+   "area": "port-gellhorn",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "disputed",
+   "char": null,
+   "kind": "quest",
+   "text": {
+    "en": {
+     "title": "Iguana shooting contest",
+     "where": "Rural field near Port Gellhorn (Dexerto, three spots); ConquestCapped: woods by a road construction site near the alien base south of Hamlet",
+     "how": "Three self-styled 'ecologists' bet you on who can shoot the most iguanas once the cage is opened.",
+     "note": "Reward: $250 (Dexerto); ConquestCapped reports an unconfirmed Focus boost."
+    },
+    "ru": {
+     "title": "Соревнование по стрельбе в игуан",
+     "where": "Поле у Порт-Геллхорна (Dexerto, три точки); по ConquestCapped — лес у дорожной стройки рядом с базой пришельцев южнее Hamlet",
+     "how": "Трое «экологов» спорят с вами, кто подстрелит больше игуан, когда откроют клетку.",
+     "note": "Награда: $250 (Dexerto); ConquestCapped пишет о неподтверждённом бонусе к Focus."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/iguana-shooting-contest/"
+    },
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+    }
+   ]
+  },
+  {
+   "id": "sec-jason-lucia-lookalikes",
+   "layer": "secrets",
+   "county": "kelly",
+   "area": "port-gellhorn",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Jason and Lucia lookalike carjackers",
+     "where": "Roadside near Port Gellhorn; Dexerto also mentions a Hamlet version",
+     "how": "An armed couple styled like the two leads carjacks you; fight back or hand over the car.",
+     "note": "Fextralife treats it as a random open-world event."
+    },
+    "ru": {
+     "title": "Угонщики — двойники Джейсона и Лусии",
+     "where": "Обочина у Порт-Геллхорна; Dexerto упоминает и вариант в Hamlet",
+     "how": "Вооружённая парочка, похожая на главных героев, отбирает у вас машину; дайте отпор или отдайте её.",
+     "note": "Fextralife считает это случайным событием открытого мира."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/crimes-and-cops/jason-and-lucia-lookalikes/"
+    },
+    {
+     "name": "Fextralife GTA 6 Wiki",
+     "url": "https://gta6.wiki.fextralife.com/All_Secrets_and_Easter_Eggs_in_GTA_6"
+    }
+   ]
+  },
+  {
+   "id": "sec-caleb-manure-revenge",
+   "layer": "secrets",
+   "county": "kelly",
+   "area": "frogswater",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 2,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "quest",
+   "text": {
+    "en": {
+     "title": "Caleb's manure revenge",
+     "where": "Road from the Starlet Motel toward Frogswater; target is the Howe farm",
+     "how": "Take the wheel of a drunk farmhand's tractor, drive to his ex-boss Stacey's farm and spray manure over her house, car, pool and Stacey herself, then drop him somewhere quiet.",
+     "note": "Reward: Stanley Engines cap."
+    },
+    "ru": {
+     "title": "Навозная месть Калеба",
+     "where": "Дорога от мотеля Starlet к Frogswater; цель — ферма Howe",
+     "how": "Сядьте за руль трактора пьяного батрака, доедьте до фермы его бывшей начальницы Стейси и залейте навозом дом, машину, бассейн и саму Стейси, затем высадите его в тихом месте.",
+     "note": "Награда: кепка Stanley Engines."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/florida-man-moments/caleb-s-manure-revenge/"
+    }
+   ]
+  },
+  {
+   "id": "sec-bridge-jump-dare",
+   "layer": "secrets",
+   "county": "kelly",
+   "area": "frogswater",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 2,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "quest",
+   "text": {
+    "en": {
+     "title": "Bridge jump dare",
+     "where": "River bridge in Frogswater (one of five spots)",
+     "how": "With Jason and Lucia together, jump off the bridge with a group of locals for a relationship boost. They then steal your car; chase them down on the bikes or ATVs nearby.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Прыжок с моста на спор",
+     "where": "Мост через реку во Frogswater (одна из пяти точек)",
+     "how": "Когда Джейсон и Лусия вместе, прыгните с моста с компанией местных — отношения улучшатся. Потом они угоняют вашу машину; догоните их на байках или квадроциклах рядом.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/crimes-and-cops/bridge-jump-dare/"
+    }
+   ]
+  },
+  {
+   "id": "sec-beefslap-apple-shot",
+   "layer": "secrets",
+   "county": "kelly",
+   "area": "thrillbilly-mud-club",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 2,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "quest",
+   "text": {
+    "en": {
+     "title": "Beefslap's apple shot",
+     "where": "Roads north of the Thrillbilly Mud Club, Frogswater (three spots)",
+     "how": "Beefslap sits on the roof of his broken-down car. Drive him to the Mud Club, where he and Sweat Juicy settle a feud by having you knock apples off their heads with a football.",
+     "note": "Reward: an off-road vehicle voucher."
+    },
+    "ru": {
+     "title": "Яблоко на голове у Beefslap",
+     "where": "Дороги к северу от Thrillbilly Mud Club, Frogswater (три точки)",
+     "how": "Beefslap сидит на крыше сломанной машины. Отвезите его в Mud Club: там он и Sweat Juicy решают спор — вы сбиваете футбольным мячом яблоки с их голов.",
+     "note": "Награда: купон на внедорожник."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/on-the-road-and-at-sea/beefslap-s-apple-shot/"
+    }
+   ]
+  },
+  {
+   "id": "sec-hollow-earther-camp",
+   "layer": "secrets",
+   "county": "kelly",
+   "area": "gellhorn",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "The Hollow Earther",
+     "where": "Countryside camp in Gellhorn",
+     "how": "Listen to the camper's hollow-Earth theory and buy his one-of-a-kind T-shirt. Come back some time later: the whole camp has dropped into a sinkhole.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Сторонник полой Земли",
+     "where": "Лагерь за городом в Gellhorn",
+     "how": "Выслушайте теорию туриста о полой Земле и купите у него уникальную футболку. Вернитесь позже — весь лагерь провалился в карстовую воронку.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/cults-and-weirdos/the-hollow-earther/"
+    }
+   ]
+  },
+  {
+   "id": "sec-kitty-litter-raid",
+   "layer": "secrets",
+   "county": "kelly",
+   "area": "ambrosia",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Kitty litter raid",
+     "where": "Residential street with a police roadblock, Ambrosia (one of two spots)",
+     "how": "SWAT storms the wrong house and finds only cat litter. Watch, or slip into the garage and house to loot the cash boxes while the police are busy.",
+     "note": "Over $600 in cash."
+    },
+    "ru": {
+     "title": "Рейд за кошачьим наполнителем",
+     "where": "Жилая улица с полицейским оцеплением, Амброзия (одна из двух точек)",
+     "how": "Спецназ штурмует не тот дом и находит лишь кошачий наполнитель. Смотрите или, пока полиция занята, обчистите ящики с деньгами в гараже и доме.",
+     "note": "Больше $600 наличными."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/crimes-and-cops/kitty-litter-raid/"
+    }
+   ]
+  },
+  {
+   "id": "sec-breaking-bad-roof-pizza",
+   "layer": "secrets",
+   "county": "kelly",
+   "area": "ambrosia",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "reference",
+   "text": {
+    "en": {
+     "title": "Pizza on the roof (Breaking Bad)",
+     "where": "Green house by the water tower, Ambrosia",
+     "how": "Look up at the roof: a whole pizza lies on it, recreating Walter White's famous pizza toss.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Пицца на крыше (Breaking Bad)",
+     "where": "Зелёный дом у водонапорной башни, Амброзия",
+     "how": "Посмотрите на крышу: там лежит целая пицца — как в знаменитой сцене, где Уолтер Уайт её закидывает.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+    },
+    {
+     "name": "Fextralife GTA 6 Wiki",
+     "url": "https://gta6.wiki.fextralife.com/All_Secrets_and_Easter_Eggs_in_GTA_6"
+    }
+   ]
+  },
+  {
+   "id": "sec-ufo-van-abduction",
+   "layer": "secrets",
+   "county": "kelly",
+   "area": "ambrosia",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "myth",
+   "text": {
+    "en": {
+     "title": "UFO lifts a van",
+     "where": "Country road on the outskirts of Ambrosia",
+     "how": "At night a UFO holds a van in the air, flashes a light and lets it crash back down.",
+     "note": "Dexerto files this road under Lummox County."
+    },
+    "ru": {
+     "title": "НЛО поднимает фургон",
+     "where": "Сельская дорога на окраине Амброзии",
+     "how": "Ночью НЛО удерживает фургон в воздухе, вспыхивает светом и роняет его на землю.",
+     "note": "Dexerto относит эту дорогу к Lummox County."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/ufo-van-abduction/"
+    }
+   ]
+  },
+  {
+   "id": "sec-bigfoot-prankster",
+   "layer": "secrets",
+   "county": "kelly",
+   "area": "emerald-springs",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Bigfoot prankster",
+     "where": "Coin-operated viewpoint telescope, Emerald Springs",
+     "how": "Look through the telescope and a man in a Bigfoot suit jumps out to scare you.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Шутник в костюме Бигфута",
+     "where": "Обзорный телескоп на смотровой площадке, Emerald Springs",
+     "how": "Посмотрите в телескоп — из кустов выскочит человек в костюме Бигфута и напугает вас.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/bigfoot-prankster/"
+    }
+   ]
+  },
+  {
+   "id": "sec-banana-robbery",
+   "layer": "secrets",
+   "county": "kelly",
+   "area": "emerald-springs",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Banana robbery",
+     "where": "Farm market store, Emerald Springs (also happens in other shops)",
+     "how": "A robber holds up the store with a banana posing as a gun. Call his bluff, cheer him on or knock him out.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Ограбление с бананом",
+     "where": "Фермерский магазин, Emerald Springs (бывает и в других магазинах)",
+     "how": "Грабитель «угрожает» продавцу бананом вместо пистолета. Разоблачите его, подбодрите или вырубите.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/florida-man-moments/banana-robbery/"
+    }
+   ]
+  },
+  {
+   "id": "sec-tourist-and-the-bear",
+   "layer": "secrets",
+   "county": "kelly",
+   "area": "manifest-canyon",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "quest",
+   "text": {
+    "en": {
+     "title": "Tourist and the bear",
+     "where": "Hillside roads in Manifest Canyon (nine possible spots)",
+     "how": "Follow the screams to a tourist facing a black bear who asks what to do. Shoot the bear or tell him to scare it off and he lives; tell him to play dead and he gets mauled.",
+     "note": "If he survives he sends cash later. One version features a rich San Fierro visitor."
+    },
+    "ru": {
+     "title": "Турист и медведь",
+     "where": "Дороги на склонах Manifest Canyon (девять возможных точек)",
+     "how": "Идите на крики к туристу, перед которым стоит чёрный медведь; он спрашивает совета. Застрелите медведя или скажите отпугнуть — выживет; посоветуете притвориться мёртвым — медведь его растерзает.",
+     "note": "Если турист выживет, позже пришлёт деньги. В одном варианте это богач из Сан-Фиерро."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/tourist-and-the-bear/"
+    }
+   ]
+  },
+  {
+   "id": "sec-radio-tower-influencer",
+   "layer": "secrets",
+   "county": "vice-dale",
+   "area": "bluegrass",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Influencer on the radio mast",
+     "where": "Top platform of the tall red-and-white radio mast north of Hamlet (same mast as the egg nest)",
+     "how": "Climb all the way up and you may meet an influencer trying to film from the highest point in Leonida.",
+     "note": "TheGamer wonders if it nods to the film The Fall; Fextralife calls the encounter Kelly Explores."
+    },
+    "ru": {
+     "title": "Блогер на радиомачте",
+     "where": "Верхняя площадка высокой красно-белой радиомачты к северу от Hamlet (та же мачта, что с гнездом)",
+     "how": "Поднимитесь на самый верх — там может оказаться блогер, который пытается снять видео с самой высокой точки Леониды.",
+     "note": "TheGamer предполагает отсылку к фильму «Запределье» (The Fall); Fextralife называет эту встречу Kelly Explores."
+    }
+   },
+   "src": [
+    {
+     "name": "TheGamer",
+     "url": "https://www.thegamer.com/grand-theft-auto-6-gta-all-easter-eggs-secrets-location-guide/"
+    },
+    {
+     "name": "Fextralife GTA 6 Wiki",
+     "url": "https://gta6.wiki.fextralife.com/All_Secrets_and_Easter_Eggs_in_GTA_6"
+    }
+   ]
+  },
+  {
+   "id": "sec-arthur-morgan-chihuahua",
+   "layer": "secrets",
+   "county": "leonard",
+   "area": "waning-sands",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "reference",
+   "text": {
+    "en": {
+     "title": "Tiny Arthur Morgan riding a chihuahua",
+     "where": "Frontier Adventure Golf off Valentine Drive, next to the Hot Skidz go-kart track, Waning Sands",
+     "how": "Walk the mini-golf boardwalk and watch the ground for a chihuahua carrying a little cowboy figure that looks like Arthur Morgan.",
+     "note": "The road name Valentine Drive itself echoes the RDR2 town of Valentine (Screen Rant)."
+    },
+    "ru": {
+     "title": "Маленький Артур Морган верхом на чихуахуа",
+     "where": "Мини-гольф Frontier Adventure Golf у Valentine Drive, рядом с картингом Hot Skidz, Waning Sands",
+     "how": "Пройдите по деревянному настилу мини-гольфа и смотрите под ноги: чихуахуа везёт крошечную фигурку ковбоя, похожую на Артура Моргана.",
+     "note": "Само название Valentine Drive отсылает к городку Валентайн из RDR2 (Screen Rant)."
+    }
+   },
+   "src": [
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-red-dead-redemption-2-easter-eggs/"
+    },
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-best-easter-eggs/"
+    },
+    {
+     "name": "Beebom",
+     "url": "https://beebom.com/gta-6-easter-eggs/"
+    },
+    {
+     "name": "The Loadout",
+     "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+    },
+    {
+     "name": "Fextralife GTA 6 Wiki",
+     "url": "https://gta6.wiki.fextralife.com/All_Secrets_and_Easter_Eggs_in_GTA_6"
+    }
+   ]
+  },
+  {
+   "id": "sec-voice-in-the-tall-grass",
+   "layer": "secrets",
+   "county": "leonard",
+   "area": "belville",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "myth",
+   "text": {
+    "en": {
+     "title": "The voice in the tall grass",
+     "where": "Sugar-cane field north of Belville",
+     "how": "Before dawn (about 3:30-4:30 AM) walk into the cane: a child's voice cries for help, circles around you and then turns hostile.",
+     "note": "No reward. Nod to Stephen King and Joe Hill's 'In the Tall Grass'."
+    },
+    "ru": {
+     "title": "Голос в высокой траве",
+     "where": "Поле сахарного тростника к северу от Belville",
+     "how": "Перед рассветом (примерно 3:30-4:30) зайдите в тростник: детский голос зовёт на помощь, кружит вокруг вас и становится враждебным.",
+     "note": "Награды нет. Отсылка к повести «В высокой траве» Стивена Кинга и Джо Хилла."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/the-voice-in-the-tall-grass/"
+    },
+    {
+     "name": "Fextralife GTA 6 Wiki",
+     "url": "https://gta6.wiki.fextralife.com/All_Secrets_and_Easter_Eggs_in_GTA_6"
+    }
+   ]
+  },
+  {
+   "id": "sec-insurance-fraudster",
+   "layer": "secrets",
+   "county": "leonard",
+   "area": "belville",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "quest",
+   "text": {
+    "en": {
+     "title": "The insurance fraudster",
+     "where": "Road junction in Belville",
+     "how": "A Sahara delivery van hits a car that catches fire. Pull the driver out; he climbs back into the flames to look worse and asks you to be his witness. Agree or refuse.",
+     "note": "Agreeing gets you a cut of his lawyer's settlement later (amount not stated)."
+    },
+    "ru": {
+     "title": "Страховой мошенник",
+     "where": "Перекрёсток в Belville",
+     "how": "Фургон доставки Sahara врезается в машину, та загорается. Вытащите водителя — он лезет обратно в огонь, чтобы травмы выглядели хуже, и просит стать свидетелем. Согласитесь или откажите.",
+     "note": "При согласии позже получите долю от выплаты по иску (сумма не указана)."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/crimes-and-cops/the-insurance-fraudster/"
+    }
+   ]
+  },
+  {
+   "id": "sec-snake-in-the-trunk",
+   "layer": "secrets",
+   "county": "leonard",
+   "area": "belville",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Snake in the trunk",
+     "where": "Parked car beside a house in Belville",
+     "how": "Pop the trunk of the parked car and a python lunges at you.",
+     "note": "No reward. ConquestCapped notes snakes can jump out of broken-into trunks elsewhere too."
+    },
+    "ru": {
+     "title": "Змея в багажнике",
+     "where": "Припаркованная у дома машина, Belville",
+     "how": "Откройте багажник — оттуда бросается питон.",
+     "note": "Награды нет. По ConquestCapped, змеи иногда выскакивают и из других взломанных багажников."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/snake-in-the-trunk/"
+    }
+   ]
+  },
+  {
+   "id": "sec-self-driving-getaway",
+   "layer": "secrets",
+   "county": "leonard",
+   "area": "belville",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Self-driving anti-theft car",
+     "where": "Red Coil Raiden parked in Belville",
+     "how": "Hotwire the red Coil Raiden: a few metres later it locks the doors and windows and drives you straight to the nearest police station.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Самоуправляемая машина с защитой от угона",
+     "where": "Красный Coil Raiden, припаркованный в Belville",
+     "how": "Заведите красный Coil Raiden без ключа: через несколько метров он блокирует двери и окна и сам везёт вас в ближайший полицейский участок.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/on-the-road-and-at-sea/the-self-driving-getaway/"
+    }
+   ]
+  },
+  {
+   "id": "sec-polar-bear-protest",
+   "layer": "secrets",
+   "county": "leonard",
+   "area": "waning-sands",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "quest",
+   "text": {
+    "en": {
+     "title": "Polar bear protest",
+     "where": "Animal transport truck by the road in Waning Sands (one of three spots)",
+     "how": "Talk or force the driver into opening the truck: the polar bear inside attacks the Dodos Rising protesters. Kill it and photograph the body for hunter Bret Vogel, or let it roam the town.",
+     "note": "Bret pays up to about $10,000 (reported)."
+    },
+    "ru": {
+     "title": "Протест за белого медведя",
+     "where": "Фургон для перевозки животных у дороги в Waning Sands (одна из трёх точек)",
+     "how": "Уговорите или заставьте водителя открыть кузов: белый медведь набросится на активистов Dodos Rising. Убейте его и сфотографируйте тушу для охотника Брета Фогеля или отпустите бродить по городу.",
+     "note": "Брет платит до ~$10,000 (по сообщениям)."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/polar-bear-protest/"
+    }
+   ]
+  },
+  {
+   "id": "sec-scarlet-sun-psychic",
+   "layer": "secrets",
+   "county": "lummox",
+   "area": "grayson",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "myth",
+   "text": {
+    "en": {
+     "title": "Scarlet Sun, the psychic who sees you",
+     "where": "Aura-reading stall under a rainbow umbrella in a car park, Grayson (one of two spots)",
+     "how": "In daytime pay for an aura reading. After she texts you, come back alone for a free guardian-angel reading: she stares straight into the camera, screams and drives off.",
+     "note": "About $30 and some tip-jar cash can be taken. Fourth-wall break."
+    },
+    "ru": {
+     "title": "Scarlet Sun — ясновидящая, которая видит вас",
+     "where": "Палатка чтения ауры под радужным зонтом на парковке, Grayson (одна из двух точек)",
+     "how": "Днём заплатите за чтение ауры. После её сообщения вернитесь один за бесплатным чтением об ангеле-хранителе: она смотрит прямо в камеру, кричит и уезжает.",
+     "note": "Можно забрать около $30 и мелочь из банки для чаевых. Ломает четвёртую стену."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/scarlet-sun/"
+    },
+    {
+     "name": "Fextralife GTA 6 Wiki",
+     "url": "https://gta6.wiki.fextralife.com/All_Secrets_and_Easter_Eggs_in_GTA_6"
+    }
+   ]
+  },
+  {
+   "id": "sec-gliding-man-watchtowers",
+   "layer": "secrets",
+   "county": "lummox",
+   "area": "mount-kalaga",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "myth",
+   "text": {
+    "en": {
+     "title": "The Gliding Man (fire watchtowers)",
+     "where": "Four watchtowers around Mount Kalaga: Stone Hills (west of the peak), Kalaga (north-east, near Kalaga Reservoir), Switchback (east side) and Moreau (north, near the burnt area by MacAlister Gold Mine)",
+     "how": "At night take shed code 6985 from the note atop Stone Hills tower and read the logbook inside; read the logs at Kalaga and Switchback (lights over Moreau, 'who is the gliding man'). At Moreau tower the radio comes alive after dark, getting louder toward 3 AM.",
+     "note": "Unsolved, no known reward. Gfinity: the shed keypad does not respond in daytime; a barn south-east of Mount Kalaga holds an abductee's bike and a phone with the footage."
+    },
+    "ru": {
+     "title": "Скользящий человек (пожарные вышки)",
+     "where": "Четыре вышки вокруг Mount Kalaga: Stone Hills (запад от пика), Kalaga (северо-восток, у Kalaga Reservoir), Switchback (восточный склон) и Moreau (север, у выгоревшей зоны возле MacAlister Gold Mine)",
+     "how": "Ночью возьмите код сарая 6985 с записки на вышке Stone Hills и прочитайте журнал внутри; прочитайте журналы на Kalaga и Switchback (огни над Moreau, «кто такой скользящий человек»). На вышке Moreau после темноты оживает рация, к 3 часам ночи всё громче.",
+     "note": "Загадка не решена, награды не известно. Gfinity: днём замок сарая не работает; в амбаре к юго-востоку от Mount Kalaga — велосипед похищенного и телефон с записью."
+    }
+   },
+   "src": [
+    {
+     "name": "Gfinity",
+     "url": "https://www.gfinityesports.com/article/gta-6-gliding-man-easter-egg-explained-all-clues-and-locations-so-far"
+    },
+    {
+     "name": "Fextralife GTA 6 Wiki",
+     "url": "https://gta6.wiki.fextralife.com/All_Secrets_and_Easter_Eggs_in_GTA_6"
+    }
+   ]
+  },
+  {
+   "id": "sec-meth-head-fortune",
+   "layer": "secrets",
+   "county": "lummox",
+   "area": "millport",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Paid advice from a meth head",
+     "where": "Street corner in Millport",
+     "how": "At night a woman sells advice by price: $1 bad, $5 good, $10 great, $100 a secret, $1,000 your future. Knock her out afterwards to get your money back.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Платные советы от наркоманки",
+     "where": "Угол улицы в Millport",
+     "how": "Ночью женщина продаёт советы по тарифу: $1 — плохой, $5 — хороший, $10 — отличный, $100 — секрет, $1,000 — предсказание будущего. Потом её можно вырубить и вернуть деньги.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/drugs-and-darker-encounters/paid-advice-from-a-meth-head/"
+    }
+   ]
+  },
+  {
+   "id": "sec-zeke-pimple-target-practice",
+   "layer": "secrets",
+   "county": "lummox",
+   "area": "macalister-gold-mine",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Zeke and Pimple's target practice",
+     "where": "Moreau woods near the MacAlister Gold Mine (one of five spots)",
+     "how": "In daytime take turns shooting things off Pimple's head: a bottle, then a fire extinguisher, then a grenade. It doesn't end well.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Стрельба по мишеням Зика и Пимпла",
+     "where": "Леса Moreau у MacAlister Gold Mine (одна из пяти точек)",
+     "how": "Днём по очереди сбивайте выстрелами предметы с головы Пимпла: бутылку, потом огнетушитель, потом гранату. Добром это не кончается.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/florida-man-moments/zeke-and-pimple-s-target-practice/"
+    }
+   ]
+  },
+  {
+   "id": "sec-paleo-bro",
+   "layer": "secrets",
+   "county": "lummox",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Paleo Bro vs panther",
+     "where": "Wooded slopes in south-west Lummox County (five possible spots)",
+     "how": "A raw-food gym bro taunts a panther up a tree and chases it off by peeing, then challenges you to a foot race. Beat him.",
+     "note": "Only bragging rights."
+    },
+    "ru": {
+     "title": "Палео-качок против пантеры",
+     "where": "Лесистые склоны на юго-западе Lummox County (пять возможных точек)",
+     "how": "Качок-сыроед дразнит загнанную на дерево пантеру и прогоняет её, помочившись, а потом вызывает вас на забег. Обгоните его.",
+     "note": "Награда — только хвастовство."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/paleo-bro/"
+    }
+   ]
+  },
+  {
+   "id": "sec-jimmy-de-santa-cameo",
+   "layer": "secrets",
+   "county": "vice-dale",
+   "area": "downtown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 4,
+    "to": 4
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "reference",
+   "text": {
+    "en": {
+     "title": "Jimmy De Santa at the club door (GTA V)",
+     "where": "Jack of Hearts club, Vice City, during the Chapter 4 mission Headliners",
+     "how": "While you handle the door, a would-be VIP who is clearly an older Jimmy De Santa tries to get in; let him in or send him away.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Джимми Де Санта у входа в клуб (GTA V)",
+     "where": "Клуб Jack of Hearts, Вайс-Сити, миссия главы 4 Headliners",
+     "how": "Пока вы стоите на фейс-контроле, внутрь пытается попасть «VIP» — явно повзрослевший Джимми Де Санта; впустите его или прогоните.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom",
+     "url": "https://beebom.com/gta-6-easter-eggs/"
+    },
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-best-easter-eggs/"
+    },
+    {
+     "name": "Fextralife GTA 6 Wiki",
+     "url": "https://gta6.wiki.fextralife.com/All_Secrets_and_Easter_Eggs_in_GTA_6"
+    }
+   ]
+  },
+  {
+   "id": "sec-kodak-black-jack-of-hearts",
+   "layer": "secrets",
+   "county": "vice-dale",
+   "area": "downtown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "reference",
+   "text": {
+    "en": {
+     "title": "Kodak Black at the Jack of Hearts",
+     "where": "Jack of Hearts club, Vice City",
+     "how": "The rapper Kodak Black appears as an NPC at the club.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Kodak Black в Jack of Hearts",
+     "where": "Клуб Jack of Hearts, Вайс-Сити",
+     "how": "Рэпер Kodak Black появляется в клубе как NPC.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+    }
+   ]
+  },
+  {
+   "id": "sec-weeknd-mansion",
+   "layer": "secrets",
+   "county": "vice-dale",
+   "area": "peacock-estates",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "reference",
+   "text": {
+    "en": {
+     "title": "The Weeknd's mansion",
+     "where": "Guarded mansion in Peacock Estates, Vice City",
+     "how": "Have a look at the singer's restricted waterfront mansion; the guards react if you hang around.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Особняк The Weeknd",
+     "where": "Охраняемый особняк в Peacock Estates, Вайс-Сити",
+     "how": "Посмотрите на закрытый особняк певца у воды; если задержитесь, охрана отреагирует.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom",
+     "url": "https://beebom.com/gta-6-easter-eggs/"
+    },
+    {
+     "name": "Fextralife GTA 6 Wiki",
+     "url": "https://gta6.wiki.fextralife.com/All_Secrets_and_Easter_Eggs_in_GTA_6"
+    }
+   ]
+  },
+  {
+   "id": "sec-collateral-hitman",
+   "layer": "secrets",
+   "county": "vice-dale",
+   "area": "vice-beach",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": "jason",
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Hitman passenger (Collateral)",
+     "where": "Streets of Vice Beach, ending at Harborside Park",
+     "how": "Driving as Jason, a man in a dark suit gets in and orders you around, even through red lights. Drop him at Harborside Park, then raid the stash house he hits for loot - or take him out yourself.",
+     "note": "Random, no map icon. Wanted level rises to two stars (Beebom). A nod to Vincent from Collateral."
+    },
+    "ru": {
+     "title": "Пассажир-киллер (Collateral)",
+     "where": "Улицы Vice Beach, конечная — Harborside Park",
+     "how": "Когда Джейсон за рулём, в машину садится человек в тёмном костюме и командует маршрутом, вплоть до проезда на красный. Высадите его у Harborside Park и обчистите притон, где он устроил бойню, — или разберитесь с ним сами.",
+     "note": "Случайное событие, без значка на карте. Розыск поднимается до двух звёзд (Beebom). Отсылка к Винсенту из «Соучастника»."
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom",
+     "url": "https://beebom.com/gta-6-easter-eggs/"
+    },
+    {
+     "name": "FandomWire",
+     "url": "https://fandomwire.com/gta-6-how-to-find-tom-cruise-collateral-npc/"
+    },
+    {
+     "name": "Fextralife GTA 6 Wiki",
+     "url": "https://gta6.wiki.fextralife.com/All_Secrets_and_Easter_Eggs_in_GTA_6"
+    }
+   ]
+  },
+  {
+   "id": "sec-catch-me-if-you-can-trophy",
+   "layer": "secrets",
+   "county": "vice-dale",
+   "area": "vcia",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "'Catch Me If You Can' hidden trophy",
+     "where": "Departure gates at Vice City International Airport",
+     "how": "Make an 'unscheduled departure': take a passenger jet parked at a boarding bridge and fly it roughly 1 km away from the airport.",
+     "note": "Push Square: jets out on the airfield don't count; not missable. Insider Gaming suggests a different approach from the south runway."
+    },
+    "ru": {
+     "title": "Скрытый трофей «Catch Me If You Can»",
+     "where": "Выходы на посадку, международный аэропорт Вайс-Сити (VCIA)",
+     "how": "Совершите «внеплановый вылет»: угоните пассажирский самолёт у телетрапа и улетите примерно на 1 км от аэропорта.",
+     "note": "Push Square: самолёты на лётном поле не подходят; трофей не пропускается. Insider Gaming предлагает другой путь — с южной полосы."
+    }
+   },
+   "src": [
+    {
+     "name": "GamesFuze",
+     "url": "https://gamesfuze.com/gta-6-wiki/easter-eggs/"
+    },
+    {
+     "name": "Fextralife GTA 6 Wiki",
+     "url": "https://gta6.wiki.fextralife.com/All_Secrets_and_Easter_Eggs_in_GTA_6"
+    },
+    {
+     "name": "Push Square",
+     "url": "https://www.pushsquare.com/guides/gta-6-catch-me-if-you-can-trophy-walkthrough"
+    }
+   ]
+  },
+  {
+   "id": "sec-oceanarium-mermaid-tank",
+   "layer": "secrets",
+   "county": "vice-dale",
+   "area": "catalan-key",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Mermaid and 'humanatee' tank",
+     "where": "Back service area of the Vice City Oceanarium, Catalan Key",
+     "how": "Skip the public path, head round to the loading area by the water and find the tank holding a mermaid and a half-human manatee; frame both in WAiNK to scan it.",
+     "note": "Counts as a WAiNK curiosity."
+    },
+    "ru": {
+     "title": "Аквариум с русалкой и «человеко-ламантином»",
+     "where": "Служебная зона Океанариума Вайс-Сити, Catalan Key",
+     "how": "Обойдите публичную часть, идите к погрузочной зоне у воды и найдите резервуар с русалкой и полу-человеком-ламантином; поймайте обоих в кадр WAiNK.",
+     "note": "Засчитывается как диковинка WAiNK."
+    }
+   },
+   "src": [
+    {
+     "name": "Fextralife GTA 6 Wiki",
+     "url": "https://gta6.wiki.fextralife.com/All_Secrets_and_Easter_Eggs_in_GTA_6"
+    },
+    {
+     "name": "MagicGameWorld",
+     "url": "https://www.magicgameworld.com/?p=151991"
+    }
+   ]
+  },
+  {
+   "id": "sec-undead-nightmare-painting",
+   "layer": "secrets",
+   "county": "vice-dale",
+   "area": "rialto-islands",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "reference",
+   "text": {
+    "en": {
+     "title": "Undead Nightmare painting (Red Dead)",
+     "where": "Garage of the northernmost building on the Rialto Islands, Vice City bay",
+     "how": "Step into the garage and look at the easel: a painting of Ayauhtéotl holding the cursed jade mask from Red Dead Redemption: Undead Nightmare.",
+     "note": "The same artwork appeared in GTA Online. Reported on 29 Nov 2026."
+    },
+    "ru": {
+     "title": "Картина из Undead Nightmare (Red Dead)",
+     "where": "Гараж самого северного здания на Rialto Islands, залив Вайс-Сити",
+     "how": "Зайдите в гараж и посмотрите на мольберт: Аяутеотль с проклятой нефритовой маской из Red Dead Redemption: Undead Nightmare.",
+     "note": "Эта же картина была в GTA Online. Найдено 29 ноября 2026."
+    }
+   },
+   "src": [
+    {
+     "name": "KeenGamer",
+     "url": "https://www.keengamer.com/articles/news/gta-6-players-discover-hidden-undead-nightmare-easter-egg/"
+    }
+   ]
+  },
+  {
+   "id": "sec-no-paws-clause-furries",
+   "layer": "secrets",
+   "county": "vice-dale",
+   "area": "crosstown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 3,
+    "to": null
+   },
+   "missable": true,
+   "status": "disputed",
+   "char": null,
+   "kind": "secret-mission",
+   "text": {
+    "en": {
+     "title": "No Paws Clause (furry rescue)",
+     "where": "Dexerto: Mirimar Drive in Crosstown, opposite the Chapter 3 apartment; ConquestCapped: Bayside, east of the Jack of Hearts",
+     "how": "At night (9 PM-4 AM) get Chase, a man in a fox suit, into your car before the police open fire, lose the three stars in a garage, then drive the furries to their hideout.",
+     "note": "Fails if the police shoot Chase first (ConquestCapped). Reward: Furry DW-9 SMG or $15,000; the hideout can be looted for guns and armour. ConquestCapped puts the hideout on Starfish Island."
+    },
+    "ru": {
+     "title": "No Paws Clause (спасение фурри)",
+     "where": "Dexerto: Mirimar Drive в Crosstown, напротив квартиры главы 3; ConquestCapped: Bayside, восточнее Jack of Hearts",
+     "how": "Ночью (21:00-4:00) посадите Чейза в костюме лиса в машину, пока полиция не открыла огонь, сбросьте три звезды в гараже и отвезите фурри в их убежище.",
+     "note": "Провал, если полиция застрелит Чейза первой (ConquestCapped). Награда: ПП Furry DW-9 или $15,000; в убежище можно взять оружие и броню. ConquestCapped помещает убежище на Starfish Island."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/cults-and-weirdos/no-paws-clause/"
+    },
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+    }
+   ]
+  },
+  {
+   "id": "sec-ufo-snipers",
+   "layer": "secrets",
+   "county": "vice-dale",
+   "area": "washington-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "myth",
+   "text": {
+    "en": {
+     "title": "UFO snipers",
+     "where": "Top deck of the car park by the Aichi condominiums, Washington Beach",
+     "how": "At night a man by a blue convertible is shot by an unseen sniper as a UFO passes. Search the three nearby rooftops: each has a dead sniper with a unique rifle, and a phone shows the last one vanishing in white light.",
+     "note": "Rifles: IAA SMS-01, Internal Affairs FF-SR, FIB SM-69."
+    },
+    "ru": {
+     "title": "Снайперы и НЛО",
+     "where": "Верхний ярус парковки у кондоминиума Aichi, Washington Beach",
+     "how": "Ночью мужчину у синего кабриолета убивает невидимый снайпер, пока над головой пролетает НЛО. Обыщите три соседние крыши: на каждой мёртвый снайпер с уникальной винтовкой, а телефон показывает, как последний исчезает во вспышке.",
+     "note": "Винтовки: IAA SMS-01, Internal Affairs FF-SR, FIB SM-69."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/ufo-snipers/"
+    }
+   ]
+  },
+  {
+   "id": "sec-man-in-the-sewer",
+   "layer": "secrets",
+   "county": "vice-dale",
+   "area": "la-perle",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "The man in the sewer",
+     "where": "Storm-drain grates around La Perle and Vice Beach",
+     "how": "After a passer-by mentions a voice, lean down to the grate: a No Flushers believer is searching for his flushed DNA and wants his lawyer. Later he talks from other grates.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Человек в канализации",
+     "where": "Ливнёвки в La Perle и на Vice Beach",
+     "how": "Когда прохожий упомянет голос, наклонитесь к решётке: последователь No Flushers ищет свою смытую ДНК и требует адвоката. Позже он говорит из других решёток.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/cults-and-weirdos/the-man-in-the-sewer/"
+    }
+   ]
+  },
+  {
+   "id": "sec-sausage-photoshoot",
+   "layer": "secrets",
+   "county": "vice-dale",
+   "area": "la-perle",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "The sausage photoshoot",
+     "where": "Walk-in freezer of a grocery store in La Perle (back door)",
+     "how": "Follow the camera clicks into the freezer and catch a naked man photographing himself with sausages.",
+     "note": "After that the shop's stock is free to take."
+    },
+    "ru": {
+     "title": "Фотосессия с сосисками",
+     "where": "Морозильная камера продуктового магазина в La Perle (задняя дверь)",
+     "how": "Идите на щелчки затвора в морозилку и застаньте голого мужчину, фотографирующего себя с сосисками.",
+     "note": "После этого товары магазина можно брать бесплатно."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/romance-and-nudity/the-sausage-photoshoot/"
+    }
+   ]
+  },
+  {
+   "id": "sec-naked-gene",
+   "layer": "secrets",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "quest",
+   "text": {
+    "en": {
+     "title": "Naked Gene needs a ride",
+     "where": "Ocean Beach",
+     "how": "A robbed, naked man flags you down. Drive him home while two women and a chase car follow, shake them off, and at the house either cover for him or tell his wife.",
+     "note": "Covering for him earns a luxury watch."
+    },
+    "ru": {
+     "title": "Голому Джину нужно домой",
+     "where": "Ocean Beach",
+     "how": "Ограбленный голый мужчина ловит машину. Отвезите его домой, пока за вами гонятся две женщины и машина, оторвитесь, а у дома прикройте его или сдайте жене.",
+     "note": "Если прикроете — получите дорогие часы."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/romance-and-nudity/naked-gene/"
+    }
+   ]
+  },
+  {
+   "id": "sec-wizzyjz-jetski",
+   "layer": "secrets",
+   "county": "vice-dale",
+   "area": "peacock-estates",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "quest",
+   "text": {
+    "en": {
+     "title": "WizzyJ!z needs a ride",
+     "where": "Water off Peacock Estates",
+     "how": "Streamer WizzyJ!z floats beside his capsized jet ski. Ferry him to the bridge, or instead steal his rival SweetpieCosmo's boat mid-stream and lose the owners.",
+     "note": "Reward: $100 for the ride or $1,000 for the boat."
+    },
+    "ru": {
+     "title": "WizzyJ!z нужна помощь",
+     "where": "Вода у Peacock Estates",
+     "how": "Стример WizzyJ!z барахтается у перевёрнутого гидроцикла. Довезите его до моста или угоните во время трансляции лодку его соперника SweetpieCosmo и оторвитесь от владельцев.",
+     "note": "Награда: $100 за помощь или $1,000 за лодку."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/on-the-road-and-at-sea/wizzyj-z-needs-a-ride/"
+    }
+   ]
+  },
+  {
+   "id": "sec-bulletproof-underwear-pitch",
+   "layer": "secrets",
+   "county": "vice-dale",
+   "area": "balsero",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "quest",
+   "text": {
+    "en": {
+     "title": "Jackson's bulletproof underwear",
+     "where": "Griffin Shooting Range, Balsero, north-west Vice City",
+     "how": "Shoot well at the range and Jackson drives you to an investor meeting, where you demo his product by shooting him in the groin.",
+     "note": "Pays $6,000-10,000."
+    },
+    "ru": {
+     "title": "Пуленепробиваемые трусы Джексона",
+     "where": "Тир Griffin Shooting Range, Balsero, северо-запад Вайс-Сити",
+     "how": "Хорошо отстреляйтесь в тире — Джексон повезёт вас на встречу с инвестором, где вы демонстрируете его изобретение, стреляя ему в пах.",
+     "note": "Платят $6,000-10,000."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/florida-man-moments/jackson-s-bulletproof-underwear/"
+    }
+   ]
+  },
+  {
+   "id": "sec-choke-challenge",
+   "layer": "secrets",
+   "county": "vice-dale",
+   "area": "bayside",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "quest",
+   "text": {
+    "en": {
+     "title": "Choke challenge",
+     "where": "Street in Bayside",
+     "how": "A jiu-jitsu gym bro bets $1,000 you can't choke him out; hold the chokehold for about 30 seconds of button presses. He'll take a rematch later.",
+     "note": "Reward: $1,000."
+    },
+    "ru": {
+     "title": "Вызов на удушающий",
+     "where": "Улица в Bayside",
+     "how": "Качок-джитсер ставит $1,000, что вы его не задушите; держите захват около 30 секунд нажатиями кнопок. Позже он согласен на реванш.",
+     "note": "Награда: $1,000."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/florida-man-moments/choke-challenge/"
+    }
+   ]
+  },
+  {
+   "id": "sec-caden-overpass-stunt",
+   "layer": "secrets",
+   "county": "vice-dale",
+   "area": "downtown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Caden O's overpass stunt",
+     "where": "Overpass in Downtown Vice City",
+     "how": "A livestreaming influencer botches a backflip and ends up dangling over the drop; snap a photo or pull him up.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Трюк Кейдена О на эстакаде",
+     "where": "Эстакада в Downtown, Вайс-Сити",
+     "how": "Блогер в прямом эфире проваливает сальто и повисает над пропастью; сфотографируйте его или вытащите.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/crimes-and-cops/caden-o-s-overpass-stunt/"
+    }
+   ]
+  },
+  {
+   "id": "sec-rookie-cop-friendly-fire",
+   "layer": "secrets",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Rookie cop shoots his partner",
+     "where": "Roadside traffic stop in Ocean Beach",
+     "how": "A suspect wriggles out through a cruiser window and the panicking rookie hits his own partner. Check the trunk of the stopped sports car.",
+     "note": "A bag of drugs is in the trunk."
+    },
+    "ru": {
+     "title": "Новичок-полицейский стреляет в напарника",
+     "where": "Остановка машины на обочине в Ocean Beach",
+     "how": "Задержанная выбирается через окно патрульной машины, а запаниковавший новичок попадает в напарника. Проверьте багажник остановленного спорткара.",
+     "note": "В багажнике сумка с наркотиками."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/crimes-and-cops/rookie-cop-shoots-his-partner/"
+    }
+   ]
+  },
+  {
+   "id": "sec-bikini-robbers",
+   "layer": "secrets",
+   "county": "vice-dale",
+   "area": "little-cuba",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Bikini robbers",
+     "where": "Pawn shop in Little Cuba",
+     "how": "Two thieves in bikinis are trapped inside after the ceiling caves in. Let them out through the door, or rob the shop yourself.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Грабительницы в бикини",
+     "where": "Ломбард в Little Cuba",
+     "how": "Две воровки в бикини заперты внутри после обрушения потолка. Выпустите их через дверь или ограбьте ломбард сами.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/crimes-and-cops/bikini-robbers/"
+    }
+   ]
+  },
+  {
+   "id": "sec-sahara-delivery-disaster",
+   "layer": "secrets",
+   "county": "vice-dale",
+   "area": "little-cuba",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "quest",
+   "text": {
+    "en": {
+     "title": "Sahara delivery disaster",
+     "where": "Highway crash site in Little Cuba",
+     "how": "Deliver a crashed courier's last three parcels and photograph each drop as proof. One parcel gets stolen at a duplex and must be chased down; at a mansion the owner lets his tigers loose.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Авария доставки Sahara",
+     "where": "Место аварии на шоссе в Little Cuba",
+     "how": "Доставьте три последние посылки разбившегося курьера и сфотографируйте каждую как доказательство. Одну крадут у дуплекса — догоните вора; в особняке хозяин выпускает тигров.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/crimes-and-cops/sahara-delivery-disaster/"
+    }
+   ]
+  },
+  {
+   "id": "sec-dumpster-lawyer",
+   "layer": "secrets",
+   "county": "vice-dale",
+   "area": "tequesta",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "reference",
+   "text": {
+    "en": {
+     "title": "The dumpster lawyer (Better Call Saul)",
+     "where": "Dumpsters around Tequesta (he moves between bins)",
+     "how": "A lawyer hiding in a dumpster begs for pills. Give him pills, or jewellery, and he hands out legal advice or tells his life story.",
+     "note": "Dexerto: an automatic pistol at a later meeting. Beebom counts him among the Better Call Saul nods."
+    },
+    "ru": {
+     "title": "Адвокат из мусорного бака (Better Call Saul)",
+     "where": "Мусорные баки в Tequesta (он переходит из бака в бак)",
+     "how": "Адвокат, прячущийся в мусорном контейнере, клянчит таблетки. Дайте ему таблетки или украшение — получите юридический совет или историю его жизни.",
+     "note": "Dexerto: на одной из следующих встреч он даёт автоматический пистолет. Beebom относит его к отсылкам на «Лучше звоните Солу»."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/drugs-and-darker-encounters/the-dumpster-lawyer/"
+    },
+    {
+     "name": "Beebom",
+     "url": "https://beebom.com/gta-6-easter-eggs/"
+    }
+   ]
+  },
+  {
+   "id": "sec-hungry-stranger-in-car",
+   "layer": "secrets",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "easter-egg",
+   "text": {
+    "en": {
+     "title": "Hungry stranger in your car",
+     "where": "Parking spots around Ocean Beach",
+     "how": "Park, walk away and come back: a man is asleep in your driver's seat and won't budge until he's fed. Buy him a taco at a nearby shop.",
+     "note": "He gives you a small bag of drugs."
+    },
+    "ru": {
+     "title": "Голодный незнакомец в вашей машине",
+     "where": "Парковки в районе Ocean Beach",
+     "how": "Припаркуйтесь, отойдите и вернитесь: на водительском месте спит мужчина и не уйдёт, пока его не накормить. Купите ему тако в ближайшей лавке.",
+     "note": "Он отдаёт маленький пакетик наркотиков."
+    }
+   },
+   "src": [
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/drugs-and-darker-encounters/hungry-stranger-in-your-car/"
+    }
+   ]
+  },
+  {
+   "id": "sec-ff7-strife-sneakers",
+   "layer": "secrets",
+   "county": "vice-dale",
+   "area": "vice-city",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "reference",
+   "text": {
+    "en": {
+     "title": "Strife sneakers (Final Fantasy VII)",
+     "where": "Eris shoe store, Vice City",
+     "how": "An Eris sneaker ad on Snapmatic nods to Cloud Strife's Final Fantasy VII; the store sells Strife trainers and JoySystem-branded kicks.",
+     "note": "Dexerto: the ad shows up at random in Snapmatic with no map spot. TheGamer could not find the exact colourway from the ad in the shop."
+    },
+    "ru": {
+     "title": "Кроссовки Strife (Final Fantasy VII)",
+     "where": "Обувной магазин Eris, Вайс-Сити",
+     "how": "Реклама кроссовок Eris в Snapmatic отсылает к Клауду Страйфу из Final Fantasy VII; в магазине продаются модели Strife и кроссовки с логотипом JoySystem.",
+     "note": "Dexerto: реклама случайно появляется в Snapmatic, без точки на карте. TheGamer не нашёл в магазине ту же расцветку, что в рекламе."
+    }
+   },
+   "src": [
+    {
+     "name": "TheGamer",
+     "url": "https://www.thegamer.com/grand-theft-auto-6-gta-all-easter-eggs-secrets-location-guide/"
+    },
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/final-fantasy-7-shoes/"
+    }
+   ]
+  }
+ ]
+}

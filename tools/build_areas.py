@@ -117,6 +117,7 @@ A = [
  ('south-west-lummox-county','area','lummox',1076,921,45,('South West Lummox County','','',''),[]),
  ('salton-memorial-island','area','vice-dale',2212,1916,15,('Salton Memorial Island','','',''),[]),
  ('zephyr-islands','area','kelly',695,978,40,('Zephyr Islands','','',''),[]),
+ ('rialto-islands','area','vice-dale',2151,1795,20,('Rialto Islands','','',''),[]),
 ]
 # Official names from rockstargames.com/VI/{ru-RU,es-MX,zh-CN}/only-in-leonida (checked 2026-12-06).
 # Everything else stays in English in every language: no official translation exists.

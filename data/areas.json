@@ -2736,6 +2736,31 @@
    "official": false
   },
   {
+   "id": "rialto-islands",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.7668,
+    0.4674
+   ],
+   "r": 0.0071,
+   "name": {
+    "en": "Rialto Islands",
+    "ru": "Rialto Islands",
+    "es": "Rialto Islands",
+    "zh": "Rialto Islands"
+   },
+   "aliases": [],
+   "label": true,
+   "labelAt": [
+    0.7668,
+    0.4674
+   ],
+   "ls": "s",
+   "cover": true,
+   "official": false
+  },
+  {
    "id": "leonida-keys",
    "kind": "region",
    "county": "mariana",
