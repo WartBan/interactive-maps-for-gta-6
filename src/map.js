@@ -287,6 +287,8 @@ export class MapView {
       s: { min: .55, max: 99, font: '700 FPXpx Onest,system-ui,sans-serif', size: Math.min(15, Math.max(10, 24 * s * .75)), up: false }
     };
     const taken = [];
+    // the poster prints its own names, which our labels cover; the in-game map has none to cover
+    const cover = !(this.base && this.base.meta && this.base.meta.world);
     ctx.save(); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
     for (const lb of L) {
       const sp = SPEC[lb.ls] || SPEC.s;
@@ -296,11 +298,12 @@ export class MapView {
       ctx.font = sp.font.replace('FPX', sp.size.toFixed(1));
       const text = sp.up ? lb.text.toUpperCase() : lb.text;
       const tw = ctx.measureText(text).width;
-      const w = Math.max(tw + 14, lb.cover ? lb.pw * s : 0), h = Math.max(sp.size + 8, lb.cover ? lb.ph * s : 0);
+      const big = cover && lb.cover;
+      const w = Math.max(tw + 14, big ? lb.pw * s : 0), h = Math.max(sp.size + 8, big ? lb.ph * s : 0);
       const box = [sx - w / 2, sy - h / 2, sx + w / 2, sy + h / 2];
       if (taken.some(b => box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1])) continue;
       taken.push(box);
-      if (lb.cover) {
+      if (big) {
         ctx.fillStyle = 'rgba(20,10,38,.8)';
         ctx.beginPath(); ctx.roundRect(box[0], box[1], w, h, Math.min(10, h / 2)); ctx.fill();
       }

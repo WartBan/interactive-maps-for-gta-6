@@ -55,7 +55,7 @@ export async function loadLayer(id) {
           for (const sx of dt.src || []) if (!(it.src || []).some(o => o.url === sx.url)) (it.src = it.src || []).push(sx);
         }
         const ov = db.positions[it.id];
-        if (ov && !Array.isArray(it.pos)) { it.pos = ov.pos; it.posQuality = ov.quality === 'shot' ? 'shot' : 'approx'; it._basis = ov.basis; }
+        if (ov && !Array.isArray(it.pos)) { it.pos = ov.pos; it.posQuality = ov.quality === 'shot' ? 'shot' : 'approx'; it._basis = ov.basis; it._basisMap = ov.map || 'poster'; }
         if (db.stages[it.id]) it.stage = db.stages[it.id];
         if (!it.county || it.county === 'unknown') { const a = db.areas.get(it.area); if (a && a.county) it.county = a.county; }
         it._layer = db.layerIndex.get(id);

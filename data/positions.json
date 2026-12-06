@@ -1,6 +1,6 @@
 {
  "version": 1,
- "note": "Approximate spots placed by hand on the official map from each guide description. Not measured in game.",
+ "note": "Approximate spots placed by hand from each guide description, on the official poster or (map: game) on the in-game map, which shows terrain and buildings but no names. Not measured in game; world = game metres of the spot.",
  "items": {
   "uw-unpacked-comshot-12": {
    "pos": [
@@ -18,31 +18,63 @@
   },
   "uw-assassin-nipper-38": {
    "pos": [
-    0.379,
-    0.8549
+    0.37374,
+    0.85809
    ],
-   "basis": "wrecked boat on the south-east edge of Permit Keys, Mile Zero to the west"
+   "basis": {
+    "en": "south-east tip of the south-easternmost Permit Keys island; Mile Zero Air Station to the west",
+    "ru": "южный мыс самого юго-восточного острова Permit Keys; Mile Zero Air Station на западе"
+   },
+   "map": "game",
+   "world": [
+    -5552,
+    -6728
+   ]
   },
   "uw-smuggler-gorse-425": {
    "pos": [
-    0.3519,
-    0.8177
+    0.33647,
+    0.81844
    ],
-   "basis": "beached boat on the northernmost small Permit Keys island"
+   "basis": {
+    "en": "sandy shore of the northernmost small Permit Keys island",
+    "ru": "песчаный берег самого северного маленького острова Permit Keys"
+   },
+   "map": "game",
+   "world": [
+    -6125,
+    -5895
+   ]
   },
   "uw-drug-mule-kz-59": {
    "pos": [
-    0.2299,
-    0.8203
+    0.23142,
+    0.82081
    ],
-   "basis": "underwater off the north shore of Riquezas Keys"
+   "basis": {
+    "en": "in the sea just off the north tip of the main Riquezas Keys island",
+    "ru": "в море у северного мыса главного острова Riquezas Keys"
+   },
+   "map": "game",
+   "world": [
+    -7740,
+    -5945
+   ]
   },
   "uw-kingfishers-w-22": {
    "pos": [
-    0.451,
-    0.7539
+    0.44134,
+    0.74868
    ],
-   "basis": "shack on an isolated island in Wetman Bay, Hamlet to the north-east"
+   "basis": {
+    "en": "shacks on the island in Wetman Bay that has buildings",
+    "ru": "лачуги на острове в Wetman Bay, где есть постройки"
+   },
+   "map": "game",
+   "world": [
+    -4513,
+    -4429
+   ]
   },
   "mis-ch1-rusty-anchor": {
    "pos": [
@@ -106,6 +138,141 @@
     0.888
    ],
    "basis": "beach restrooms on the south shore of Abismo Key"
+  },
+  "uw-turnt-nipper-38": {
+   "pos": [
+    0.2926,
+    0.58549
+   ],
+   "basis": {
+    "en": "pine trees at the northern tip of the Bobcat Bight peninsula",
+    "ru": "сосны на северном мысу полуострова Bobcat Bight"
+   },
+   "map": "game",
+   "world": [
+    -6800,
+    -1000
+   ]
+  },
+  "uw-soldiers-combat-knife": {
+   "pos": [
+    0.30366,
+    0.61642
+   ],
+   "basis": {
+    "en": "west shore of the peninsula halfway between Bobcat Bight and Bobcat Key",
+    "ru": "западный берег полуострова на полпути между Bobcat Bight и Bobcat Key"
+   },
+   "map": "game",
+   "world": [
+    -6630,
+    -1650
+   ]
+  },
+  "uw-double-cross-vatra": {
+   "pos": [
+    0.3004,
+    0.6464
+   ],
+   "basis": {
+    "en": "in the sea west of Bobcat Key",
+    "ru": "в море к западу от Bobcat Key"
+   },
+   "map": "game",
+   "world": [
+    -6680,
+    -2280
+   ]
+  },
+  "uw-crabshack-vf5": {
+   "pos": [
+    0.50899,
+    0.75473
+   ],
+   "basis": {
+    "en": "waterside building of the lone compound in the south-west Pelican Valley swamp (the crab research outpost)",
+    "ru": "постройка у воды в одиноком комплексе на юго-западе болот Pelican Valley (крабовая исследовательская станция)"
+   },
+   "map": "game",
+   "world": [
+    -3473,
+    -4556
+   ]
+  },
+  "uw-swamp-bait-akulus": {
+   "pos": [
+    0.52349,
+    0.75302
+   ],
+   "basis": {
+    "en": "swamp east of the crab research outpost; the cabin itself is not drawn on the map",
+    "ru": "болото к востоку от крабовой станции; самой хижины на карте не видно"
+   },
+   "map": "game",
+   "world": [
+    -3250,
+    -4520
+   ]
+  },
+  "uw-cruel-huntsmans-sm-69": {
+   "pos": [
+    0.52388,
+    0.75335
+   ],
+   "basis": {
+    "en": "swamp east of the crab research outpost, by the same cabin as the Swamp Bait Akulus",
+    "ru": "болото к востоку от крабовой станции, у той же хижины, что и Swamp Bait Akulus"
+   },
+   "map": "game",
+   "world": [
+    -3244,
+    -4527
+   ]
+  },
+  "uw-marabunta-grande-hobo": {
+   "pos": [
+    0.57033,
+    0.72162
+   ],
+   "basis": {
+    "en": "southern edge of Hamlet by the highway",
+    "ru": "южный край Hamlet у шоссе"
+   },
+   "map": "game",
+   "world": [
+    -2530,
+    -3860
+   ]
+  },
+  "uw-sand-storm-es9": {
+   "pos": [
+    0.57229,
+    0.69259
+   ],
+   "basis": {
+    "en": "east side of Hamlet; the store itself is not marked on the map",
+    "ru": "восточная часть Hamlet; сам магазин на карте не отмечен"
+   },
+   "map": "game",
+   "world": [
+    -2500,
+    -3250
+   ]
+  },
+  "uw-the-silver-1922": {
+   "pos": [
+    0.57268,
+    0.69287
+   ],
+   "basis": {
+    "en": "east side of Hamlet; the store itself is not marked on the map",
+    "ru": "восточная часть Hamlet; сам магазин на карте не отмечен"
+   },
+   "map": "game",
+   "world": [
+    -2494,
+    -3256
+   ]
   }
  }
 }

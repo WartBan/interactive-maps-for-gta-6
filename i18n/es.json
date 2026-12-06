@@ -245,5 +245,6 @@
   "remind.title": "No te lo pierdas en las misiones",
   "remind.during": "Durante:",
   "remind.after": "Justo después:",
-  "remind.none": "No hay nada así anotado en las misiones que quedan del capítulo."
+  "remind.none": "No hay nada así anotado en las misiones que quedan del capítulo.",
+  "pos.basisGame": "Aproximada: colocada a mano en el mapa del juego según la descripción de las guías — «{b}». No comprobada en el juego."
 }

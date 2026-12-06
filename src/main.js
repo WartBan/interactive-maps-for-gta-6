@@ -21,6 +21,8 @@ const revealed = new Set();
 const lastDone = () => (S().lastMission || {})[S().chapter] || null;
 const stage = it => stageOf(it, S().chapter, lastDone());
 const mName = m => missionName(m, getLang());
+// a placement note: plain text, or one per language
+const basisText = b => (b && typeof b === 'object' ? (b[getLang()] || b.en || '') : (b || ''));
 let map, mask = null, results, checkList, pickingStart = false, mapSourceId = null;
 
 // ---------------- boot ----------------
@@ -398,7 +400,7 @@ function openCard(it, noFly) {
     const add = (k, v) => { if (v) dl.append(el('dt', null, t(k)), el('dd', null, v)); };
     add('card.where', [areaName(it.area, getLang()), tx.where].filter(Boolean).join(' — '));
     add('card.when', tx.when); add('card.stage', it.stage && it.stage.note ? (it.stage.note[getLang()] || it.stage.note.en) : ''); add('card.how', tx.how); add('card.deadline', tx.deadline || deadlineText(it)); add('card.ifMissed', tx.ifMissed); add('card.note', tx.note);
-    add('card.pos', !db.placed[it._i] ? t('pos.none') : it._byGame ? t(it._byGame === 'mine' ? 'pos.mine' : 'pos.game') : it.posQuality === 'shot' ? t('pos.shot', { b: it._basis || '' }) : it._byArea ? (it._anchor === 'county' ? t('pos.county', { c: areaName(it.county, getLang()) }) : t('pos.area', { a: areaName(it.area, getLang()) })) : it.posQuality === 'exact' ? t('pos.exact') : it._basis ? t('pos.basis', { b: it._basis }) : t('pos.approx'));
+    add('card.pos', !db.placed[it._i] ? t('pos.none') : it._byGame ? t(it._byGame === 'mine' ? 'pos.mine' : 'pos.game') : it.posQuality === 'shot' ? t('pos.shot', { b: basisText(it._basis) }) : it._byArea ? (it._anchor === 'county' ? t('pos.county', { c: areaName(it.county, getLang()) }) : t('pos.area', { a: areaName(it.area, getLang()) })) : it.posQuality === 'exact' ? t('pos.exact') : it._basis ? t(it._basisMap === 'game' ? 'pos.basisGame' : 'pos.basis', { b: basisText(it._basis) }) : t('pos.approx'));
     if (tx.fallback) add('card.lang', t('card.fallback'));
     card.append(dl);
     const src = el('div', 'src'); src.append(el('div', 'lay', t('card.sources')));
