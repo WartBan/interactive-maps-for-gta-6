@@ -129,9 +129,6 @@ body.overlay #stage{background:transparent}
 .card dt{font-size:12px;color:var(--mute)}
 .card dd{margin:0;font-size:14px}
 .card .src a{display:inline-block;margin:0 10px 4px 0;font-size:13px}
-.card .exact{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px}
-.card .exact .lay{flex-basis:100%}
-.exbtn{text-decoration:none;display:inline-flex;align-items:center}
 .card .acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .card .acts .on{background:var(--ok);color:#10261c;border-color:transparent}
 .gc{display:flex;gap:6px;margin-top:4px}

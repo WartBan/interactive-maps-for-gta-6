@@ -213,10 +213,5 @@
   "reset.chapterNote": "A chapter reset only touches items with a stated chapter.",
   "card.when": "When",
   "card.ifMissed": "If you miss it",
-  "map.src.hosted-tiles": "Map: Rockstar's official map in full resolution (project tiles).",
-  "card.exact": "Exact spot on {s}",
-  "card.exactSite": "Dive site on {s}",
-  "card.exactCat": "Category on {s}",
-  "card.exactCatNote": "No unambiguous match on {s}: the whole category opens.",
-  "card.exactCands": "Exact spot on {s}: one of {n} points with the same landmark"
+  "map.src.hosted-tiles": "Map: Rockstar's official map in full resolution (project tiles)."
 }

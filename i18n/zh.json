@@ -213,10 +213,5 @@
   "reset.chapterNote": "按章节重置只影响注明了章节的项目。",
   "card.when": "时间",
   "card.ifMissed": "如果错过",
-  "map.src.hosted-tiles": "地图：Rockstar 官方地图全分辨率（项目瓦片）。",
-  "card.exact": "在 {s} 上查看精确位置",
-  "card.exactSite": "在 {s} 上查看潜水点",
-  "card.exactCat": "在 {s} 上查看类别",
-  "card.exactCatNote": "在 {s} 上没有找到唯一对应的点：将打开整个类别。",
-  "card.exactCands": "在 {s} 上的精确位置：同一地标附近的 {n} 个点之一"
+  "map.src.hosted-tiles": "地图：Rockstar 官方地图全分辨率（项目瓦片）。"
 }

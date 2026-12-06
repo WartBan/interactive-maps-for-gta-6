@@ -4,7 +4,7 @@
 import { CONFIG } from '../config.js';
 
 export const db = {
-  layers: [], positions: {}, details: {}, exact: {}, exactSite: '', missions: new Map(), layerIndex: new Map(), areas: new Map(), counties: new Map(), chapters: null, external: [],
+  layers: [], positions: {}, details: {}, missions: new Map(), layerIndex: new Map(), areas: new Map(), counties: new Map(), chapters: null, external: [],
   items: [], byId: new Map(), loaded: new Map(),
   xs: new Float32Array(0), ys: new Float32Array(0), layerOf: new Uint8Array(0), placed: new Uint8Array(0)
 };
@@ -18,8 +18,7 @@ export async function loadRegistry() {
     json('data/positions.json').catch(() => ({ items: {} }))
   ]);
   db.positions = positions.items || {};
-  const [missions, details, exact] = await Promise.all([json('data/missions.json').catch(() => ({ missions: [] })), json('data/details.json').catch(() => ({ items: {} })), json('data/exact-links.json').catch(() => ({ items: {} }))]);
-  db.exact = exact.items || {}; db.exactSite = exact.site || '';
+  const [missions, details] = await Promise.all([json('data/missions.json').catch(() => ({ missions: [] })), json('data/details.json').catch(() => ({ items: {} }))]);
   for (const m of missions.missions || []) { db.missions.set(m.slug, m); if (m.en) db.missions.set(m.en.toLowerCase(), m); }
   db.details = details.items || {};
   db.layers = layers.layers;

@@ -1,6 +1,6 @@
 // Offline cache for the app shell and data. The base map image is cached too
 // when it comes from your local copy; Rockstar's own image is fetched from Rockstar.
-const V = 'im6-v0.2.1';
+const V = 'im6-v0.2.0';
 const SHELL = ['./', 'index.html', 'app.css', 'config.js', 'manifest.webmanifest', 'assets/icon.svg',
   'src/main.js', 'src/map.js', 'src/cluster.js', 'src/icons.js', 'src/route.js', 'src/store.js', 'src/i18n.js', 'src/data.js', 'src/vlist.js', 'src/overlay.js', 'src/localmap.js',
   'i18n/ru.json', 'i18n/en.json', 'i18n/es.json', 'i18n/zh.json', 'data/layers.json', 'data/areas.json', 'data/external.json'];
