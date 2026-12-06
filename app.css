@@ -157,3 +157,19 @@ body.overlay #panel{border-right-color:rgba(255,79,163,.35)}
   .mapnote{display:none}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* story stage: last mission picker, stage chips, "don't miss during missions" */
+.chapbar{flex-wrap:wrap}
+.stagepick{flex-basis:100%;font-size:12.5px;color:var(--mute)}
+.stagepick select{flex:1;min-width:0}
+.c-gone{color:#9a8cbc;text-decoration:line-through}
+.c-lock{color:#c9c4ec}
+.c-unk{color:#9a8cbc;border-style:dashed}
+.chip.c-miss,.chip.c-lock,.chip.c-gone,.chip.c-unk{white-space:normal}
+.remind{margin:12px 0 4px}
+.remind .rm{margin:8px 0;padding:8px 10px;border-radius:10px;background:rgba(255,181,71,.08);border:1px solid rgba(255,181,71,.25)}
+.remind .rm b{color:var(--sun)}
+.remind ul{margin:6px 0 0;padding-left:18px;font-size:13px}
+.remind li{margin:4px 0}
+.remind .k{color:var(--orange);font-weight:700}
+.remind a{color:inherit;font-weight:700}

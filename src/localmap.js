@@ -3,7 +3,8 @@
 // 2) the installed Claude desktop app: read it from a folder on disk every launch.
 const DEFAULT_DIR = '~/Documents/GTA6-map/tiles';
 
-export async function setupLocalMap(box, store, t, useLocalTiles) {
+// autoOk(): whether to load the remembered folder at start (only when the player chose that kind of base)
+export async function setupLocalMap(box, store, t, useLocalTiles, autoOk = () => true) {
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   box.replaceChildren();
   const note = el('p', 'hint');
@@ -53,7 +54,7 @@ export async function setupLocalMap(box, store, t, useLocalTiles) {
       if (st['full-access'] === 'granted') load(); else note.textContent = t('localmap.denied');
     };
     const st = await desktop.permissions.state('full-access').catch(() => 'unavailable');
-    if (st === 'granted' && store.s.mapDir) load();
+    if (st === 'granted' && store.s.mapDir && autoOk()) load();
   }
   box.append(note);
 }

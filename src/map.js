@@ -2,9 +2,10 @@
 // Draws only what is on screen; heavy work (clustering, indexing) is cached per filter.
 import { ClusterIndex, SpatialGrid } from './cluster.js';
 import { sprite } from './icons.js';
+import { tileInfo, fitFromWorld } from './tiles.js';
 
 const MARK = 26;          // marker size, css px
-const S_MAX = 8;          // max zoom (screen px per world unit)
+const S_MAX = 24;         // max zoom (screen px per world unit); the base map may cap it lower
 const S_RAW = 3.2;        // from this zoom on, no clustering
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -55,16 +56,18 @@ export class MapView {
     this.clampCam(); this.needs = true;
   }
   // io (optional): { readText(path), urlFor(path) } to read tiles from disk or a picked folder.
-  async setBaseTiles(metaUrl, io) {
+  // frame (optional): reference frame <-> world, to line up tiles that know their game coordinates.
+  async setBaseTiles(metaUrl, io, frame) {
     const readText = io && io.readText ? io.readText : u => fetch(u).then(r => { if (!r.ok) throw new Error(u + ' ' + r.status); return r.text(); });
     const meta = JSON.parse(await readText(metaUrl));
     const dir = metaUrl.replace(/meta\.json$/, '');
     for (const t of this.tiles.values()) if (t.img.src.startsWith('blob:')) URL.revokeObjectURL(t.img.src);
     this.tiles.clear();
-    this.base = { kind: 'tiles', meta, dir, rect: this.rectFor(meta.w, meta.h, meta.fit), urlFor: io && io.urlFor };
+    const ti = tileInfo(meta);
+    this.base = { kind: 'tiles', meta, ti, dir, rect: this.rectFor(meta.w, meta.h, fitFromWorld(meta, frame) || meta.fit), urlFor: io && io.urlFor };
     // keep the coarsest level always loaded as an underlay
-    for (let y = 0; y < Math.ceil(meta.h / (meta.tile << meta.maxZoom)); y++)
-      for (let x = 0; x < Math.ceil(meta.w / (meta.tile << meta.maxZoom)); x++) this.tile(0, x, y);
+    const [x0, y0, x1, y1] = ti.range(0);
+    for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) this.tile(0, x, y);
     this.needs = true;
   }
   rectFor(iw, ih, fit) {
@@ -72,15 +75,21 @@ export class MapView {
     const kx = this.W / (fx1 - fx0), ky = this.H / (fy1 - fy0);
     return { x0: -fx0 * kx, y0: -fy0 * ky, x1: (iw - fx0) * kx, y1: (ih - fy0) * ky, kx, ky, iw, ih };
   }
-  tile(z, x, y) {
+  tile(z, x, y, peek) {
     const key = z + '/' + x + '/' + y;
     let t = this.tiles.get(key);
+    if (!t && peek) return null;
     if (!t) {
-      t = { img: new Image(), ok: false, last: 0 };
+      t = { img: new Image(), ok: false, last: 0, tries: 0 };
+      const base = this.base, path = base.dir + base.ti.path(z, x, y);
+      const load = () => {
+        if (base.urlFor) base.urlFor(path).then(u => { t.img.src = u; }).catch(() => t.img.onerror());
+        else t.img.src = t.tries ? path + (path.includes('?') ? '&' : '?') + 'retry=' + t.tries : path;
+      };
       t.img.onload = () => { t.ok = true; this.needs = true; };
-      const path = this.base.dir + `${z}/${x}_${y}.${this.base.meta.ext || 'jpg'}`;
-      if (this.base.urlFor) this.base.urlFor(path).then(u => { t.img.src = u; }).catch(() => {});
-      else t.img.src = path;
+      // a busy server or a dropped connection: try again twice, a little later each time
+      t.img.onerror = () => { if (t.tries < 2 && this.base === base) { t.tries++; setTimeout(load, 700 * t.tries); } };
+      load();
       this.tiles.set(key, t);
       if (this.tiles.size > 400) this.evict();
     }
@@ -249,19 +258,20 @@ export class MapView {
       ctx.drawImage(base.img, sx, sy, sw, sh, dx, dy, (x1 - x0) * cam.s, (y1 - y0) * cam.s);
       return;
     }
-    // tiles
-    const m = base.meta; this.tileTick++;
+    // tiles: the coarsest level underneath, a level two steps up while the wanted one loads
+    const m = base.meta, ti = base.ti, o = m.origin || [0, 0]; this.tileTick++;
     const imgPerScreen = 1 / (cam.s * R.kx);
     const zWant = Math.max(0, Math.min(m.maxZoom, m.maxZoom - Math.floor(Math.log2(Math.max(1e-6, imgPerScreen)) + .3)));
-    for (const z of zWant > 0 ? [0, zWant] : [0]) {
-      const span = m.tile * 2 ** (m.maxZoom - z); // image px per tile at this level
-      const ix0 = Math.max(0, Math.floor(((vx0 - R.x0) / R.kx) / span)), iy0 = Math.max(0, Math.floor(((vy0 - R.y0) / R.ky) / span));
-      const ix1 = Math.min(Math.ceil(m.w / span) - 1, Math.floor(((vx1 - R.x0) / R.kx) / span));
-      const iy1 = Math.min(Math.ceil(m.h / span) - 1, Math.floor(((vy1 - R.y0) / R.ky) / span));
+    const levels = zWant > 2 ? [0, zWant - 2, zWant] : zWant > 0 ? [0, zWant] : [0];
+    for (const z of levels) {
+      const span = ti.span(z), [rx0, ry0, rx1, ry1] = ti.range(z), peek = z !== 0 && z !== zWant;
+      const ix0 = Math.max(rx0, Math.floor(((vx0 - R.x0) / R.kx + o[0]) / span)), iy0 = Math.max(ry0, Math.floor(((vy0 - R.y0) / R.ky + o[1]) / span));
+      const ix1 = Math.min(rx1, Math.floor(((vx1 - R.x0) / R.kx + o[0]) / span));
+      const iy1 = Math.min(ry1, Math.floor(((vy1 - R.y0) / R.ky + o[1]) / span));
       for (let ty = iy0; ty <= iy1; ty++) for (let tx = ix0; tx <= ix1; tx++) {
-        const t = this.tile(z, tx, ty);
-        if (!t.ok) continue;
-        const wx = R.x0 + tx * span * R.kx, wy = R.y0 + ty * span * R.ky;
+        const t = this.tile(z, tx, ty, peek);
+        if (!t || !t.ok) continue;
+        const wx = R.x0 + ti.x0(z, tx) * R.kx, wy = R.y0 + ti.y0(z, ty) * R.ky;
         const [dx, dy] = this.toScreen(wx, wy);
         const tw = t.img.naturalWidth * 2 ** (m.maxZoom - z) * R.kx * cam.s, th = t.img.naturalHeight * 2 ** (m.maxZoom - z) * R.ky * cam.s;
         ctx.drawImage(t.img, dx, dy, tw + .5, th + .5);

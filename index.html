@@ -44,6 +44,7 @@
     <section class="chapbar">
       <span class="lbl" data-i18n="chapter.my"></span>
       <div id="chapters" class="seg" role="radiogroup"></div>
+      <label class="sel stagepick"><span data-i18n="stage.last"></span><select id="lastMission"></select></label>
     </section>
     <div id="ponr" class="ponr" hidden></div>
 
@@ -75,6 +76,7 @@
       <section class="pane" id="pane-routes" hidden>
         <h3 class="sub" data-i18n="routes.recommended"></h3>
         <p class="hint" data-i18n="routes.hint"></p>
+        <p class="hint" id="routeStage"></p>
         <div id="routeList" class="routelist"></div>
         <div id="routeActive" class="routeactive" hidden>
           <div class="rhead"><h3 id="routeName"></h3><button id="routeClose" class="ghost" data-i18n="routes.close"></button></div>
@@ -124,6 +126,9 @@
         <textarea id="io" rows="4" spellcheck="false" hidden></textarea>
         <p id="ioMsg" class="hint" role="status"></p>
         <h3 class="sub" data-i18n="more.map"></h3>
+        <label class="sel"><span data-i18n="more.base"></span>
+          <select id="baseMap"><option value="game" data-i18n="base.game"></option><option value="poster" data-i18n="base.poster"></option></select>
+        </label>
         <p id="mapInfo" class="hint"></p>
         <div id="localMap" class="box"></div>
         <h3 class="sub" data-i18n="more.about"></h3>

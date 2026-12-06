@@ -49,4 +49,6 @@ Markers are drawn on a canvas, clustered per zoom level, culled with a spatial g
 
 Code: MIT ([LICENSE](LICENSE)). Our own marker texts: CC BY 4.0 ([DATA-LICENSE.md](DATA-LICENSE.md)). The map image, names and trademarks belong to their owners and are not licensed here.
 
+The default base map is the in-game map: **GTA VI Map Tiles (CC BY 4.0) — https://map.gtadb.org**, used unchanged from a copy in [WartBan/gta6-map-tiles](https://github.com/WartBan/gta6-map-tiles) (`gtadb/day/`). Rockstar's poster with district names stays available as the other base (settings → Base map).
+
 Built with Claude (Anthropic) as an experiment in what an AI assistant can make end to end.

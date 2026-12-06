@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "updated": "2026-12-06",
+  "notes": {
+    "en": "When an item can be taken within its chapter, by story mission. Mission names are the ones in chapters.json. during = only inside that mission (never in free roam, so never in a route); after = in free roam once that mission is done; until = lost when that mission starts; free = open from the chapter's first free roam. Taken from each item's own guide texts (see its sources); single = only one guide says so. Items with none of these: the guides give only the chapter, and the site says so instead of guessing.",
+    "ru": "Когда предмет можно взять внутри его главы, по сюжетным миссиям. Названия миссий — как в chapters.json. during — только во время этой миссии (в свободной игре нельзя, поэтому в маршруты не попадает); after — в свободной игре после этой миссии; until — пропадает, когда эта миссия начинается; free — доступно с первой свободной игры главы. Взято из текстов гайдов к самому предмету (см. его источники); single — так пишет только один гайд. Если ничего из этого нет, гайды называют только главу, и сайт так и говорит, а не угадывает."
+  },
+  "items": {
+    "uw-mahi-nipper-38": { "after": "Gear Up" },
+    "uw-duval-signature-es9": { "after": "Gear Up" },
+    "uw-donnies-hl-38": { "during": "Don Gone" },
+    "uw-conspiracist-type-9": { "after": "Building a Life", "single": true },
+    "uw-gun-nut-sms-01": { "free": true },
+
+    "mis-ch1-family-savings": { "free": true, "until": "Tourist Trap" },
+    "mis-ch1-save-slots": { "free": true, "until": "Tourist Trap" },
+    "mis-ch1-floor-stash": { "free": true, "until": "Tourist Trap" },
+    "mis-ch1-lost-drugs": { "after": "Down to Earth", "until": "Swamped", "note": { "en": "Selling ends after Swamped by most guides (after Clear Skies by one).", "ru": "Сбыт заканчивается после Swamped по большинству гайдов (по одному — после Clear Skies)." } },
+    "mis-ch1-donnie-lost-drugs": { "after": "Don Gone" },
+    "mis-ch1-brian-bag": { "after": "Hey Arnold!", "single": true },
+    "mis-ch1-trailer-cash": { "during": "Gone Fishing" },
+    "mis-ch1-ultimate-items": { "free": true, "until": "Tourist Trap" },
+    "mis-ch1-necklace": { "after": "Feng Shui" },
+    "mis-ch1-lucia-glasses": { "during": "Day Release" },
+    "mis-ch1-donnie-aviators": { "during": "Don Gone" },
+    "mis-ch1-rusty-anchor": { "after": "Day Release", "until": "Swamped" },
+    "mis-ch1-andy-jacket": { "during": "Home Sweet Home" },
+    "mis-ch1-mag-ashes": { "free": true, "until": "Tourist Trap" },
+    "mis-ch1-mag-lethal": { "free": true, "until": "Tourist Trap" },
+    "mis-ch1-mag-orca": { "free": true, "until": "Tourist Trap" },
+    "mis-ch1-mag-hook": { "free": true, "until": "Tourist Trap" },
+    "mis-ch1-mag-body": { "free": true, "until": "Tourist Trap" },
+    "mis-ch1-tomas-photo": { "free": true, "until": "Tourist Trap" },
+    "mis-ch1-dolores-photos": { "free": true, "until": "Tourist Trap" },
+    "mis-ch1-macizo-cigars": { "during": "Pipework" },
+    "mis-ch1-meditation": { "after": "Down to Earth", "note": { "en": "Only the morning after Down to Earth.", "ru": "Только утром после Down to Earth." } },
+    "mis-ch1-shirley-rum": { "after": "Pipework" },
+    "mis-ch1-shirley-scooter": { "after": "Pipework", "note": { "en": "Shirley's second favour: after Get Shirley's Rum.", "ru": "Второе поручение Ширли: после Get Shirley's Rum." } },
+    "mis-ch1-clock-out": { "after": "Day Release", "note": { "en": "Same day only, before 4 PM.", "ru": "Только в тот же день, до 16:00." } },
+    "mis-ch1-homecoming-errands": { "after": "Feng Shui", "until": "Coming Home" },
+    "mis-ch1-house-repairs": { "free": true, "until": "Coming Home" },
+    "mis-ch1-hey-arnold": { "during": "Hey Arnold!" },
+    "mis-ch1-dobbs-shark": { "during": "Island Dreams" },
+    "mis-ch1-day-release-moments": { "during": "Day Release" },
+    "mis-ch1-random-encounters": { "free": true, "until": "Tourist Trap" }
+  }
+}

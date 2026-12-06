@@ -34,3 +34,5 @@ Canvas, agrupación por nivel de zoom, rejilla espacial, listas virtualizadas, c
 ## Licencia
 
 Código MIT; textos propios de los marcadores CC BY 4.0. La imagen del mapa, los nombres y las marcas pertenecen a sus dueños.
+
+El mapa base por defecto es el mapa del juego: **GTA VI Map Tiles (CC BY 4.0) — https://map.gtadb.org**, sin cambios, copia en [WartBan/gta6-map-tiles](https://github.com/WartBan/gta6-map-tiles) (`gtadb/day/`). El póster de Rockstar con los nombres de los barrios sigue disponible en ajustes («Mapa base»).

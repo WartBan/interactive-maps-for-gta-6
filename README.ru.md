@@ -42,3 +42,5 @@ python -I tools/serve.py 8137
 Код — MIT, наши тексты меток — CC BY 4.0. Изображение карты, названия и товарные знаки принадлежат владельцам и здесь не лицензируются.
 
 Сделано с помощью Claude (Anthropic).
+
+Основа карты по умолчанию — игровая карта: **GTA VI Map Tiles (CC BY 4.0) — https://map.gtadb.org**, без изменений, копия в [WartBan/gta6-map-tiles](https://github.com/WartBan/gta6-map-tiles) (`gtadb/day/`). Постер Rockstar с названиями районов можно выбрать в настройках («Основа карты»).

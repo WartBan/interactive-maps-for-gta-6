@@ -6,7 +6,9 @@ const DEFAULTS = {
   lang: null, chapter: 1, spoiler: 'blur', onlyAvail: false, hideFound: false,
   layers: ['unique-weapons', 'missables', 'cards'],
   found: {}, notHere: {}, here: {}, game: {},
-  routes: {}, activeRoute: null, transport: 'car', start: null,
+  routes: {}, activeRoute: null, transport: 'car', start: null, baseMap: 'game',
+  // last story mission finished, per chapter (the site's author is past Buck Me in chapter 1)
+  lastMission: { 1: 'Buck Me' },
   overlay: { on: false, opacity: .88, through: false }, t: 0
 };
 

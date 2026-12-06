@@ -70,10 +70,12 @@ const GLYPHS = {
 };
 
 export function drawBadge(ctx, x, y, size, color, glyph, state = 0) {
-  // state: 0 normal, 1 found, 2 spoiler (hidden content)
+  // state: 0 normal, 1 found, 2 spoiler (hidden content), 3 not yet / no longer open (grey),
+  // 4 only inside a story mission (amber flag)
   const r = size / 2;
+  if (state === 3) color = '#8d8aa6';
   ctx.save(); ctx.translate(x, y);
-  ctx.globalAlpha = state === 1 ? .55 : 1;
+  ctx.globalAlpha = state === 1 ? .55 : state === 3 ? .6 : 1;
   ctx.fillStyle = 'rgba(12,6,28,.92)';
   ctx.beginPath(); ctx.arc(0, 0, r - 1, 0, 7); ctx.fill();
   ctx.lineWidth = Math.max(2, size * .09); ctx.strokeStyle = color;
@@ -83,6 +85,11 @@ export function drawBadge(ctx, x, y, size, color, glyph, state = 0) {
     ctx.font = `800 ${r}px system-ui,sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
     ctx.fillText('?', 0, r * .05);
   } else (GLYPHS[glyph] || GLYPHS.dot)(ctx, r * .78);
+  if (state === 4) {
+    ctx.fillStyle = '#ffb547'; ctx.beginPath(); ctx.arc(r * .62, -r * .62, r * .38, 0, 7); ctx.fill();
+    ctx.fillStyle = '#0c061c'; ctx.font = `900 ${r * .55}px system-ui,sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText('!', r * .62, -r * .58);
+  }
   if (state === 1) {
     ctx.globalAlpha = 1; ctx.fillStyle = '#2fe39b';
     ctx.beginPath(); ctx.arc(r * .62, r * .62, r * .38, 0, 7); ctx.fill();

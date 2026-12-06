@@ -1,12 +1,12 @@
 import { CONFIG } from '../config.js';
 import { MapView } from './map.js';
-import { db, loadRegistry, loadLayer, availability, losesThisChapter, areaName, missionName } from './data.js';
+import { db, loadRegistry, loadLayer, availability, losesThisChapter, areaName, missionName, frame, rebuildPoints, hasXY, stageOf, chapterMissions } from './data.js';
 import { store, readHash, writeHash } from './store.js';
 import { t, setLang, getLang, pickLang, mtext, applyStatic, setMissionResolver } from './i18n.js';
 import { iconURL } from './icons.js';
 import { VList } from './vlist.js';
 import { planRoute, routeLength } from './route.js';
-import { buildGrid, Router } from './roadgrid.js';
+import { buildGrid, Router, POSTER_PALETTE, GAME_PALETTE } from './roadgrid.js';
 import { setupOverlay } from './overlay.js';
 import { setupLocalMap } from './localmap.js';
 
@@ -17,6 +17,10 @@ const layerOf = it => db.layers[it._layer];
 const icons = new Map();
 const icon = L => { if (!icons.has(L.id)) icons.set(L.id, iconURL(L.color, L.glyph)); return icons.get(L.id); };
 const revealed = new Set();
+// Where the player is in the story: chapter, and the last story mission finished in it.
+const lastDone = () => (S().lastMission || {})[S().chapter] || null;
+const stage = it => stageOf(it, S().chapter, lastDone());
+const mName = m => missionName(m, getLang());
 let map, mask = null, results, checkList, pickingStart = false, mapSourceId = null;
 
 // ---------------- boot ----------------
@@ -35,14 +39,14 @@ let map, mask = null, results, checkList, pickingStart = false, mapSourceId = nu
   if (/[?&]debug\b/.test(location.search)) Object.assign(window, { __map: map, __db: db, __store: store, __mask: () => mask });
   wireMap(); wireUI(); buildChapters(); buildLayerList(); buildExternal(); buildLabels();
   setupBase();
-  await Promise.all(S().layers.map(loadLayer));
+  await Promise.all([...new Set([...S().layers, 'missables', 'unique-weapons'])].map(loadLayer)); // the story-stage lists need these two
   syncPoints();
   if (h.v) { const [x, y, s] = h.v.split(',').map(Number); if (isFinite(x + y + s)) { map.cam = { x, y, s }; map.clampCam(); map.changed(); } }
   if (h.m) { await loadAll(); const it = db.byId.get(h.m); if (it) openCard(it, true); }
   if (h.r) { await loadAll(); activateRoute(h.r); } else if (S().activeRoute) { await loadAll(); activateRoute(S().activeRoute, true); }
   store.connectAccount(() => { applyAll(); }).then(where => { if (where === 'account') $('ioMsg').textContent = t('sync.account'); });
   setupOverlay($('overlayBox'), store, t);
-  setupLocalMap($('localMap'), store, t, useLocalTiles);
+  setupLocalMap($('localMap'), store, t, useLocalTiles, () => S().baseMap === 'poster');
   setupReset();
   registerSW();
   $('perf').textContent = '';
@@ -59,13 +63,15 @@ function registerSW() {
 // ---------------- base map ----------------
 // A local map the page reads itself: from disk in the desktop app, or a folder the player picks.
 async function useLocalTiles(metaPath, io, id) {
-  await map.setBaseTiles(metaPath, io);
+  await map.setBaseTiles(metaPath, io, frame);
   mapSourceId = id; showMapNote(); mask = await buildMask(); if (active) replan(true);
 }
+// The in-game map first unless the player chose the poster; the other kind is the fallback.
 async function setupBase() {
-  for (const src of CONFIG.map.sources) {
+  const want = S().baseMap === 'poster' ? 'poster' : 'game', all = CONFIG.map.sources;
+  for (const src of [...all.filter(x => x.base === want), ...all.filter(x => x.base !== want)]) {
     try {
-      if (src.type === 'tiles') await map.setBaseTiles(src.meta);
+      if (src.type === 'tiles') await map.setBaseTiles(src.meta, null, frame);
       else await Promise.race([map.setBaseImage(src.url, src.fit), new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), 20000))]);
       mapSourceId = src.id; break;
     } catch (e) { /* try next */ }
@@ -83,22 +89,36 @@ function showMapNote() {
 // Rebuilt whenever the base changes, so a new base needs no code changes.
 const router = new Router();
 let grid = null;
+// The visible map first: the grid reads a few hundred tiles of its own.
+async function visibleTilesLoaded(ms = 4000) {
+  const t0 = performance.now();
+  while (performance.now() - t0 < ms) {
+    if (![...map.tiles.values()].some(t => !t.ok && t.tries < 2)) return;
+    await new Promise(r => setTimeout(r, 150));
+  }
+}
 async function buildMask() {
+  if (map.base && map.base.kind === 'tiles') await visibleTilesLoaded();
   const src = CONFIG.map.sources.find(x => x.id === mapSourceId) || {};
-  grid = await buildGrid(map.base, CONFIG.map.ref.w, CONFIG.map.ref.h, src.palette);
-  router.init(grid, src.metersPerRef || CONFIG.map.metersPerRef || 5.2);
+  const game = src.palette === 'game' || !!(map.base && map.base.meta && map.base.meta.world);
+  grid = await buildGrid(map.base, CONFIG.map.ref.w, CONFIG.map.ref.h, game ? GAME_PALETTE : POSTER_PALETTE);
+  router.init(grid, CONFIG.map.metersPerRef);
   return grid;
 }
 
 // ---------------- points & filters ----------------
 function syncPoints() {
+  rebuildPoints(S().game);
   map.setPoints(db.xs, db.ys, db.layerOf);
   map.setStyles(db.layers.map(L => ({ color: L.color, glyph: L.glyph })));
   refilter();
 }
 function itemState(it) {
   if (S().found[it.id]) return 1;
-  if (availability(it, S().chapter) === 'future' && S().spoiler === 'blur' && !revealed.has(it.id)) return 2;
+  const sg = stage(it).state;
+  if (sg === 'future' && S().spoiler === 'blur' && !revealed.has(it.id)) return 2;
+  if (sg === 'locked' || sg === 'missed' || sg === 'gone') return 3;
+  if (sg === 'mission') return 4;
   return 0;
 }
 function visible(it) {
@@ -107,7 +127,7 @@ function visible(it) {
   if (!s.layers.includes(lid)) return false;
   if (s.hiddenKinds && s.hiddenKinds[lid] && s.hiddenKinds[lid].includes(it.kind || '')) return false;
   if (av === 'future' && s.spoiler === 'hide') return false;
-  if (s.onlyAvail && av !== 'now') return false;
+  if (s.onlyAvail && !['now', 'mission'].includes(stage(it).state)) return false;
   if (s.hideFound && s.found[it.id]) return false;
   return true;
 }
@@ -139,6 +159,8 @@ function wireUI() {
   $('onlyAvail').onchange = e => { store.set({ onlyAvail: e.target.checked }); refilter(); };
   $('hideFound').onchange = e => { store.set({ hideFound: e.target.checked }); refilter(); };
   $('spoiler').onchange = e => { store.set({ spoiler: e.target.value }); refilter(); };
+  $('baseMap').value = S().baseMap === 'poster' ? 'poster' : 'game';
+  $('baseMap').onchange = e => { store.set({ baseMap: e.target.value }); setupBase(); };
   let qt = 0; $('q').oninput = () => { clearTimeout(qt); qt = setTimeout(runSearch, 120); };
   $('zin').onclick = () => map.zoomAt(map.css.w / 2, map.css.h / 2, 1.6);
   $('zout').onclick = () => map.zoomAt(map.css.w / 2, map.css.h / 2, 1 / 1.6);
@@ -173,9 +195,25 @@ function buildChapters() {
   for (const ch of CONFIG.chapters) {
     const b = el('button', null, String(ch)); b.dataset.ch = ch; b.setAttribute('role', 'radio');
     b.setAttribute('aria-checked', ch === S().chapter); b.title = t('chapter.n', { n: ch });
-    b.onclick = () => { store.set({ chapter: ch }); for (const x of box.children) x.setAttribute('aria-checked', x === b); refilter(); renderRoutes(); };
+    b.onclick = () => { store.set({ chapter: ch }); for (const x of box.children) x.setAttribute('aria-checked', x === b); buildStagePicker(); stageChanged(); };
     box.append(b);
   }
+  buildStagePicker();
+}
+// The last story mission the player finished in the chosen chapter.
+function buildStagePicker() {
+  const sel = $('lastMission'), list = chapterMissions(S().chapter), cur = lastDone();
+  sel.replaceChildren(el('option', null, t('stage.none')));
+  sel.firstChild.value = '';
+  list.forEach((m, i) => { const o = el('option', null, `${i + 1}. ${mName(m)}`); o.value = m; sel.append(o); });
+  sel.value = list.includes(cur) ? cur : '';
+  sel.disabled = !list.length;
+  sel.onchange = () => { store.set({ lastMission: { ...(S().lastMission || {}), [S().chapter]: sel.value || null } }); stageChanged(); };
+}
+function stageChanged() {
+  refilter(); renderRoutes();
+  if (active && active.id !== 'my') activateRoute(active.id);
+  if (current) openCard(current, true);
 }
 function buildLayerList() {
   const box = $('layerList'); box.replaceChildren();
@@ -230,7 +268,7 @@ function updateLayerCounts() {
     if (!db.loaded.has(L.id)) { r.querySelector('.num').textContent = ''; continue; }
     const its = db.items.filter(it => it._layer === db.layerIndex.get(L.id));
     const found = its.filter(it => S().found[it.id]).length;
-    const now = its.filter(it => availability(it, ch) === 'now').length;
+    const now = its.filter(it => stage(it).state === 'now').length;
     r.querySelector('.num').textContent = `${found}/${its.length}`;
     r.querySelector('.ct').textContent = t('layer.countNow', { n: now });
     r.querySelector('.bar i').style.width = (its.length ? found / its.length * 100 : 0) + '%';
@@ -338,6 +376,16 @@ function openCard(it, noFly) {
   const f = it.chapter?.from, to = it.chapter?.to;
   chips.append(el('span', 'chip c-ch', f ? (to ? (f === to ? t('ch.only', { n: f }) : t('ch.range', { a: f, b: to })) : t('ch.fromLong', { n: f })) : (to ? t('ch.untilLong', { n: to }) : t('ch.unknown'))));
   if (it.missable) chips.append(el('span', 'chip c-miss', t('card.missable')));
+  const sg = stage(it), one = it.stage && it.stage.single ? ' ' + t('stage.single') : '';
+  if (sg.state === 'mission') chips.append(el('span', 'chip c-miss', t('stage.during', { m: mName(sg.mission) }) + one));
+  else if (sg.state === 'missed') chips.append(el('span', 'chip c-gone', t('stage.missed', { m: mName(sg.mission) })));
+  else if (sg.state === 'locked') chips.append(el('span', 'chip c-lock', t('stage.locked', { m: mName(sg.mission) }) + one));
+  else if (sg.state === 'gone' && sg.mission) chips.append(el('span', 'chip c-gone', t('stage.goneAt', { m: mName(sg.mission) })));
+  else if (sg.state === 'now') {
+    if (sg.after) chips.append(el('span', 'chip c-ch', t('stage.after', { m: mName(sg.after) }) + one));
+    if (sg.until) chips.append(el('span', 'chip c-miss', t('stage.until', { m: mName(sg.until) })));
+    if (sg.unknown) chips.append(el('span', 'chip c-unk', t('stage.unknown')));
+  }
   if (it.char) chips.append(el('span', 'chip c-ch', t('char.' + it.char)));
   card.append(chips);
   if (masked) {
@@ -349,8 +397,8 @@ function openCard(it, noFly) {
     const dl = el('dl');
     const add = (k, v) => { if (v) dl.append(el('dt', null, t(k)), el('dd', null, v)); };
     add('card.where', [areaName(it.area, getLang()), tx.where].filter(Boolean).join(' — '));
-    add('card.when', tx.when); add('card.how', tx.how); add('card.deadline', tx.deadline || deadlineText(it)); add('card.ifMissed', tx.ifMissed); add('card.note', tx.note);
-    add('card.pos', !db.placed[it._i] ? t('pos.none') : it._byArea ? (it._anchor === 'county' ? t('pos.county', { c: areaName(it.county, getLang()) }) : t('pos.area', { a: areaName(it.area, getLang()) })) : it.posQuality === 'exact' ? t('pos.exact') : it._basis ? t('pos.basis', { b: it._basis }) : t('pos.approx'));
+    add('card.when', tx.when); add('card.stage', it.stage && it.stage.note ? (it.stage.note[getLang()] || it.stage.note.en) : ''); add('card.how', tx.how); add('card.deadline', tx.deadline || deadlineText(it)); add('card.ifMissed', tx.ifMissed); add('card.note', tx.note);
+    add('card.pos', !db.placed[it._i] ? t('pos.none') : it._byGame ? t(it._byGame === 'mine' ? 'pos.mine' : 'pos.game') : it.posQuality === 'shot' ? t('pos.shot', { b: it._basis || '' }) : it._byArea ? (it._anchor === 'county' ? t('pos.county', { c: areaName(it.county, getLang()) }) : t('pos.area', { a: areaName(it.area, getLang()) })) : it.posQuality === 'exact' ? t('pos.exact') : it._basis ? t('pos.basis', { b: it._basis }) : t('pos.approx'));
     if (tx.fallback) add('card.lang', t('card.fallback'));
     card.append(dl);
     const src = el('div', 'src'); src.append(el('div', 'lay', t('card.sources')));
@@ -360,7 +408,13 @@ function openCard(it, noFly) {
     const gc = el('div', 'gc'); const gv = s.game[it.id] || it.game || {};
     for (const k of ['x', 'y', 'z']) {
       const inp = el('input'); inp.inputMode = 'decimal'; inp.placeholder = k; inp.value = gv[k] ?? ''; inp.id = 'gc-' + k; inp.setAttribute('aria-label', k);
-      inp.onchange = () => { const g = { ...(s.game[it.id] || {}) }; g[k] = inp.value === '' ? undefined : +inp.value; store.set({ game: { ...s.game, [it.id]: g } }, true); };
+      inp.onchange = () => {
+        const v = inp.value.trim().replace(',', '.'), g = { ...(S().game[it.id] || {}) }; g[k] = v === '' || !isFinite(+v) ? undefined : +v;
+        const had = hasXY(S().game[it.id]);
+        store.set({ game: { ...S().game, [it.id]: g } }, true);
+        // with x and y the marker moves to that exact spot (and back when they are cleared)
+        if (had || hasXY(g)) { syncPoints(); openCard(it, true); }
+      };
       gc.append(inp);
     }
     card.append(gl, gc);
@@ -465,7 +519,7 @@ function ponrText(ci) {
 function updatePonr() {
   const ch = S().chapter, box = $('ponr');
   const p = ponrText(chapterInfo(ch));
-  const left = db.items.filter(it => losesThisChapter(it, ch) && !S().found[it.id]).length;
+  const left = db.items.filter(it => losesThisChapter(it, ch) && !S().found[it.id] && ['now', 'mission', 'locked'].includes(stage(it).state)).length;
   if (!p && !left) { box.hidden = true; return; }
   box.replaceChildren();
   const b = el('b', null, p && p.mission ? t('ponr.title', { m: p.mission }) : t('ponr.titleNo'));
@@ -480,6 +534,7 @@ function renderChecklist() {
   const head = $('checkHead'); head.replaceChildren(el('h3', 'sub', t('check.title', { n: ch })), el('p', 'hint', p && p.mission ? t('check.hint', { m: p.mission }) : t('check.hintNo')));
   if (p && p.note) head.append(el('p', 'hint', p.note));
   if (p && p.locks && p.locks.length) { const ul = el('ul', 'hint'); ul.style.paddingLeft = '18px'; for (const x of p.locks) ul.append(el('li', null, x)); head.append(el('div', 'lay', t('check.locks')), ul); }
+  head.append(missionReminders(ch));
   const items = db.items.filter(it => losesThisChapter(it, ch)).sort((a, b) => (S().found[a.id] ? 1 : 0) - (S().found[b.id] ? 1 : 0) || (a._layer - b._layer) || mtext(a).title.localeCompare(mtext(b).title));
   if (!checkList) checkList = new VList($('checkList'), 50, (it) => {
     if (!it) { const e = el('div', 'hint', t('check.empty')); e.style.padding = '12px'; return e; }
@@ -491,6 +546,31 @@ function renderChecklist() {
     row.append(ck, mid); return row;
   });
   checkList.set(items.length ? items : [null]);
+}
+// "Don't miss during missions": for each story mission still ahead, what exists only inside it,
+// and what is timed right after it.
+function missionReminders(ch) {
+  const box = el('div', 'remind'), list = chapterMissions(ch), last = lastDone(), li = last ? list.indexOf(last) : -1;
+  box.append(el('h3', 'sub', t('remind.title')));
+  let any = false;
+  list.forEach((m, i) => {
+    if (i <= li) return;
+    const during = db.items.filter(it => it.stage && it.stage.during === m && !S().found[it.id]);
+    const after = db.items.filter(it => it.stage && it.stage.after === m && it.missable && !S().found[it.id]);
+    if (!during.length && !after.length) return;
+    any = true;
+    const sec = el('div', 'rm'); sec.append(el('b', null, mName(m)));
+    const ul = el('ul');
+    const row = (it, k) => {
+      const li2 = el('li'); const a = el('a', null, mtext(it).title); a.href = '#'; a.onclick = e => { e.preventDefault(); openCard(it); };
+      const tx = mtext(it); li2.append(el('span', 'k', t(k) + ' '), a, el('span', null, tx.how ? ' — ' + tx.how : ''));
+      ul.append(li2);
+    };
+    during.forEach(it => row(it, 'remind.during')); after.forEach(it => row(it, 'remind.after'));
+    sec.append(ul); box.append(sec);
+  });
+  if (!any) box.append(el('p', 'hint', t('remind.none')));
+  return box;
 }
 function renderProgress() {
   const box = $('progress'); if ($('pane-more').hidden) return;
@@ -512,9 +592,12 @@ const REGION_LAYERS = ['unique-weapons', 'cards', 'kenton', 'flamingos', 'waink'
 // Chapter 1 region: the Leonida Keys, Key Lento and the Hamlet / Pelican Valley marshes.
 const CH1_AREAS = new Set(['key-lento', 'jasons-house', 'permit-keys', 'riquezas-keys', 'goose-key', 'mile-zero-air-station', 'southwind', 'maroon-key', 'abismo-key', 'corsair-key', 'shoreless-keys', 'shoeless-keys', 'gambit-bay', 'hamlet', 'th-power-station', 'turtle-head-power-station', 'pelican-valley', 'cottonmouth-lake', 'wetman-bay', 'watson-bay', 'grassrivers', 'gullet-marsh', 'southpoint-airfield', 'leonida-straits', 'pelican-river', 'gloriana-key']);
 const inCh1Region = it => CH1_AREAS.has(it.area) || it.county === 'mariana';
+// In a route: only what can be taken in free roam at this point of the story (never items
+// that exist only inside a story mission, nor what opens after a mission still ahead).
+function routeOk(it) { return db.placed[it._i] && stage(it).state === 'now' && !(S().chapter === 1 && it.kind === 'money'); }
 function routeCandidates() {
   const ch = S().chapter, out = [];
-  const ok = it => db.placed[it._i] && availability(it, ch) === 'now' && !(ch === 1 && (it.kind === 'money'));
+  const ok = routeOk;
   const lose = db.items.filter(it => ok(it) && losesThisChapter(it, ch));
   if (lose.length) out.push({ id: `lose-${ch}`, group: 'chapter', name: t('route.lose', { n: ch }), ids: lose.map(i => i.id), icon: db.layers[db.layerIndex.get('missables')] });
   if (ch === 1) {
@@ -543,6 +626,11 @@ function routeCandidates() {
 function renderRoutes() {
   if ($('pane-routes').hidden) return;
   const box = $('routeList'); box.replaceChildren();
+  // where the player is, and what the routes leave out for that reason
+  const ch = S().chapter, last = lastDone();
+  let nm = 0, nl = 0;
+  for (const it of db.items) { const s = stage(it).state; if (s === 'mission') nm++; else if (s === 'locked') nl++; }
+  $('routeStage').textContent = [last ? t('stage.where', { n: ch, m: mName(last) }) : t('stage.whereStart', { n: ch }), nm || nl ? t('stage.excluded', { n: nm, k: nl }) : ''].filter(Boolean).join(' ');
   let group = '';
   for (const r of routeCandidates()) {
     if (r.group !== group) { group = r.group; box.append(el('div', 'rgroup', t('rgroup.' + (['chapter', 'mine'].includes(group) ? group : 'layer'), { l: t('layer.' + group) }))); }
@@ -562,7 +650,7 @@ function activateRoute(id, keepOrder) {
   const cand = routeCandidates().find(r => r.id === id);
   const saved = S().routes[id];
   if (!cand && !saved) return;
-  active = { id, name: cand ? cand.name : saved.name, ids: (keepOrder && saved ? saved.ids : cand ? cand.ids : saved.ids).filter(x => db.byId.has(x)) };
+  active = { id, name: cand ? cand.name : saved.name, ids: (keepOrder && saved ? saved.ids : cand ? cand.ids : saved.ids).filter(x => db.byId.has(x) && (id === 'my' || routeOk(db.byId.get(x)))) };
   $('routeActive').hidden = false; $('routeName').textContent = active.name;
   if (!(keepOrder && saved)) replan(true); else { store.set({ activeRoute: id }, true); replan(true, true); }
   showTabIfHidden();
@@ -626,7 +714,8 @@ function renderStops() {
     const tt = el('div', 't', itemState(it) === 2 ? t('spoiler.title', { n: it.chapter.from }) : mtext(it).title);
     const rs = roadRes && roadRes.ids[k] === id ? roadRes.stops[k] : null;
     const note = rs ? (!rs.reach ? t('route.needBoat') : rs.off > 25 ? t('route.lastMeters', { m: rs.off }) : '') : '';
-    tt.append(el('small', null, [areaName(it.area, getLang()) || areaName(it.county, getLang()), note].filter(Boolean).join(' · ')));
+    const sg = stage(it), sn = sg.state === 'mission' ? t('stage.during', { m: mName(sg.mission) }) : sg.state === 'locked' ? t('stage.locked', { m: mName(sg.mission) }) : sg.until ? t('stage.until', { m: mName(sg.until) }) : sg.unknown ? t('stage.unknownShort') : '';
+    tt.append(el('small', null, [areaName(it.area, getLang()) || areaName(it.county, getLang()), sn, note].filter(Boolean).join(' · ')));
     tt.onclick = () => openCard(it);
     const mv = el('div', 'mv');
     const btn = (txt, title, fn) => { const b = el('button', null, txt); b.title = title; b.setAttribute('aria-label', title); b.onclick = fn; mv.append(b); };

@@ -2,9 +2,15 @@
 // Items without an exact position are placed near their area's anchor on a small
 // spiral, and flagged as approximate.
 import { CONFIG } from '../config.js';
+import { worldFrame } from './tiles.js';
+
+// Reference frame <-> game coordinates in metres
+export const frame = worldFrame(CONFIG.map.world.uv);
+const num = v => typeof v === 'number' && isFinite(v);
+export const hasXY = g => !!g && num(g.x) && num(g.y);
 
 export const db = {
-  layers: [], positions: {}, details: {}, missions: new Map(), layerIndex: new Map(), areas: new Map(), counties: new Map(), chapters: null, external: [],
+  layers: [], positions: {}, details: {}, stages: {}, missionAt: new Map(), missions: new Map(), layerIndex: new Map(), areas: new Map(), counties: new Map(), chapters: null, external: [],
   items: [], byId: new Map(), loaded: new Map(),
   xs: new Float32Array(0), ys: new Float32Array(0), layerOf: new Uint8Array(0), placed: new Uint8Array(0)
 };
@@ -18,7 +24,8 @@ export async function loadRegistry() {
     json('data/positions.json').catch(() => ({ items: {} }))
   ]);
   db.positions = positions.items || {};
-  const [missions, details] = await Promise.all([json('data/missions.json').catch(() => ({ missions: [] })), json('data/details.json').catch(() => ({ items: {} }))]);
+  const [missions, details, stages] = await Promise.all([json('data/missions.json').catch(() => ({ missions: [] })), json('data/details.json').catch(() => ({ items: {} })), json('data/stages.json').catch(() => ({ items: {} }))]);
+  db.stages = stages.items || {};
   for (const m of missions.missions || []) { db.missions.set(m.slug, m); if (m.en) db.missions.set(m.en.toLowerCase(), m); }
   db.details = details.items || {};
   db.layers = layers.layers;
@@ -29,6 +36,8 @@ export async function loadRegistry() {
     for (const al of a.aliases || []) if (!m.has(al)) m.set(al, a);
   }
   db.chapters = chapters; db.external = external.items || [];
+  // story missions in order, per chapter: name -> { ch, i }
+  for (const c of (chapters && chapters.chapters) || []) (c.missions && c.missions.list || []).forEach((m, i) => db.missionAt.set(m.toLowerCase(), { ch: c.n, i }));
 }
 
 export async function loadLayer(id) {
@@ -46,7 +55,8 @@ export async function loadLayer(id) {
           for (const sx of dt.src || []) if (!(it.src || []).some(o => o.url === sx.url)) (it.src = it.src || []).push(sx);
         }
         const ov = db.positions[it.id];
-        if (ov && !Array.isArray(it.pos)) { it.pos = ov.pos; it.posQuality = 'approx'; it._basis = ov.basis; }
+        if (ov && !Array.isArray(it.pos)) { it.pos = ov.pos; it.posQuality = ov.quality === 'shot' ? 'shot' : 'approx'; it._basis = ov.basis; }
+        if (db.stages[it.id]) it.stage = db.stages[it.id];
         if (!it.county || it.county === 'unknown') { const a = db.areas.get(it.area); if (a && a.county) it.county = a.county; }
         it._layer = db.layerIndex.get(id);
         it._i = db.items.length;
@@ -61,14 +71,18 @@ export async function loadLayer(id) {
 
 function hash(s) { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
 
-function rebuildPoints() {
+// `mine`: the player's own game coordinates per item id, they win over everything.
+export function rebuildPoints(mine) {
+  if (mine) db.mine = mine; mine = db.mine || {};
   const { w, h } = CONFIG.map.ref;
   const n = db.items.length;
   db.xs = new Float32Array(n); db.ys = new Float32Array(n); db.layerOf = new Uint8Array(n); db.placed = new Uint8Array(n);
   // group unplaced items per anchor for a tidy spiral
   const groups = new Map();
   for (const it of db.items) {
-    db.layerOf[it._i] = it._layer;
+    db.layerOf[it._i] = it._layer; it._byGame = null; it._byArea = false;
+    const g = hasXY(mine[it.id]) ? mine[it.id] : hasXY(it.game) ? it.game : null;
+    if (g) { const [u, v] = frame.toUV(g.x, g.y); db.xs[it._i] = u * w; db.ys[it._i] = v * h; db.placed[it._i] = 1; it._approx = false; it._byGame = g === it.game ? 'data' : 'mine'; continue; }
     if (Array.isArray(it.pos)) { db.xs[it._i] = it.pos[0] * w; db.ys[it._i] = it.pos[1] * h; db.placed[it._i] = 1; it._approx = it.posQuality !== 'exact'; continue; }
     const ar = db.areas.get(it.area), a = (ar && ar.anchor) ? ar : db.counties.get(it.county);
     if (!a || !a.anchor) { db.placed[it._i] = 0; it._approx = true; continue; }
@@ -106,6 +120,33 @@ export function availability(it, ch) {
   return 'now';
 }
 export function losesThisChapter(it, ch) { return it.missable && it.chapter?.to === ch; }
+
+// Story missions of a chapter, in order (names as in chapters.json).
+export function chapterMissions(ch) {
+  const c = ((db.chapters && db.chapters.chapters) || []).find(x => x.n === ch);
+  return (c && c.missions && c.missions.list) || [];
+}
+// Layers whose items depend on the story within a chapter; for the others (collectibles)
+// the guides only say where, so no "stage not stated" note there.
+const STAGE_LAYERS = new Set(['unique-weapons', 'missables']);
+// Where an item stands for a player in chapter `ch` whose last finished story mission there
+// is `last` (a name, or null at the chapter's start).
+//   state: 'now' | 'future' | 'gone' | 'locked' (opens after a mission still ahead)
+//          | 'mission' (only inside a mission still ahead) | 'missed' (that mission is done)
+//   mission: the mission concerned; unknown: the guides give only the chapter, not when in it
+export function stageOf(it, ch, last) {
+  const av = availability(it, ch), st = it.stage || {};
+  const lp = last ? db.missionAt.get(String(last).toLowerCase()) : null, li = lp && lp.ch === ch ? lp.i : -1;
+  // -1: done (or in an earlier chapter), 1: still ahead, 0: unknown mission
+  const cmp = m => { const p = db.missionAt.get(String(m).toLowerCase()); if (!p) return 0; return p.ch !== ch ? (p.ch < ch ? -1 : 1) : p.i <= li ? -1 : 1; };
+  if (st.during) return { state: av === 'now' ? (cmp(st.during) < 0 ? 'missed' : 'mission') : av, mission: st.during };
+  if (av !== 'now') return { state: av };
+  if (st.until && cmp(st.until) < 0) return { state: 'gone', mission: st.until };
+  if (st.after && cmp(st.after) > 0) return { state: 'locked', mission: st.after };
+  const L = db.layers[it._layer];
+  const unknown = !st.free && !st.after && (it.chapter?.from == null || it.chapter.from === ch) && !!L && STAGE_LAYERS.has(L.id);
+  return { state: 'now', unknown, until: st.until || null, after: st.after || null };
+}
 
 export function areaName(id, lang) {
   const a = db.areas.get(id) || db.counties.get(id);
