@@ -43,7 +43,7 @@
   "more.imported": "进度已恢复。",
   "more.importBad": "这看起来不是本地图的进度文件。",
   "more.copyManual": "请手动复制文本。",
-  "legal.text": "非官方粉丝项目，与 Rockstar Games 和 Take-Two Interactive 无关，也未经其认可。Grand Theft Auto 及相关名称是 Take-Two 的商标。地图图片属于 Rockstar Games，不包含在本项目中：它从 Rockstar 网站或你的本地副本加载。标记信息根据公开攻略用我们自己的话转述，每条都附有来源链接。",
+  "legal.text": "非官方粉丝项目，与 Rockstar Games 和 Take-Two Interactive 无关，也未经其认可。Grand Theft Auto 及相关名称是 Take-Two 的商标。地图图片属于 Rockstar Games，不包含在本项目中：它从单独的瓦片仓库（github.com/WartBan/gta6-map-tiles，权利人要求时删除）、Rockstar 网站或你的本地副本加载。标记信息根据公开攻略用我们自己的话转述，每条都附有来源链接。",
   "map.zoomIn": "放大",
   "map.zoomOut": "缩小",
   "map.fit": "全图",

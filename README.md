@@ -4,7 +4,7 @@
 
 An unofficial fan map of Leonida for Grand Theft Auto VI: unique weapons, collectible cards, missables chapter by chapter, secrets and animals, with routes you can plan and tick off. Static site, no server, no build step.
 
-> **Unofficial fan project.** Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto and related names are trademarks of Take-Two Interactive. The map image belongs to Rockstar Games and is **not** part of this repository: the app loads Rockstar's own hosted preview, or your local copy of the official map.
+> **Unofficial fan project.** Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto and related names are trademarks of Take-Two Interactive. The map image belongs to Rockstar Games and is **not** part of this repository: the site loads full-resolution tiles of the official printable map from a separate repository ([WartBan/gta6-map-tiles](https://github.com/WartBan/gta6-map-tiles), taken down on the rights holder's request), falling back to Rockstar's own hosted preview, or your local copy.
 
 ## What it does
 

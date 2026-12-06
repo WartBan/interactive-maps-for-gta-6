@@ -43,7 +43,7 @@
   "more.imported": "Progreso restaurado.",
   "more.importBad": "Esto no parece un archivo de progreso de este mapa.",
   "more.copyManual": "Copia el texto a mano.",
-  "legal.text": "Proyecto de fans no oficial, sin relación con Rockstar Games ni Take-Two Interactive y sin su aprobación. Grand Theft Auto y los nombres relacionados son marcas de Take-Two. La imagen del mapa pertenece a Rockstar Games y no forma parte del proyecto: se carga desde la web de Rockstar o desde tu copia local. Los datos de los marcadores están contados con nuestras palabras a partir de guías públicas, cada uno con enlace a su fuente.",
+  "legal.text": "Proyecto de fans no oficial, sin relación con Rockstar Games ni Take-Two Interactive y sin su aprobación. Grand Theft Auto y los nombres relacionados son marcas de Take-Two. La imagen del mapa pertenece a Rockstar Games y no forma parte del proyecto: se carga desde un repositorio aparte de teselas (github.com/WartBan/gta6-map-tiles, se retira a petición del titular), desde la web de Rockstar o desde tu copia local. Los datos de los marcadores están contados con nuestras palabras a partir de guías públicas, cada uno con enlace a su fuente.",
   "map.zoomIn": "Acercar",
   "map.zoomOut": "Alejar",
   "map.fit": "Mapa entero",

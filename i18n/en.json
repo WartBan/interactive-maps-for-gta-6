@@ -43,7 +43,7 @@
   "more.imported": "Progress restored.",
   "more.importBad": "This doesn't look like a progress file of this map.",
   "more.copyManual": "Copy the text by hand.",
-  "legal.text": "Unofficial fan project, not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto and related names are trademarks of Take-Two. The map image belongs to Rockstar Games and is not part of this project: it loads from Rockstar's website or from your local copy. Marker facts are retold in our own words from public guides, each with a link to its source.",
+  "legal.text": "Unofficial fan project, not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto and related names are trademarks of Take-Two. The map image belongs to Rockstar Games and is not part of this project: it loads from a separate tiles repository (github.com/WartBan/gta6-map-tiles, removed on the rights holder's request), from Rockstar's website or from your local copy. Marker facts are retold in our own words from public guides, each with a link to its source.",
   "map.zoomIn": "Zoom in",
   "map.zoomOut": "Zoom out",
   "map.fit": "Whole map",
