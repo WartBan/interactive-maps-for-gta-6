@@ -9,7 +9,7 @@
 // any other copy of the poster is lined up with `fit`: the pixel box in that image where
 // the reference frame's corners (0,0) and (1,1) fall.
 export const CONFIG = {
-  version: '0.4.0',
+  version: '0.4.1',
   map: {
     ref: { w: 2805, h: 3840 },
     // [u, v] -> game [x, y] in metres (x east, y north): x = a*u + b*v + c, y = d*u + e*v + f.
