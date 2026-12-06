@@ -4,7 +4,7 @@
 import { CONFIG } from '../config.js';
 
 export const db = {
-  layers: [], positions: {}, layerIndex: new Map(), areas: new Map(), counties: new Map(), chapters: null, external: [],
+  layers: [], positions: {}, details: {}, missions: new Map(), layerIndex: new Map(), areas: new Map(), counties: new Map(), chapters: null, external: [],
   items: [], byId: new Map(), loaded: new Map(),
   xs: new Float32Array(0), ys: new Float32Array(0), layerOf: new Uint8Array(0), placed: new Uint8Array(0)
 };
@@ -18,6 +18,9 @@ export async function loadRegistry() {
     json('data/positions.json').catch(() => ({ items: {} }))
   ]);
   db.positions = positions.items || {};
+  const [missions, details] = await Promise.all([json('data/missions.json').catch(() => ({ missions: [] })), json('data/details.json').catch(() => ({ items: {} }))]);
+  for (const m of missions.missions || []) { db.missions.set(m.slug, m); if (m.en) db.missions.set(m.en.toLowerCase(), m); }
+  db.details = details.items || {};
   db.layers = layers.layers;
   db.layers.forEach((l, i) => db.layerIndex.set(l.id, i));
   for (const a of areas.areas || []) {
@@ -37,6 +40,11 @@ export async function loadLayer(id) {
       const items = parts.flatMap(p => p.items || []);
       for (const it of items) {
         if (!it || !it.id || db.byId.has(it.id)) continue;
+        const dt = db.details[it.id];
+        if (dt) { // fuller texts written later: merge field by field, keep the original sources too
+          for (const [lang, tx] of Object.entries(dt.text || {})) it.text[lang] = { ...(it.text[lang] || {}), ...tx };
+          for (const sx of dt.src || []) if (!(it.src || []).some(o => o.url === sx.url)) (it.src = it.src || []).push(sx);
+        }
         const ov = db.positions[it.id];
         if (ov && !Array.isArray(it.pos)) { it.pos = ov.pos; it.posQuality = 'approx'; it._basis = ov.basis; }
         if (!it.county || it.county === 'unknown') { const a = db.areas.get(it.area); if (a && a.county) it.county = a.county; }
@@ -103,4 +111,17 @@ export function areaName(id, lang) {
   const a = db.areas.get(id) || db.counties.get(id);
   if (!a) return id && id !== 'unknown' ? id.replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase()) : '';
   return (a.name && (a.name[lang] || a.name.en)) || id;
+}
+
+// Mission title in the UI language: "Official Russian (English)" when Rockstar's Russian
+// title is confirmed, else the English title. Same rule for es / zh when known.
+export function missionName(key, lang) {
+  const m = db.missions.get(String(key || '').toLowerCase()) || db.missions.get(String(key || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''));
+  const slugTitle = String(key || '').replace(/-/g, ' ').replace(/\w/g, c => c.toUpperCase());
+  if (!m) return slugTitle;
+  const ok = st => st === 'official' || st === 'likely';
+  if (lang === 'ru' && m.ru && ok(m.ruStatus)) return `${m.ru} (${m.en})`;
+  if (lang === 'es' && m.es && ok(m.esStatus)) return `${m.es} (${m.en})`;
+  if (lang === 'zh' && m.zh && ok(m.zhStatus)) return `${m.zh}（${m.en}）`;
+  return m.en;
 }

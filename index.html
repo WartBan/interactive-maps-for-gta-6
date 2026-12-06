@@ -98,6 +98,21 @@
       <section class="pane" id="pane-more" hidden>
         <h3 class="sub" data-i18n="more.progress"></h3>
         <div id="progress" class="progress"></div>
+        <h3 class="sub" id="foundCount"></h3>
+        <div id="foundList" class="foundlist"></div>
+        <h3 class="sub" data-i18n="reset.title"></h3>
+        <div class="box">
+          <div class="row">
+            <label class="sel"><span data-i18n="reset.scope"></span>
+              <select id="resetScope"><option value="all" data-i18n="reset.all"></option><option value="layer" data-i18n="reset.layer"></option><option value="chapter" data-i18n="reset.chapter"></option></select>
+            </label>
+            <select id="resetLayer" aria-label="layer"></select>
+            <select id="resetChapter" aria-label="chapter"></select>
+            <button id="resetGo" class="btn" data-i18n="reset.go"></button>
+          </div>
+          <p id="resetNote" class="hint" data-i18n="reset.chapterNote"></p>
+          <div id="resetConfirm" class="resetconfirm" hidden></div>
+        </div>
         <h3 class="sub" data-i18n="more.overlay"></h3>
         <div id="overlayBox" class="box"></div>
         <h3 class="sub" data-i18n="more.backup"></h3>
@@ -132,6 +147,7 @@
     <div id="pickHint" class="pickhint" hidden data-i18n="routes.pickHint"></div>
   </main>
 </div>
+<div id="toast" class="toast" role="status" hidden><span></span><button type="button"></button></div>
 <script type="module" src="src/main.js"></script>
 </body>
 </html>

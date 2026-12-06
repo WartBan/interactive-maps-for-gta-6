@@ -46,10 +46,15 @@ export function t(key, vars) {
 }
 
 // Text of a marker in the current language; tells whether it fell back.
+let missionResolver = k => k;
+export function setMissionResolver(fn) { missionResolver = fn; }
+const fillMissions = v => (typeof v === 'string' ? v.replace(/\{m:([a-z0-9-]+)\}/g, (_, k) => missionResolver(k, lang)) : v);
 export function mtext(item) {
   const tx = item.text || {};
   const v = tx[lang] || tx.en || tx.ru || {};
-  return { ...v, fallback: !tx[lang] };
+  const out = { fallback: !tx[lang] };
+  for (const [k, x] of Object.entries(v)) out[k] = fillMissions(x);
+  return out;
 }
 
 export function applyStatic(root = document) {

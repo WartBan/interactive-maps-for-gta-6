@@ -1,8 +1,8 @@
 import { CONFIG } from '../config.js';
 import { MapView } from './map.js';
-import { db, loadRegistry, loadLayer, availability, losesThisChapter, areaName } from './data.js';
+import { db, loadRegistry, loadLayer, availability, losesThisChapter, areaName, missionName } from './data.js';
 import { store, readHash, writeHash } from './store.js';
-import { t, setLang, getLang, pickLang, mtext, applyStatic } from './i18n.js';
+import { t, setLang, getLang, pickLang, mtext, applyStatic, setMissionResolver } from './i18n.js';
 import { iconURL } from './icons.js';
 import { VList } from './vlist.js';
 import { planRoute, costFor, routeLength } from './route.js';
@@ -29,6 +29,7 @@ let map, mask = null, results, checkList, pickingStart = false, mapSourceId = nu
   applyStatic();
   $('lang').value = lang;
   await loadRegistry();
+  setMissionResolver(missionName);
   map = new MapView($('map'), CONFIG.map.ref);
   if (/[?&]debug\b/.test(location.search)) Object.assign(window, { __map: map, __db: db, __store: store, __mask: () => mask });
   wireMap(); wireUI(); buildChapters(); buildLayerList(); buildExternal(); buildLabels();
@@ -41,6 +42,7 @@ let map, mask = null, results, checkList, pickingStart = false, mapSourceId = nu
   store.connectAccount(() => { applyAll(); }).then(where => { if (where === 'account') $('ioMsg').textContent = t('sync.account'); });
   setupOverlay($('overlayBox'), store, t);
   setupLocalMap($('localMap'), store, t, useLocalTiles);
+  setupReset();
   registerSW();
   $('perf').textContent = '';
 })();
@@ -184,7 +186,7 @@ async function showIO(text, msgKey) {
 function showTab(name) {
   for (const b of document.querySelectorAll('.tabs button')) b.setAttribute('aria-selected', b.dataset.tab === name);
   for (const p of document.querySelectorAll('.pane')) p.hidden = p.id !== 'pane-' + name;
-  if (name === 'routes' || name === 'check' || name === 'more') loadAll().then(() => { if (name === 'routes') renderRoutes(); if (name === 'check') renderChecklist(); if (name === 'more') renderProgress(); });
+  if (name === 'routes' || name === 'check' || name === 'more') loadAll().then(() => { if (name === 'routes') renderRoutes(); if (name === 'check') renderChecklist(); if (name === 'more') { renderProgress(); renderFoundList(); } });
   document.body.classList.remove('collapsed');
 }
 function buildChapters() {
@@ -312,7 +314,7 @@ function kindName(k) { const s = t('kind.' + k); return s === 'kind.' + k ? k : 
 function maxUsefulZoom() { const b = map.base; if (!b) return 2; return b.kind === 'tiles' ? 8 : Math.max(1.5, 2 * b.rect.iw / CONFIG.map.ref.w); }
 function deadlineText(it) {
   const d = it.deadline; if (!d || !d.mission) return '';
-  return t(d.when === 'during' ? 'dl.during' : 'dl.before', { m: d.mission });
+  return t(d.when === 'during' ? 'dl.during' : 'dl.before', { m: missionName(d.mission, getLang()) });
 }
 function chapterShort(it) {
   const f = it.chapter?.from, to = it.chapter?.to;
@@ -368,7 +370,7 @@ function openCard(it, noFly) {
     const dl = el('dl');
     const add = (k, v) => { if (v) dl.append(el('dt', null, t(k)), el('dd', null, v)); };
     add('card.where', [areaName(it.area, getLang()), tx.where].filter(Boolean).join(' — '));
-    add('card.how', tx.how); add('card.deadline', deadlineText(it)); add('card.note', tx.note);
+    add('card.when', tx.when); add('card.how', tx.how); add('card.deadline', tx.deadline || deadlineText(it)); add('card.ifMissed', tx.ifMissed); add('card.note', tx.note);
     add('card.pos', !db.placed[it._i] ? t('pos.none') : it._byArea ? (it._anchor === 'county' ? t('pos.county', { c: areaName(it.county, getLang()) }) : t('pos.area', { a: areaName(it.area, getLang()) })) : it.posQuality === 'exact' ? t('pos.exact') : it._basis ? t('pos.basis', { b: it._basis }) : t('pos.approx'));
     if (tx.fallback) add('card.lang', t('card.fallback'));
     card.append(dl);
@@ -386,7 +388,7 @@ function openCard(it, noFly) {
   }
   const acts = el('div', 'acts');
   const mk = (key, on, fn, hot) => { const b = el('button', 'btn' + (on ? ' on' : '') + (hot ? ' hot' : ''), t(key)); b.onclick = fn; acts.append(b); return b; };
-  mk(s.found[it.id] ? 'card.unfound' : 'card.found', !!s.found[it.id], () => { store.toggle('found', it.id); map.setState(it._i, itemState(it)); refilter(); renderStops(); openCard(it, true); }, !s.found[it.id]);
+  mk(s.found[it.id] ? 'card.unfound' : 'card.found', !!s.found[it.id], () => setFound(it, !S().found[it.id]), !s.found[it.id]);
   mk('card.here', !!s.here[it.id], () => { store.toggle('here', it.id); openCard(it, true); });
   mk('card.notHere', !!s.notHere[it.id], () => { store.toggle('notHere', it.id); openCard(it, true); });
   mk('card.addRoute', false, () => addToMyRoute(it));
@@ -396,6 +398,73 @@ function openCard(it, noFly) {
   map.select(it._i);
   if (!noFly && db.placed[it._i]) map.flyTo(db.xs[it._i], db.ys[it._i], Math.max(map.cam.s, Math.min(3.4, maxUsefulZoom())));
   saveHash();
+}
+// ---------------- collected: one place that marks, unmarks and offers undo ----------------
+function setFound(it, on, quiet) {
+  const m = { ...S().found };
+  if (on) m[it.id] = Date.now(); else delete m[it.id];
+  store.set({ found: m });
+  map.setState(it._i, itemState(it)); refilter();
+  if (active) { drawRoute(); renderStops(); }
+  if (current === it) openCard(it, true);
+  renderFoundList();
+  if (!quiet) toast(t(on ? 'toast.found' : 'toast.unfound', { x: mtext(it).title }), t(on ? 'toast.undo' : 'toast.redo'), () => setFound(it, !on, true));
+}
+let toastTimer = 0;
+function toast(text, actionLabel, action) {
+  const box = $('toast'); clearTimeout(toastTimer);
+  box.querySelector('span').textContent = text;
+  const b = box.querySelector('button'); b.hidden = !action; b.textContent = actionLabel || '';
+  b.onclick = () => { box.hidden = true; action && action(); };
+  box.hidden = false;
+  toastTimer = setTimeout(() => { box.hidden = true; }, 6000);
+}
+let foundList = null;
+function renderFoundList() {
+  const pane = $('pane-more'); if (!pane || pane.hidden) return;
+  const ids = Object.keys(S().found).filter(id => db.byId.has(id)).sort((a, b) => S().found[b] - S().found[a]);
+  $('foundCount').textContent = t('more.found', { n: ids.length });
+  if (!foundList) foundList = new VList($('foundList'), 50, it => {
+    if (!it) { const e = el('div', 'hint', t('more.foundEmpty')); e.style.padding = '12px'; return e; }
+    const row = el('div', 'chk');
+    const ck = el('input', 'ck'); ck.type = 'checkbox'; ck.checked = !!S().found[it.id]; ck.setAttribute('aria-label', t('more.unmark') + ': ' + mtext(it).title);
+    ck.onchange = () => setFound(it, ck.checked);
+    const mid = el('div'); const tt = el('div', 't', mtext(it).title); tt.onclick = () => openCard(it);
+    const when = S().found[it.id] ? new Date(S().found[it.id]).toLocaleString(getLang() === 'zh' ? 'zh-CN' : getLang(), { dateStyle: 'short', timeStyle: 'short' }) : '';
+    mid.append(tt, el('div', 's', [t('layer.' + layerOf(it).id), when].filter(Boolean).join(' · ')));
+    row.append(ck, mid); return row;
+  });
+  foundList.set(ids.length ? ids.map(id => db.byId.get(id)) : [null]);
+}
+// Reset: everything, one layer or one chapter, after showing how many marks go.
+function resetTargets() {
+  const scope = $('resetScope').value, f = S().found;
+  let ids = Object.keys(f).filter(id => db.byId.has(id));
+  if (scope === 'layer') ids = ids.filter(id => layerOf(db.byId.get(id)).id === $('resetLayer').value);
+  if (scope === 'chapter') { const ch = +$('resetChapter').value; ids = ids.filter(id => { const c = db.byId.get(id).chapter || {}; return c.from === ch || (c.from == null && c.to === ch); }); }
+  return ids;
+}
+function setupReset() {
+  const sel = $('resetLayer'); sel.replaceChildren(...db.layers.map(L => { const o = el('option', null, t('layer.' + L.id)); o.value = L.id; return o; }));
+  const chs = $('resetChapter'); chs.replaceChildren(...CONFIG.chapters.map(c => { const o = el('option', null, t('chapter.n', { n: c })); o.value = c; return o; }));
+  const sync = () => { sel.hidden = $('resetScope').value !== 'layer'; chs.hidden = $('resetScope').value !== 'chapter'; $('resetNote').hidden = $('resetScope').value !== 'chapter'; $('resetConfirm').hidden = true; };
+  $('resetScope').onchange = sync; sel.onchange = sync; chs.onchange = sync; sync();
+  $('resetGo').onclick = async () => {
+    await loadAll();
+    const n = resetTargets().length, box = $('resetConfirm');
+    box.replaceChildren(); box.hidden = false;
+    if (!n) { box.append(el('p', 'hint', t('reset.none'))); return; }
+    box.append(el('p', null, t('reset.confirm', { n })));
+    const row = el('div', 'row');
+    const ex = el('button', 'btn', t('reset.export')); ex.onclick = () => showIO(store.exportJSON(), 'more.exported');
+    const yes = el('button', 'btn hot', t('reset.yes')); yes.onclick = () => {
+      const ids = resetTargets(), m = { ...S().found }; for (const id of ids) delete m[id];
+      store.set({ found: m }); refilter(); if (active) { drawRoute(); renderStops(); } renderFoundList();
+      box.replaceChildren(el('p', 'hint', t('reset.done', { n: ids.length })));
+    };
+    const no = el('button', 'ghost', t('reset.no')); no.onclick = () => { box.hidden = true; };
+    row.append(ex, yes, no); box.append(row);
+  };
 }
 function closeCard() { current = null; $('card').hidden = true; map.select(-1); saveHash(); }
 
@@ -411,7 +480,7 @@ function ponrText(ci) {
   if (!p) return null;
   if (typeof p === 'string') return { mission: p };
   const lang = getLang(), pick = o => (o && typeof o === 'object') ? (o[lang] || o.en || '') : (o || '');
-  const mission = typeof p.mission === 'object' ? pick(p.mission.value || p.mission) : (p.mission || '');
+  const mission = missionName(typeof p.mission === 'object' ? pick(p.mission.value || p.mission) : (p.mission || ''), lang);
   return { mission, note: pick(p.trigger), locks: Array.isArray(p.locks) ? p.locks.map(pick).filter(Boolean) : [] };
 }
 function updatePonr() {
@@ -431,13 +500,14 @@ function renderChecklist() {
   const p = ponrText(chapterInfo(ch));
   const head = $('checkHead'); head.replaceChildren(el('h3', 'sub', t('check.title', { n: ch })), el('p', 'hint', p && p.mission ? t('check.hint', { m: p.mission }) : t('check.hintNo')));
   if (p && p.note) head.append(el('p', 'hint', p.note));
+  head.append(el('p', 'hint', t('check.names')));
   if (p && p.locks && p.locks.length) { const ul = el('ul', 'hint'); ul.style.paddingLeft = '18px'; for (const x of p.locks) ul.append(el('li', null, x)); head.append(el('div', 'lay', t('check.locks')), ul); }
   const items = db.items.filter(it => losesThisChapter(it, ch)).sort((a, b) => (S().found[a.id] ? 1 : 0) - (S().found[b.id] ? 1 : 0) || (a._layer - b._layer) || mtext(a).title.localeCompare(mtext(b).title));
   if (!checkList) checkList = new VList($('checkList'), 50, (it) => {
     if (!it) { const e = el('div', 'hint', t('check.empty')); e.style.padding = '12px'; return e; }
     const row = el('div', 'chk' + (S().found[it.id] ? ' done' : ''));
     const ck = el('input', 'ck'); ck.type = 'checkbox'; ck.checked = !!S().found[it.id]; ck.id = 'ck-' + it.id; ck.setAttribute('aria-label', mtext(it).title);
-    ck.onchange = () => { store.toggle('found', it.id); map.setState(it._i, itemState(it)); refilter(); };
+    ck.onchange = () => setFound(it, ck.checked);
     const mid = el('div'); const tt = el('div', 't', mtext(it).title); tt.onclick = () => openCard(it);
     mid.append(tt, el('div', 's', [deadlineText(it), t('layer.' + layerOf(it).id), mtext(it).where].filter(Boolean).join(' · ')));
     row.append(ck, mid); return row;
@@ -555,7 +625,7 @@ function renderStops() {
     const it = db.byId.get(id); if (!it) return;
     const li = el('li', 'stop' + (S().found[id] ? ' done' : ''));
     const ck = el('input', 'ck'); ck.type = 'checkbox'; ck.checked = !!S().found[id]; ck.setAttribute('aria-label', mtext(it).title);
-    ck.onchange = () => { store.toggle('found', id); map.setState(it._i, itemState(it)); refilter(); drawRoute(); renderStops(); };
+    ck.onchange = () => setFound(it, ck.checked);
     const tt = el('div', 't', itemState(it) === 2 ? t('spoiler.title', { n: it.chapter.from }) : mtext(it).title);
     tt.append(el('small', null, areaName(it.area, getLang()) || areaName(it.county, getLang())));
     tt.onclick = () => openCard(it);
