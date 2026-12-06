@@ -1,2632 +1,2591 @@
 {
-  "layer": "missables",
-  "version": 1,
-  "items": [
-    {
-      "id": "mis-ch2-card-vicki",
-      "layer": "missables",
-      "county": "kelly",
-      "area": "port-gellhorn",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 2,
-        "to": 2
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": null,
-      "kind": "collectible",
-      "text": {
-        "en": {
-          "title": "Vicki card (Starlet Motel)",
-          "where": "Starlet Motel office: on the bathroom floor beside the toilet",
-          "how": "Grab it any time before starting Checking Out; no room key needed",
-          "note": "Some guides (Beebom, games.gg, ConquestCapped) say cards and publications also turn up elsewhere later, so the collection may still be completable."
-        },
-        "ru": {
-          "title": "Карточка Вики (мотель Starlet)",
-          "where": "Офис мотеля Starlet: на полу ванной возле унитаза",
-          "how": "Забрать в любой момент до начала Checking Out; ключ от номера не нужен",
-          "note": "Часть гайдов (Beebom, games.gg, ConquestCapped) пишет, что карточки и издания позже встречаются и в других местах, так что коллекцию, возможно, удастся собрать."
-        }
-      },
-      "src": [
-        {
-          "name": "KeenGamer (Chapter 2)",
-          "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
-        },
-        {
-          "name": "Beebom (Chapter 2)",
-          "url": "https://beebom.com/gta-6-chapter-2-missables-items/"
-        },
-        {
-          "name": "GameRiv",
-          "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
-        },
-        {
-          "name": "FandomWire",
-          "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
-        },
-        {
-          "name": "GTA6 Briefing",
-          "url": "https://gta6briefing.com/guides/gta-6-missables"
-        },
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        },
-        {
-          "name": "ComicBook",
-          "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
-        },
-        {
-          "name": "FinalBoss",
-          "url": "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5"
-        }
-      ]
+ "layer": "missables",
+ "version": 1,
+ "items": [
+  {
+   "id": "mis-ch2-card-vicki",
+   "layer": "missables",
+   "county": "kelly",
+   "area": "port-gellhorn",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 2,
+    "to": 2
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "collectible",
+   "text": {
+    "en": {
+     "title": "Vicki card (Starlet Motel)",
+     "where": "Starlet Motel office: on the bathroom floor beside the toilet",
+     "how": "Grab it any time before starting Checking Out; no room key needed",
+     "note": "Some guides (Beebom, games.gg, ConquestCapped) say cards and publications also turn up elsewhere later, so the collection may still be completable."
     },
-    {
-      "id": "mis-ch2-card-victor-maravilla",
-      "layer": "missables",
-      "county": "kelly",
-      "area": "port-gellhorn",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 2,
-        "to": 2
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": null,
-      "kind": "collectible",
-      "text": {
-        "en": {
-          "title": "Victor Maravilla card (Starlet Motel)",
-          "where": "Starlet Motel shared kitchen: stuck to the fridge door",
-          "how": "Collect it before starting Checking Out",
-          "note": "FinalBoss points to a second copy on the dugout bench of the baseball field west of Ambrosia. Some guides (Beebom, games.gg, ConquestCapped) say cards and publications also turn up elsewhere later, so the collection may still be completable."
-        },
-        "ru": {
-          "title": "Карточка Виктора Маравильи (мотель Starlet)",
-          "where": "Общая кухня мотеля Starlet: на дверце холодильника",
-          "how": "Забрать до начала Checking Out",
-          "note": "FinalBoss указывает вторую копию на скамейке в дагауте бейсбольного поля к западу от Амброзии. Часть гайдов (Beebom, games.gg, ConquestCapped) пишет, что карточки и издания позже встречаются и в других местах, так что коллекцию, возможно, удастся собрать."
-        }
-      },
-      "src": [
-        {
-          "name": "KeenGamer (Chapter 2)",
-          "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
-        },
-        {
-          "name": "Beebom (Chapter 2)",
-          "url": "https://beebom.com/gta-6-chapter-2-missables-items/"
-        },
-        {
-          "name": "GameRiv",
-          "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
-        },
-        {
-          "name": "FandomWire",
-          "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
-        },
-        {
-          "name": "GTA6 Briefing",
-          "url": "https://gta6briefing.com/guides/gta-6-missables"
-        },
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        },
-        {
-          "name": "ComicBook",
-          "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
-        },
-        {
-          "name": "FinalBoss",
-          "url": "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch2-card-bryson-powers",
-      "layer": "missables",
-      "county": "kelly",
-      "area": "port-gellhorn",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 2,
-        "to": 2
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": null,
-      "kind": "collectible",
-      "text": {
-        "en": {
-          "title": "Bryson Powers card (Starlet Motel)",
-          "where": "Starlet Motel laundry room: lying on a washing machine",
-          "how": "Collect it before starting Checking Out",
-          "note": "Some guides (Beebom, games.gg, ConquestCapped) say cards and publications also turn up elsewhere later, so the collection may still be completable."
-        },
-        "ru": {
-          "title": "Карточка Брайсона Пауэрса (мотель Starlet)",
-          "where": "Прачечная мотеля Starlet: на стиральной машине",
-          "how": "Забрать до начала Checking Out",
-          "note": "Часть гайдов (Beebom, games.gg, ConquestCapped) пишет, что карточки и издания позже встречаются и в других местах, так что коллекцию, возможно, удастся собрать."
-        }
-      },
-      "src": [
-        {
-          "name": "KeenGamer (Chapter 2)",
-          "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
-        },
-        {
-          "name": "Beebom (Chapter 2)",
-          "url": "https://beebom.com/gta-6-chapter-2-missables-items/"
-        },
-        {
-          "name": "GameRiv",
-          "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
-        },
-        {
-          "name": "FandomWire",
-          "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
-        },
-        {
-          "name": "GTA6 Briefing",
-          "url": "https://gta6briefing.com/guides/gta-6-missables"
-        },
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch2-pub-help-me-help-you",
-      "layer": "missables",
-      "county": "kelly",
-      "area": "port-gellhorn",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 2,
-        "to": 2
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": null,
-      "kind": "collectible",
-      "text": {
-        "en": {
-          "title": "\"Help Me Help You Help Me\" (publication)",
-          "where": "Starlet Motel reception: on the desk/table near the entrance, by the computer",
-          "how": "Examine it before starting Checking Out; it then shows under Progress > Collections > Exploration",
-          "note": "Beebom: only 30 of the 34 magazines and books are needed. Some guides (Beebom, games.gg, ConquestCapped) say cards and publications also turn up elsewhere later, so the collection may still be completable."
-        },
-        "ru": {
-          "title": "«Help Me Help You Help Me» (издание)",
-          "where": "Ресепшен мотеля Starlet: на стойке/столике у входа, рядом с компьютером",
-          "how": "Осмотреть до начала Checking Out; затем оно появится в Прогресс > Коллекции > Исследование",
-          "note": "Beebom: для коллекции нужно лишь 30 из 34 журналов и книг. Часть гайдов (Beebom, games.gg, ConquestCapped) пишет, что карточки и издания позже встречаются и в других местах, так что коллекцию, возможно, удастся собрать."
-        }
-      },
-      "src": [
-        {
-          "name": "KeenGamer (Chapter 2)",
-          "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
-        },
-        {
-          "name": "Beebom (Chapter 2)",
-          "url": "https://beebom.com/gta-6-chapter-2-missables-items/"
-        },
-        {
-          "name": "GameRiv",
-          "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
-        },
-        {
-          "name": "GTA6 Briefing",
-          "url": "https://gta6briefing.com/guides/gta-6-missables"
-        },
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        },
-        {
-          "name": "ComicBook",
-          "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
-        },
-        {
-          "name": "FandomWire",
-          "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch2-pub-children-of-wizard-wang",
-      "layer": "missables",
-      "county": "kelly",
-      "area": "port-gellhorn",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 2,
-        "to": 2
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": null,
-      "kind": "collectible",
-      "text": {
-        "en": {
-          "title": "\"Children of Wizard Wang\" (book)",
-          "where": "Starlet Motel cafeteria: counter by the window and the radio",
-          "how": "Examine it before starting Checking Out",
-          "note": "Some guides shorten the title to \"Wizard Wang\". Some guides (Beebom, games.gg, ConquestCapped) say cards and publications also turn up elsewhere later, so the collection may still be completable."
-        },
-        "ru": {
-          "title": "«Children of Wizard Wang» (книга)",
-          "where": "Кафетерий мотеля Starlet: стойка у окна и радио",
-          "how": "Осмотреть до начала Checking Out",
-          "note": "В части гайдов название сокращено до «Wizard Wang». Часть гайдов (Beebom, games.gg, ConquestCapped) пишет, что карточки и издания позже встречаются и в других местах, так что коллекцию, возможно, удастся собрать."
-        }
-      },
-      "src": [
-        {
-          "name": "KeenGamer (Chapter 2)",
-          "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
-        },
-        {
-          "name": "Beebom (Chapter 2)",
-          "url": "https://beebom.com/gta-6-chapter-2-missables-items/"
-        },
-        {
-          "name": "GameRiv",
-          "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
-        },
-        {
-          "name": "GTA6 Briefing",
-          "url": "https://gta6briefing.com/guides/gta-6-missables"
-        },
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        },
-        {
-          "name": "ComicBook",
-          "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
-        },
-        {
-          "name": "FandomWire",
-          "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch2-motel-bed-shotgun",
-      "layer": "missables",
-      "county": "kelly",
-      "area": "port-gellhorn",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 2,
-        "to": 2
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": "jason",
-      "kind": "weapon",
-      "text": {
-        "en": {
-          "title": "Shotgun on the motel bed (Checking Out)",
-          "where": "Jason and Lucia's room at the Starlet Motel",
-          "how": "During Checking Out, as soon as you control Jason again, take the shotgun lying on the bed before the fight starts",
-          "note": "Beebom identifies it as a Moreland 850 and stresses the ambush that follows."
-        },
-        "ru": {
-          "title": "Дробовик на кровати в мотеле (Checking Out)",
-          "where": "Номер Джейсона и Лусии в мотеле Starlet",
-          "how": "В миссии Checking Out, как только снова управляете Джейсоном, заберите дробовик с кровати до начала перестрелки",
-          "note": "Beebom называет его Moreland 850 и предупреждает о последующей засаде."
-        }
-      },
-      "src": [
-        {
-          "name": "KeenGamer (Chapter 2)",
-          "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
-        },
-        {
-          "name": "Beebom (Chapter 2)",
-          "url": "https://beebom.com/gta-6-chapter-2-missables-items/"
-        },
-        {
-          "name": "FandomWire",
-          "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
-        },
-        {
-          "name": "GTA6 Briefing",
-          "url": "https://gta6briefing.com/guides/gta-6-missables"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch2-cpd-moreland-850",
-      "layer": "missables",
-      "county": "unknown",
-      "area": "unknown",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 2,
-        "to": 2
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": null,
-      "kind": "weapon",
-      "text": {
-        "en": {
-          "title": "CPD Moreland 850 shotgun (Capri Cops)",
-          "where": "Trunk of the police car where your confiscated gear is kept",
-          "how": "Play the secret Capri Cops mission that opens after Coffee Break and take the shotgun from the trunk next to your items",
-          "note": "Only obtainable inside that mission."
-        },
-        "ru": {
-          "title": "Дробовик CPD Moreland 850 (Capri Cops)",
-          "where": "Багажник полицейской машины, где лежат ваши изъятые вещи",
-          "how": "Пройти секретную миссию Capri Cops, которая открывается после Coffee Break, и взять дробовик из багажника рядом с вашими вещами",
-          "note": "Доступен только в этой миссии."
-        }
-      },
-      "src": [
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        },
-        {
-          "name": "Nexzy",
-          "url": "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/gta-6-missables-and-points-of-no-return"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch2-wyman-dominator",
-      "layer": "missables",
-      "county": "kelly",
-      "area": "port-gellhorn",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 2,
-        "to": 2
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": "lucia",
-      "kind": "side",
-      "text": {
-        "en": {
-          "title": "Help Wyman with his Dominator",
-          "where": "Starlet Motel parking lot, outside your room",
-          "how": "Talk to Wyman as Lucia while he works under the hood, then raise and hold the revs on his cue",
-          "note": "Gone once you move out. Leonida Hub adds that Wyman points you to Billy at the Thrillbilly Mud Club."
-        },
-        "ru": {
-          "title": "Помочь Уайману с Dominator",
-          "where": "Парковка мотеля Starlet у вашего номера",
-          "how": "Поговорить с Уайманом за Лусию, пока он копается под капотом, и по его сигналу поднять и держать обороты",
-          "note": "Пропадает после переезда. По Leonida Hub, Уайман также наводит на Билли в Thrillbilly Mud Club."
-        }
-      },
-      "src": [
-        {
-          "name": "KeenGamer (Chapter 2)",
-          "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
-        },
-        {
-          "name": "Beebom (Chapter 2)",
-          "url": "https://beebom.com/gta-6-chapter-2-missables-items/"
-        },
-        {
-          "name": "ComicBook",
-          "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
-        },
-        {
-          "name": "GTA6 Briefing",
-          "url": "https://gta6briefing.com/guides/gta-6-missables"
-        },
-        {
-          "name": "Leonida Hub",
-          "url": "https://leonidahub.org/en/news/all-missable-missions-in-gta-6-and-the-point-of-no-return-what-you-lose-in-each-chapter"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch2-lucia-necklace",
-      "layer": "missables",
-      "county": "kelly",
-      "area": "port-gellhorn",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 2,
-        "to": 2
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": "lucia",
-      "kind": "other",
-      "text": {
-        "en": {
-          "title": "Lucia's necklace (pay Linda)",
-          "where": "Starlet Motel reception (ATM in the lobby)",
-          "how": "If Lucia left her necklace with Linda as rent collateral, pay the overdue amount in cash at reception as Lucia",
-          "note": "Only applies if Jason bought the necklace in Chapter 1. KeenGamer: the bill starts at $900, or $1,080 if Linda has to come to your room, and grows the longer you wait; pay before Slam Dunk."
-        },
-        "ru": {
-          "title": "Ожерелье Лусии (оплатить Линде)",
-          "where": "Ресепшен мотеля Starlet (банкомат в холле)",
-          "how": "Если Лусия оставила ожерелье Линде в залог за аренду, оплатите долг наличными на ресепшене за Лусию",
-          "note": "Актуально, только если Джейсон купил ожерелье в главе 1. KeenGamer: счёт начинается с $900 (или $1,080, если Линде пришлось идти к вам в номер) и растёт со временем; оплатите до Slam Dunk."
-        }
-      },
-      "src": [
-        {
-          "name": "KeenGamer (Chapter 2)",
-          "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
-        },
-        {
-          "name": "Beebom (Chapter 2)",
-          "url": "https://beebom.com/gta-6-chapter-2-missables-items/"
-        },
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        },
-        {
-          "name": "ComicBook",
-          "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
-        },
-        {
-          "name": "GameRiv",
-          "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
-        },
-        {
-          "name": "GTA6 Briefing",
-          "url": "https://gta6briefing.com/guides/gta-6-missables"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch2-vicki-dance",
-      "layer": "missables",
-      "county": "kelly",
-      "area": "port-gellhorn",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 2,
-        "to": 2
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": null,
-      "kind": "other",
-      "text": {
-        "en": {
-          "title": "Vicki's dance at Delights",
-          "where": "Delights Cabaret",
-          "how": "Head to Delights immediately after Girls' Trip, before doing anything else",
-          "note": "One-time scene; Nexzy says Vicki quits the club later in the story."
-        },
-        "ru": {
-          "title": "Танец Вики в Delights",
-          "where": "Кабаре Delights",
-          "how": "Сразу после миссии Girls' Trip, ничего больше не делая, поехать в Delights",
-          "note": "Одноразовая сцена; по Nexzy Вики позже уходит из клуба."
-        }
-      },
-      "src": [
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        },
-        {
-          "name": "Nexzy",
-          "url": "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/gta-6-missables-and-points-of-no-return"
-        },
-        {
-          "name": "FandomWire",
-          "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
-        },
-        {
-          "name": "GTA6 Briefing",
-          "url": "https://gta6briefing.com/guides/gta-6-missables"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch2-dr-bill-cash",
-      "layer": "missables",
-      "county": "unknown",
-      "area": "unknown",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 2,
-        "to": 2
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": null,
-      "kind": "money",
-      "text": {
-        "en": {
-          "title": "Dr. Bill's cash (Slam Dunk)",
-          "where": "The airstrip in Slam Dunk",
-          "how": "Search Dr. Bill and the airstrip before leaving with the painkillers",
-          "note": "GTA6 Briefing puts it at about $1,000."
-        },
-        "ru": {
-          "title": "Деньги доктора Билла (Slam Dunk)",
-          "where": "Взлётная полоса в миссии Slam Dunk",
-          "how": "Обыскать доктора Билла и полосу, прежде чем уехать с обезболивающими",
-          "note": "По GTA6 Briefing — около $1,000."
-        }
-      },
-      "src": [
-        {
-          "name": "KeenGamer (Chapter 2)",
-          "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
-        },
-        {
-          "name": "FandomWire",
-          "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
-        },
-        {
-          "name": "GTA6 Briefing",
-          "url": "https://gta6briefing.com/guides/gta-6-missables"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch2-motel-errands",
-      "layer": "missables",
-      "county": "kelly",
-      "area": "port-gellhorn",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 2,
-        "to": 2
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": "lucia",
-      "kind": "side",
-      "text": {
-        "en": {
-          "title": "Motel-only errands: Pick Up a Gun, New Look, How Do I Look?",
-          "where": "Port Gellhorn: Pearl House Hair Salon, Bargain World, Gellhorn Outfitters",
-          "how": "As Lucia, get a new hairstyle, buy a top and trousers or shorts, buy or fetch a gun, then go back to the motel for Jason's reaction",
-          "note": "Beebom says these tasks only exist while you live at the motel."
-        },
-        "ru": {
-          "title": "Задания на время жизни в мотеле: Pick Up a Gun, New Look, How Do I Look?",
-          "where": "Порт-Геллхорн: салон Pearl House Hair Salon, Bargain World, Gellhorn Outfitters",
-          "how": "За Лусию сделать новую причёску, купить верх и брюки или шорты, купить или забрать оружие, затем вернуться в мотель за реакцией Джейсона",
-          "note": "По Beebom эти задания существуют, только пока вы живёте в мотеле."
-        }
-      },
-      "src": [
-        {
-          "name": "Beebom (Chapter 2)",
-          "url": "https://beebom.com/gta-6-chapter-2-missables-items/"
-        },
-        {
-          "name": "KeenGamer (Chapter 2)",
-          "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch2-delights-pool",
-      "layer": "missables",
-      "county": "kelly",
-      "area": "port-gellhorn",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 2,
-        "to": 2
-      },
-      "missable": true,
-      "status": "disputed",
-      "char": null,
-      "kind": "side",
-      "text": {
-        "en": {
-          "title": "Pool game at Delights Cabaret",
-          "where": "Delights Cabaret",
-          "how": "After Afternoon Delight, play pool against the opponent in the club",
-          "note": "Beebom says finish it before Checking Out; ComicBook and KeenGamer say the club reopens later, so the lock is only temporary."
-        },
-        "ru": {
-          "title": "Партия в бильярд в Delights",
-          "where": "Кабаре Delights",
-          "how": "После Afternoon Delight сыграть в бильярд с соперником в клубе",
-          "note": "Beebom советует успеть до Checking Out; ComicBook и KeenGamer пишут, что клуб позже снова открывается, то есть блокировка временная."
-        }
-      },
-      "src": [
-        {
-          "name": "Beebom (Chapter 2)",
-          "url": "https://beebom.com/gta-6-chapter-2-missables-items/"
-        },
-        {
-          "name": "ComicBook",
-          "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
-        },
-        {
-          "name": "KeenGamer (Chapter 2)",
-          "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch2-billy-mud-club",
-      "layer": "missables",
-      "county": "kelly",
-      "area": "unknown",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 2,
-        "to": 2
-      },
-      "missable": true,
-      "status": "disputed",
-      "char": null,
-      "kind": "side",
-      "text": {
-        "en": {
-          "title": "Billy's Mud Club jobs (Thrillbillies; Twist Wrist, Smash, Grab)",
-          "where": "Thrillbilly Mud Club, northern Kelly County",
-          "how": "Thrillbillies opens after Coffee Break; do both jobs before leaving Port Gellhorn to be safe",
-          "note": "FinalBoss lists them as lost at Checking Out; KeenGamer and Beebom say the strand carries on into Chapter 3."
-        },
-        "ru": {
-          "title": "Задания Билли в Mud Club (Thrillbillies; Twist Wrist, Smash, Grab)",
-          "where": "Thrillbilly Mud Club, север округа Келли",
-          "how": "Thrillbillies открывается после Coffee Break; для надёжности пройти оба задания до отъезда из Порт-Геллхорна",
-          "note": "FinalBoss считает их потерянными после Checking Out; KeenGamer и Beebom пишут, что линия продолжается в главе 3."
-        }
-      },
-      "src": [
-        {
-          "name": "FinalBoss",
-          "url": "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5"
-        },
-        {
-          "name": "Beebom (Chapter 2)",
-          "url": "https://beebom.com/gta-6-chapter-2-missables-items/"
-        },
-        {
-          "name": "KeenGamer (Chapter 2)",
-          "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
-        },
-        {
-          "name": "Leonida Hub",
-          "url": "https://leonidahub.org/en/news/all-missable-missions-in-gta-6-and-the-point-of-no-return-what-you-lose-in-each-chapter"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch2-kyle-mckittrick",
-      "layer": "missables",
-      "county": "kelly",
-      "area": "unknown",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 2,
-        "to": 2
-      },
-      "missable": true,
-      "status": "disputed",
-      "char": null,
-      "kind": "side",
-      "text": {
-        "en": {
-          "title": "Kyle McKittrick strand (Check Out McKittrick Farm)",
-          "where": "McKittrick farm, northern Kelly County",
-          "how": "Start it from the Pilot Wanted flyer outside the motel office (or after seeing a plane go down); save first and keep both Kyle and his plane intact",
-          "note": "If Kyle dies or the plane is wrecked, the follow-ups (Collect Chemicals for Kyle, Buddy?) may never arrive, losing the Red Hulk easter egg. Nexzy: returning to the farm and taking the plane restarts it; ConquestCapped: use Retry Checkpoint. Leonida Hub lists the farm as lost at Checking Out, while KeenGamer places the next part in Chapter 3."
-        },
-        "ru": {
-          "title": "Линия Кайла Маккитрика (Check Out McKittrick Farm)",
-          "where": "Ферма Маккитрика, север округа Келли",
-          "how": "Начать по объявлению Pilot Wanted у офиса мотеля (или увидев падающий самолёт); сначала сохраниться и не дать погибнуть ни Кайлу, ни самолёту",
-          "note": "Если Кайл погибнет или самолёт разобьётся, продолжения (Collect Chemicals for Kyle, Buddy?) могут не прийти, и пасхалка с Красным Халком пропадёт. Nexzy: вернуться на ферму и взять самолёт; ConquestCapped: использовать перезапуск с чекпойнта. Leonida Hub считает ферму потерянной после Checking Out, а KeenGamer относит следующую часть к главе 3."
-        }
-      },
-      "src": [
-        {
-          "name": "Beebom (Chapter 2)",
-          "url": "https://beebom.com/gta-6-chapter-2-missables-items/"
-        },
-        {
-          "name": "Nexzy",
-          "url": "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/gta-6-missables-and-points-of-no-return"
-        },
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        },
-        {
-          "name": "GTA6 Briefing",
-          "url": "https://gta6briefing.com/guides/gta-6-missables"
-        },
-        {
-          "name": "KeenGamer (Chapter 2)",
-          "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
-        },
-        {
-          "name": "Leonida Hub",
-          "url": "https://leonidahub.org/en/news/all-missable-missions-in-gta-6-and-the-point-of-no-return-what-you-lose-in-each-chapter"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch2-vehicle-registration",
-      "layer": "missables",
-      "county": "kelly",
-      "area": "port-gellhorn",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 2,
-        "to": 2
-      },
-      "missable": true,
-      "status": "disputed",
-      "char": null,
-      "kind": "vehicle",
-      "text": {
-        "en": {
-          "title": "Car registration and impounded cars",
-          "where": "Moses's garage and the Port Gellhorn impound",
-          "how": "Register the cars you want to keep with Moses and fetch anything from the impound before starting Checking Out",
-          "note": "Leonida Hub says the free first registration with Moses is lost; GTA6 Briefing says collect impounded cars first; ConquestCapped says impounded cars simply wait in Port Gellhorn; KeenGamer says registered cars are kept and Moses still buys cars later."
-        },
-        "ru": {
-          "title": "Регистрация машин и штрафстоянка",
-          "where": "Гараж Мозеса и штрафстоянка Порт-Геллхорна",
-          "how": "Зарегистрировать у Мозеса машины, которые хотите сохранить, и забрать всё со штрафстоянки до начала Checking Out",
-          "note": "Leonida Hub: бесплатная первая регистрация у Мозеса теряется; GTA6 Briefing: забрать машины со штрафстоянки заранее; ConquestCapped: они просто ждут в Порт-Геллхорне; KeenGamer: зарегистрированные машины сохраняются, Мозес и дальше покупает авто."
-        }
-      },
-      "src": [
-        {
-          "name": "Leonida Hub",
-          "url": "https://leonidahub.org/en/news/all-missable-missions-in-gta-6-and-the-point-of-no-return-what-you-lose-in-each-chapter"
-        },
-        {
-          "name": "GameRiv",
-          "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
-        },
-        {
-          "name": "GTA6 Briefing",
-          "url": "https://gta6briefing.com/guides/gta-6-missables"
-        },
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        },
-        {
-          "name": "KeenGamer (Chapter 2)",
-          "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch2-trophy-strangers-and-freaks",
-      "layer": "missables",
-      "county": "unknown",
-      "area": "unknown",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 2,
-        "to": null
-      },
-      "missable": true,
-      "status": "disputed",
-      "char": null,
-      "kind": "trophy",
-      "text": {
-        "en": {
-          "title": "Strangers and Freaks trophy (at risk?)",
-          "where": "Kyle McKittrick strand (Chapter 2) and Yago (Chapter 3)",
-          "how": "Keep Kyle's strand intact and take Race Against Yago when it is offered",
-          "note": "Beebom and Nexzy warn a broken Kyle chain could block the trophy, and GTA6 Briefing says some guides tie it to the Yago race. PowerPyx lists 0 missable trophies and says the strands stay open after the story."
-        },
-        "ru": {
-          "title": "Трофей Strangers and Freaks (под угрозой?)",
-          "where": "Линия Кайла Маккитрика (глава 2) и Яго (глава 3)",
-          "how": "Не сломать линию Кайла и пройти Race Against Yago, когда её предложат",
-          "note": "Beebom и Nexzy предупреждают, что сломанная цепочка Кайла может закрыть трофей; по GTA6 Briefing часть гайдов связывает его с гонкой Яго. PowerPyx: пропускаемых трофеев 0, линии остаются доступны после сюжета."
-        }
-      },
-      "src": [
-        {
-          "name": "Beebom (Chapter 2)",
-          "url": "https://beebom.com/gta-6-chapter-2-missables-items/"
-        },
-        {
-          "name": "Nexzy",
-          "url": "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/gta-6-missables-and-points-of-no-return"
-        },
-        {
-          "name": "GTA6 Briefing",
-          "url": "https://gta6briefing.com/guides/gta-6-missables"
-        },
-        {
-          "name": "PowerPyx",
-          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
-        },
-        {
-          "name": "Gamertag Mythras",
-          "url": "https://gamertagmythras.com/blog/gta-6/gta-6-points-of-no-return-missables"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch3-vanessa-growler",
-      "layer": "missables",
-      "county": "vice-dale",
-      "area": "la-perle",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 3,
-        "to": 3
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": null,
-      "kind": "vehicle",
-      "text": {
-        "en": {
-          "title": "Vanessa's Growler and the free Del Rio Boulevard garage",
-          "where": "Laptop in the bedroom of Boobie's Bayside flat; garage on Del Rio Boulevard, La Perle",
-          "how": "Find the three clues in the flat (Muffins, Queen, 15), log in, read the chat for keypad code 92665, open the garage and drive the pink Pfister Growler out",
-          "note": "Deadline disputed: before The Cartel Heist (most guides) or before Ocean Beach (Nexzy, games.gg, GuruGamer). The garage stays as extra storage. Sale value $20,500 (ConquestCapped, Nexzy, games.gg) vs about $22,660 (Beebom)."
-        },
-        "ru": {
-          "title": "Growler Ванессы и бесплатный гараж на Del Rio Boulevard",
-          "where": "Ноутбук в спальне квартиры Буби в Бэйсайде; гараж на Del Rio Boulevard в Ла-Перл",
-          "how": "Найти в квартире три подсказки (Muffins, Queen, 15), войти в ноутбук, прочитать переписку с кодом 92665, открыть гараж и выгнать розовый Pfister Growler",
-          "note": "Срок спорный: до The Cartel Heist (большинство гайдов) или до Ocean Beach (Nexzy, games.gg, GuruGamer). Гараж остаётся как доп. место хранения. Цена продажи $20,500 (ConquestCapped, Nexzy, games.gg) против ~$22,660 (Beebom)."
-        }
-      },
-      "src": [
-        {
-          "name": "Beebom (Chapter 3)",
-          "url": "https://beebom.com/gta-6-chapter-3-missables-items/"
-        },
-        {
-          "name": "GameRiv (Chapter 3)",
-          "url": "https://gameriv.com/gta-6-chapter-3-all-missables/"
-        },
-        {
-          "name": "ComicBook",
-          "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
-        },
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        },
-        {
-          "name": "FandomWire",
-          "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
-        },
-        {
-          "name": "GameRiv",
-          "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
-        },
-        {
-          "name": "Nexzy",
-          "url": "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/gta-6-missables-and-points-of-no-return"
-        },
-        {
-          "name": "games.gg (Chapter 4)",
-          "url": "https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/"
-        },
-        {
-          "name": "GuruGamer (Chapter 4)",
-          "url": "https://gurugamer.com/pc-console/critical-mistakes-to-avoid-in-gta-6-chapter-4-27609"
-        },
-        {
-          "name": "Leonida Hub",
-          "url": "https://leonidahub.org/en/news/all-missable-missions-in-gta-6-and-the-point-of-no-return-what-you-lose-in-each-chapter"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch3-monty-pistol",
-      "layer": "missables",
-      "county": "unknown",
-      "area": "watson-bay",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 3,
-        "to": 3
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": null,
-      "kind": "weapon",
-      "text": {
-        "en": {
-          "title": "Monty's pistol (unique)",
-          "where": "Photo room in Monty's place (Beebom: Sloppy Molly's, Watson Bay), mission The Missing Link",
-          "how": "Once the first attacker is down, go back into the photo room and pick the gold pistol up off the floor before leaving with Andrea",
-          "note": "Model name differs: \"1922 Pistol\" (ConquestCapped, Nexzy) vs \"1992 Pistol\" (Beebom, ComicBook, FandomWire, GameRiv, FinalBoss)."
-        },
-        "ru": {
-          "title": "Пистолет Монти (уникальный)",
-          "where": "Фотокомната у Монти (по Beebom — Sloppy Molly's, Уотсон-Бэй), миссия The Missing Link",
-          "how": "Когда первый нападающий выведен из строя, вернуться в фотокомнату и поднять с пола золотой пистолет, прежде чем уйти с Андреа",
-          "note": "Название модели расходится: «1922 Pistol» (ConquestCapped, Nexzy) и «1992 Pistol» (Beebom, ComicBook, FandomWire, GameRiv, FinalBoss)."
-        }
-      },
-      "src": [
-        {
-          "name": "Beebom (Chapter 3)",
-          "url": "https://beebom.com/gta-6-chapter-3-missables-items/"
-        },
-        {
-          "name": "GameRiv (Chapter 3)",
-          "url": "https://gameriv.com/gta-6-chapter-3-all-missables/"
-        },
-        {
-          "name": "ComicBook",
-          "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
-        },
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        },
-        {
-          "name": "Nexzy",
-          "url": "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/gta-6-missables-and-points-of-no-return"
-        },
-        {
-          "name": "FandomWire",
-          "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
-        },
-        {
-          "name": "FinalBoss",
-          "url": "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5"
-        },
-        {
-          "name": "GameRiv",
-          "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch3-gil-kalinga-50",
-      "layer": "missables",
-      "county": "unknown",
-      "area": "unknown",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 3,
-        "to": 3
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": null,
-      "kind": "weapon",
-      "text": {
-        "en": {
-          "title": "Gil's Kalinga .50 (unique) and $1,500",
-          "where": "Practice safe at Raul's compound, mission Safe Word",
-          "how": "Accept the optional safecracking practice and finish all three stages (drill, guide the cable, hold the door) to open the safe",
-          "note": "Quitting the practice early loses it; ConquestCapped and Nexzy suggest saving first and opening it on the first try."
-        },
-        "ru": {
-          "title": "Kalinga .50 Гила (уникальный) и $1,500",
-          "where": "Тренировочный сейф на базе Рауля, миссия Safe Word",
-          "how": "Согласиться на необязательную тренировку по взлому и пройти все три этапа (сверло, трос, удержание двери), чтобы открыть сейф",
-          "note": "Если бросить тренировку, награда пропадёт; ConquestCapped и Nexzy советуют сохраниться и открыть сейф с первой попытки."
-        }
-      },
-      "src": [
-        {
-          "name": "Beebom (Chapter 3)",
-          "url": "https://beebom.com/gta-6-chapter-3-missables-items/"
-        },
-        {
-          "name": "GameRiv (Chapter 3)",
-          "url": "https://gameriv.com/gta-6-chapter-3-all-missables/"
-        },
-        {
-          "name": "ComicBook",
-          "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
-        },
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        },
-        {
-          "name": "Nexzy",
-          "url": "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/gta-6-missables-and-points-of-no-return"
-        },
-        {
-          "name": "FandomWire",
-          "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
-        },
-        {
-          "name": "GameRiv",
-          "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch3-race-against-yago",
-      "layer": "missables",
-      "county": "vice-dale",
-      "area": "vice-city",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 3,
-        "to": 3
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": "jason",
-      "kind": "side",
-      "text": {
-        "en": {
-          "title": "Race Against Yago (timed)",
-          "where": "Vice City street-race meet",
-          "how": "After Join a Street Race and Bumper to Bumper, Yago invites Jason a few in-game days later (hourglass icon); take it at once. FinalBoss: at the meet talk to Santiago and pick Freeway Run",
-          "note": "Expires if ignored. Win pays $3,800 and unlocks Brother to Brother; PowerPyx counts Yago toward Strangers and Freaks."
-        },
-        "ru": {
-          "title": "Race Against Yago (ограничена по времени)",
-          "where": "Место сбора стритрейсеров в Вайс-Сити",
-          "how": "После Join a Street Race и Bumper to Bumper Яго через несколько игровых дней приглашает Джейсона (значок песочных часов); принять сразу. FinalBoss: на встрече поговорить с Сантьяго и выбрать Freeway Run",
-          "note": "Если тянуть, исчезает. Победа даёт $3,800 и открывает Brother to Brother; PowerPyx засчитывает Яго в Strangers and Freaks."
-        }
-      },
-      "src": [
-        {
-          "name": "Beebom (Chapter 3)",
-          "url": "https://beebom.com/gta-6-chapter-3-missables-items/"
-        },
-        {
-          "name": "GameRiv (Chapter 3)",
-          "url": "https://gameriv.com/gta-6-chapter-3-all-missables/"
-        },
-        {
-          "name": "ComicBook",
-          "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
-        },
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        },
-        {
-          "name": "FandomWire",
-          "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
-        },
-        {
-          "name": "FinalBoss",
-          "url": "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5"
-        },
-        {
-          "name": "GameRiv",
-          "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
-        },
-        {
-          "name": "KeenGamer (walkthrough)",
-          "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
-        },
-        {
-          "name": "Gamertag Mythras",
-          "url": "https://gamertagmythras.com/blog/gta-6/gta-6-points-of-no-return-missables"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch3-halifax-follow-up",
-      "layer": "missables",
-      "county": "unknown",
-      "area": "capri",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 3,
-        "to": 3
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": null,
-      "kind": "side",
-      "text": {
-        "en": {
-          "title": "Halifax follow-ups (Dubious Provenance parts 2-3)",
-          "where": "Starts at Evelyn Andrews Antiques; later a motel and a storage container",
-          "how": "If you turned down Halifax's offer for the statue, phone him back (ConquestCapped: until Find Halifax appears). Trust him at the motel in part 2; part 3 is a storage unit with roughly $2,500 in cash and jewellery plus a Vapid '32 Hustler",
-          "note": "Deadline: end of Chapter 3. Handing over the statue at once avoids the risk. Nexzy says the Crowex Octane 'Bobby Ambrose' watch is gone for good if you refuse the first time; other guides say the call-back still works."
-        },
-        "ru": {
-          "title": "Продолжения истории Галифакса (Dubious Provenance, части 2-3)",
-          "where": "Начало в Evelyn Andrews Antiques; далее мотель и контейнер на складе",
-          "how": "Если отказали Галифаксу в сделке со статуэткой, перезвоните ему (ConquestCapped: пока не появится Find Halifax). Во 2-й части доверьтесь ему в мотеле; в 3-й — контейнер с ~$2,500 наличными и украшениями и Vapid '32 Hustler",
-          "note": "Срок: конец главы 3. Если сразу отдать статуэтку, риска нет. По Nexzy часы Crowex Octane 'Bobby Ambrose' теряются навсегда при первом отказе; другие гайды считают, что повторный звонок помогает."
-        }
-      },
-      "src": [
-        {
-          "name": "Beebom (Chapter 3)",
-          "url": "https://beebom.com/gta-6-chapter-3-missables-items/"
-        },
-        {
-          "name": "GameRiv (Chapter 3)",
-          "url": "https://gameriv.com/gta-6-chapter-3-all-missables/"
-        },
-        {
-          "name": "ComicBook",
-          "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
-        },
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        },
-        {
-          "name": "Nexzy",
-          "url": "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/gta-6-missables-and-points-of-no-return"
-        },
-        {
-          "name": "FandomWire",
-          "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
-        },
-        {
-          "name": "FinalBoss",
-          "url": "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5"
-        },
-        {
-          "name": "GameRiv",
-          "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
-        },
-        {
-          "name": "Gamertag Mythras",
-          "url": "https://gamertagmythras.com/blog/gta-6/gta-6-points-of-no-return-missables"
-        },
-        {
-          "name": "Leonida Hub",
-          "url": "https://leonidahub.org/en/news/all-missable-missions-in-gta-6-and-the-point-of-no-return-what-you-lose-in-each-chapter"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch3-halifax-fate",
-      "layer": "missables",
-      "county": "unknown",
-      "area": "unknown",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 3,
-        "to": 3
-      },
-      "missable": true,
-      "status": "single",
-      "char": null,
-      "kind": "choice",
-      "text": {
-        "en": {
-          "title": "Spare or kill Halifax",
-          "where": "End of the Halifax storyline",
-          "how": "Let him live: you get the same loot and the statue either way",
-          "note": "Beebom: killing him counts against your Criminal Profile (which feeds into the ending) and brings police attention."
-        },
-        "ru": {
-          "title": "Пощадить или убить Галифакса",
-          "where": "Финал истории Галифакса",
-          "how": "Оставьте его в живых: добыча и статуэтка будут те же",
-          "note": "Beebom: убийство портит криминальный профиль (влияет на концовку) и привлекает полицию."
-        }
-      },
-      "src": [
-        {
-          "name": "Beebom (Chapter 3)",
-          "url": "https://beebom.com/gta-6-chapter-3-missables-items/"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch3-bricked-up-bag",
-      "layer": "missables",
-      "county": "unknown",
-      "area": "unknown",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 3,
-        "to": 3
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": null,
-      "kind": "money",
-      "text": {
-        "en": {
-          "title": "Boobie's Bricks red bag ($3,500)",
-          "where": "First room of the apartment in Bricked Up",
-          "how": "Pick up the red drug bag at the end of the table before moving on from the first room",
-          "note": "Also counts toward the mission's Professional bonus."
-        },
-        "ru": {
-          "title": "Красная сумка Boobie's Bricks ($3,500)",
-          "where": "Первая комната квартиры в миссии Bricked Up",
-          "how": "Забрать красную сумку с наркотиками в конце стола, прежде чем уйти из первой комнаты",
-          "note": "Также нужна для бонуса Professional в этой миссии."
-        }
-      },
-      "src": [
-        {
-          "name": "Beebom (Chapter 3)",
-          "url": "https://beebom.com/gta-6-chapter-3-missables-items/"
-        },
-        {
-          "name": "GameRiv (Chapter 3)",
-          "url": "https://gameriv.com/gta-6-chapter-3-all-missables/"
-        },
-        {
-          "name": "ComicBook",
-          "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
-        },
-        {
-          "name": "GameRiv",
-          "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
-        },
-        {
-          "name": "GTA6 Briefing",
-          "url": "https://gta6briefing.com/guides/gta-6-missables"
-        },
-        {
-          "name": "Leonida Hub",
-          "url": "https://leonidahub.org/en/news/all-missable-missions-in-gta-6-and-the-point-of-no-return-what-you-lose-in-each-chapter"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch3-mag-passion-bc",
-      "layer": "missables",
-      "county": "vice-dale",
-      "area": "bayside",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 3,
-        "to": 3
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": null,
-      "kind": "collectible",
-      "text": {
-        "en": {
-          "title": "\"Passion B.C.\" (magazine)",
-          "where": "Boobie's Bayside flat: bathroom, next to the bathtub",
-          "how": "Read it before The Cartel Heist (before Ocean Beach at the latest)",
-          "note": "ConquestCapped and games.gg say copies appear elsewhere afterwards."
-        },
-        "ru": {
-          "title": "«Passion B.C.» (журнал)",
-          "where": "Квартира Буби в Бэйсайде: ванная, рядом с ванной",
-          "how": "Прочитать до The Cartel Heist (самое позднее до Ocean Beach)",
-          "note": "ConquestCapped и games.gg пишут, что позже копии появляются в других местах."
-        }
-      },
-      "src": [
-        {
-          "name": "Beebom (Chapter 3)",
-          "url": "https://beebom.com/gta-6-chapter-3-missables-items/"
-        },
-        {
-          "name": "GameRiv (Chapter 3)",
-          "url": "https://gameriv.com/gta-6-chapter-3-all-missables/"
-        },
-        {
-          "name": "ComicBook",
-          "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
-        },
-        {
-          "name": "FandomWire",
-          "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
-        },
-        {
-          "name": "GTA6 Briefing",
-          "url": "https://gta6briefing.com/guides/gta-6-missables"
-        },
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        },
-        {
-          "name": "games.gg (Chapter 4)",
-          "url": "https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch3-mag-two-pricks-in-the-bush",
-      "layer": "missables",
-      "county": "vice-dale",
-      "area": "bayside",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 3,
-        "to": 3
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": null,
-      "kind": "collectible",
-      "text": {
-        "en": {
-          "title": "\"Two Pricks in the Bush\" (magazine)",
-          "where": "Boobie's Bayside flat: living-room table in front of the TV",
-          "how": "Read it before The Cartel Heist (before Ocean Beach at the latest)",
-          "note": "ConquestCapped and games.gg say copies appear elsewhere afterwards."
-        },
-        "ru": {
-          "title": "«Two Pricks in the Bush» (журнал)",
-          "where": "Квартира Буби в Бэйсайде: столик перед телевизором в гостиной",
-          "how": "Прочитать до The Cartel Heist (самое позднее до Ocean Beach)",
-          "note": "ConquestCapped и games.gg пишут, что позже копии появляются в других местах."
-        }
-      },
-      "src": [
-        {
-          "name": "Beebom (Chapter 3)",
-          "url": "https://beebom.com/gta-6-chapter-3-missables-items/"
-        },
-        {
-          "name": "GameRiv (Chapter 3)",
-          "url": "https://gameriv.com/gta-6-chapter-3-all-missables/"
-        },
-        {
-          "name": "ComicBook",
-          "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
-        },
-        {
-          "name": "FandomWire",
-          "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
-        },
-        {
-          "name": "GTA6 Briefing",
-          "url": "https://gta6briefing.com/guides/gta-6-missables"
-        },
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        },
-        {
-          "name": "games.gg (Chapter 4)",
-          "url": "https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch3-club-dwnfly-vip",
-      "layer": "missables",
-      "county": "vice-dale",
-      "area": "vice-city",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 3,
-        "to": 3
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": null,
-      "kind": "other",
-      "text": {
-        "en": {
-          "title": "Club extras: Dwnfly performance and VIP talk",
-          "where": "The nightclub in Boobie's Chapter 3 club mission",
-          "how": "Before you meet the Real Dimez in the parking lot, crank the bass dial on the dance floor and visit the ground-floor VIP booth to overhear Boobie and a producer",
-          "note": "Scripted one-off moments."
-        },
-        "ru": {
-          "title": "Клубные сцены: выступление Dwnfly и разговор в VIP",
-          "where": "Ночной клуб в клубной миссии Буби (глава 3)",
-          "how": "До встречи с Real Dimez на парковке выкрутить регулятор басов на танцполе и зайти в VIP-кабинку на первом этаже, чтобы подслушать Буби и продюсера",
-          "note": "Одноразовые постановочные сцены."
-        }
-      },
-      "src": [
-        {
-          "name": "Beebom (Chapter 3)",
-          "url": "https://beebom.com/gta-6-chapter-3-missables-items/"
-        },
-        {
-          "name": "GameRiv (Chapter 3)",
-          "url": "https://gameriv.com/gta-6-chapter-3-all-missables/"
-        },
-        {
-          "name": "ComicBook",
-          "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
-        },
-        {
-          "name": "FandomWire",
-          "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch3-1010-murals",
-      "layer": "missables",
-      "county": "unknown",
-      "area": "unknown",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 3,
-        "to": 3
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": null,
-      "kind": "side",
-      "text": {
-        "en": {
-          "title": "1010 mural photos",
-          "where": "Five murals around Leonida",
-          "how": "Open 1010's Snapmatic post about the Grotti collaboration, then photograph all five murals",
-          "note": "The post disappears once the Sinfrontera National Bank build-up starts."
-        },
-        "ru": {
-          "title": "Фото муралов 1010",
-          "where": "Пять муралов по всей Леониде",
-          "how": "Открыть пост 1010 в Snapmatic о коллаборации с Grotti и сфотографировать все пять муралов",
-          "note": "Пост исчезает, когда начинается подготовка к Sinfrontera National Bank."
-        }
-      },
-      "src": [
-        {
-          "name": "ComicBook",
-          "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
-        },
-        {
-          "name": "FandomWire",
-          "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch3-y-hotel-cars",
-      "layer": "missables",
-      "county": "vice-dale",
-      "area": "ocean-beach",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 3,
-        "to": 3
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": null,
-      "kind": "vehicle",
-      "text": {
-        "en": {
-          "title": "Luxury cars at the Y Hotel driveway",
-          "where": "Outside the Y Hotel, Vice Beach",
-          "how": "Steal and sell the high-end cars parked out front; several are worth over $10,000",
-          "note": "Gone once the hotel becomes your home in Chapter 4. Beebom's table and text disagree on end of Chapter 3 vs start of Chapter 4."
-        },
-        "ru": {
-          "title": "Дорогие машины у отеля Y",
-          "where": "У входа в отель Y, Вайс-Бич",
-          "how": "Угнать и продать стоящие у входа дорогие машины; несколько из них стоят больше $10,000",
-          "note": "Пропадают, когда отель становится вашим жильём в главе 4. В таблице и тексте Beebom срок разный: конец главы 3 или начало главы 4."
-        }
-      },
-      "src": [
-        {
-          "name": "Beebom (Chapter 3)",
-          "url": "https://beebom.com/gta-6-chapter-3-missables-items/"
-        },
-        {
-          "name": "GameRiv (Chapter 3)",
-          "url": "https://gameriv.com/gta-6-chapter-3-all-missables/"
-        },
-        {
-          "name": "GTA6 Briefing",
-          "url": "https://gta6briefing.com/guides/gta-6-missables"
-        },
-        {
-          "name": "Leonida Hub",
-          "url": "https://leonidahub.org/en/news/all-missable-missions-in-gta-6-and-the-point-of-no-return-what-you-lose-in-each-chapter"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch3-heist-full-payout",
-      "layer": "missables",
-      "county": "unknown",
-      "area": "unknown",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 3,
-        "to": 3
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": null,
-      "kind": "money",
-      "text": {
-        "en": {
-          "title": "Full Cartel Heist payout",
-          "where": "Prep missions Company Property, Safe Word, The Missing Link, Hidden Charges",
-          "how": "Keep every explosive crate intact in Company Property, learn the vault minigame in Safe Word, do not finish Monty off early, and blow all three towers in Hidden Charges",
-          "note": "ConquestCapped estimates about $150,000 instead of about $100,000; FinalBoss confirms the crates rule."
-        },
-        "ru": {
-          "title": "Полная выплата за The Cartel Heist",
-          "where": "Подготовка: Company Property, Safe Word, The Missing Link, Hidden Charges",
-          "how": "Сохранить все ящики со взрывчаткой в Company Property, освоить мини-игру с хранилищем в Safe Word, не добивать Монти раньше времени и взорвать все три башни в Hidden Charges",
-          "note": "ConquestCapped оценивает ~$150,000 вместо ~$100,000; FinalBoss подтверждает правило с ящиками."
-        }
-      },
-      "src": [
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        },
-        {
-          "name": "FinalBoss",
-          "url": "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch3-kyle-buddy-choice",
-      "layer": "missables",
-      "county": "kelly",
-      "area": "unknown",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 3,
-        "to": null
-      },
-      "missable": true,
-      "status": "single",
-      "char": null,
-      "kind": "choice",
-      "text": {
-        "en": {
-          "title": "Buddy?: spare or kill Kyle",
-          "where": "McKittrick strand, after Collect Chemicals for Kyle",
-          "how": "In Buddy? you decide Kyle's fate; spare him to keep the strand's extras",
-          "note": "Nexzy: killing Kyle removes the Red Hulk easter egg for good. KeenGamer places Buddy? in Chapter 3."
-        },
-        "ru": {
-          "title": "Buddy?: пощадить или убить Кайла",
-          "where": "Линия Маккитрика, после Collect Chemicals for Kyle",
-          "how": "В миссии Buddy? решается судьба Кайла; пощадите его, чтобы сохранить дополнительный контент линии",
-          "note": "Nexzy: убийство Кайла навсегда убирает пасхалку с Красным Халком. KeenGamer относит Buddy? к главе 3."
-        }
-      },
-      "src": [
-        {
-          "name": "Nexzy",
-          "url": "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/gta-6-missables-and-points-of-no-return"
-        },
-        {
-          "name": "KeenGamer (Chapter 2)",
-          "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
-        },
-        {
-          "name": "Leonida Hub",
-          "url": "https://leonidahub.org/en/news/all-missable-missions-in-gta-6-and-the-point-of-no-return-what-you-lose-in-each-chapter"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch3-bayside-furry-rescue",
-      "layer": "missables",
-      "county": "vice-dale",
-      "area": "bayside",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 3,
-        "to": 3
-      },
-      "missable": true,
-      "status": "single",
-      "char": null,
-      "kind": "other",
-      "text": {
-        "en": {
-          "title": "Furry rescue encounter",
-          "where": "Bayside, at night",
-          "how": "A one-night street encounter while you live in Bayside",
-          "note": "Only ConquestCapped lists it, with no further detail."
-        },
-        "ru": {
-          "title": "Встреча со спасением «фурри»",
-          "where": "Бэйсайд, ночью",
-          "how": "Случайная встреча на улице в одну из ночей, пока вы живёте в Бэйсайде",
-          "note": "Упоминается только ConquestCapped, без подробностей."
-        }
-      },
-      "src": [
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch4-bad-driver",
-      "layer": "missables",
-      "county": "unknown",
-      "area": "millport",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 4,
-        "to": 4
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": null,
-      "kind": "side",
-      "text": {
-        "en": {
-          "title": "Bad Driver! (find Felipe)",
-          "where": "A bar in Millport",
-          "how": "After Party Hard, Andrea asks you to deal with Felipe; follow the tip to the bar and finish the job",
-          "note": "Disappears when Power Play starts. ConquestCapped and Gamertag Mythras (citing Game8, Game Rant) say it only appears if The Cartel Heist getaway was not perfect."
-        },
-        "ru": {
-          "title": "Bad Driver! (найти Фелипе)",
-          "where": "Бар в Миллпорте",
-          "how": "После Party Hard Андреа просит разобраться с Фелипе; поехать по наводке в бар и завершить задание",
-          "note": "Исчезает с началом Power Play. ConquestCapped и Gamertag Mythras (со ссылкой на Game8 и Game Rant): появляется, только если отход в The Cartel Heist был не идеальным."
-        }
-      },
-      "src": [
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        },
-        {
-          "name": "GuruGamer (Chapter 4)",
-          "url": "https://gurugamer.com/pc-console/critical-mistakes-to-avoid-in-gta-6-chapter-4-27609"
-        },
-        {
-          "name": "Beebom (Chapter 4)",
-          "url": "https://beebom.com/gta-6-chapter-4-missables-items/"
-        },
-        {
-          "name": "ComicBook",
-          "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
-        },
-        {
-          "name": "FandomWire",
-          "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
-        },
-        {
-          "name": "GameRiv",
-          "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
-        },
-        {
-          "name": "FinalBoss",
-          "url": "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5"
-        },
-        {
-          "name": "Gamertag Mythras",
-          "url": "https://gamertagmythras.com/blog/gta-6/gta-6-points-of-no-return-missables"
-        },
-        {
-          "name": "Leonida Hub",
-          "url": "https://leonidahub.org/en/news/all-missable-missions-in-gta-6-and-the-point-of-no-return-what-you-lose-in-each-chapter"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch4-felipe-choice",
-      "layer": "missables",
-      "county": "unknown",
-      "area": "millport",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 4,
-        "to": 4
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": null,
-      "kind": "choice",
-      "text": {
-        "en": {
-          "title": "Felipe: $20,000 or his '80 Impaler",
-          "where": "End of Bad Driver!; the car waits at a chapel near Lost Heaven cemetery, Millport",
-          "how": "Kill Felipe for Andrea's $20,000, or spare him to unlock Collect Felipe's Gift and his Declasse '80 Impaler",
-          "note": "Either/or. Beebom: registering the Impaler at a Pay 'n' Spray costs $1,050."
-        },
-        "ru": {
-          "title": "Фелипе: $20,000 или его Impaler '80",
-          "where": "Финал Bad Driver!; машина ждёт у часовни возле кладбища Lost Heaven в Миллпорте",
-          "how": "Убить Фелипе за $20,000 от Андреа или пощадить, открыв Collect Felipe's Gift и его Declasse Impaler '80",
-          "note": "Либо одно, либо другое. Beebom: регистрация Impaler в Pay 'n' Spray стоит $1,050."
-        }
-      },
-      "src": [
-        {
-          "name": "ComicBook",
-          "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
-        },
-        {
-          "name": "Beebom (Chapter 4)",
-          "url": "https://beebom.com/gta-6-chapter-4-missables-items/"
-        },
-        {
-          "name": "GuruGamer (Chapter 4)",
-          "url": "https://gurugamer.com/pc-console/critical-mistakes-to-avoid-in-gta-6-chapter-4-27609"
-        },
-        {
-          "name": "FandomWire",
-          "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
-        },
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch4-jack-sheepe-hl-38",
-      "layer": "missables",
-      "county": "unknown",
-      "area": "millport",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 4,
-        "to": 4
-      },
-      "missable": true,
-      "status": "single",
-      "char": null,
-      "kind": "weapon",
-      "text": {
-        "en": {
-          "title": "Jack Sheepe H&L .38",
-          "where": "Biff's Gun Supply, Millport",
-          "how": "Buy it for $2,260 while Bad Driver! is active",
-          "note": "Only Beebom lists it; it is tied to Bad Driver!, so it goes when that job does."
-        },
-        "ru": {
-          "title": "Jack Sheepe H&L .38",
-          "where": "Оружейный магазин Biff's Gun Supply, Миллпорт",
-          "how": "Купить за $2,260, пока активно задание Bad Driver!",
-          "note": "Упоминает только Beebom; привязан к Bad Driver! и пропадает вместе с ним."
-        }
-      },
-      "src": [
-        {
-          "name": "Beebom (Chapter 4)",
-          "url": "https://beebom.com/gta-6-chapter-4-missables-items/"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch4-shayna-free-call",
-      "layer": "missables",
-      "county": "unknown",
-      "area": "hamlet",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 4,
-        "to": 4
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": "lucia",
-      "kind": "side",
-      "text": {
-        "en": {
-          "title": "This Is a Free Call From... (pick up Shayna)",
-          "where": "Prison near Hamlet, then Raph's house in Southside",
-          "how": "When the hourglass \"Pick up Shayna\" marker appears, collect her as Lucia right away and drive her to Raph's; talking it out pays about $1,200, fighting the gang about $5,000-6,500 (Beebom)",
-          "note": "Expires for good if ignored. Trigger differs: after Child's Play (ConquestCapped, FinalBoss, FandomWire), after Lawyer Up near Hamlet (Beebom, GuruGamer), or already in Chapter 3 (games.gg, GTA6 Briefing)."
-        },
-        "ru": {
-          "title": "This Is a Free Call From... (забрать Шейну)",
-          "where": "Тюрьма у Хамлета, затем дом Рафа в Саутсайде",
-          "how": "Когда появится метка с песочными часами «Pick up Shayna», сразу забрать её за Лусию и отвезти к Рафу; переговоры дают ~$1,200, драка с бандой ~$5,000-6,500 (Beebom)",
-          "note": "Если тянуть, пропадает навсегда. Условие появления расходится: после Child's Play (ConquestCapped, FinalBoss, FandomWire), после Lawyer Up рядом с Хамлетом (Beebom, GuruGamer) или уже в главе 3 (games.gg, GTA6 Briefing)."
-        }
-      },
-      "src": [
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        },
-        {
-          "name": "Beebom (Chapter 4)",
-          "url": "https://beebom.com/gta-6-chapter-4-missables-items/"
-        },
-        {
-          "name": "GuruGamer (Chapter 4)",
-          "url": "https://gurugamer.com/pc-console/critical-mistakes-to-avoid-in-gta-6-chapter-4-27609"
-        },
-        {
-          "name": "FinalBoss",
-          "url": "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5"
-        },
-        {
-          "name": "FandomWire",
-          "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
-        },
-        {
-          "name": "ComicBook",
-          "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
-        },
-        {
-          "name": "GameRiv",
-          "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
-        },
-        {
-          "name": "games.gg (Chapter 4)",
-          "url": "https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/"
-        },
-        {
-          "name": "GTA6 Briefing",
-          "url": "https://gta6briefing.com/guides/gta-6-missables"
-        },
-        {
-          "name": "Leonida Hub",
-          "url": "https://leonidahub.org/en/news/all-missable-missions-in-gta-6-and-the-point-of-no-return-what-you-lose-in-each-chapter"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch4-francisco-lmg-6",
-      "layer": "missables",
-      "county": "vice-dale",
-      "area": "la-perle",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 4,
-        "to": 4
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": "jason",
-      "kind": "weapon",
-      "text": {
-        "en": {
-          "title": "Francisco's LMG 6 (unique)",
-          "where": "Final ground shootout of VCIA Takedown (Beebom: La Perle), near the crashed truck",
-          "how": "Right after dealing with Francisco, while Andrea loads the bags, grab the gun off the ground before getting into the getaway van",
-          "note": "ConquestCapped: the window is only a few seconds."
-        },
-        "ru": {
-          "title": "LMG 6 Франсиско (уникальный)",
-          "where": "Финальная перестрелка на земле в VCIA Takedown (по Beebom — Ла-Перл), у разбитого грузовика",
-          "how": "Сразу после разборки с Франсиско, пока Андреа грузит сумки, поднять пулемёт с земли до посадки в фургон",
-          "note": "ConquestCapped: на это всего несколько секунд."
-        }
-      },
-      "src": [
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        },
-        {
-          "name": "ComicBook",
-          "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
-        },
-        {
-          "name": "FandomWire",
-          "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
-        },
-        {
-          "name": "Beebom (Chapter 4)",
-          "url": "https://beebom.com/gta-6-chapter-4-missables-items/"
-        },
-        {
-          "name": "GameRiv",
-          "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
-        },
-        {
-          "name": "GTA6 Briefing",
-          "url": "https://gta6briefing.com/guides/gta-6-missables"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch4-pete-kz-59",
-      "layer": "missables",
-      "county": "unknown",
-      "area": "sundown-private-airfield",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 4,
-        "to": null
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": "jason",
-      "kind": "weapon",
-      "text": {
-        "en": {
-          "title": "Pilot Pete's KZ-59 (unique rifle)",
-          "where": "Back room of the hangar at Sundown Private Airfield (through the red door)",
-          "how": "In The Last Mile: Passing the Torch, take the rifle from the table before boarding the plane",
-          "note": "Lost if you leave without it. ConquestCapped files it under Chapter 3, the rest under Chapter 4; GameRiv: no chapter cut-off confirmed. GuruGamer: Pete's jobs are Jason-only."
-        },
-        "ru": {
-          "title": "KZ-59 пилота Пита (уникальная винтовка)",
-          "where": "Задняя комната ангара на частном аэродроме Sundown (за красной дверью)",
-          "how": "В миссии The Last Mile: Passing the Torch забрать винтовку со стола до посадки в самолёт",
-          "note": "Если улететь без неё, она потеряна. ConquestCapped относит её к главе 3, остальные — к главе 4; GameRiv: срок по главам не подтверждён. GuruGamer: задания Пита только для Джейсона."
-        }
-      },
-      "src": [
-        {
-          "name": "Beebom (Chapter 4)",
-          "url": "https://beebom.com/gta-6-chapter-4-missables-items/"
-        },
-        {
-          "name": "GuruGamer (Chapter 4)",
-          "url": "https://gurugamer.com/pc-console/critical-mistakes-to-avoid-in-gta-6-chapter-4-27609"
-        },
-        {
-          "name": "ComicBook",
-          "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
-        },
-        {
-          "name": "FandomWire",
-          "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
-        },
-        {
-          "name": "GameRiv",
-          "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
-        },
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch4-pete-hangar-safe",
-      "layer": "missables",
-      "county": "unknown",
-      "area": "sundown-private-airfield",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 4,
-        "to": null
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": "jason",
-      "kind": "money",
-      "text": {
-        "en": {
-          "title": "Safe in Pete's hangar",
-          "where": "Same back room of the Sundown Private Airfield hangar",
-          "how": "Open the safe with code 3718 before leaving the hangar in The Last Mile: Passing the Torch",
-          "note": ""
-        },
-        "ru": {
-          "title": "Сейф в ангаре Пита",
-          "where": "Та же задняя комната ангара на аэродроме Sundown",
-          "how": "Открыть сейф кодом 3718, прежде чем покинуть ангар в The Last Mile: Passing the Torch",
-          "note": ""
-        }
-      },
-      "src": [
-        {
-          "name": "Beebom (Chapter 4)",
-          "url": "https://beebom.com/gta-6-chapter-4-missables-items/"
-        },
-        {
-          "name": "GuruGamer (Chapter 4)",
-          "url": "https://gurugamer.com/pc-console/critical-mistakes-to-avoid-in-gta-6-chapter-4-27609"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch4-dwnply-k17",
-      "layer": "missables",
-      "county": "vice-dale",
-      "area": "washington-beach",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 4,
-        "to": 4
-      },
-      "missable": true,
-      "status": "single",
-      "char": "lucia",
-      "kind": "weapon",
-      "text": {
-        "en": {
-          "title": "DWNPLY's K17 (unique pistol)",
-          "where": "Club VYB, Washington Beach, mission Headliners",
-          "how": "After dealing with DWNPLY in the break room, answer Dre'Quan with Stay in the Club",
-          "note": "Only ConquestCapped ties the gun to this answer. games.gg says Lucia knocks DWNPLY out and takes his gun, and that either answer finishes the mission."
-        },
-        "ru": {
-          "title": "K17 DWNPLY (уникальный пистолет)",
-          "where": "Клуб VYB, Вашингтон-Бич, миссия Headliners",
-          "how": "После разборки с DWNPLY в подсобке ответить Дре'Квану «Stay in the Club»",
-          "note": "Только ConquestCapped связывает пистолет с этим ответом. games.gg пишет, что Лусия вырубает DWNPLY и забирает его оружие, а любой ответ завершает миссию."
-        }
-      },
-      "src": [
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        },
-        {
-          "name": "games.gg (Headliners)",
-          "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-headliners-mission-vip-choices-walkthrough/"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch4-nola-outfit",
-      "layer": "missables",
-      "county": "vice-dale",
-      "area": "ocean-beach",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 4,
-        "to": 4
-      },
-      "missable": true,
-      "status": "single",
-      "char": "jason",
-      "kind": "clothing",
-      "text": {
-        "en": {
-          "title": "Nola outfit (one of two)",
-          "where": "Nola shop near the south end of Ocean Beach, mission Watch It",
-          "how": "Pick one of the two outfits on the mannequins; Dre'Quan takes the other one",
-          "note": "ConquestCapped names them Nola Relaxed Attire and Nola Refined Attire and calls the pick one-of-two; no source says the other can be bought later."
-        },
-        "ru": {
-          "title": "Костюм Nola (один из двух)",
-          "where": "Магазин Nola у южного края Оушен-Бич, миссия Watch It",
-          "how": "Выбрать один из двух костюмов на манекенах; второй забирает Дре'Кван",
-          "note": "ConquestCapped называет их Nola Relaxed Attire и Nola Refined Attire и считает выбор взаимоисключающим; ни один источник не пишет, что второй можно купить позже."
-        }
-      },
-      "src": [
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        },
-        {
-          "name": "games.gg (Watch It)",
-          "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-watch-it-mission-walkthrough-nola-outfit-choice/"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch4-eddie-acosta",
-      "layer": "missables",
-      "county": "unknown",
-      "area": "heathcliff-heights",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 4,
-        "to": 4
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": null,
-      "kind": "side",
-      "text": {
-        "en": {
-          "title": "Eddie Acosta's party",
-          "where": "Invitation at the Y Hotel pool bar; party on a rooftop in Heathcliff Heights",
-          "how": "During Pool Day accept the invitation from the man at the bar, then go alone to the party; when Eddie asks you to invest, refuse and escape",
-          "note": "ConquestCapped: his number only comes from Pool Day. The amount he asks differs ($20,000 Beebom, $50,000 GuruGamer). PowerPyx: Eddie does not count for Strangers and Freaks."
-        },
-        "ru": {
-          "title": "Вечеринка Эдди Акосты",
-          "where": "Приглашение в баре у бассейна отеля Y; вечеринка на крыше в Хитклифф-Хайтс",
-          "how": "Во время Pool Day принять приглашение от мужчины у бара, затем приехать на вечеринку одному; когда Эдди попросит вложиться, отказаться и сбежать",
-          "note": "ConquestCapped: его номер можно получить только в Pool Day. Сумма разнится ($20,000 у Beebom, $50,000 у GuruGamer). PowerPyx: Эдди не засчитывается в Strangers and Freaks."
-        }
-      },
-      "src": [
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        },
-        {
-          "name": "GuruGamer (Chapter 4)",
-          "url": "https://gurugamer.com/pc-console/critical-mistakes-to-avoid-in-gta-6-chapter-4-27609"
-        },
-        {
-          "name": "Beebom (Chapter 4)",
-          "url": "https://beebom.com/gta-6-chapter-4-missables-items/"
-        },
-        {
-          "name": "Leonida Hub",
-          "url": "https://leonidahub.org/en/news/all-missable-missions-in-gta-6-and-the-point-of-no-return-what-you-lose-in-each-chapter"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch4-three-plate-club",
-      "layer": "missables",
-      "county": "unknown",
-      "area": "unknown",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 4,
-        "to": 4
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": null,
-      "kind": "other",
-      "text": {
-        "en": {
-          "title": "Three Plate Club (Kordell's area, Ajax Gym)",
-          "where": "Kordell's section of Ajax Gym",
-          "how": "Do everything you want there before starting VCIA Takedown",
-          "note": "Only this area closes; other gyms stay open (games.gg)."
-        },
-        "ru": {
-          "title": "Three Plate Club (зона Корделла, Ajax Gym)",
-          "where": "Секция Корделла в спортзале Ajax Gym",
-          "how": "Сделать там всё нужное до начала VCIA Takedown",
-          "note": "Закрывается только эта зона; другие залы работают (games.gg)."
-        }
-      },
-      "src": [
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        },
-        {
-          "name": "Nexzy",
-          "url": "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/gta-6-missables-and-points-of-no-return"
-        },
-        {
-          "name": "games.gg (Chapter 4)",
-          "url": "https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch4-status-auto-free-cars",
-      "layer": "missables",
-      "county": "vice-dale",
-      "area": "bayside",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 4,
-        "to": 4
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": null,
-      "kind": "vehicle",
-      "text": {
-        "en": {
-          "title": "Free cars from Status Auto Imports",
-          "where": "Status Auto Imports, Bayside; the tip comes from the Y Hotel concierge",
-          "how": "In Company Cars ask the concierge (Santino) about hotel services; then at Status Auto Imports talk to Rob, mention Valentina and pick one car for Jason and one for Lucia (Beebom: Comet S2, '88 Comet, Baller STD, Carbonizzare, Camacho)",
-          "note": "GuruGamer: the concierge only mentions the offer if asked during Company Cars. Cars go straight to your garage."
-        },
-        "ru": {
-          "title": "Бесплатные машины от Status Auto Imports",
-          "where": "Status Auto Imports в Бэйсайде; наводку даёт консьерж отеля Y",
-          "how": "В миссии Company Cars спросить консьержа (Сантино) об услугах отеля; затем в Status Auto Imports поговорить с Робом, упомянуть Валентину и выбрать по машине для Джейсона и Лусии (Beebom: Comet S2, Comet '88, Baller STD, Carbonizzare, Camacho)",
-          "note": "GuruGamer: консьерж упоминает предложение, только если спросить в Company Cars. Машины сразу попадают в гараж."
-        }
-      },
-      "src": [
-        {
-          "name": "Beebom (Chapter 4)",
-          "url": "https://beebom.com/gta-6-chapter-4-missables-items/"
-        },
-        {
-          "name": "GuruGamer (Chapter 4)",
-          "url": "https://gurugamer.com/pc-console/critical-mistakes-to-avoid-in-gta-6-chapter-4-27609"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch4-ultimate-boat",
-      "layer": "missables",
-      "county": "vice-dale",
-      "area": "washington-beach",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 4,
-        "to": 4
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": null,
-      "kind": "vehicle",
-      "text": {
-        "en": {
-          "title": "Ultimate Edition boat",
-          "where": "Washington Beach",
-          "how": "Ultimate Edition owners can claim it in Washington Beach during Chapter 4",
-          "note": "Leonida Hub lists it as lost at Sunset."
-        },
-        "ru": {
-          "title": "Лодка Ultimate Edition",
-          "where": "Вашингтон-Бич",
-          "how": "Владельцы Ultimate Edition могут забрать её в Вашингтон-Бич в главе 4",
-          "note": "Leonida Hub считает её потерянной после Sunset."
-        }
-      },
-      "src": [
-        {
-          "name": "Beebom (Chapter 4)",
-          "url": "https://beebom.com/gta-6-chapter-4-missables-items/"
-        },
-        {
-          "name": "Leonida Hub",
-          "url": "https://leonidahub.org/en/news/all-missable-missions-in-gta-6-and-the-point-of-no-return-what-you-lose-in-each-chapter"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch5-family-savings-2m",
-      "layer": "missables",
-      "county": "vice-dale",
-      "area": "downtown",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 5,
-        "to": 5
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": null,
-      "kind": "money",
-      "text": {
-        "en": {
-          "title": "$2,000,000 in Family Savings before the finale",
-          "where": "BuckMe app; the finale starts at Abe's Downtown office",
-          "how": "Move money into Family Savings before choosing Proceed at Abe's; anything left in checking is lost when the finale begins",
-          "note": "One of the best-ending conditions, with relationship level and clean Criminal Profiles. Money moved to savings cannot be taken back out (Gamertag Mythras). Guides disagree on topping up after the credits (GTA6 Briefing)."
-        },
-        "ru": {
-          "title": "$2,000,000 в семейных сбережениях до финала",
-          "where": "Приложение BuckMe; финал начинается в офисе Эйба в Даунтауне",
-          "how": "Перевести деньги в семейные сбережения до выбора Proceed у Эйба; всё, что осталось на расчётном счёте, сгорает при старте финала",
-          "note": "Одно из условий лучшей концовки наряду с отношениями и чистыми профилями. Деньги из сбережений обратно не выводятся (Gamertag Mythras). Можно ли пополнить после титров — гайды расходятся (GTA6 Briefing)."
-        }
-      },
-      "src": [
-        {
-          "name": "ComicBook",
-          "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
-        },
-        {
-          "name": "FandomWire",
-          "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
-        },
-        {
-          "name": "GuruGamer",
-          "url": "https://gurugamer.com/pc-console/gta-6-guide-missions-and-tasks-to-finish-before-each-point-of-no-return-27643"
-        },
-        {
-          "name": "GameRiv",
-          "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
-        },
-        {
-          "name": "Nexzy",
-          "url": "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/gta-6-missables-and-points-of-no-return"
-        },
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        },
-        {
-          "name": "Gamertag Mythras (Chapter 5)",
-          "url": "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough"
-        },
-        {
-          "name": "Gamertag Mythras",
-          "url": "https://gamertagmythras.com/blog/gta-6/gta-6-points-of-no-return-missables"
-        },
-        {
-          "name": "GTA6 Briefing",
-          "url": "https://gta6briefing.com/guides/gta-6-missables"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch5-ending-snapshot",
-      "layer": "missables",
-      "county": "vice-dale",
-      "area": "downtown",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 5,
-        "to": 5
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": null,
-      "kind": "choice",
-      "text": {
-        "en": {
-          "title": "Ending state locked at Proceed",
-          "where": "Abe's office (Meet Abe), after paying his $150,000 fee",
-          "how": "Before choosing Proceed, raise the Jason-Lucia relationship and keep both Criminal Profiles clean; keep a separate manual save from before the fee",
-          "note": "Relationship, both profiles and Family Savings are read at that moment. After the credits you return to just before the prompt, but the relationship stays locked (Nexzy, GuruGamer). PowerPyx: the Irredeemable profile is permanent."
-        },
-        "ru": {
-          "title": "Состояние для концовки фиксируется при Proceed",
-          "where": "Офис Эйба (Meet Abe), после оплаты гонорара $150,000",
-          "how": "До выбора Proceed поднять отношения Джейсона и Лусии и сохранить чистыми оба криминальных профиля; держать отдельное ручное сохранение до оплаты гонорара",
-          "note": "Отношения, оба профиля и сбережения считываются в этот момент. После титров вы возвращаетесь прямо перед выбором, но отношения остаются зафиксированными (Nexzy, GuruGamer). PowerPyx: профиль Irredeemable необратим."
-        }
-      },
-      "src": [
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        },
-        {
-          "name": "Nexzy",
-          "url": "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/gta-6-missables-and-points-of-no-return"
-        },
-        {
-          "name": "FandomWire",
-          "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
-        },
-        {
-          "name": "GuruGamer",
-          "url": "https://gurugamer.com/pc-console/gta-6-guide-missions-and-tasks-to-finish-before-each-point-of-no-return-27643"
-        },
-        {
-          "name": "GameRiv",
-          "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
-        },
-        {
-          "name": "ComicBook",
-          "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
-        },
-        {
-          "name": "Gamertag Mythras (Chapter 5)",
-          "url": "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough"
-        },
-        {
-          "name": "PowerPyx",
-          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch5-vc-baby-choice",
-      "layer": "missables",
-      "county": "vice-dale",
-      "area": "vice-city",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 5,
-        "to": 5
-      },
-      "missable": true,
-      "status": "single",
-      "char": null,
-      "kind": "choice",
-      "text": {
-        "en": {
-          "title": "VC Baby: help Mattia or refuse",
-          "where": "Story mission VC Baby",
-          "how": "Helping Mattia gives the longer version of the mission; refusing ends it within minutes",
-          "note": "PowerPyx (as cited by Gamertag Mythras) says the choice changes a scene in the credits."
-        },
-        "ru": {
-          "title": "VC Baby: помочь Маттии или отказать",
-          "where": "Сюжетная миссия VC Baby",
-          "how": "Помощь Маттии даёт длинный вариант миссии; отказ завершает её за несколько минут",
-          "note": "По PowerPyx (в пересказе Gamertag Mythras) выбор меняет сцену в титрах."
-        }
-      },
-      "src": [
-        {
-          "name": "Gamertag Mythras (Chapter 5)",
-          "url": "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch5-post-savings-interest",
-      "layer": "missables",
-      "county": "unknown",
-      "area": "unknown",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 5,
-        "to": 5
-      },
-      "missable": true,
-      "status": "single",
-      "char": null,
-      "kind": "money",
-      "text": {
-        "en": {
-          "title": "$200,000 post-credits interest",
-          "where": "BuckMe app, after the credits",
-          "how": "Hold $2,000,000 in Family Savings when the finale starts; BuckMe then pays $200,000 bonus interest into checking",
-          "note": "Only ConquestCapped reports it."
-        },
-        "ru": {
-          "title": "$200,000 процентов после титров",
-          "where": "Приложение BuckMe, после титров",
-          "how": "Иметь $2,000,000 в семейных сбережениях к старту финала; тогда BuckMe начислит $200,000 бонусных процентов на расчётный счёт",
-          "note": "Сообщает только ConquestCapped."
-        }
-      },
-      "src": [
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        }
-      ]
-    },
-    {
-      "id": "mis-ch5-post-no-replay",
-      "layer": "missables",
-      "county": "unknown",
-      "area": "unknown",
-      "pos": null,
-      "posQuality": "area",
-      "game": null,
-      "chapter": {
-        "from": 5,
-        "to": null
-      },
-      "missable": true,
-      "status": "confirmed",
-      "char": null,
-      "kind": "other",
-      "text": {
-        "en": {
-          "title": "Post-game: missed items do not come back",
-          "where": "Whole map, after the credits",
-          "how": "There is no mission replay or chapter select; only an older manual save restores a missed weapon, car or side job (15 manual slots plus one autosave)",
-          "note": "PowerPyx: nothing needed for 100% or any trophy is missable, and Strangers and Freaks strands remain after the story."
-        },
-        "ru": {
-          "title": "Постгейм: пропущенное не возвращается",
-          "where": "Вся карта, после титров",
-          "how": "Повтора миссий и выбора главы нет; пропущенное оружие, машину или побочку вернёт только старое ручное сохранение (15 ручных слотов и одно автосохранение)",
-          "note": "PowerPyx: ничего, нужного для 100% или трофеев, пропустить нельзя, а линии Strangers and Freaks остаются после сюжета."
-        }
-      },
-      "src": [
-        {
-          "name": "Gamertag Mythras",
-          "url": "https://gamertagmythras.com/blog/gta-6/gta-6-points-of-no-return-missables"
-        },
-        {
-          "name": "ConquestCapped",
-          "url": "https://conquestcapped.com/guides/gta-6/missables/"
-        },
-        {
-          "name": "FinalBoss",
-          "url": "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5"
-        },
-        {
-          "name": "PowerPyx",
-          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
-        },
-        {
-          "name": "GameRiv",
-          "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
-        }
-      ]
+    "ru": {
+     "title": "Карточка Вики (мотель Starlet)",
+     "where": "Офис мотеля Starlet: на полу ванной возле унитаза",
+     "how": "Забрать в любой момент до начала Checking Out; ключ от номера не нужен",
+     "note": "Часть гайдов (Beebom, games.gg, ConquestCapped) пишет, что карточки и издания позже встречаются и в других местах, так что коллекцию, возможно, удастся собрать."
     }
-  ]
+   },
+   "src": [
+    {
+     "name": "KeenGamer (Chapter 2)",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
+    },
+    {
+     "name": "Beebom (Chapter 2)",
+     "url": "https://beebom.com/gta-6-chapter-2-missables-items/"
+    },
+    {
+     "name": "GameRiv",
+     "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
+    },
+    {
+     "name": "FandomWire",
+     "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+    },
+    {
+     "name": "GTA6 Briefing",
+     "url": "https://gta6briefing.com/guides/gta-6-missables"
+    },
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    },
+    {
+     "name": "ComicBook",
+     "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch2-card-victor-maravilla",
+   "layer": "missables",
+   "county": "kelly",
+   "area": "port-gellhorn",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 2,
+    "to": 2
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "collectible",
+   "text": {
+    "en": {
+     "title": "Victor Maravilla card (Starlet Motel)",
+     "where": "Starlet Motel shared kitchen: stuck to the fridge door",
+     "how": "Collect it before starting Checking Out",
+     "note": "FinalBoss points to a second copy on the dugout bench of the baseball field west of Ambrosia. Some guides (Beebom, games.gg, ConquestCapped) say cards and publications also turn up elsewhere later, so the collection may still be completable."
+    },
+    "ru": {
+     "title": "Карточка Виктора Маравильи (мотель Starlet)",
+     "where": "Общая кухня мотеля Starlet: на дверце холодильника",
+     "how": "Забрать до начала Checking Out",
+     "note": "FinalBoss указывает вторую копию на скамейке в дагауте бейсбольного поля к западу от Амброзии. Часть гайдов (Beebom, games.gg, ConquestCapped) пишет, что карточки и издания позже встречаются и в других местах, так что коллекцию, возможно, удастся собрать."
+    }
+   },
+   "src": [
+    {
+     "name": "KeenGamer (Chapter 2)",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
+    },
+    {
+     "name": "Beebom (Chapter 2)",
+     "url": "https://beebom.com/gta-6-chapter-2-missables-items/"
+    },
+    {
+     "name": "GameRiv",
+     "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
+    },
+    {
+     "name": "FandomWire",
+     "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+    },
+    {
+     "name": "GTA6 Briefing",
+     "url": "https://gta6briefing.com/guides/gta-6-missables"
+    },
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    },
+    {
+     "name": "ComicBook",
+     "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch2-card-bryson-powers",
+   "layer": "missables",
+   "county": "kelly",
+   "area": "port-gellhorn",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 2,
+    "to": 2
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "collectible",
+   "text": {
+    "en": {
+     "title": "Bryson Powers card (Starlet Motel)",
+     "where": "Starlet Motel laundry room: lying on a washing machine",
+     "how": "Collect it before starting Checking Out",
+     "note": "Some guides (Beebom, games.gg, ConquestCapped) say cards and publications also turn up elsewhere later, so the collection may still be completable."
+    },
+    "ru": {
+     "title": "Карточка Брайсона Пауэрса (мотель Starlet)",
+     "where": "Прачечная мотеля Starlet: на стиральной машине",
+     "how": "Забрать до начала Checking Out",
+     "note": "Часть гайдов (Beebom, games.gg, ConquestCapped) пишет, что карточки и издания позже встречаются и в других местах, так что коллекцию, возможно, удастся собрать."
+    }
+   },
+   "src": [
+    {
+     "name": "KeenGamer (Chapter 2)",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
+    },
+    {
+     "name": "Beebom (Chapter 2)",
+     "url": "https://beebom.com/gta-6-chapter-2-missables-items/"
+    },
+    {
+     "name": "GameRiv",
+     "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
+    },
+    {
+     "name": "FandomWire",
+     "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+    },
+    {
+     "name": "GTA6 Briefing",
+     "url": "https://gta6briefing.com/guides/gta-6-missables"
+    },
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch2-pub-help-me-help-you",
+   "layer": "missables",
+   "county": "kelly",
+   "area": "port-gellhorn",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 2,
+    "to": 2
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "collectible",
+   "text": {
+    "en": {
+     "title": "\"Help Me Help You Help Me\" (publication)",
+     "where": "Starlet Motel reception: on the desk/table near the entrance, by the computer",
+     "how": "Examine it before starting Checking Out; it then shows under Progress > Collections > Exploration",
+     "note": "Beebom: only 30 of the 34 magazines and books are needed. Some guides (Beebom, games.gg, ConquestCapped) say cards and publications also turn up elsewhere later, so the collection may still be completable."
+    },
+    "ru": {
+     "title": "«Help Me Help You Help Me» (издание)",
+     "where": "Ресепшен мотеля Starlet: на стойке/столике у входа, рядом с компьютером",
+     "how": "Осмотреть до начала Checking Out; затем оно появится в Прогресс > Коллекции > Исследование",
+     "note": "Beebom: для коллекции нужно лишь 30 из 34 журналов и книг. Часть гайдов (Beebom, games.gg, ConquestCapped) пишет, что карточки и издания позже встречаются и в других местах, так что коллекцию, возможно, удастся собрать."
+    }
+   },
+   "src": [
+    {
+     "name": "KeenGamer (Chapter 2)",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
+    },
+    {
+     "name": "Beebom (Chapter 2)",
+     "url": "https://beebom.com/gta-6-chapter-2-missables-items/"
+    },
+    {
+     "name": "GameRiv",
+     "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
+    },
+    {
+     "name": "GTA6 Briefing",
+     "url": "https://gta6briefing.com/guides/gta-6-missables"
+    },
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    },
+    {
+     "name": "ComicBook",
+     "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    },
+    {
+     "name": "FandomWire",
+     "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch2-pub-children-of-wizard-wang",
+   "layer": "missables",
+   "county": "kelly",
+   "area": "port-gellhorn",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 2,
+    "to": 2
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "collectible",
+   "text": {
+    "en": {
+     "title": "\"Children of Wizard Wang\" (book)",
+     "where": "Starlet Motel cafeteria: counter by the window and the radio",
+     "how": "Examine it before starting Checking Out",
+     "note": "Some guides shorten the title to \"Wizard Wang\". Some guides (Beebom, games.gg, ConquestCapped) say cards and publications also turn up elsewhere later, so the collection may still be completable."
+    },
+    "ru": {
+     "title": "«Children of Wizard Wang» (книга)",
+     "where": "Кафетерий мотеля Starlet: стойка у окна и радио",
+     "how": "Осмотреть до начала Checking Out",
+     "note": "В части гайдов название сокращено до «Wizard Wang». Часть гайдов (Beebom, games.gg, ConquestCapped) пишет, что карточки и издания позже встречаются и в других местах, так что коллекцию, возможно, удастся собрать."
+    }
+   },
+   "src": [
+    {
+     "name": "KeenGamer (Chapter 2)",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
+    },
+    {
+     "name": "Beebom (Chapter 2)",
+     "url": "https://beebom.com/gta-6-chapter-2-missables-items/"
+    },
+    {
+     "name": "GameRiv",
+     "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
+    },
+    {
+     "name": "GTA6 Briefing",
+     "url": "https://gta6briefing.com/guides/gta-6-missables"
+    },
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    },
+    {
+     "name": "ComicBook",
+     "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    },
+    {
+     "name": "FandomWire",
+     "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch2-motel-bed-shotgun",
+   "layer": "missables",
+   "county": "kelly",
+   "area": "port-gellhorn",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 2,
+    "to": 2
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": "jason",
+   "kind": "weapon",
+   "text": {
+    "en": {
+     "title": "Shotgun on the motel bed (Checking Out)",
+     "where": "Jason and Lucia's room at the Starlet Motel",
+     "how": "During Checking Out, as soon as you control Jason again, take the shotgun lying on the bed before the fight starts",
+     "note": "Beebom identifies it as a Moreland 850 and stresses the ambush that follows."
+    },
+    "ru": {
+     "title": "Дробовик на кровати в мотеле (Checking Out)",
+     "where": "Номер Джейсона и Лусии в мотеле Starlet",
+     "how": "В миссии Checking Out, как только снова управляете Джейсоном, заберите дробовик с кровати до начала перестрелки",
+     "note": "Beebom называет его Moreland 850 и предупреждает о последующей засаде."
+    }
+   },
+   "src": [
+    {
+     "name": "KeenGamer (Chapter 2)",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
+    },
+    {
+     "name": "Beebom (Chapter 2)",
+     "url": "https://beebom.com/gta-6-chapter-2-missables-items/"
+    },
+    {
+     "name": "FandomWire",
+     "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+    },
+    {
+     "name": "GTA6 Briefing",
+     "url": "https://gta6briefing.com/guides/gta-6-missables"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch2-cpd-moreland-850",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 2,
+    "to": 2
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "weapon",
+   "text": {
+    "en": {
+     "title": "CPD Moreland 850 shotgun (Capri Cops)",
+     "where": "Trunk of the police car where your confiscated gear is kept",
+     "how": "Play the secret Capri Cops mission that opens after Coffee Break and take the shotgun from the trunk next to your items",
+     "note": "Only obtainable inside that mission."
+    },
+    "ru": {
+     "title": "Дробовик CPD Moreland 850 (Capri Cops)",
+     "where": "Багажник полицейской машины, где лежат ваши изъятые вещи",
+     "how": "Пройти секретную миссию Capri Cops, которая открывается после Coffee Break, и взять дробовик из багажника рядом с вашими вещами",
+     "note": "Доступен только в этой миссии."
+    }
+   },
+   "src": [
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    },
+    {
+     "name": "Nexzy",
+     "url": "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/gta-6-missables-and-points-of-no-return"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch2-wyman-dominator",
+   "layer": "missables",
+   "county": "kelly",
+   "area": "port-gellhorn",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 2,
+    "to": 2
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": "lucia",
+   "kind": "side",
+   "text": {
+    "en": {
+     "title": "Help Wyman with his Dominator",
+     "where": "Starlet Motel parking lot, outside your room",
+     "how": "Talk to Wyman as Lucia while he works under the hood, then raise and hold the revs on his cue",
+     "note": "Gone once you move out. Leonida Hub adds that Wyman points you to Billy at the Thrillbilly Mud Club."
+    },
+    "ru": {
+     "title": "Помочь Уайману с Dominator",
+     "where": "Парковка мотеля Starlet у вашего номера",
+     "how": "Поговорить с Уайманом за Лусию, пока он копается под капотом, и по его сигналу поднять и держать обороты",
+     "note": "Пропадает после переезда. По Leonida Hub, Уайман также наводит на Билли в Thrillbilly Mud Club."
+    }
+   },
+   "src": [
+    {
+     "name": "KeenGamer (Chapter 2)",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
+    },
+    {
+     "name": "Beebom (Chapter 2)",
+     "url": "https://beebom.com/gta-6-chapter-2-missables-items/"
+    },
+    {
+     "name": "ComicBook",
+     "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    },
+    {
+     "name": "GTA6 Briefing",
+     "url": "https://gta6briefing.com/guides/gta-6-missables"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/all-missable-missions-in-gta-6-and-the-point-of-no-return-what-you-lose-in-each-chapter"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch2-lucia-necklace",
+   "layer": "missables",
+   "county": "kelly",
+   "area": "port-gellhorn",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 2,
+    "to": 2
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": "lucia",
+   "kind": "other",
+   "text": {
+    "en": {
+     "title": "Lucia's necklace (pay Linda)",
+     "where": "Starlet Motel reception (ATM in the lobby)",
+     "how": "If Lucia left her necklace with Linda as rent collateral, pay the overdue amount in cash at reception as Lucia",
+     "note": "Only applies if Jason bought the necklace in Chapter 1. KeenGamer: the bill starts at $900, or $1,080 if Linda has to come to your room, and grows the longer you wait; pay before Slam Dunk."
+    },
+    "ru": {
+     "title": "Ожерелье Лусии (оплатить Линде)",
+     "where": "Ресепшен мотеля Starlet (банкомат в холле)",
+     "how": "Если Лусия оставила ожерелье Линде в залог за аренду, оплатите долг наличными на ресепшене за Лусию",
+     "note": "Актуально, только если Джейсон купил ожерелье в главе 1. KeenGamer: счёт начинается с $900 (или $1,080, если Линде пришлось идти к вам в номер) и растёт со временем; оплатите до Slam Dunk."
+    }
+   },
+   "src": [
+    {
+     "name": "KeenGamer (Chapter 2)",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
+    },
+    {
+     "name": "Beebom (Chapter 2)",
+     "url": "https://beebom.com/gta-6-chapter-2-missables-items/"
+    },
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    },
+    {
+     "name": "ComicBook",
+     "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    },
+    {
+     "name": "GameRiv",
+     "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
+    },
+    {
+     "name": "GTA6 Briefing",
+     "url": "https://gta6briefing.com/guides/gta-6-missables"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch2-vicki-dance",
+   "layer": "missables",
+   "county": "kelly",
+   "area": "port-gellhorn",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 2,
+    "to": 2
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "other",
+   "text": {
+    "en": {
+     "title": "Vicki's dance at Delights",
+     "where": "Delights Cabaret",
+     "how": "Head to Delights immediately after Girls' Trip, before doing anything else",
+     "note": "One-time scene; Nexzy says Vicki quits the club later in the story."
+    },
+    "ru": {
+     "title": "Танец Вики в Delights",
+     "where": "Кабаре Delights",
+     "how": "Сразу после миссии Girls' Trip, ничего больше не делая, поехать в Delights",
+     "note": "Одноразовая сцена; по Nexzy Вики позже уходит из клуба."
+    }
+   },
+   "src": [
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    },
+    {
+     "name": "Nexzy",
+     "url": "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/gta-6-missables-and-points-of-no-return"
+    },
+    {
+     "name": "FandomWire",
+     "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+    },
+    {
+     "name": "GTA6 Briefing",
+     "url": "https://gta6briefing.com/guides/gta-6-missables"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch2-dr-bill-cash",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 2,
+    "to": 2
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "money",
+   "text": {
+    "en": {
+     "title": "Dr. Bill's cash (Slam Dunk)",
+     "where": "The airstrip in Slam Dunk",
+     "how": "Search Dr. Bill and the airstrip before leaving with the painkillers",
+     "note": "GTA6 Briefing puts it at about $1,000."
+    },
+    "ru": {
+     "title": "Деньги доктора Билла (Slam Dunk)",
+     "where": "Взлётная полоса в миссии Slam Dunk",
+     "how": "Обыскать доктора Билла и полосу, прежде чем уехать с обезболивающими",
+     "note": "По GTA6 Briefing — около $1,000."
+    }
+   },
+   "src": [
+    {
+     "name": "KeenGamer (Chapter 2)",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
+    },
+    {
+     "name": "FandomWire",
+     "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+    },
+    {
+     "name": "GTA6 Briefing",
+     "url": "https://gta6briefing.com/guides/gta-6-missables"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch2-motel-errands",
+   "layer": "missables",
+   "county": "kelly",
+   "area": "port-gellhorn",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 2,
+    "to": 2
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": "lucia",
+   "kind": "side",
+   "text": {
+    "en": {
+     "title": "Motel-only errands: Pick Up a Gun, New Look, How Do I Look?",
+     "where": "Port Gellhorn: Pearl House Hair Salon, Bargain World, Gellhorn Outfitters",
+     "how": "As Lucia, get a new hairstyle, buy a top and trousers or shorts, buy or fetch a gun, then go back to the motel for Jason's reaction",
+     "note": "Beebom says these tasks only exist while you live at the motel."
+    },
+    "ru": {
+     "title": "Задания на время жизни в мотеле: Pick Up a Gun, New Look, How Do I Look?",
+     "where": "Порт-Геллхорн: салон Pearl House Hair Salon, Bargain World, Gellhorn Outfitters",
+     "how": "За Лусию сделать новую причёску, купить верх и брюки или шорты, купить или забрать оружие, затем вернуться в мотель за реакцией Джейсона",
+     "note": "По Beebom эти задания существуют, только пока вы живёте в мотеле."
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom (Chapter 2)",
+     "url": "https://beebom.com/gta-6-chapter-2-missables-items/"
+    },
+    {
+     "name": "KeenGamer (Chapter 2)",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch2-delights-pool",
+   "layer": "missables",
+   "county": "kelly",
+   "area": "port-gellhorn",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 2,
+    "to": 2
+   },
+   "missable": true,
+   "status": "disputed",
+   "char": null,
+   "kind": "side",
+   "text": {
+    "en": {
+     "title": "Pool game at Delights Cabaret",
+     "where": "Delights Cabaret",
+     "how": "After Afternoon Delight, play pool against the opponent in the club",
+     "note": "Beebom says finish it before Checking Out; ComicBook and KeenGamer say the club reopens later, so the lock is only temporary."
+    },
+    "ru": {
+     "title": "Партия в бильярд в Delights",
+     "where": "Кабаре Delights",
+     "how": "После Afternoon Delight сыграть в бильярд с соперником в клубе",
+     "note": "Beebom советует успеть до Checking Out; ComicBook и KeenGamer пишут, что клуб позже снова открывается, то есть блокировка временная."
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom (Chapter 2)",
+     "url": "https://beebom.com/gta-6-chapter-2-missables-items/"
+    },
+    {
+     "name": "ComicBook",
+     "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    },
+    {
+     "name": "KeenGamer (Chapter 2)",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch2-billy-mud-club",
+   "layer": "missables",
+   "county": "kelly",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 2,
+    "to": 2
+   },
+   "missable": true,
+   "status": "disputed",
+   "char": null,
+   "kind": "side",
+   "text": {
+    "en": {
+     "title": "Billy's Mud Club jobs (Thrillbillies; Twist Wrist, Smash, Grab)",
+     "where": "Thrillbilly Mud Club, northern Kelly County",
+     "how": "Thrillbillies opens after Coffee Break; do both jobs before leaving Port Gellhorn to be safe",
+     "note": "FinalBoss lists them as lost at Checking Out; KeenGamer and Beebom say the strand carries on into Chapter 3."
+    },
+    "ru": {
+     "title": "Задания Билли в Mud Club (Thrillbillies; Twist Wrist, Smash, Grab)",
+     "where": "Thrillbilly Mud Club, север округа Келли",
+     "how": "Thrillbillies открывается после Coffee Break; для надёжности пройти оба задания до отъезда из Порт-Геллхорна",
+     "note": "FinalBoss считает их потерянными после Checking Out; KeenGamer и Beebom пишут, что линия продолжается в главе 3."
+    }
+   },
+   "src": [
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5"
+    },
+    {
+     "name": "Beebom (Chapter 2)",
+     "url": "https://beebom.com/gta-6-chapter-2-missables-items/"
+    },
+    {
+     "name": "KeenGamer (Chapter 2)",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/all-missable-missions-in-gta-6-and-the-point-of-no-return-what-you-lose-in-each-chapter"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch2-kyle-mckittrick",
+   "layer": "missables",
+   "county": "kelly",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 2,
+    "to": 2
+   },
+   "missable": true,
+   "status": "disputed",
+   "char": null,
+   "kind": "side",
+   "text": {
+    "en": {
+     "title": "Kyle McKittrick strand (Check Out McKittrick Farm)",
+     "where": "McKittrick farm, northern Kelly County",
+     "how": "Start it from the Pilot Wanted flyer outside the motel office (or after seeing a plane go down); save first and keep both Kyle and his plane intact",
+     "note": "If Kyle dies or the plane is wrecked, the follow-ups (Collect Chemicals for Kyle, Buddy?) may never arrive, losing the Red Hulk easter egg. Nexzy: returning to the farm and taking the plane restarts it; ConquestCapped: use Retry Checkpoint. Leonida Hub lists the farm as lost at Checking Out, while KeenGamer places the next part in Chapter 3."
+    },
+    "ru": {
+     "title": "Линия Кайла Маккитрика (Check Out McKittrick Farm)",
+     "where": "Ферма Маккитрика, север округа Келли",
+     "how": "Начать по объявлению Pilot Wanted у офиса мотеля (или увидев падающий самолёт); сначала сохраниться и не дать погибнуть ни Кайлу, ни самолёту",
+     "note": "Если Кайл погибнет или самолёт разобьётся, продолжения (Collect Chemicals for Kyle, Buddy?) могут не прийти, и пасхалка с Красным Халком пропадёт. Nexzy: вернуться на ферму и взять самолёт; ConquestCapped: использовать перезапуск с чекпойнта. Leonida Hub считает ферму потерянной после Checking Out, а KeenGamer относит следующую часть к главе 3."
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom (Chapter 2)",
+     "url": "https://beebom.com/gta-6-chapter-2-missables-items/"
+    },
+    {
+     "name": "Nexzy",
+     "url": "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/gta-6-missables-and-points-of-no-return"
+    },
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    },
+    {
+     "name": "GTA6 Briefing",
+     "url": "https://gta6briefing.com/guides/gta-6-missables"
+    },
+    {
+     "name": "KeenGamer (Chapter 2)",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/all-missable-missions-in-gta-6-and-the-point-of-no-return-what-you-lose-in-each-chapter"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch2-vehicle-registration",
+   "layer": "missables",
+   "county": "kelly",
+   "area": "port-gellhorn",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 2,
+    "to": 2
+   },
+   "missable": true,
+   "status": "disputed",
+   "char": null,
+   "kind": "vehicle",
+   "text": {
+    "en": {
+     "title": "Car registration and impounded cars",
+     "where": "Moses's garage and the Port Gellhorn impound",
+     "how": "Register the cars you want to keep with Moses and fetch anything from the impound before starting Checking Out",
+     "note": "Leonida Hub says the free first registration with Moses is lost; GTA6 Briefing says collect impounded cars first; ConquestCapped says impounded cars simply wait in Port Gellhorn; KeenGamer says registered cars are kept and Moses still buys cars later."
+    },
+    "ru": {
+     "title": "Регистрация машин и штрафстоянка",
+     "where": "Гараж Мозеса и штрафстоянка Порт-Геллхорна",
+     "how": "Зарегистрировать у Мозеса машины, которые хотите сохранить, и забрать всё со штрафстоянки до начала Checking Out",
+     "note": "Leonida Hub: бесплатная первая регистрация у Мозеса теряется; GTA6 Briefing: забрать машины со штрафстоянки заранее; ConquestCapped: они просто ждут в Порт-Геллхорне; KeenGamer: зарегистрированные машины сохраняются, Мозес и дальше покупает авто."
+    }
+   },
+   "src": [
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/all-missable-missions-in-gta-6-and-the-point-of-no-return-what-you-lose-in-each-chapter"
+    },
+    {
+     "name": "GameRiv",
+     "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
+    },
+    {
+     "name": "GTA6 Briefing",
+     "url": "https://gta6briefing.com/guides/gta-6-missables"
+    },
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    },
+    {
+     "name": "KeenGamer (Chapter 2)",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch2-trophy-strangers-and-freaks",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 2,
+    "to": null
+   },
+   "missable": true,
+   "status": "disputed",
+   "char": null,
+   "kind": "trophy",
+   "text": {
+    "en": {
+     "title": "Strangers and Freaks trophy (at risk?)",
+     "where": "Kyle McKittrick strand (Chapter 2) and Yago (Chapter 3)",
+     "how": "Keep Kyle's strand intact and take Race Against Yago when it is offered",
+     "note": "Beebom and Nexzy warn a broken Kyle chain could block the trophy, and GTA6 Briefing says some guides tie it to the Yago race. PowerPyx lists 0 missable trophies and says the strands stay open after the story."
+    },
+    "ru": {
+     "title": "Трофей Strangers and Freaks (под угрозой?)",
+     "where": "Линия Кайла Маккитрика (глава 2) и Яго (глава 3)",
+     "how": "Не сломать линию Кайла и пройти Race Against Yago, когда её предложат",
+     "note": "Beebom и Nexzy предупреждают, что сломанная цепочка Кайла может закрыть трофей; по GTA6 Briefing часть гайдов связывает его с гонкой Яго. PowerPyx: пропускаемых трофеев 0, линии остаются доступны после сюжета."
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom (Chapter 2)",
+     "url": "https://beebom.com/gta-6-chapter-2-missables-items/"
+    },
+    {
+     "name": "Nexzy",
+     "url": "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/gta-6-missables-and-points-of-no-return"
+    },
+    {
+     "name": "GTA6 Briefing",
+     "url": "https://gta6briefing.com/guides/gta-6-missables"
+    },
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+    },
+    {
+     "name": "Gamertag Mythras",
+     "url": "https://gamertagmythras.com/blog/gta-6/gta-6-points-of-no-return-missables"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch3-vanessa-growler",
+   "layer": "missables",
+   "county": "vice-dale",
+   "area": "la-perle",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 3,
+    "to": 3
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "vehicle",
+   "text": {
+    "en": {
+     "title": "Vanessa's Growler and the free Del Rio Boulevard garage",
+     "where": "Laptop in the bedroom of Boobie's Bayside flat; garage on Del Rio Boulevard, La Perle",
+     "how": "Find the three clues in the flat (Muffins, Queen, 15), log in, read the chat for keypad code 92665, open the garage and drive the pink Pfister Growler out",
+     "note": "Deadline disputed: before The Cartel Heist (most guides) or before Ocean Beach (Nexzy, games.gg, GuruGamer). The garage stays as extra storage. Sale value $20,500 (ConquestCapped, Nexzy, games.gg) vs about $22,660 (Beebom)."
+    },
+    "ru": {
+     "title": "Growler Ванессы и бесплатный гараж на Del Rio Boulevard",
+     "where": "Ноутбук в спальне квартиры Буби в Бэйсайде; гараж на Del Rio Boulevard в Ла-Перл",
+     "how": "Найти в квартире три подсказки (Muffins, Queen, 15), войти в ноутбук, прочитать переписку с кодом 92665, открыть гараж и выгнать розовый Pfister Growler",
+     "note": "Срок спорный: до The Cartel Heist (большинство гайдов) или до Ocean Beach (Nexzy, games.gg, GuruGamer). Гараж остаётся как доп. место хранения. Цена продажи $20,500 (ConquestCapped, Nexzy, games.gg) против ~$22,660 (Beebom)."
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom (Chapter 3)",
+     "url": "https://beebom.com/gta-6-chapter-3-missables-items/"
+    },
+    {
+     "name": "GameRiv (Chapter 3)",
+     "url": "https://gameriv.com/gta-6-chapter-3-all-missables/"
+    },
+    {
+     "name": "ComicBook",
+     "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    },
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    },
+    {
+     "name": "FandomWire",
+     "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+    },
+    {
+     "name": "GameRiv",
+     "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
+    },
+    {
+     "name": "Nexzy",
+     "url": "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/gta-6-missables-and-points-of-no-return"
+    },
+    {
+     "name": "games.gg (Chapter 4)",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/"
+    },
+    {
+     "name": "GuruGamer (Chapter 4)",
+     "url": "https://gurugamer.com/pc-console/critical-mistakes-to-avoid-in-gta-6-chapter-4-27609"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/all-missable-missions-in-gta-6-and-the-point-of-no-return-what-you-lose-in-each-chapter"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch3-monty-pistol",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "watson-bay",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 3,
+    "to": 3
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "weapon",
+   "text": {
+    "en": {
+     "title": "Monty's pistol (unique)",
+     "where": "Photo room in Monty's place (Beebom: Sloppy Molly's, Watson Bay), mission The Missing Link",
+     "how": "Once the first attacker is down, go back into the photo room and pick the gold pistol up off the floor before leaving with Andrea",
+     "note": "Model name differs: \"1922 Pistol\" (ConquestCapped, Nexzy) vs \"1992 Pistol\" (Beebom, ComicBook, FandomWire, GameRiv, FinalBoss)."
+    },
+    "ru": {
+     "title": "Пистолет Монти (уникальный)",
+     "where": "Фотокомната у Монти (по Beebom — Sloppy Molly's, Уотсон-Бэй), миссия The Missing Link",
+     "how": "Когда первый нападающий выведен из строя, вернуться в фотокомнату и поднять с пола золотой пистолет, прежде чем уйти с Андреа",
+     "note": "Название модели расходится: «1922 Pistol» (ConquestCapped, Nexzy) и «1992 Pistol» (Beebom, ComicBook, FandomWire, GameRiv, FinalBoss)."
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom (Chapter 3)",
+     "url": "https://beebom.com/gta-6-chapter-3-missables-items/"
+    },
+    {
+     "name": "GameRiv (Chapter 3)",
+     "url": "https://gameriv.com/gta-6-chapter-3-all-missables/"
+    },
+    {
+     "name": "ComicBook",
+     "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    },
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    },
+    {
+     "name": "Nexzy",
+     "url": "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/gta-6-missables-and-points-of-no-return"
+    },
+    {
+     "name": "FandomWire",
+     "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5"
+    },
+    {
+     "name": "GameRiv",
+     "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch3-gil-kalinga-50",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 3,
+    "to": 3
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "weapon",
+   "text": {
+    "en": {
+     "title": "Gil's Kalinga .50 (unique) and $1,500",
+     "where": "Practice safe at Raul's compound, mission Safe Word",
+     "how": "Accept the optional safecracking practice and finish all three stages (drill, guide the cable, hold the door) to open the safe",
+     "note": "Quitting the practice early loses it; ConquestCapped and Nexzy suggest saving first and opening it on the first try."
+    },
+    "ru": {
+     "title": "Kalinga .50 Гила (уникальный) и $1,500",
+     "where": "Тренировочный сейф на базе Рауля, миссия Safe Word",
+     "how": "Согласиться на необязательную тренировку по взлому и пройти все три этапа (сверло, трос, удержание двери), чтобы открыть сейф",
+     "note": "Если бросить тренировку, награда пропадёт; ConquestCapped и Nexzy советуют сохраниться и открыть сейф с первой попытки."
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom (Chapter 3)",
+     "url": "https://beebom.com/gta-6-chapter-3-missables-items/"
+    },
+    {
+     "name": "GameRiv (Chapter 3)",
+     "url": "https://gameriv.com/gta-6-chapter-3-all-missables/"
+    },
+    {
+     "name": "ComicBook",
+     "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    },
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    },
+    {
+     "name": "Nexzy",
+     "url": "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/gta-6-missables-and-points-of-no-return"
+    },
+    {
+     "name": "FandomWire",
+     "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+    },
+    {
+     "name": "GameRiv",
+     "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch3-race-against-yago",
+   "layer": "missables",
+   "county": "vice-dale",
+   "area": "vice-city",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 3,
+    "to": 3
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": "jason",
+   "kind": "side",
+   "text": {
+    "en": {
+     "title": "Race Against Yago (timed)",
+     "where": "Vice City street-race meet",
+     "how": "After Join a Street Race and Bumper to Bumper, Yago invites Jason a few in-game days later (hourglass icon); take it at once. FinalBoss: at the meet talk to Santiago and pick Freeway Run",
+     "note": "Expires if ignored. Win pays $3,800 and unlocks Brother to Brother; PowerPyx counts Yago toward Strangers and Freaks."
+    },
+    "ru": {
+     "title": "Race Against Yago (ограничена по времени)",
+     "where": "Место сбора стритрейсеров в Вайс-Сити",
+     "how": "После Join a Street Race и Bumper to Bumper Яго через несколько игровых дней приглашает Джейсона (значок песочных часов); принять сразу. FinalBoss: на встрече поговорить с Сантьяго и выбрать Freeway Run",
+     "note": "Если тянуть, исчезает. Победа даёт $3,800 и открывает Brother to Brother; PowerPyx засчитывает Яго в Strangers and Freaks."
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom (Chapter 3)",
+     "url": "https://beebom.com/gta-6-chapter-3-missables-items/"
+    },
+    {
+     "name": "GameRiv (Chapter 3)",
+     "url": "https://gameriv.com/gta-6-chapter-3-all-missables/"
+    },
+    {
+     "name": "ComicBook",
+     "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    },
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    },
+    {
+     "name": "FandomWire",
+     "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5"
+    },
+    {
+     "name": "GameRiv",
+     "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
+    },
+    {
+     "name": "KeenGamer (walkthrough)",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "name": "Gamertag Mythras",
+     "url": "https://gamertagmythras.com/blog/gta-6/gta-6-points-of-no-return-missables"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch3-halifax-follow-up",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "capri",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 3,
+    "to": 3
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "side",
+   "text": {
+    "en": {
+     "title": "Halifax follow-ups (Dubious Provenance parts 2-3)",
+     "where": "Starts at Evelyn Andrews Antiques; later a motel and a storage container",
+     "how": "If you turned down Halifax's offer for the statue, phone him back (ConquestCapped: until Find Halifax appears). Trust him at the motel in part 2; part 3 is a storage unit with roughly $2,500 in cash and jewellery plus a Vapid '32 Hustler",
+     "note": "Deadline: end of Chapter 3. Handing over the statue at once avoids the risk. Nexzy says the Crowex Octane 'Bobby Ambrose' watch is gone for good if you refuse the first time; other guides say the call-back still works."
+    },
+    "ru": {
+     "title": "Продолжения истории Галифакса (Dubious Provenance, части 2-3)",
+     "where": "Начало в Evelyn Andrews Antiques; далее мотель и контейнер на складе",
+     "how": "Если отказали Галифаксу в сделке со статуэткой, перезвоните ему (ConquestCapped: пока не появится Find Halifax). Во 2-й части доверьтесь ему в мотеле; в 3-й — контейнер с ~$2,500 наличными и украшениями и Vapid '32 Hustler",
+     "note": "Срок: конец главы 3. Если сразу отдать статуэтку, риска нет. По Nexzy часы Crowex Octane 'Bobby Ambrose' теряются навсегда при первом отказе; другие гайды считают, что повторный звонок помогает."
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom (Chapter 3)",
+     "url": "https://beebom.com/gta-6-chapter-3-missables-items/"
+    },
+    {
+     "name": "GameRiv (Chapter 3)",
+     "url": "https://gameriv.com/gta-6-chapter-3-all-missables/"
+    },
+    {
+     "name": "ComicBook",
+     "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    },
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    },
+    {
+     "name": "Nexzy",
+     "url": "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/gta-6-missables-and-points-of-no-return"
+    },
+    {
+     "name": "FandomWire",
+     "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5"
+    },
+    {
+     "name": "GameRiv",
+     "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
+    },
+    {
+     "name": "Gamertag Mythras",
+     "url": "https://gamertagmythras.com/blog/gta-6/gta-6-points-of-no-return-missables"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/all-missable-missions-in-gta-6-and-the-point-of-no-return-what-you-lose-in-each-chapter"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch3-halifax-fate",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 3,
+    "to": 3
+   },
+   "missable": true,
+   "status": "single",
+   "char": null,
+   "kind": "choice",
+   "text": {
+    "en": {
+     "title": "Spare or kill Halifax",
+     "where": "End of the Halifax storyline",
+     "how": "Let him live: you get the same loot and the statue either way",
+     "note": "Beebom: killing him counts against your Criminal Profile (which feeds into the ending) and brings police attention."
+    },
+    "ru": {
+     "title": "Пощадить или убить Галифакса",
+     "where": "Финал истории Галифакса",
+     "how": "Оставьте его в живых: добыча и статуэтка будут те же",
+     "note": "Beebom: убийство портит криминальный профиль (влияет на концовку) и привлекает полицию."
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom (Chapter 3)",
+     "url": "https://beebom.com/gta-6-chapter-3-missables-items/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch3-bricked-up-bag",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 3,
+    "to": 3
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "money",
+   "text": {
+    "en": {
+     "title": "Boobie's Bricks red bag ($3,500)",
+     "where": "First room of the apartment in Bricked Up",
+     "how": "Pick up the red drug bag at the end of the table before moving on from the first room",
+     "note": "Also counts toward the mission's Professional bonus."
+    },
+    "ru": {
+     "title": "Красная сумка Boobie's Bricks ($3,500)",
+     "where": "Первая комната квартиры в миссии Bricked Up",
+     "how": "Забрать красную сумку с наркотиками в конце стола, прежде чем уйти из первой комнаты",
+     "note": "Также нужна для бонуса Professional в этой миссии."
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom (Chapter 3)",
+     "url": "https://beebom.com/gta-6-chapter-3-missables-items/"
+    },
+    {
+     "name": "GameRiv (Chapter 3)",
+     "url": "https://gameriv.com/gta-6-chapter-3-all-missables/"
+    },
+    {
+     "name": "ComicBook",
+     "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    },
+    {
+     "name": "GameRiv",
+     "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
+    },
+    {
+     "name": "GTA6 Briefing",
+     "url": "https://gta6briefing.com/guides/gta-6-missables"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/all-missable-missions-in-gta-6-and-the-point-of-no-return-what-you-lose-in-each-chapter"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch3-mag-passion-bc",
+   "layer": "missables",
+   "county": "vice-dale",
+   "area": "bayside",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 3,
+    "to": 3
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "collectible",
+   "text": {
+    "en": {
+     "title": "\"Passion B.C.\" (magazine)",
+     "where": "Boobie's Bayside flat: bathroom, next to the bathtub",
+     "how": "Read it before The Cartel Heist (before Ocean Beach at the latest)",
+     "note": "ConquestCapped and games.gg say copies appear elsewhere afterwards."
+    },
+    "ru": {
+     "title": "«Passion B.C.» (журнал)",
+     "where": "Квартира Буби в Бэйсайде: ванная, рядом с ванной",
+     "how": "Прочитать до The Cartel Heist (самое позднее до Ocean Beach)",
+     "note": "ConquestCapped и games.gg пишут, что позже копии появляются в других местах."
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom (Chapter 3)",
+     "url": "https://beebom.com/gta-6-chapter-3-missables-items/"
+    },
+    {
+     "name": "GameRiv (Chapter 3)",
+     "url": "https://gameriv.com/gta-6-chapter-3-all-missables/"
+    },
+    {
+     "name": "ComicBook",
+     "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    },
+    {
+     "name": "FandomWire",
+     "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+    },
+    {
+     "name": "GTA6 Briefing",
+     "url": "https://gta6briefing.com/guides/gta-6-missables"
+    },
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    },
+    {
+     "name": "games.gg (Chapter 4)",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch3-mag-two-pricks-in-the-bush",
+   "layer": "missables",
+   "county": "vice-dale",
+   "area": "bayside",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 3,
+    "to": 3
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "collectible",
+   "text": {
+    "en": {
+     "title": "\"Two Pricks in the Bush\" (magazine)",
+     "where": "Boobie's Bayside flat: living-room table in front of the TV",
+     "how": "Read it before The Cartel Heist (before Ocean Beach at the latest)",
+     "note": "ConquestCapped and games.gg say copies appear elsewhere afterwards."
+    },
+    "ru": {
+     "title": "«Two Pricks in the Bush» (журнал)",
+     "where": "Квартира Буби в Бэйсайде: столик перед телевизором в гостиной",
+     "how": "Прочитать до The Cartel Heist (самое позднее до Ocean Beach)",
+     "note": "ConquestCapped и games.gg пишут, что позже копии появляются в других местах."
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom (Chapter 3)",
+     "url": "https://beebom.com/gta-6-chapter-3-missables-items/"
+    },
+    {
+     "name": "GameRiv (Chapter 3)",
+     "url": "https://gameriv.com/gta-6-chapter-3-all-missables/"
+    },
+    {
+     "name": "ComicBook",
+     "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    },
+    {
+     "name": "FandomWire",
+     "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+    },
+    {
+     "name": "GTA6 Briefing",
+     "url": "https://gta6briefing.com/guides/gta-6-missables"
+    },
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    },
+    {
+     "name": "games.gg (Chapter 4)",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch3-club-dwnfly-vip",
+   "layer": "missables",
+   "county": "vice-dale",
+   "area": "vice-city",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 3,
+    "to": 3
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "other",
+   "text": {
+    "en": {
+     "title": "Club extras: Dwnfly performance and VIP talk",
+     "where": "The nightclub in Boobie's Chapter 3 club mission",
+     "how": "Before you meet the Real Dimez in the parking lot, crank the bass dial on the dance floor and visit the ground-floor VIP booth to overhear Boobie and a producer",
+     "note": "Scripted one-off moments."
+    },
+    "ru": {
+     "title": "Клубные сцены: выступление Dwnfly и разговор в VIP",
+     "where": "Ночной клуб в клубной миссии Буби (глава 3)",
+     "how": "До встречи с Real Dimez на парковке выкрутить регулятор басов на танцполе и зайти в VIP-кабинку на первом этаже, чтобы подслушать Буби и продюсера",
+     "note": "Одноразовые постановочные сцены."
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom (Chapter 3)",
+     "url": "https://beebom.com/gta-6-chapter-3-missables-items/"
+    },
+    {
+     "name": "GameRiv (Chapter 3)",
+     "url": "https://gameriv.com/gta-6-chapter-3-all-missables/"
+    },
+    {
+     "name": "ComicBook",
+     "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    },
+    {
+     "name": "FandomWire",
+     "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch3-y-hotel-cars",
+   "layer": "missables",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 3,
+    "to": 3
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "vehicle",
+   "text": {
+    "en": {
+     "title": "Luxury cars at the Y Hotel driveway",
+     "where": "Outside the Y Hotel, Vice Beach",
+     "how": "Steal and sell the high-end cars parked out front; several are worth over $10,000",
+     "note": "Gone once the hotel becomes your home in Chapter 4. Beebom's table and text disagree on end of Chapter 3 vs start of Chapter 4."
+    },
+    "ru": {
+     "title": "Дорогие машины у отеля Y",
+     "where": "У входа в отель Y, Вайс-Бич",
+     "how": "Угнать и продать стоящие у входа дорогие машины; несколько из них стоят больше $10,000",
+     "note": "Пропадают, когда отель становится вашим жильём в главе 4. В таблице и тексте Beebom срок разный: конец главы 3 или начало главы 4."
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom (Chapter 3)",
+     "url": "https://beebom.com/gta-6-chapter-3-missables-items/"
+    },
+    {
+     "name": "GameRiv (Chapter 3)",
+     "url": "https://gameriv.com/gta-6-chapter-3-all-missables/"
+    },
+    {
+     "name": "GTA6 Briefing",
+     "url": "https://gta6briefing.com/guides/gta-6-missables"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/all-missable-missions-in-gta-6-and-the-point-of-no-return-what-you-lose-in-each-chapter"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch3-heist-full-payout",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 3,
+    "to": 3
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "money",
+   "text": {
+    "en": {
+     "title": "Full Cartel Heist payout",
+     "where": "Prep missions Company Property, Safe Word, The Missing Link, Hidden Charges",
+     "how": "Keep every explosive crate intact in Company Property, learn the vault minigame in Safe Word, do not finish Monty off early, and blow all three towers in Hidden Charges",
+     "note": "ConquestCapped estimates about $150,000 instead of about $100,000; FinalBoss confirms the crates rule."
+    },
+    "ru": {
+     "title": "Полная выплата за The Cartel Heist",
+     "where": "Подготовка: Company Property, Safe Word, The Missing Link, Hidden Charges",
+     "how": "Сохранить все ящики со взрывчаткой в Company Property, освоить мини-игру с хранилищем в Safe Word, не добивать Монти раньше времени и взорвать все три башни в Hidden Charges",
+     "note": "ConquestCapped оценивает ~$150,000 вместо ~$100,000; FinalBoss подтверждает правило с ящиками."
+    }
+   },
+   "src": [
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch3-kyle-buddy-choice",
+   "layer": "missables",
+   "county": "kelly",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 3,
+    "to": null
+   },
+   "missable": true,
+   "status": "single",
+   "char": null,
+   "kind": "choice",
+   "text": {
+    "en": {
+     "title": "Buddy?: spare or kill Kyle",
+     "where": "McKittrick strand, after Collect Chemicals for Kyle",
+     "how": "In Buddy? you decide Kyle's fate; spare him to keep the strand's extras",
+     "note": "Nexzy: killing Kyle removes the Red Hulk easter egg for good. KeenGamer places Buddy? in Chapter 3."
+    },
+    "ru": {
+     "title": "Buddy?: пощадить или убить Кайла",
+     "where": "Линия Маккитрика, после Collect Chemicals for Kyle",
+     "how": "В миссии Buddy? решается судьба Кайла; пощадите его, чтобы сохранить дополнительный контент линии",
+     "note": "Nexzy: убийство Кайла навсегда убирает пасхалку с Красным Халком. KeenGamer относит Buddy? к главе 3."
+    }
+   },
+   "src": [
+    {
+     "name": "Nexzy",
+     "url": "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/gta-6-missables-and-points-of-no-return"
+    },
+    {
+     "name": "KeenGamer (Chapter 2)",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/all-missable-missions-in-gta-6-and-the-point-of-no-return-what-you-lose-in-each-chapter"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch3-bayside-furry-rescue",
+   "layer": "missables",
+   "county": "vice-dale",
+   "area": "bayside",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 3,
+    "to": 3
+   },
+   "missable": true,
+   "status": "single",
+   "char": null,
+   "kind": "other",
+   "text": {
+    "en": {
+     "title": "Furry rescue encounter",
+     "where": "Bayside, at night",
+     "how": "A one-night street encounter while you live in Bayside",
+     "note": "Only ConquestCapped lists it, with no further detail."
+    },
+    "ru": {
+     "title": "Встреча со спасением «фурри»",
+     "where": "Бэйсайд, ночью",
+     "how": "Случайная встреча на улице в одну из ночей, пока вы живёте в Бэйсайде",
+     "note": "Упоминается только ConquestCapped, без подробностей."
+    }
+   },
+   "src": [
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch4-bad-driver",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "millport",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 4,
+    "to": 4
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "side",
+   "text": {
+    "en": {
+     "title": "Bad Driver! (find Felipe)",
+     "where": "A bar in Millport",
+     "how": "After Party Hard, Andrea asks you to deal with Felipe; follow the tip to the bar and finish the job",
+     "note": "Disappears when Power Play starts. ConquestCapped and Gamertag Mythras (citing Game8, Game Rant) say it only appears if The Cartel Heist getaway was not perfect."
+    },
+    "ru": {
+     "title": "Bad Driver! (найти Фелипе)",
+     "where": "Бар в Миллпорте",
+     "how": "После Party Hard Андреа просит разобраться с Фелипе; поехать по наводке в бар и завершить задание",
+     "note": "Исчезает с началом Power Play. ConquestCapped и Gamertag Mythras (со ссылкой на Game8 и Game Rant): появляется, только если отход в The Cartel Heist был не идеальным."
+    }
+   },
+   "src": [
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    },
+    {
+     "name": "GuruGamer (Chapter 4)",
+     "url": "https://gurugamer.com/pc-console/critical-mistakes-to-avoid-in-gta-6-chapter-4-27609"
+    },
+    {
+     "name": "Beebom (Chapter 4)",
+     "url": "https://beebom.com/gta-6-chapter-4-missables-items/"
+    },
+    {
+     "name": "ComicBook",
+     "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    },
+    {
+     "name": "FandomWire",
+     "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+    },
+    {
+     "name": "GameRiv",
+     "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5"
+    },
+    {
+     "name": "Gamertag Mythras",
+     "url": "https://gamertagmythras.com/blog/gta-6/gta-6-points-of-no-return-missables"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/all-missable-missions-in-gta-6-and-the-point-of-no-return-what-you-lose-in-each-chapter"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch4-felipe-choice",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "millport",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 4,
+    "to": 4
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "choice",
+   "text": {
+    "en": {
+     "title": "Felipe: $20,000 or his '80 Impaler",
+     "where": "End of Bad Driver!; the car waits at a chapel near Lost Heaven cemetery, Millport",
+     "how": "Kill Felipe for Andrea's $20,000, or spare him to unlock Collect Felipe's Gift and his Declasse '80 Impaler",
+     "note": "Either/or. Beebom: registering the Impaler at a Pay 'n' Spray costs $1,050."
+    },
+    "ru": {
+     "title": "Фелипе: $20,000 или его Impaler '80",
+     "where": "Финал Bad Driver!; машина ждёт у часовни возле кладбища Lost Heaven в Миллпорте",
+     "how": "Убить Фелипе за $20,000 от Андреа или пощадить, открыв Collect Felipe's Gift и его Declasse Impaler '80",
+     "note": "Либо одно, либо другое. Beebom: регистрация Impaler в Pay 'n' Spray стоит $1,050."
+    }
+   },
+   "src": [
+    {
+     "name": "ComicBook",
+     "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    },
+    {
+     "name": "Beebom (Chapter 4)",
+     "url": "https://beebom.com/gta-6-chapter-4-missables-items/"
+    },
+    {
+     "name": "GuruGamer (Chapter 4)",
+     "url": "https://gurugamer.com/pc-console/critical-mistakes-to-avoid-in-gta-6-chapter-4-27609"
+    },
+    {
+     "name": "FandomWire",
+     "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+    },
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch4-jack-sheepe-hl-38",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "millport",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 4,
+    "to": 4
+   },
+   "missable": true,
+   "status": "single",
+   "char": null,
+   "kind": "weapon",
+   "text": {
+    "en": {
+     "title": "Jack Sheepe H&L .38",
+     "where": "Biff's Gun Supply, Millport",
+     "how": "Buy it for $2,260 while Bad Driver! is active",
+     "note": "Only Beebom lists it; it is tied to Bad Driver!, so it goes when that job does."
+    },
+    "ru": {
+     "title": "Jack Sheepe H&L .38",
+     "where": "Оружейный магазин Biff's Gun Supply, Миллпорт",
+     "how": "Купить за $2,260, пока активно задание Bad Driver!",
+     "note": "Упоминает только Beebom; привязан к Bad Driver! и пропадает вместе с ним."
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom (Chapter 4)",
+     "url": "https://beebom.com/gta-6-chapter-4-missables-items/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch4-shayna-free-call",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "hamlet",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 4,
+    "to": 4
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": "lucia",
+   "kind": "side",
+   "text": {
+    "en": {
+     "title": "This Is a Free Call From... (pick up Shayna)",
+     "where": "Prison near Hamlet, then Raph's house in Southside",
+     "how": "When the hourglass \"Pick up Shayna\" marker appears, collect her as Lucia right away and drive her to Raph's; talking it out pays about $1,200, fighting the gang about $5,000-6,500 (Beebom)",
+     "note": "Expires for good if ignored. Trigger differs: after Child's Play (ConquestCapped, FinalBoss, FandomWire), after Lawyer Up near Hamlet (Beebom, GuruGamer), or already in Chapter 3 (games.gg, GTA6 Briefing)."
+    },
+    "ru": {
+     "title": "This Is a Free Call From... (забрать Шейну)",
+     "where": "Тюрьма у Хамлета, затем дом Рафа в Саутсайде",
+     "how": "Когда появится метка с песочными часами «Pick up Shayna», сразу забрать её за Лусию и отвезти к Рафу; переговоры дают ~$1,200, драка с бандой ~$5,000-6,500 (Beebom)",
+     "note": "Если тянуть, пропадает навсегда. Условие появления расходится: после Child's Play (ConquestCapped, FinalBoss, FandomWire), после Lawyer Up рядом с Хамлетом (Beebom, GuruGamer) или уже в главе 3 (games.gg, GTA6 Briefing)."
+    }
+   },
+   "src": [
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    },
+    {
+     "name": "Beebom (Chapter 4)",
+     "url": "https://beebom.com/gta-6-chapter-4-missables-items/"
+    },
+    {
+     "name": "GuruGamer (Chapter 4)",
+     "url": "https://gurugamer.com/pc-console/critical-mistakes-to-avoid-in-gta-6-chapter-4-27609"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5"
+    },
+    {
+     "name": "FandomWire",
+     "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+    },
+    {
+     "name": "ComicBook",
+     "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    },
+    {
+     "name": "GameRiv",
+     "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
+    },
+    {
+     "name": "games.gg (Chapter 4)",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/"
+    },
+    {
+     "name": "GTA6 Briefing",
+     "url": "https://gta6briefing.com/guides/gta-6-missables"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/all-missable-missions-in-gta-6-and-the-point-of-no-return-what-you-lose-in-each-chapter"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch4-francisco-lmg-6",
+   "layer": "missables",
+   "county": "vice-dale",
+   "area": "la-perle",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 4,
+    "to": 4
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": "jason",
+   "kind": "weapon",
+   "text": {
+    "en": {
+     "title": "Francisco's LMG 6 (unique)",
+     "where": "Final ground shootout of VCIA Takedown (Beebom: La Perle), near the crashed truck",
+     "how": "Right after dealing with Francisco, while Andrea loads the bags, grab the gun off the ground before getting into the getaway van",
+     "note": "ConquestCapped: the window is only a few seconds."
+    },
+    "ru": {
+     "title": "LMG 6 Франсиско (уникальный)",
+     "where": "Финальная перестрелка на земле в VCIA Takedown (по Beebom — Ла-Перл), у разбитого грузовика",
+     "how": "Сразу после разборки с Франсиско, пока Андреа грузит сумки, поднять пулемёт с земли до посадки в фургон",
+     "note": "ConquestCapped: на это всего несколько секунд."
+    }
+   },
+   "src": [
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    },
+    {
+     "name": "ComicBook",
+     "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    },
+    {
+     "name": "FandomWire",
+     "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+    },
+    {
+     "name": "Beebom (Chapter 4)",
+     "url": "https://beebom.com/gta-6-chapter-4-missables-items/"
+    },
+    {
+     "name": "GameRiv",
+     "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
+    },
+    {
+     "name": "GTA6 Briefing",
+     "url": "https://gta6briefing.com/guides/gta-6-missables"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch4-pete-kz-59",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "sundown-private-airfield",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 4,
+    "to": null
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": "jason",
+   "kind": "weapon",
+   "text": {
+    "en": {
+     "title": "Pilot Pete's KZ-59 (unique rifle)",
+     "where": "Back room of the hangar at Sundown Private Airfield (through the red door)",
+     "how": "In The Last Mile: Passing the Torch, take the rifle from the table before boarding the plane",
+     "note": "Lost if you leave without it. ConquestCapped files it under Chapter 3, the rest under Chapter 4; GameRiv: no chapter cut-off confirmed. GuruGamer: Pete's jobs are Jason-only."
+    },
+    "ru": {
+     "title": "KZ-59 пилота Пита (уникальная винтовка)",
+     "where": "Задняя комната ангара на частном аэродроме Sundown (за красной дверью)",
+     "how": "В миссии The Last Mile: Passing the Torch забрать винтовку со стола до посадки в самолёт",
+     "note": "Если улететь без неё, она потеряна. ConquestCapped относит её к главе 3, остальные — к главе 4; GameRiv: срок по главам не подтверждён. GuruGamer: задания Пита только для Джейсона."
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom (Chapter 4)",
+     "url": "https://beebom.com/gta-6-chapter-4-missables-items/"
+    },
+    {
+     "name": "GuruGamer (Chapter 4)",
+     "url": "https://gurugamer.com/pc-console/critical-mistakes-to-avoid-in-gta-6-chapter-4-27609"
+    },
+    {
+     "name": "ComicBook",
+     "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    },
+    {
+     "name": "FandomWire",
+     "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+    },
+    {
+     "name": "GameRiv",
+     "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
+    },
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch4-pete-hangar-safe",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "sundown-private-airfield",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 4,
+    "to": null
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": "jason",
+   "kind": "money",
+   "text": {
+    "en": {
+     "title": "Safe in Pete's hangar",
+     "where": "Same back room of the Sundown Private Airfield hangar",
+     "how": "Open the safe with code 3718 before leaving the hangar in The Last Mile: Passing the Torch",
+     "note": ""
+    },
+    "ru": {
+     "title": "Сейф в ангаре Пита",
+     "where": "Та же задняя комната ангара на аэродроме Sundown",
+     "how": "Открыть сейф кодом 3718, прежде чем покинуть ангар в The Last Mile: Passing the Torch",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom (Chapter 4)",
+     "url": "https://beebom.com/gta-6-chapter-4-missables-items/"
+    },
+    {
+     "name": "GuruGamer (Chapter 4)",
+     "url": "https://gurugamer.com/pc-console/critical-mistakes-to-avoid-in-gta-6-chapter-4-27609"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch4-dwnply-k17",
+   "layer": "missables",
+   "county": "vice-dale",
+   "area": "washington-beach",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 4,
+    "to": 4
+   },
+   "missable": true,
+   "status": "single",
+   "char": "lucia",
+   "kind": "weapon",
+   "text": {
+    "en": {
+     "title": "DWNPLY's K17 (unique pistol)",
+     "where": "Club VYB, Washington Beach, mission Headliners",
+     "how": "After dealing with DWNPLY in the break room, answer Dre'Quan with Stay in the Club",
+     "note": "Only ConquestCapped ties the gun to this answer. games.gg says Lucia knocks DWNPLY out and takes his gun, and that either answer finishes the mission."
+    },
+    "ru": {
+     "title": "K17 DWNPLY (уникальный пистолет)",
+     "where": "Клуб VYB, Вашингтон-Бич, миссия Headliners",
+     "how": "После разборки с DWNPLY в подсобке ответить Дре'Квану «Stay in the Club»",
+     "note": "Только ConquestCapped связывает пистолет с этим ответом. games.gg пишет, что Лусия вырубает DWNPLY и забирает его оружие, а любой ответ завершает миссию."
+    }
+   },
+   "src": [
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    },
+    {
+     "name": "games.gg (Headliners)",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-headliners-mission-vip-choices-walkthrough/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch4-nola-outfit",
+   "layer": "missables",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 4,
+    "to": 4
+   },
+   "missable": true,
+   "status": "single",
+   "char": "jason",
+   "kind": "clothing",
+   "text": {
+    "en": {
+     "title": "Nola outfit (one of two)",
+     "where": "Nola shop near the south end of Ocean Beach, mission Watch It",
+     "how": "Pick one of the two outfits on the mannequins; Dre'Quan takes the other one",
+     "note": "ConquestCapped names them Nola Relaxed Attire and Nola Refined Attire and calls the pick one-of-two; no source says the other can be bought later."
+    },
+    "ru": {
+     "title": "Костюм Nola (один из двух)",
+     "where": "Магазин Nola у южного края Оушен-Бич, миссия Watch It",
+     "how": "Выбрать один из двух костюмов на манекенах; второй забирает Дре'Кван",
+     "note": "ConquestCapped называет их Nola Relaxed Attire и Nola Refined Attire и считает выбор взаимоисключающим; ни один источник не пишет, что второй можно купить позже."
+    }
+   },
+   "src": [
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    },
+    {
+     "name": "games.gg (Watch It)",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-watch-it-mission-walkthrough-nola-outfit-choice/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch4-eddie-acosta",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "heathcliff-heights",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 4,
+    "to": 4
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "side",
+   "text": {
+    "en": {
+     "title": "Eddie Acosta's party",
+     "where": "Invitation at the Y Hotel pool bar; party on a rooftop in Heathcliff Heights",
+     "how": "During Pool Day accept the invitation from the man at the bar, then go alone to the party; when Eddie asks you to invest, refuse and escape",
+     "note": "ConquestCapped: his number only comes from Pool Day. The amount he asks differs ($20,000 Beebom, $50,000 GuruGamer). PowerPyx: Eddie does not count for Strangers and Freaks."
+    },
+    "ru": {
+     "title": "Вечеринка Эдди Акосты",
+     "where": "Приглашение в баре у бассейна отеля Y; вечеринка на крыше в Хитклифф-Хайтс",
+     "how": "Во время Pool Day принять приглашение от мужчины у бара, затем приехать на вечеринку одному; когда Эдди попросит вложиться, отказаться и сбежать",
+     "note": "ConquestCapped: его номер можно получить только в Pool Day. Сумма разнится ($20,000 у Beebom, $50,000 у GuruGamer). PowerPyx: Эдди не засчитывается в Strangers and Freaks."
+    }
+   },
+   "src": [
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    },
+    {
+     "name": "GuruGamer (Chapter 4)",
+     "url": "https://gurugamer.com/pc-console/critical-mistakes-to-avoid-in-gta-6-chapter-4-27609"
+    },
+    {
+     "name": "Beebom (Chapter 4)",
+     "url": "https://beebom.com/gta-6-chapter-4-missables-items/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/all-missable-missions-in-gta-6-and-the-point-of-no-return-what-you-lose-in-each-chapter"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch4-three-plate-club",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 4,
+    "to": 4
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "other",
+   "text": {
+    "en": {
+     "title": "Three Plate Club (Kordell's area, Ajax Gym)",
+     "where": "Kordell's section of Ajax Gym",
+     "how": "Do everything you want there before starting VCIA Takedown",
+     "note": "Only this area closes; other gyms stay open (games.gg)."
+    },
+    "ru": {
+     "title": "Three Plate Club (зона Корделла, Ajax Gym)",
+     "where": "Секция Корделла в спортзале Ajax Gym",
+     "how": "Сделать там всё нужное до начала VCIA Takedown",
+     "note": "Закрывается только эта зона; другие залы работают (games.gg)."
+    }
+   },
+   "src": [
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    },
+    {
+     "name": "Nexzy",
+     "url": "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/gta-6-missables-and-points-of-no-return"
+    },
+    {
+     "name": "games.gg (Chapter 4)",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch4-status-auto-free-cars",
+   "layer": "missables",
+   "county": "vice-dale",
+   "area": "bayside",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 4,
+    "to": 4
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "vehicle",
+   "text": {
+    "en": {
+     "title": "Free cars from Status Auto Imports",
+     "where": "Status Auto Imports, Bayside; the tip comes from the Y Hotel concierge",
+     "how": "In Company Cars ask the concierge (Santino) about hotel services; then at Status Auto Imports talk to Rob, mention Valentina and pick one car for Jason and one for Lucia (Beebom: Comet S2, '88 Comet, Baller STD, Carbonizzare, Camacho)",
+     "note": "GuruGamer: the concierge only mentions the offer if asked during Company Cars. Cars go straight to your garage."
+    },
+    "ru": {
+     "title": "Бесплатные машины от Status Auto Imports",
+     "where": "Status Auto Imports в Бэйсайде; наводку даёт консьерж отеля Y",
+     "how": "В миссии Company Cars спросить консьержа (Сантино) об услугах отеля; затем в Status Auto Imports поговорить с Робом, упомянуть Валентину и выбрать по машине для Джейсона и Лусии (Beebom: Comet S2, Comet '88, Baller STD, Carbonizzare, Camacho)",
+     "note": "GuruGamer: консьерж упоминает предложение, только если спросить в Company Cars. Машины сразу попадают в гараж."
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom (Chapter 4)",
+     "url": "https://beebom.com/gta-6-chapter-4-missables-items/"
+    },
+    {
+     "name": "GuruGamer (Chapter 4)",
+     "url": "https://gurugamer.com/pc-console/critical-mistakes-to-avoid-in-gta-6-chapter-4-27609"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch4-ultimate-boat",
+   "layer": "missables",
+   "county": "vice-dale",
+   "area": "washington-beach",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 4,
+    "to": 4
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "vehicle",
+   "text": {
+    "en": {
+     "title": "Ultimate Edition boat",
+     "where": "Washington Beach",
+     "how": "Ultimate Edition owners can claim it in Washington Beach during Chapter 4",
+     "note": "Leonida Hub lists it as lost at Sunset."
+    },
+    "ru": {
+     "title": "Лодка Ultimate Edition",
+     "where": "Вашингтон-Бич",
+     "how": "Владельцы Ultimate Edition могут забрать её в Вашингтон-Бич в главе 4",
+     "note": "Leonida Hub считает её потерянной после Sunset."
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom (Chapter 4)",
+     "url": "https://beebom.com/gta-6-chapter-4-missables-items/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/all-missable-missions-in-gta-6-and-the-point-of-no-return-what-you-lose-in-each-chapter"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch5-family-savings-2m",
+   "layer": "missables",
+   "county": "vice-dale",
+   "area": "downtown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 5,
+    "to": 5
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "money",
+   "text": {
+    "en": {
+     "title": "$2,000,000 in Family Savings before the finale",
+     "where": "BuckMe app; the finale starts at Abe's Downtown office",
+     "how": "Move money into Family Savings before choosing Proceed at Abe's; anything left in checking is lost when the finale begins",
+     "note": "One of the best-ending conditions, with relationship level and clean Criminal Profiles. Money moved to savings cannot be taken back out (Gamertag Mythras). Guides disagree on topping up after the credits (GTA6 Briefing)."
+    },
+    "ru": {
+     "title": "$2,000,000 в семейных сбережениях до финала",
+     "where": "Приложение BuckMe; финал начинается в офисе Эйба в Даунтауне",
+     "how": "Перевести деньги в семейные сбережения до выбора Proceed у Эйба; всё, что осталось на расчётном счёте, сгорает при старте финала",
+     "note": "Одно из условий лучшей концовки наряду с отношениями и чистыми профилями. Деньги из сбережений обратно не выводятся (Gamertag Mythras). Можно ли пополнить после титров — гайды расходятся (GTA6 Briefing)."
+    }
+   },
+   "src": [
+    {
+     "name": "ComicBook",
+     "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    },
+    {
+     "name": "FandomWire",
+     "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+    },
+    {
+     "name": "GuruGamer",
+     "url": "https://gurugamer.com/pc-console/gta-6-guide-missions-and-tasks-to-finish-before-each-point-of-no-return-27643"
+    },
+    {
+     "name": "GameRiv",
+     "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
+    },
+    {
+     "name": "Nexzy",
+     "url": "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/gta-6-missables-and-points-of-no-return"
+    },
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    },
+    {
+     "name": "Gamertag Mythras (Chapter 5)",
+     "url": "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough"
+    },
+    {
+     "name": "Gamertag Mythras",
+     "url": "https://gamertagmythras.com/blog/gta-6/gta-6-points-of-no-return-missables"
+    },
+    {
+     "name": "GTA6 Briefing",
+     "url": "https://gta6briefing.com/guides/gta-6-missables"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch5-ending-snapshot",
+   "layer": "missables",
+   "county": "vice-dale",
+   "area": "downtown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 5,
+    "to": 5
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "choice",
+   "text": {
+    "en": {
+     "title": "Ending state locked at Proceed",
+     "where": "Abe's office (Meet Abe), after paying his $150,000 fee",
+     "how": "Before choosing Proceed, raise the Jason-Lucia relationship and keep both Criminal Profiles clean; keep a separate manual save from before the fee",
+     "note": "Relationship, both profiles and Family Savings are read at that moment. After the credits you return to just before the prompt, but the relationship stays locked (Nexzy, GuruGamer). PowerPyx: the Irredeemable profile is permanent."
+    },
+    "ru": {
+     "title": "Состояние для концовки фиксируется при Proceed",
+     "where": "Офис Эйба (Meet Abe), после оплаты гонорара $150,000",
+     "how": "До выбора Proceed поднять отношения Джейсона и Лусии и сохранить чистыми оба криминальных профиля; держать отдельное ручное сохранение до оплаты гонорара",
+     "note": "Отношения, оба профиля и сбережения считываются в этот момент. После титров вы возвращаетесь прямо перед выбором, но отношения остаются зафиксированными (Nexzy, GuruGamer). PowerPyx: профиль Irredeemable необратим."
+    }
+   },
+   "src": [
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    },
+    {
+     "name": "Nexzy",
+     "url": "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/gta-6-missables-and-points-of-no-return"
+    },
+    {
+     "name": "FandomWire",
+     "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+    },
+    {
+     "name": "GuruGamer",
+     "url": "https://gurugamer.com/pc-console/gta-6-guide-missions-and-tasks-to-finish-before-each-point-of-no-return-27643"
+    },
+    {
+     "name": "GameRiv",
+     "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
+    },
+    {
+     "name": "ComicBook",
+     "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    },
+    {
+     "name": "Gamertag Mythras (Chapter 5)",
+     "url": "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough"
+    },
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch5-vc-baby-choice",
+   "layer": "missables",
+   "county": "vice-dale",
+   "area": "vice-city",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 5,
+    "to": 5
+   },
+   "missable": true,
+   "status": "single",
+   "char": null,
+   "kind": "choice",
+   "text": {
+    "en": {
+     "title": "VC Baby: help Mattia or refuse",
+     "where": "Story mission VC Baby",
+     "how": "Helping Mattia gives the longer version of the mission; refusing ends it within minutes",
+     "note": "PowerPyx (as cited by Gamertag Mythras) says the choice changes a scene in the credits."
+    },
+    "ru": {
+     "title": "VC Baby: помочь Маттии или отказать",
+     "where": "Сюжетная миссия VC Baby",
+     "how": "Помощь Маттии даёт длинный вариант миссии; отказ завершает её за несколько минут",
+     "note": "По PowerPyx (в пересказе Gamertag Mythras) выбор меняет сцену в титрах."
+    }
+   },
+   "src": [
+    {
+     "name": "Gamertag Mythras (Chapter 5)",
+     "url": "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch5-post-savings-interest",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 5,
+    "to": 5
+   },
+   "missable": true,
+   "status": "single",
+   "char": null,
+   "kind": "money",
+   "text": {
+    "en": {
+     "title": "$200,000 post-credits interest",
+     "where": "BuckMe app, after the credits",
+     "how": "Hold $2,000,000 in Family Savings when the finale starts; BuckMe then pays $200,000 bonus interest into checking",
+     "note": "Only ConquestCapped reports it."
+    },
+    "ru": {
+     "title": "$200,000 процентов после титров",
+     "where": "Приложение BuckMe, после титров",
+     "how": "Иметь $2,000,000 в семейных сбережениях к старту финала; тогда BuckMe начислит $200,000 бонусных процентов на расчётный счёт",
+     "note": "Сообщает только ConquestCapped."
+    }
+   },
+   "src": [
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch5-post-no-replay",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 5,
+    "to": null
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "other",
+   "text": {
+    "en": {
+     "title": "Post-game: missed items do not come back",
+     "where": "Whole map, after the credits",
+     "how": "There is no mission replay or chapter select; only an older manual save restores a missed weapon, car or side job (15 manual slots plus one autosave)",
+     "note": "PowerPyx: nothing needed for 100% or any trophy is missable, and Strangers and Freaks strands remain after the story."
+    },
+    "ru": {
+     "title": "Постгейм: пропущенное не возвращается",
+     "where": "Вся карта, после титров",
+     "how": "Повтора миссий и выбора главы нет; пропущенное оружие, машину или побочку вернёт только старое ручное сохранение (15 ручных слотов и одно автосохранение)",
+     "note": "PowerPyx: ничего, нужного для 100% или трофеев, пропустить нельзя, а линии Strangers and Freaks остаются после сюжета."
+    }
+   },
+   "src": [
+    {
+     "name": "Gamertag Mythras",
+     "url": "https://gamertagmythras.com/blog/gta-6/gta-6-points-of-no-return-missables"
+    },
+    {
+     "name": "ConquestCapped",
+     "url": "https://conquestcapped.com/guides/gta-6/missables/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5"
+    },
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+    },
+    {
+     "name": "GameRiv",
+     "url": "https://gameriv.com/gta-6-all-points-of-no-return/"
+    }
+   ]
+  }
+ ]
 }

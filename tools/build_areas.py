@@ -16,7 +16,8 @@ A = [
  ('jasons-house','area','mariana',1560,3185,22,("Jason's house (Key Lento)",'дом Джейсона (Ки-Ленто)','Casa de Jason (Key Lento)','杰森的家（基伦托）'),['jason-house','jasons-house-key-lento']),
  ('permit-keys','area','mariana',1016,3225,70,('Permit Keys','острова Пермит','Permit Keys','珀米特群岛'),['permit-key']),
  ('riquezas-keys','area','mariana',609,3237,95,('Riquezas Keys','острова Рикесас','Riquezas Keys','里克萨斯群岛'),['riquezas-key']),
- ('goose-key','area','mariana',784,3260,70,('Goose Key / Mile Zero Air Station','Гус-Ки / авиабаза Майл-Зиро','Goose Key / Mile Zero','古斯岛 / 零英里航空站'),['mile-zero-air-station','mile-zero','mile-zero-air-base']),
+ ('goose-key','area','mariana',784,3260,70,('Goose Key','','',''),[]),
+ ('mile-zero-air-station','area','mariana',776,3341,40,('Mile Zero Air Station','','',''),['mile-zero','mile-zero-air-base']),
  ('southwind','area','mariana',912,3283,30,('Southwind','Саутвинд','Southwind','南风'),[]),
  ('maroon-key','area','mariana',1261,3305,30,('Maroon Key','Марун-Ки','Maroon Key','马龙岛'),[]),
  ('abismo-key','area','mariana',1237,3394,55,('Abismo Key','Абисмо-Ки','Abismo Key','阿比斯莫岛'),[]),
@@ -69,17 +70,17 @@ A = [
  ('bonanza','area','lummox',1343,538,40,('Bonanza','Бонанза','Bonanza','富矿'),[]),
  ('mount-kalaga','area','lummox',1396,864,80,('Mount Kalaga National Park','нацпарк Маунт-Калага','Parque nacional Mount Kalaga','卡拉加山国家公园'),['mount-kalaga-national-park']),
  # second reading pass
- ('north-kelly-county','area','kelly',1378,1069,50,('North Kelly County','север округа Келли','Norte del condado de Kelly','凯利县北部'),[]),
- ('south-kelly-county','area','kelly',1104,1938,50,('South Kelly County','юг округа Келли','Sur del condado de Kelly','凯利县南部'),[]),
+ ('north-kelly-county','area','kelly',1378,1069,50,('North Kelly County','север округа Келли','Norte del condado de Kelly','凯利县北部'),['north-kelly']),
+ ('south-kelly-county','area','kelly',1104,1938,50,('South Kelly County','юг округа Келли','Sur del condado de Kelly','凯利县南部'),['south-kelly']),
  ('gellhorn','area','kelly',987,1716,40,('Gellhorn','Геллхорн','Gellhorn','盖尔霍恩'),[]),
  ('leonida-state-prison','area','kelly',1131,1772,25,('Leonida State Prison','тюрьма штата Леонида','Prisión estatal de Leonida','莱昂尼达州立监狱'),['state-prison']),
  ('buckskin-swamp','area','kelly',1339,1821,50,('Buckskin Swamp','болото Бакскин','Pantano Buckskin','鹿皮沼泽'),[]),
  ('wild-hog-point','area','kelly',689,1491,35,('Wild Hog Point','Уайлд-Хог-Пойнт','Wild Hog Point','野猪角'),['wild-hog-airfield']),
  ('manifest-canyon','area','kelly',1091,1131,35,('Manifest Canyon','каньон Манифест','Cañón Manifest','显现峡谷'),[]),
- ('north-leonard-county','area','leonard',1677,967,45,('North Leonard County','север округа Леонард','Norte del condado de Leonard','伦纳德县北部'),[]),
+ ('north-leonard-county','area','leonard',1677,967,45,('North Leonard County','север округа Леонард','Norte del condado de Leonard','伦纳德县北部'),['north-leonard']),
  ('little-hardin-island','area','leonard',2179,941,30,('Little Hardin Island','остров Литл-Хардин','Isla Little Hardin','小哈丁岛'),[]),
  ('lake-tallaloko','area','lummox',1770,786,40,('Lake Tallaloko','озеро Таллалоко','Lago Tallaloko','塔拉洛科湖'),['tallaloko','tallaloko-lakeside-resort']),
- ('east-lummox-county','area','lummox',1787,679,45,('East Lummox County','восток округа Ламмокс','Este del condado de Lummox','拉莫克斯县东部'),[]),
+ ('east-lummox-county','area','lummox',1787,679,45,('East Lummox County','восток округа Ламмокс','Este del condado de Lummox','拉莫克斯县东部'),['east-lummox']),
  ('moreau','area','lummox',1446,636,35,('Moreau','Моро','Moreau','莫罗'),[]),
  ('macalister-gold-mine','area','lummox',1321,649,25,('MacAlister Gold Mine','золотой рудник Макалистер','Mina de oro MacAlister','麦卡利斯特金矿'),[]),
  ('hyde-island','area','lummox',1611,442,40,('Hyde Island','остров Хайд','Isla Hyde','海德岛'),[]),
@@ -90,17 +91,58 @@ A = [
  ('bobcat-bight','area','mariana',778,2273,40,('Bobcat Bight','бухта Бобкэт','Bahía Bobcat','山猫湾'),[]),
  ('tola-bay','area','mariana',967,2416,30,('Tola Bay','залив Тола','Bahía Tola','托拉湾'),[]),
  ('leonida-straits','area','mariana',1124,3600,80,('Leonida Straits','пролив Леонида','Estrecho de Leonida','莱昂尼达海峡'),[]),
- ('west-vice-dale-county','area','vice-dale',1278,2058,50,('West Vice-Dale County','запад округа Вайс-Дейл','Oeste del condado de Vice-Dale','维斯-戴尔县西部'),[]),
- ('vespucci-island','area','vice-dale',2171,1866,20,('Vespucci Island','остров Веспуччи','Isla Vespucci','韦斯普奇岛'),[]),
+ ('west-vice-dale-county','area','vice-dale',1278,2058,50,('West Vice-Dale County','запад округа Вайс-Дейл','Oeste del condado de Vice-Dale','维斯-戴尔县西部'),['west-vice-dale']),
+ ('vespucci-island','area','vice-dale',2171,1866,20,('Vespucci Island','остров Веспуччи','Isla Vespucci','韦斯普奇岛'),['vespucci-beach']),
  ('waxman-island','area','vice-dale',2162,2045,20,('Waxman Island','остров Уэксман','Isla Waxman','韦克斯曼岛'),[]),
  ('washington-island','area','vice-dale',2326,1664,20,('Washington Island','остров Вашингтон','Isla Washington','华盛顿岛'),[]),
  ('casanova-island','area','vice-dale',2232,1819,20,('Casanova Island','остров Казанова','Isla Casanova','卡萨诺瓦岛'),[]),
+ # third pass: south Vice-Dale and misc
+ ('southside','area','vice-dale',1749,2494,35,('Southside','','',''),[]),
+ ('peacock-bay','area','vice-dale',1863,2456,30,('Peacock Bay','','',''),[]),
+ ('peacock-estates','area','vice-dale',1851,2535,25,('Peacock Estates','','',''),[]),
+ ('catalan-key','area','vice-dale',2044,2466,35,('Catalan Key','','',''),[]),
+ ('gloriana-key','area','vice-dale',2236,2402,40,('Gloriana Key','','',''),[]),
+ ('tequesta-retreat','area','vice-dale',2044,2276,20,('Tequesta Retreat','','',''),[]),
+ ('dalton-island','area','vice-dale',2425,2284,35,('Dalton Island','','',''),[]),
+ ('south-vice-dale','area','vice-dale',1732,2603,30,('South Vice-Dale','','',''),[]),
+ ('oldby-island','area','vice-dale',2347,1759,20,('Oldby Island','','',''),[]),
+ ('penmarch-isle','area','vice-dale',2246,1701,20,('Penmarch Isle','','',''),[]),
+ ('catalan-island','area','vice-dale',2097,1848,20,('Catalan Island','','',''),[]),
+ ('south-leonard-county','area','leonard',1707,1658,40,('South Leonard County','','',''),['south-leonard']),
+ ('richard-barebone-state-park','area','leonard',1960,987,35,('Richard Barebone State Park','','',''),[]),
+ ('sandbars','area','kelly',400,1552,35,('Sandbars','','',''),[]),
+ ('gellhorn-raceway','area','kelly',840,1669,25,('Gellhorn Raceway','','',''),[]),
+ ('thrillbilly-mud-club','area','kelly',1347,1195,20,('Thrillbilly Mud Club','','',''),[]),
+ ('nehrling-river','area','mariana',1034,2125,30,('Nehrling River','','',''),[]),
 ]
+# Official names from rockstargames.com/VI/{ru-RU,es-MX,zh-CN}/only-in-leonida (checked 2026-12-06).
+# Everything else stays in English in every language: no official translation exists.
+OFFICIAL = {
+ 'vice-city': {'ru': 'Вайс-Сити', 'es': 'Vice City', 'zh': '罪恶城'},
+ 'port-gellhorn': {'ru': 'Порт-Геллхорн', 'es': 'Port Gellhorn', 'zh': '盖尔霍恩港'},
+ 'grassrivers': {'ru': 'Грассриверс', 'es': 'Grassrivers', 'zh': '大草泽'},
+ 'ambrosia': {'ru': 'Амброзия', 'es': 'Ambrosia', 'zh': '安柏西亚'},
+ 'mount-kalaga': {'ru': 'парк «Гора Калага»', 'es': 'Mount Kalaga', 'zh': '卡拉加山'},
+ 'leonida-keys': {'ru': 'Леонида-Кис', 'es': 'Cayos de Leonida', 'zh': '雷奥奈达礁岛群'},
+}
+# Where the printed label sits when it is not at the anchor, and label size class.
+LABEL_AT = {'key-lento': (1594, 3199), 'permit-keys': (1022, 3240), 'riquezas-keys': (609, 3186), 'goose-key': (780, 3252),
+            'abismo-key': (1261, 3426), 'hamlet': (1574, 2634)}
+NO_LABEL = {'jasons-house'}
+BIG = {'vice-city', 'hamlet', 'port-gellhorn', 'key-lento', 'capri', 'grassrivers', 'watson-bay', 'ambrosia', 'millport', 'bonanza',
+       'grayson', 'belville', 'mile-zero-air-station', 'southwind', 'draper-island', 'vcia', 'vice-beach', 'leonard', 'kelly', 'lummox', 'mariana', 'vice-dale'}
+A.append(('leonida-keys', 'region', 'mariana', 1030, 3120, 0, ('Leonida Keys', '', '', ''), ['the-keys', 'keys']))
 out = []
 for (i, kind, county, x, y, r, names, aliases) in A:
+    en = names[0]
+    names = (en, OFFICIAL.get(i, {}).get('ru', en), OFFICIAL.get(i, {}).get('es', en), OFFICIAL.get(i, {}).get('zh', en))
+    lx, ly = LABEL_AT.get(i, (x, y))
+    extra = {'label': i not in NO_LABEL, 'labelAt': [round(lx / W, 4), round(ly / H, 4)],
+             'ls': 'xl' if kind in ('county', 'region') else ('l' if i in BIG else 's'),
+             'cover': kind != 'region', 'official': i in OFFICIAL}
     out.append({'id': i, 'kind': kind, 'county': county, 'anchor': [round(x / W, 4), round(y / H, 4)], 'r': round(r / W, 4),
-                'name': dict(zip(['en', 'ru', 'es', 'zh'], names)), 'aliases': aliases})
+                'name': dict(zip(['en', 'ru', 'es', 'zh'], names)), 'aliases': aliases, **extra})
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 with open(os.path.join(root, 'data', 'areas.json'), 'w', encoding='utf-8') as f:
-    json.dump({'version': 1, 'source': 'Read by eye from the official Leonida map poster (rockstargames.com/VI/media). Approximate.', 'areas': out}, f, ensure_ascii=False, indent=1)
+    json.dump({'version': 1, 'source': 'Read by eye from the official Leonida map poster (rockstargames.com/VI/media). Approximate. Names: English unless Rockstar publishes an official translation (rockstargames.com/VI/<locale>/only-in-leonida).', 'areas': out}, f, ensure_ascii=False, indent=1)
 print(len(out), 'areas')

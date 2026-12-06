@@ -4,11 +4,13 @@ The map belongs to Rockstar Games. Download it yourself from
 https://www.rockstargames.com/VI/media ("Leonida Map & Cover Art Poster" > Download),
 unzip it anywhere, and run:
 
-    python -I tools/make_tiles.py path/to/the/map.jpg [--fit x0,y0,x1,y1]
+    python tools/make_tiles.py path/to/Leonida_Map_Poster_Printable.jpg --fit 0,6,5775,7891
 
 Tiles go to map-local/tiles/ (ignored by git, never commit them).
 --fit is the pixel box in YOUR image where the reference frame's corners fall
-(the reference frame is Rockstar's 2805 x 3840 web preview). Without --fit the
+(the reference frame is Rockstar's 2805 x 3840 web preview; for the official
+printable file Leonida_Map_Poster_Printable.jpg, 5775 x 7900, use --fit 0,6,5775,7891,
+measured by matching it against the preview). Without --fit the
 script assumes your image shows exactly the same area, only bigger, and checks
 that the aspect ratio matches.
 """
@@ -26,7 +28,15 @@ def main():
     except ImportError:
         sys.exit('Pillow is needed: python -m pip install Pillow')
     Image.MAX_IMAGE_PIXELS = 400_000_000  # the official printable map is large
-    im = Image.open(a.image).convert('RGB')
+    im = Image.open(a.image)
+    if im.mode == 'CMYK' and im.info.get('icc_profile'):
+        # The official printable map is CMYK with an ICC profile: convert properly to sRGB.
+        import io
+        from PIL import ImageCms
+        src = ImageCms.ImageCmsProfile(io.BytesIO(im.info['icc_profile']))
+        im = ImageCms.profileToProfile(im, src, ImageCms.createProfile('sRGB'), renderingIntent=0, outputMode='RGB')
+    else:
+        im = im.convert('RGB')
     w, h = im.size
     ref_w, ref_h = 2805, 3840
     if a.fit:

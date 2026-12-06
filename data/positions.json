@@ -57,6 +57,55 @@
     0.8503
    ],
    "basis": "The Siren's Chest, south-west Key Lento"
+  },
+  "card-liberty-city-penetrators-noah-marcus-gold": {
+   "pos": [
+    0.205,
+    0.8594
+   ],
+   "basis": "rusty watchtower near the west coast of the southernmost Riquezas island"
+  },
+  "card-americas-next-top-hooker-beverly-gold": {
+   "pos": [
+    0.2282,
+    0.8203
+   ],
+   "basis": "lone chair on a small islet in the north of the Riquezas Keys"
+  },
+  "card-americas-next-top-hooker-drake-silver": {
+   "pos": [
+    0.6185,
+    0.8125
+   ],
+   "basis": "campsite on an islet south-east of Key Lento"
+  },
+  "card-nine1nine-dancers-jesenia-silver": {
+   "pos": [
+    0.3565,
+    0.8138
+   ],
+   "basis": "sandbar ringed by boats north of the Permit Keys"
+  },
+  "card-jack-of-hearts-dancers-monalisa-gold": {
+   "pos": [
+    0.4599,
+    0.8958
+   ],
+   "basis": "beached boat on a small islet south-east of Abismo Key"
+  },
+  "card-right-wing-americas-hero-immigrantasma-red": {
+   "pos": [
+    0.4225,
+    0.8841
+   ],
+   "basis": "public restroom on the west side of Abismo Key"
+  },
+  "card-vice-city-flamingos-angel-cienfuegos-pink": {
+   "pos": [
+    0.4421,
+    0.888
+   ],
+   "basis": "beach restrooms on the south shore of Abismo Key"
   }
  }
 }

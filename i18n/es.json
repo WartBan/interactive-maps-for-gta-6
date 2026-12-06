@@ -93,7 +93,7 @@
   "card.addRoute": "+ A la ruta",
   "card.link": "Enlace",
   "char.jason": "solo Jason",
-  "char.lucia": "solo Lucia",
+  "char.lucia": "solo Lucía",
   "pos.none": "Aún sin posición en el mapa, solo descripción.",
   "pos.area": "Aproximado: colocado en la zona «{a}» según su descripción, no en el punto exacto.",
   "pos.exact": "Comprobado en el juego.",
@@ -169,5 +169,6 @@
   "kind.melee": "cuerpo a cuerpo",
   "ch.only": "solo capítulo {n}",
   "pos.county": "Muy aproximado: la zona no está en el mapa, así que el marcador está en {c}.",
-  "pos.basis": "Aproximado, colocado a mano según la descripción: «{b}»."
+  "pos.basis": "Aproximado, colocado a mano según la descripción: «{b}».",
+  "filter.labels": "Nombres del mapa en mi idioma"
 }

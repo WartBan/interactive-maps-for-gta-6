@@ -29,8 +29,8 @@ let map, mask = null, results, checkList, pickingStart = false, mapSourceId = nu
   $('lang').value = lang;
   await loadRegistry();
   map = new MapView($('map'), CONFIG.map.ref);
-  if (/[?&]debug\b/.test(location.search)) Object.assign(window, { __map: map, __db: db, __store: store });
-  wireMap(); wireUI(); buildChapters(); buildLayerList(); buildExternal();
+  if (/[?&]debug\b/.test(location.search)) Object.assign(window, { __map: map, __db: db, __store: store, __mask: () => mask });
+  wireMap(); wireUI(); buildChapters(); buildLayerList(); buildExternal(); buildLabels();
   setupBase();
   await Promise.all(S().layers.map(loadLayer));
   syncPoints();
@@ -61,33 +61,45 @@ async function setupBase() {
     } catch (e) { /* try next */ }
   }
   showMapNote();
-  mask = buildMask();
+  mask = await buildMask();
+  if (active) drawRoute();
 }
 function showMapNote() {
   const k = mapSourceId ? 'map.src.' + mapSourceId : 'map.src.none';
   $('mapnote').textContent = t(k);
   $('mapInfo').textContent = t(k) + ' ' + t('map.how');
 }
-// Coarse land/water grid read from a same-origin base map (local copy only).
-function buildMask() {
+// Land/water grid read from a same-origin base map (your local copy only; a
+// cross-origin image cannot be read). Used to weigh routes by transport.
+async function buildMask() {
   const b = map.base; if (!b) return null;
   try {
-    const W = 220, H = Math.round(220 * CONFIG.map.ref.h / CONFIG.map.ref.w);
+    const RW = CONFIG.map.ref.w, RH = CONFIG.map.ref.h;
+    let src = b.kind === 'image' ? b.img : null;
+    if (b.kind === 'tiles') {
+      const m = b.meta, z = Math.min(2, m.maxZoom), sc = 2 ** (m.maxZoom - z), T = m.tile;
+      const lw = Math.ceil(m.w / sc), lh = Math.ceil(m.h / sc);
+      const c = document.createElement('canvas'); c.width = lw; c.height = lh; const x = c.getContext('2d');
+      const jobs = [];
+      for (let ty = 0; ty < Math.ceil(lh / T); ty++) for (let tx = 0; tx < Math.ceil(lw / T); tx++) jobs.push(new Promise(res => {
+        const im = new Image(); im.onload = () => { x.drawImage(im, tx * T, ty * T); res(); }; im.onerror = res;
+        im.src = b.dir + `${z}/${tx}_${ty}.${m.ext || 'jpg'}`;
+      }));
+      await Promise.all(jobs); src = c;
+    }
+    if (!src) return null;
+    const W = 561, H = Math.round(W * RH / RW), R = b.rect;
     const c = document.createElement('canvas'); c.width = W; c.height = H;
     const x = c.getContext('2d', { willReadFrequently: true });
-    const R = b.rect, img = b.kind === 'image' ? b.img : null;
-    if (!img) return null;
-    x.drawImage(img, R.x0 / CONFIG.map.ref.w * W, R.y0 / CONFIG.map.ref.h * H, (R.x1 - R.x0) / CONFIG.map.ref.w * W, (R.y1 - R.y0) / CONFIG.map.ref.h * H);
+    x.drawImage(src, R.x0 / RW * W, R.y0 / RH * H, (R.x1 - R.x0) / RW * W, (R.y1 - R.y0) / RH * H);
     const d = x.getImageData(0, 0, W, H).data, land = new Uint8Array(W * H);
-    const wc = CONFIG.map.water || { r: [0, 140], g: [80, 210], b: [120, 255] };
     for (let i = 0; i < W * H; i++) {
       const r = d[i * 4], g = d[i * 4 + 1], bl = d[i * 4 + 2];
-      const water = r >= wc.r[0] && r <= wc.r[1] && g >= wc.g[0] && g <= wc.g[1] && bl >= wc.b[0] && bl <= wc.b[1] && bl > r + 30;
-      land[i] = water ? 0 : 1;
+      land[i] = (bl >= g - 15 && bl > r + 50 && bl > 150) ? 0 : 1; // turquoise sea vs everything else
     }
-    const sx = W / CONFIG.map.ref.w, sy = H / CONFIG.map.ref.h;
-    return { step: CONFIG.map.ref.w / W, land: (px, py) => land[Math.min(H - 1, Math.max(0, (py * sy) | 0)) * W + Math.min(W - 1, Math.max(0, (px * sx) | 0))] === 1 };
-  } catch (e) { return null; } // cross-origin image: no mask
+    const sx = W / RW, sy = H / RH;
+    return { step: RW / W, land: (px, py) => land[Math.min(H - 1, Math.max(0, (py * sy) | 0)) * W + Math.min(W - 1, Math.max(0, (px * sx) | 0))] === 1 };
+  } catch (e) { return null; }
 }
 
 // ---------------- points & filters ----------------
@@ -129,7 +141,9 @@ function applyAll() {
 // ---------------- panel ----------------
 function wireUI() {
   for (const b of document.querySelectorAll('.tabs button')) b.onclick = () => showTab(b.dataset.tab);
-  $('lang').onchange = async e => { await setLang(e.target.value); store.set({ lang: e.target.value }); applyStatic(); buildChapters(); buildExternal(); showMapNote(); applyAll(); if (current) openCard(current, true); };
+  $('lang').onchange = async e => { await setLang(e.target.value); store.set({ lang: e.target.value }); applyStatic(); buildChapters(); buildExternal(); buildLabels(); showMapNote(); applyAll(); if (current) openCard(current, true); };
+  $('labels').checked = S().labels !== false;
+  $('labels').onchange = e => { store.set({ labels: e.target.checked }); buildLabels(); };
   $('onlyAvail').checked = S().onlyAvail; $('hideFound').checked = S().hideFound; $('spoiler').value = S().spoiler; $('transport').value = S().transport;
   $('onlyAvail').onchange = e => { store.set({ onlyAvail: e.target.checked }); refilter(); };
   $('hideFound').onchange = e => { store.set({ hideFound: e.target.checked }); refilter(); };
@@ -203,6 +217,21 @@ function updateLayerCounts() {
     r.querySelector('.ct').textContent = t('layer.countNow', { n: now });
     r.querySelector('.bar i').style.width = (its.length ? found / its.length * 100 : 0) + '%';
   }
+}
+// Our own place-name layer in the chosen language (official names where Rockstar has them).
+function buildLabels() {
+  if (!map) return;
+  if (S().labels === false) { map.setLabels([]); return; }
+  const lang = getLang(), seen = new Set(), out = [];
+  const CHAR = { xl: 30, l: 20, s: 10 }, HGT = { xl: 64, l: 42, s: 24 };
+  for (const a of [...db.counties.values(), ...db.areas.values()]) {
+    if (seen.has(a.id) || a.label === false || !a.anchor) continue; seen.add(a.id);
+    const at = a.labelAt || a.anchor, ls = a.ls || 's', en = (a.name && a.name.en) || a.id;
+    out.push({ x: at[0] * CONFIG.map.ref.w, y: at[1] * CONFIG.map.ref.h, text: (a.name && (a.name[lang] || en)) || en, ls, cover: a.cover !== false, pw: en.length * CHAR[ls], ph: HGT[ls] });
+  }
+  const rank = { xl: 0, l: 1, s: 2 };
+  out.sort((p, q) => rank[p.ls] - rank[q.ls]);
+  map.setLabels(out);
 }
 function buildExternal() {
   const box = $('external'); box.replaceChildren();

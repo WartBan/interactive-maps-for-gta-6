@@ -1,0 +1,478 @@
+{
+ "version": 1,
+ "checked": "2026-12-06",
+ "totalCards": {
+  "value": 480,
+  "note": {
+   "en": "480 cards in 18 sets; every colour variant is a separate card. Some cards can be found in more than one place (LorenZone counts 491 pickup spots); Dexerto's map says 483 pins.",
+   "ru": "480 карт в 18 наборах; каждый цветной вариант — отдельная карта. Некоторые карты лежат в нескольких местах (LorenZone насчитывает 491 точку); на карте Dexerto 483 метки."
+  },
+  "src": [
+   {
+    "name": "KeenGamer",
+    "url": "https://www.keengamer.com/articles/guides/all-collectible-cards-in-gta-6-locations-sets-prices-and-rewards/"
+   },
+   {
+    "name": "Gfinity Esports",
+    "url": "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+   },
+   {
+    "name": "ConquestCapped",
+    "url": "https://conquestcapped.com/guides/gta-6/card-locations/"
+   },
+   {
+    "name": "GTABoss (cross-check)",
+    "url": "https://www.gtaboss.gg/gta-6/collectibles/collectible-cards"
+   },
+   {
+    "name": "LorenZone",
+    "url": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations"
+   },
+   {
+    "name": "FinalBoss",
+    "url": "https://finalboss.io/gta-6-collectible-cards"
+   },
+   {
+    "name": "Dexerto",
+    "url": "https://www.dexerto.com/wikis/gta-6/collectible-card-locations/"
+   }
+  ]
+ },
+ "sets": {
+  "value": [
+   {
+    "kind": "vice-city-flamingos",
+    "name": "Vice City Flamingos",
+    "size": 24
+   },
+   {
+    "kind": "vice-city-narcos",
+    "name": "Vice City Narcos",
+    "size": 24
+   },
+   {
+    "kind": "vice-city-manatees",
+    "name": "Vice City Manatees",
+    "size": 24
+   },
+   {
+    "kind": "vice-city-club-de-futbol",
+    "name": "Vice City Club de Futbol",
+    "size": 30
+   },
+   {
+    "kind": "liberty-city-swingers",
+    "name": "Liberty City Swingers",
+    "size": 24
+   },
+   {
+    "kind": "liberty-city-penetrators",
+    "name": "Liberty City Penetrators",
+    "size": 24
+   },
+   {
+    "kind": "liberty-city-wrath",
+    "name": "Liberty City Wrath",
+    "size": 24
+   },
+   {
+    "kind": "los-santos-corkers",
+    "name": "Los Santos Corkers",
+    "size": 24
+   },
+   {
+    "kind": "los-santos-panic",
+    "name": "Los Santos Panic",
+    "size": 24
+   },
+   {
+    "kind": "los-santos-pounders",
+    "name": "Los Santos Pounders",
+    "size": 24
+   },
+   {
+    "kind": "backyard-wrestling",
+    "name": "Backyard Wrestling",
+    "size": 12
+   },
+   {
+    "kind": "americas-next-top-hooker",
+    "name": "America's Next Top Hooker",
+    "size": 24
+   },
+   {
+    "kind": "delights-dancers",
+    "name": "Delights Dancers",
+    "size": 18
+   },
+   {
+    "kind": "jack-of-hearts-dancers",
+    "name": "Jack of Hearts Dancers",
+    "size": 36
+   },
+   {
+    "kind": "nine1nine-dancers",
+    "name": "Nine1Nine Dancers",
+    "size": 36
+   },
+   {
+    "kind": "legends-of-ratface",
+    "name": "The Legends of Ratface",
+    "size": 36
+   },
+   {
+    "kind": "right-wing-americas-hero",
+    "name": "Right Wing: America's Hero",
+    "size": 36
+   },
+   {
+    "kind": "ed-comics-universe",
+    "name": "Ed Comics Universe",
+    "size": 36
+   }
+  ],
+  "note": {
+   "en": "Gfinity's page has only 17 set sections (no Los Santos Pounders, 456 cards) although it states 480/18; the other guides list all 18.",
+   "ru": "На странице Gfinity только 17 разделов (нет Los Santos Pounders, 456 карт), хотя заявлено 480/18; остальные гайды перечисляют все 18."
+  },
+  "src": [
+   {
+    "name": "KeenGamer",
+    "url": "https://www.keengamer.com/articles/guides/all-collectible-cards-in-gta-6-locations-sets-prices-and-rewards/"
+   },
+   {
+    "name": "Gfinity Esports",
+    "url": "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+   },
+   {
+    "name": "ConquestCapped",
+    "url": "https://conquestcapped.com/guides/gta-6/card-locations/"
+   },
+   {
+    "name": "GTABoss (cross-check)",
+    "url": "https://www.gtaboss.gg/gta-6/collectibles/collectible-cards"
+   },
+   {
+    "name": "LorenZone",
+    "url": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations"
+   },
+   {
+    "name": "FinalBoss",
+    "url": "https://finalboss.io/gta-6-collectible-cards"
+   }
+  ]
+ },
+ "completion100": {
+  "value": {
+   "setsRequired": 15,
+   "setsTotal": 18,
+   "minCards": 372
+  },
+  "note": {
+   "en": "100% needs 15 of the 18 sets complete; skipping three 36-card sets gives the minimum of 372 cards.",
+   "ru": "Для 100% нужно собрать 15 из 18 наборов; если пропустить три набора по 36 карт, минимум — 372 карты."
+  },
+  "src": [
+   {
+    "name": "Gfinity Esports",
+    "url": "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+   },
+   {
+    "name": "ConquestCapped",
+    "url": "https://conquestcapped.com/guides/gta-6/card-locations/"
+   },
+   {
+    "name": "FinalBoss",
+    "url": "https://finalboss.io/gta-6-collectible-cards"
+   }
+  ]
+ },
+ "trophy": {
+  "value": {
+   "name": "Don't Touch My Deck",
+   "setsRequired": 3
+  },
+  "note": {
+   "en": "Complete any 3 sets. ConquestCapped suggests Backyard Wrestling, Vice City Flamingos and Los Santos Pounders as the quickest.",
+   "ru": "Собрать любые 3 набора. ConquestCapped советует Backyard Wrestling, Vice City Flamingos и Los Santos Pounders как самые быстрые."
+  },
+  "src": [
+   {
+    "name": "ConquestCapped",
+    "url": "https://conquestcapped.com/guides/gta-6/card-locations/"
+   },
+   {
+    "name": "FinalBoss",
+    "url": "https://finalboss.io/gta-6-collectible-cards"
+   }
+  ]
+ },
+ "rewards": {
+  "value": [
+   {
+    "set": "vice-city-flamingos",
+    "reward": "Bubblegum cheat"
+   },
+   {
+    "reward": "Pixel Art cheat",
+    "condition": "sell collectibles worth $250,000 in total"
+   }
+  ],
+  "note": {
+   "en": "Completing Vice City Flamingos unlocks the Bubblegum cheat (Gfinity, ConquestCapped). Card sales count toward the Pixel Art cheat (ConquestCapped only).",
+   "ru": "Полный набор Vice City Flamingos открывает чит Bubblegum (Gfinity, ConquestCapped). Продажа карт идёт в зачёт чита Pixel Art (только ConquestCapped)."
+  },
+  "src": [
+   {
+    "name": "Gfinity Esports",
+    "url": "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+   },
+   {
+    "name": "ConquestCapped",
+    "url": "https://conquestcapped.com/guides/gta-6/card-locations/"
+   }
+  ]
+ },
+ "selling": {
+  "value": {
+   "keepsProgress": true,
+   "priceRange": {
+    "min": 20,
+    "max": 6000
+   }
+  },
+  "note": {
+   "en": "Sold cards stay counted in the collection, but leave your display box. Sell at pawn shops; not every pawn shop buys collectibles (check Exploration > Collectors > Pawn Shops). Standard cards about $20, colour variants a few hundred, gold/safe cards thousands (Gfinity says $20-$1,000; top reported: Quinton Allen Silver about $6,000). A duplicate of the same version does not advance a set.",
+   "ru": "Проданные карты остаются засчитанными в коллекции, но исчезают из витрины. Продавать в ломбардах; не каждый ломбард берёт коллекционные предметы (меню Exploration > Collectors > Pawn Shops). Стандартные — около $20, цветные — несколько сотен, золотые и из сейфов — тысячи (Gfinity пишет $20–$1 000; самая дорогая по сообщениям — Quinton Allen Silver, около $6 000). Дубликат той же версии набор не продвигает."
+  },
+  "src": [
+   {
+    "name": "KeenGamer",
+    "url": "https://www.keengamer.com/articles/guides/all-collectible-cards-in-gta-6-locations-sets-prices-and-rewards/"
+   },
+   {
+    "name": "Gfinity Esports",
+    "url": "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+   },
+   {
+    "name": "ConquestCapped",
+    "url": "https://conquestcapped.com/guides/gta-6/card-locations/"
+   },
+   {
+    "name": "FinalBoss",
+    "url": "https://finalboss.io/gta-6-collectible-cards"
+   }
+  ]
+ },
+ "chapterLimits": {
+  "value": [
+   {
+    "id": "card-delights-dancers-vicki-standard",
+    "chapter": {
+     "from": 2,
+     "to": 2
+    },
+    "missable": true,
+    "en": "Starlet Motel copy only in Chapter 2 (before Checking Out). Gfinity: missable after Chapter 2. ConquestCapped: a Southside roof copy remains, so not lost for 100%.",
+    "ru": "Копия в мотеле Starlet есть только в главе 2 (до Checking Out). Gfinity: пропускается после главы 2. ConquestCapped: копия на крыше в Southside остаётся, для 100% не теряется.",
+    "src": [
+     {
+      "name": "Gfinity Esports",
+      "url": "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+     },
+     {
+      "name": "ConquestCapped",
+      "url": "https://conquestcapped.com/guides/gta-6/card-locations/"
+     },
+     {
+      "name": "LorenZone",
+      "url": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations"
+     },
+     {
+      "name": "FinalBoss",
+      "url": "https://finalboss.io/gta-6-collectible-cards"
+     }
+    ]
+   },
+   {
+    "id": "card-delights-dancers-jason-standard",
+    "chapter": {
+     "from": 3,
+     "to": null
+    },
+    "missable": false,
+    "en": "Appears in the Delights restroom only from Chapter 3, after the club reopens (Afternoon Delight).",
+    "ru": "Появляется в туалете Delights только с главы 3, после повторного открытия клуба (Afternoon Delight).",
+    "src": [
+     {
+      "name": "Gfinity Esports",
+      "url": "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+     },
+     {
+      "name": "ConquestCapped",
+      "url": "https://conquestcapped.com/guides/gta-6/card-locations/"
+     },
+     {
+      "name": "LorenZone",
+      "url": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations"
+     },
+     {
+      "name": "FinalBoss",
+      "url": "https://finalboss.io/gta-6-collectible-cards"
+     }
+    ]
+   },
+   {
+    "id": "card-los-santos-corkers-victor-maravilla-standard",
+    "chapter": {
+     "from": null,
+     "to": null
+    },
+    "missable": false,
+    "en": "Starlet Motel copy is Chapter 2 only (before Checking Out), but the Ambrosia dugout copy stays.",
+    "ru": "Копия в мотеле Starlet только в главе 2 (до Checking Out), но копия в дагауте Ambrosia остаётся.",
+    "src": [
+     {
+      "name": "ConquestCapped",
+      "url": "https://conquestcapped.com/guides/gta-6/card-locations/"
+     },
+     {
+      "name": "LorenZone",
+      "url": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations"
+     },
+     {
+      "name": "FinalBoss",
+      "url": "https://finalboss.io/gta-6-collectible-cards"
+     }
+    ]
+   },
+   {
+    "id": "card-vice-city-narcos-bryson-powers-standard",
+    "chapter": {
+     "from": null,
+     "to": null
+    },
+    "missable": false,
+    "en": "Starlet Motel laundry copy tied to Chapter 2 (LorenZone), but the lifeguard-booth copy stays.",
+    "ru": "Копия в прачечной мотеля Starlet связана с главой 2 (LorenZone), но копия в будке спасателей остаётся.",
+    "src": [
+     {
+      "name": "KeenGamer",
+      "url": "https://www.keengamer.com/articles/guides/all-collectible-cards-in-gta-6-locations-sets-prices-and-rewards/"
+     },
+     {
+      "name": "ConquestCapped",
+      "url": "https://conquestcapped.com/guides/gta-6/card-locations/"
+     },
+     {
+      "name": "LorenZone",
+      "url": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations"
+     }
+    ]
+   },
+   {
+    "id": "card-delights-dancers-harley-standard",
+    "chapter": {
+     "from": null,
+     "to": null
+    },
+    "missable": false,
+    "en": "Never lost: Delights reopens later.",
+    "ru": "Не теряется: Delights позже открывается снова.",
+    "src": [
+     {
+      "name": "ConquestCapped",
+      "url": "https://conquestcapped.com/guides/gta-6/card-locations/"
+     }
+    ]
+   },
+   {
+    "area": "key-lento",
+    "en": "Some Key Lento cards only spawn after you return there in Chapter 2 (not named).",
+    "ru": "Часть карт на Key Lento появляется только после возвращения туда в главе 2 (какие — не указано).",
+    "src": [
+     {
+      "name": "ConquestCapped",
+      "url": "https://conquestcapped.com/guides/gta-6/card-locations/"
+     }
+    ]
+   }
+  ],
+  "note": {
+   "en": "Gfinity warns that some cards can become unreachable when a new chapter starts and advises a manual save; it names only Vicki and Jason. No other card is reported as permanently lost.",
+   "ru": "Gfinity предупреждает, что часть карт может стать недоступной с началом новой главы, и советует ручное сохранение; названы только Vicki и Jason. О других безвозвратно теряемых картах не сообщается."
+  },
+  "src": [
+   {
+    "name": "Gfinity Esports",
+    "url": "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+   },
+   {
+    "name": "ConquestCapped",
+    "url": "https://conquestcapped.com/guides/gta-6/card-locations/"
+   },
+   {
+    "name": "LorenZone",
+    "url": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations"
+   },
+   {
+    "name": "FinalBoss",
+    "url": "https://finalboss.io/gta-6-collectible-cards"
+   }
+  ]
+ },
+ "characterLimits": {
+  "value": [
+   {
+    "id": "card-vice-city-club-de-futbol-anne-florence-teal",
+    "char": "lucia"
+   }
+  ],
+  "note": {
+   "en": "Zenith gym women's locker room: only Lucia can enter (ConquestCapped).",
+   "ru": "Женская раздевалка спортзала Zenith: зайти может только Лусия (ConquestCapped)."
+  },
+  "src": [
+   {
+    "name": "ConquestCapped",
+    "url": "https://conquestcapped.com/guides/gta-6/card-locations/"
+   }
+  ]
+ },
+ "safes": {
+  "note": {
+   "en": "Several cards sit in safes. Look for the code nearby (or rob the shop) before using explosives, which can damage the card.",
+   "ru": "Несколько карт лежат в сейфах. Сначала ищите код рядом (или ограбьте магазин), взрывчатка может повредить карту."
+  },
+  "src": [
+   {
+    "name": "Gfinity Esports",
+    "url": "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+   },
+   {
+    "name": "ConquestCapped",
+    "url": "https://conquestcapped.com/guides/gta-6/card-locations/"
+   }
+  ]
+ },
+ "countyNotes": {
+  "note": {
+   "en": "County per area follows ConquestCapped's town table and GTABoss labels. Gfinity disagrees for some areas: it puts Watson Bay in Vice-Dale, Hamlet in Lummox, Mount Kalaga and Manifest Canyon in Mariana, Wild Hog Point in Vice-Dale, and Ambrosia/Grassrivers in an 'Ambrosia County' not in the schema.",
+   "ru": "Округ для района взят из таблицы ConquestCapped и подписей GTABoss. Gfinity для части районов пишет иначе: Watson Bay — Vice-Dale, Hamlet — Lummox, Mount Kalaga и Manifest Canyon — Mariana, Wild Hog Point — Vice-Dale, а Ambrosia/Grassrivers — «Ambrosia County», которого нет в схеме."
+  },
+  "src": [
+   {
+    "name": "Gfinity Esports",
+    "url": "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+   },
+   {
+    "name": "ConquestCapped",
+    "url": "https://conquestcapped.com/guides/gta-6/card-locations/"
+   },
+   {
+    "name": "GTABoss (cross-check)",
+    "url": "https://www.gtaboss.gg/gta-6/collectibles/collectible-cards"
+   }
+  ]
+ }
+}

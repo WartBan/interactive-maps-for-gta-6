@@ -1,0 +1,3406 @@
+{
+  "version": 1,
+  "updated": "2026-12-06",
+  "note": {
+    "en": "Counts are listed per source because guides and map sites disagree (map sites count pins, which can include duplicate copies). 'required100.needed': true = full or explicit line on the in-game 100% Completion checklist, 'partial' = only part of the set is needed or it feeds a shared line, false = not on the checklist. Per PowerPyx/GTABase, nothing on the checklist is permanently missable. Map links are given only as category filters; no pin data was copied.",
+    "ru": "Количество указано по каждому источнику, потому что гайды и карты расходятся (карты считают метки, среди которых бывают дубликаты). 'required100.needed': true — отдельный пункт чек-листа 100%, 'partial' — нужна только часть набора или он входит в общий пункт, false — в чек-листе нет. По PowerPyx/GTABase в чек-листе 100% нет ничего, что можно пропустить навсегда. Ссылки на карты даны только как фильтры категорий; данные меток не копировались."
+  },
+  "categories": [
+    {
+      "id": "collectible-cards",
+      "group": "collectible",
+      "name": {
+        "en": "Collectible Cards",
+        "ru": "Коллекционные карточки"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 480,
+          "what": "cards in 18 sets"
+        },
+        {
+          "source": "GTABase",
+          "count": 480,
+          "what": "pins across 18 per-set filters"
+        },
+        {
+          "source": "GTABoss",
+          "count": 480,
+          "what": "cards"
+        }
+      ],
+      "required100": {
+        "needed": true,
+        "rule": {
+          "en": "Complete 15 of 18 sets in full.",
+          "ru": "Полностью собрать 15 из 18 наборов."
+        }
+      },
+      "missable": {
+        "any": null,
+        "note": {
+          "en": "No source names missable cards; cards cannot be bought, only picked up.",
+          "ru": "Источники не называют пропускаемых карточек; купить их нельзя, только найти."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABoss",
+          "url": "https://www.gtaboss.gg/gta-6/map?category=collectible-cards",
+          "filter": "category=collectible-cards"
+        },
+        {
+          "name": "GTABase (one set)",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=card-vice-city-flamingos",
+          "filter": "feature=card-<set>, e.g. card-vice-city-flamingos"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – Collectible Card Sets",
+          "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/"
+        },
+        {
+          "name": "PowerPyx – Collectible Guide / Progress Database",
+          "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – collectibles hub",
+          "url": "https://www.gtaboss.gg/gta-6/collectibles"
+        }
+      ]
+    },
+    {
+      "id": "unique-weapons",
+      "group": "collectible",
+      "name": {
+        "en": "Unique Weapons (variants)",
+        "ru": "Уникальное оружие (варианты)"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 130,
+          "what": "weapon variants"
+        },
+        {
+          "source": "GTABase",
+          "count": 122,
+          "what": "Unique Weapons pins"
+        },
+        {
+          "source": "GTABoss",
+          "count": 117,
+          "what": "Collectible Weapons pins"
+        }
+      ],
+      "required100": {
+        "needed": false,
+        "rule": {
+          "en": "Not a line of its own; the checklist asks for 50 of 66 standard-issue weapons instead.",
+          "ru": "Отдельного пункта нет; в чек-листе — 50 из 66 стандартных видов оружия."
+        }
+      },
+      "missable": {
+        "any": true,
+        "note": {
+          "en": "Some are tied to story missions, e.g. Donnie's H&L .38 must be taken from his car trunk during the Chapter 1 mission Don Gone.",
+          "ru": "Часть привязана к миссиям: например, Donnie's H&L .38 нужно забрать из багажника его машины в миссии главы 1 Don Gone."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+          "filter": "feature=unique-weapon"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – Collectible Guide / Progress Database",
+          "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – locations by category",
+          "url": "https://www.gtaboss.gg/gta-6/map/locations"
+        },
+        {
+          "name": "GameRiv – Donnie's revolver (missable unique weapon)",
+          "url": "https://gameriv.com/gta-6-how-to-get-donnies-secret-revolver-before-its-gone-forever/"
+        },
+        {
+          "name": "GamesFuze – Donnie's revolver",
+          "url": "https://gamesfuze.com/guides/how-to-get-donnies-revolver-in-gta-6/"
+        }
+      ]
+    },
+    {
+      "id": "cocaine-flamingos",
+      "group": "collectible",
+      "name": {
+        "en": "Cocaine Flamingos",
+        "ru": "Кокаиновые фламинго"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 125,
+          "what": "flamingos (Mariana 37, Vice-Dale 39, Kelly 19, Leonard 13, Lummox 17)"
+        },
+        {
+          "source": "GTABase",
+          "count": 113,
+          "what": "pins"
+        },
+        {
+          "source": "GTABoss",
+          "count": 114,
+          "what": "pins of 125"
+        }
+      ],
+      "required100": {
+        "needed": true,
+        "rule": {
+          "en": "Destroy 100 of 125.",
+          "ru": "Уничтожить 100 из 125."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "Not missable, but collected ones are not marked anywhere; only flamingos with a black-and-white beak count.",
+          "ru": "Не пропускаются, но собранные нигде не отмечаются; считаются только фламинго с чёрно-белым клювом."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=cocaine-flamingos",
+          "filter": "feature=cocaine-flamingos"
+        },
+        {
+          "name": "GTABoss",
+          "url": "https://www.gtaboss.gg/gta-6/map?category=cocaine-flamingos",
+          "filter": "category=cocaine-flamingos"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – Cocaine Flamingos",
+          "url": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – collectibles hub",
+          "url": "https://www.gtaboss.gg/gta-6/collectibles"
+        }
+      ]
+    },
+    {
+      "id": "ahol-street-art",
+      "group": "collectible",
+      "name": {
+        "en": "Ahol Street Art",
+        "ru": "Стрит-арт Ahol"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 112,
+          "what": "scans in 11 sets"
+        },
+        {
+          "source": "GTABase",
+          "count": 113,
+          "what": "pins"
+        },
+        {
+          "source": "GTABoss",
+          "count": 112,
+          "what": "scans"
+        }
+      ],
+      "required100": {
+        "needed": false,
+        "rule": {
+          "en": "Not required and not part of the 100 WAiNK scans.",
+          "ru": "Не обязателен и не входит в 100 сканов WAiNK."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "No source reports anything missable.",
+          "ru": "Ни один источник не сообщает о пропускаемых."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=ahol-street-art",
+          "filter": "feature=ahol-street-art"
+        },
+        {
+          "name": "GTABoss",
+          "url": "https://www.gtaboss.gg/gta-6/map?category=ahol-street-art",
+          "filter": "category=ahol-street-art"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – Ahol Street Art",
+          "url": "https://www.powerpyx.com/gta-6-all-ahol-street-art-locations-geographies-of-trash/"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – collectibles hub",
+          "url": "https://www.gtaboss.gg/gta-6/collectibles"
+        }
+      ]
+    },
+    {
+      "id": "waink-scans",
+      "group": "collectible",
+      "name": {
+        "en": "WAiNK Scans (Landmarks, Curiosities, Sculptures, Peewees Billboards, No Flusher Tags)",
+        "ru": "Сканы WAiNK (достопримечательности, диковинки, скульптуры, билборды Peewees, метки No Flusher)"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 108,
+          "what": "31 landmarks + 35 curiosities + 23 sculptures + 4 billboards + 15 tags"
+        },
+        {
+          "source": "GTABase",
+          "count": 111,
+          "what": "31 + 36 + 23 + 4 + 17"
+        },
+        {
+          "source": "GTABoss",
+          "count": 108,
+          "what": "31 + 35 + 23 + 4 + 15"
+        }
+      ],
+      "required100": {
+        "needed": true,
+        "rule": {
+          "en": "Scan 100 WAiNK locations (any mix of the five types).",
+          "ru": "Отсканировать 100 точек WAiNK (любые из пяти типов)."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "No source reports anything missable.",
+          "ru": "Ни один источник не сообщает о пропускаемых."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABoss",
+          "url": "https://www.gtaboss.gg/gta-6/map?category=waink-landmarks",
+          "filter": "category=waink-landmarks / waink-curiosities / waink-sculptures / waink-peewees-billboards / waink-no-flusher-tags"
+        },
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=waink-landmark",
+          "filter": "feature=waink-landmark / waink-curiosity / waink-sculpture / waink-peewee / waink-noflusher"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – GTA 6 guide index",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi/"
+        },
+        {
+          "name": "PowerPyx – Collectible Guide / Progress Database",
+          "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – collectibles hub",
+          "url": "https://www.gtaboss.gg/gta-6/collectibles"
+        }
+      ]
+    },
+    {
+      "id": "1010-murals",
+      "group": "collectible",
+      "name": {
+        "en": "1010 Murals",
+        "ru": "Муралы 1010"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 5,
+          "what": "murals"
+        },
+        {
+          "source": "GTABase",
+          "count": 5,
+          "what": "pins"
+        },
+        {
+          "source": "GTABoss",
+          "count": 5,
+          "what": "murals"
+        }
+      ],
+      "required100": {
+        "needed": false,
+        "rule": {
+          "en": "Not on the checklist; reward is the 1010 Cheetah.",
+          "ru": "В чек-листе нет; награда — 1010 Cheetah."
+        }
+      },
+      "missable": {
+        "any": true,
+        "note": {
+          "en": "Need the 1010 Snapmatic post that appears early in Chapter 3 and is removed later in the story.",
+          "ru": "Нужен пост 1010 в Snapmatic, который появляется в начале главы 3 и позже по сюжету удаляется."
+        }
+      },
+      "unlock": {
+        "en": "Chapter 3 (Snapmatic post)",
+        "ru": "Глава 3 (пост в Snapmatic)"
+      },
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=mural",
+          "filter": "feature=mural"
+        },
+        {
+          "name": "GTABoss",
+          "url": "https://www.gtaboss.gg/gta-6/map?category=1010-murals",
+          "filter": "category=1010-murals"
+        }
+      ],
+      "layer": "collectibles",
+      "sources": [
+        {
+          "name": "PowerPyx – 1010 Murals",
+          "url": "https://www.powerpyx.com/gta-6-all-1010-mural-locations/"
+        },
+        {
+          "name": "PowerPyx – Collectible Guide / Progress Database",
+          "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – collectibles hub",
+          "url": "https://www.gtaboss.gg/gta-6/collectibles"
+        }
+      ]
+    },
+    {
+      "id": "meteorites",
+      "group": "collectible",
+      "name": {
+        "en": "Meteorites",
+        "ru": "Метеориты"
+      },
+      "counts": [
+        {
+          "source": "GTABase",
+          "count": 321,
+          "what": "pins"
+        },
+        {
+          "source": "GTABoss",
+          "count": 144,
+          "what": "pins"
+        }
+      ],
+      "required100": {
+        "needed": false,
+        "rule": {
+          "en": "Not on the 100% Completion checklist.",
+          "ru": "Не входит в чек-лист 100%."
+        }
+      },
+      "missable": {
+        "any": null,
+        "note": {
+          "en": "Not stated. Sold at pawn shops or to Kenton.",
+          "ru": "Не указано. Продаются в ломбардах или Кентону."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=meteorite",
+          "filter": "feature=meteorite"
+        },
+        {
+          "name": "GTABoss",
+          "url": "https://www.gtaboss.gg/gta-6/map?category=meteorites",
+          "filter": "category=meteorites"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – locations by category",
+          "url": "https://www.gtaboss.gg/gta-6/map/locations"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "TheClick.gg – Meteorites",
+          "url": "https://www.theclick.gg/?p=133988"
+        }
+      ]
+    },
+    {
+      "id": "hidden-packages",
+      "group": "collectible",
+      "name": {
+        "en": "Hidden Packages",
+        "ru": "Тайные посылки"
+      },
+      "counts": [
+        {
+          "source": "GTABase",
+          "count": 205,
+          "what": "pins"
+        }
+      ],
+      "required100": {
+        "needed": false,
+        "rule": {
+          "en": "Not on the 100% Completion checklist.",
+          "ru": "Не входит в чек-лист 100%."
+        }
+      },
+      "missable": {
+        "any": null,
+        "note": {
+          "en": "Not stated; only GTABase tracks this category.",
+          "ru": "Не указано; категорию ведёт только GTABase."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=hidden-packages",
+          "filter": "feature=hidden-packages"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        }
+      ]
+    },
+    {
+      "id": "doubloons",
+      "group": "collectible",
+      "name": {
+        "en": "Doubloons",
+        "ru": "Дублоны"
+      },
+      "counts": [
+        {
+          "source": "GTABase",
+          "count": 99,
+          "what": "pins"
+        },
+        {
+          "source": "KeenGamer",
+          "count": 10,
+          "what": "gold doubloons at the Nuestra Señora del Ocio wreck (plus one doubloon in some Kenton sets)"
+        }
+      ],
+      "required100": {
+        "needed": false,
+        "rule": {
+          "en": "No separate line; some doubloons are part of Kenton's treasure sets (5 of 7 sets needed).",
+          "ru": "Отдельного пункта нет; часть дублонов входит в наборы Кентона (нужно 5 из 7)."
+        }
+      },
+      "missable": {
+        "any": null,
+        "note": {
+          "en": "Not stated.",
+          "ru": "Не указано."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=doubloon",
+          "filter": "feature=doubloon"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "KeenGamer – Kenton's Treasure Sets",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        }
+      ]
+    },
+    {
+      "id": "kentons-treasures",
+      "group": "collectible",
+      "name": {
+        "en": "Kenton's Treasures (sets)",
+        "ru": "Сокровища Кентона (наборы)"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 7,
+          "what": "Kenton sets"
+        },
+        {
+          "source": "KeenGamer",
+          "count": 7,
+          "what": "sets (41 treasures: 7+5+6+6+6+5+6)"
+        },
+        {
+          "source": "GTABoss",
+          "count": 7,
+          "what": "sets"
+        },
+        {
+          "source": "GTABase",
+          "count": 41,
+          "what": "treasure pins"
+        }
+      ],
+      "required100": {
+        "needed": true,
+        "rule": {
+          "en": "Complete 5 of 7 Kenton sets.",
+          "ru": "Собрать 5 из 7 наборов Кентона."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "Not missable: Kenton leaves after Chapter 1 but returns in Chapter 2/3; everything is doable after the story.",
+          "ru": "Не пропускаются: Кентон исчезает после главы 1, но возвращается в главе 2/3; всё доступно после сюжета."
+        }
+      },
+      "unlock": {
+        "en": "After the Chapter 1 mission Island Dreams",
+        "ru": "После миссии главы 1 Island Dreams"
+      },
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=treasure",
+          "filter": "feature=treasure"
+        },
+        {
+          "name": "GTABoss",
+          "url": "https://www.gtaboss.gg/gta-6/map?category=kentons-treasures",
+          "filter": "category=kentons-treasures"
+        }
+      ],
+      "layer": "collectibles",
+      "sources": [
+        {
+          "name": "PowerPyx – Collectible Guide / Progress Database",
+          "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "KeenGamer – Kenton's Treasure Sets",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/"
+        },
+        {
+          "name": "GTABoss – Kenton's Treasures",
+          "url": "https://www.gtaboss.gg/gta-6/collectibles/kentons-treasures"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        }
+      ]
+    },
+    {
+      "id": "kentons-dive-sites",
+      "group": "collectible",
+      "name": {
+        "en": "Kenton's Dive Sites (wrecks)",
+        "ru": "Места погружений Кентона (затонувшие суда)"
+      },
+      "counts": [
+        {
+          "source": "GTABase",
+          "count": 12,
+          "what": "shipwreck pins"
+        },
+        {
+          "source": "GTABoss",
+          "count": 7,
+          "what": "dive sites mapped"
+        },
+        {
+          "source": "KeenGamer",
+          "count": 8,
+          "what": "7 set sites + the Island Dreams wreck"
+        }
+      ],
+      "required100": {
+        "needed": true,
+        "rule": {
+          "en": "Through Kenton's sets (5 of 7).",
+          "ru": "Через наборы Кентона (5 из 7)."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "Not missable (see Kenton's Treasures).",
+          "ru": "Не пропускаются (см. сокровища Кентона)."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=shipwreck",
+          "filter": "feature=shipwreck"
+        },
+        {
+          "name": "GTABoss",
+          "url": "https://www.gtaboss.gg/gta-6/map?category=kentons-treasures",
+          "filter": "category=kentons-treasures"
+        }
+      ],
+      "layer": "collectibles",
+      "sources": [
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – Kenton's Treasures",
+          "url": "https://www.gtaboss.gg/gta-6/collectibles/kentons-treasures"
+        },
+        {
+          "name": "KeenGamer – Kenton's Treasure Sets",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/"
+        }
+      ]
+    },
+    {
+      "id": "underwater-discoveries",
+      "group": "collectible",
+      "name": {
+        "en": "Underwater Discoveries",
+        "ru": "Подводные находки"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 33,
+          "what": "discoveries"
+        },
+        {
+          "source": "GTABase",
+          "count": 33,
+          "what": "pins"
+        },
+        {
+          "source": "GTABoss",
+          "count": 33,
+          "what": "discoveries (21 underwater sites mapped)"
+        }
+      ],
+      "required100": {
+        "needed": true,
+        "rule": {
+          "en": "Find all 33.",
+          "ru": "Найти все 33."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "No source reports anything missable.",
+          "ru": "Ни один источник не сообщает о пропускаемых."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=underwater",
+          "filter": "feature=underwater"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – Collectible Guide / Progress Database",
+          "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – collectibles hub",
+          "url": "https://www.gtaboss.gg/gta-6/collectibles"
+        },
+        {
+          "name": "GTABoss – locations by category",
+          "url": "https://www.gtaboss.gg/gta-6/map/locations"
+        }
+      ]
+    },
+    {
+      "id": "scoop-containers",
+      "group": "collectible",
+      "name": {
+        "en": "SCOOP Containers",
+        "ru": "Контейнеры SCOOP"
+      },
+      "counts": [
+        {
+          "source": "GTABase",
+          "count": 345,
+          "what": "pins"
+        },
+        {
+          "source": "GTABoss",
+          "count": 173,
+          "what": "pins"
+        }
+      ],
+      "required100": {
+        "needed": false,
+        "rule": {
+          "en": "Not on the 100% Completion checklist.",
+          "ru": "Не входит в чек-лист 100%."
+        }
+      },
+      "missable": {
+        "any": null,
+        "note": {
+          "en": "Not stated. Opening them needs the Cut-Off Tool, which guides say comes from the Chapter 3 mission Meet the Heders.",
+          "ru": "Не указано. Для вскрытия нужен Cut-Off Tool, который, по гайдам, выдают в миссии главы 3 Meet the Heders."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=scoop-container",
+          "filter": "feature=scoop-container"
+        },
+        {
+          "name": "GTABoss",
+          "url": "https://www.gtaboss.gg/gta-6/map?category=scoop-containers",
+          "filter": "category=scoop-containers"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – locations by category",
+          "url": "https://www.gtaboss.gg/gta-6/map/locations"
+        },
+        {
+          "name": "PowerPyx – Find Cars for Wyman",
+          "url": "https://www.powerpyx.com/gta-6-find-cars-for-wyman-walkthrough-all-wyman-car-locations/"
+        },
+        {
+          "name": "Beebom – Luxury watches",
+          "url": "https://beebom.com/gta-6-luxury-watches-locations/"
+        }
+      ]
+    },
+    {
+      "id": "loot-boxes",
+      "group": "collectible",
+      "name": {
+        "en": "Loot Boxes (random loot)",
+        "ru": "Ящики со случайной добычей"
+      },
+      "counts": [
+        {
+          "source": "GTABase",
+          "count": 754,
+          "what": "pins"
+        }
+      ],
+      "required100": {
+        "needed": false,
+        "rule": {
+          "en": "Not on the 100% Completion checklist.",
+          "ru": "Не входит в чек-лист 100%."
+        }
+      },
+      "missable": {
+        "any": null,
+        "note": {
+          "en": "Not stated.",
+          "ru": "Не указано."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=yellow-loot-box",
+          "filter": "feature=yellow-loot-box"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        }
+      ]
+    },
+    {
+      "id": "meditation-spots",
+      "group": "collectible",
+      "name": {
+        "en": "Meditation Spots",
+        "ru": "Места медитации"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 18,
+          "what": "meditations at 10 spots"
+        },
+        {
+          "source": "KeenGamer",
+          "count": 18,
+          "what": "meditations at 10 spots"
+        },
+        {
+          "source": "GTABase",
+          "count": 11,
+          "what": "pins"
+        },
+        {
+          "source": "GTABoss",
+          "count": 11,
+          "what": "pins (18 meditations)"
+        },
+        {
+          "source": "Dexerto",
+          "count": 11,
+          "what": "spots"
+        }
+      ],
+      "required100": {
+        "needed": true,
+        "rule": {
+          "en": "Complete 15 of 18 meditations (8 spots count once per character).",
+          "ru": "Выполнить 15 из 18 медитаций (8 точек засчитываются за каждого персонажа)."
+        }
+      },
+      "missable": {
+        "any": true,
+        "note": {
+          "en": "Jason's house meditation exists only in Chapter 1; PowerPyx says skipping it spawns a replacement ('Learn to Meditate Together') later.",
+          "ru": "Медитация у дома Джейсона есть только в главе 1; по PowerPyx, если её пропустить, позже появится замена ('Learn to Meditate Together')."
+        }
+      },
+      "unlock": {
+        "en": "Most spots after the Chapter 2 mission Coffee Break (both characters)",
+        "ru": "Большинство точек — после миссии главы 2 Coffee Break (обоими персонажами)"
+      },
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=meditation",
+          "filter": "feature=meditation"
+        },
+        {
+          "name": "GTABoss",
+          "url": "https://www.gtaboss.gg/gta-6/map?category=meditations",
+          "filter": "category=meditations"
+        }
+      ],
+      "layer": "collectibles",
+      "sources": [
+        {
+          "name": "PowerPyx – Meditation Spots",
+          "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/"
+        },
+        {
+          "name": "KeenGamer – Meditation Spots",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/"
+        },
+        {
+          "name": "GTABoss – Meditations",
+          "url": "https://www.gtaboss.gg/gta-6/collectibles/meditations"
+        },
+        {
+          "name": "Dexerto – Meditation spots",
+          "url": "https://www.dexerto.com/wikis/gta-6/meditation-spot-locations/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        }
+      ]
+    },
+    {
+      "id": "unique-playlists",
+      "group": "collectible",
+      "name": {
+        "en": "Unique Playlists",
+        "ru": "Уникальные плейлисты"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 2,
+          "what": "playlists from 5 posters (4 + 1)"
+        },
+        {
+          "source": "GTABase",
+          "count": 7,
+          "what": "pins"
+        },
+        {
+          "source": "GTABoss",
+          "count": 7,
+          "what": "items (4 flyers + 3 copies of the Vault poster)"
+        }
+      ],
+      "required100": {
+        "needed": true,
+        "rule": {
+          "en": "Complete 2 of 2 playlists.",
+          "ru": "Открыть 2 из 2 плейлистов."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "No source reports anything missable.",
+          "ru": "Ни один источник не сообщает о пропускаемых."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=playlist",
+          "filter": "feature=playlist"
+        },
+        {
+          "name": "GTABoss",
+          "url": "https://www.gtaboss.gg/gta-6/map?category=unique-playlists",
+          "filter": "category=unique-playlists"
+        }
+      ],
+      "layer": "collectibles",
+      "sources": [
+        {
+          "name": "PowerPyx – Unique Playlists",
+          "url": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/"
+        },
+        {
+          "name": "GTABoss – Unique Playlists",
+          "url": "https://www.gtaboss.gg/gta-6/collectibles/unique-playlists"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        }
+      ]
+    },
+    {
+      "id": "book-swaps",
+      "group": "collectible",
+      "name": {
+        "en": "Book Swaps",
+        "ru": "Книгообмены"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 7,
+          "what": "book swaps"
+        },
+        {
+          "source": "GTABase",
+          "count": 7,
+          "what": "pins"
+        },
+        {
+          "source": "GTABoss",
+          "count": 7,
+          "what": "book swaps"
+        }
+      ],
+      "required100": {
+        "needed": true,
+        "rule": {
+          "en": "30 of 34 reading items (27 magazine/book/comic titles + 7 book swaps).",
+          "ru": "30 из 34 предметов для чтения (27 названий журналов/книг/комиксов + 7 книгообменов)."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "No source reports anything missable.",
+          "ru": "Ни один источник не сообщает о пропускаемых."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=book-swap",
+          "filter": "feature=book-swap"
+        },
+        {
+          "name": "GTABoss",
+          "url": "https://www.gtaboss.gg/gta-6/map?category=book-swaps",
+          "filter": "category=book-swaps"
+        }
+      ],
+      "layer": "collectibles",
+      "sources": [
+        {
+          "name": "PowerPyx – Book Swaps",
+          "url": "https://www.powerpyx.com/gta-6-all-book-swap-locations/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – collectibles hub",
+          "url": "https://www.gtaboss.gg/gta-6/collectibles"
+        }
+      ]
+    },
+    {
+      "id": "magazines-books-comics",
+      "group": "collectible",
+      "name": {
+        "en": "Magazines, Books & Comics",
+        "ru": "Журналы, книги и комиксы"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 27,
+          "what": "titles (in-game counter)"
+        },
+        {
+          "source": "GTABoss",
+          "count": 29,
+          "what": "mapped copies"
+        },
+        {
+          "source": "GTABase",
+          "count": 46,
+          "what": "'Magazines & Books' pins"
+        },
+        {
+          "source": "GTABase",
+          "count": 7,
+          "what": "'Comics' pins (separate filter)"
+        },
+        {
+          "source": "Dexerto",
+          "count": 48,
+          "what": "copies"
+        }
+      ],
+      "required100": {
+        "needed": true,
+        "rule": {
+          "en": "30 of 34 reading items (27 magazine/book/comic titles + 7 book swaps).",
+          "ru": "30 из 34 предметов для чтения (27 названий журналов/книг/комиксов + 7 книгообменов)."
+        }
+      },
+      "missable": {
+        "any": true,
+        "note": {
+          "en": "Some copies are lost with story locations (Jason's house after Chapter 1, Starlet Motel after Chapter 2, Bayside apartment after Chapter 3), but every title has another copy that stays available.",
+          "ru": "Часть экземпляров пропадает вместе с сюжетными локациями (дом Джейсона после главы 1, Starlet Motel после главы 2, квартира в Bayside после главы 3), но у каждого названия есть другой экземпляр, доступный всегда."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=magazine",
+          "filter": "feature=magazine (and feature=comics)"
+        },
+        {
+          "name": "GTABoss",
+          "url": "https://www.gtaboss.gg/gta-6/map?category=magazines-books-comics",
+          "filter": "category=magazines-books-comics"
+        }
+      ],
+      "layer": "collectibles",
+      "sources": [
+        {
+          "name": "PowerPyx – Magazines, Books & Comics",
+          "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+        },
+        {
+          "name": "GTABoss – Magazines, Books & Comics",
+          "url": "https://www.gtaboss.gg/gta-6/collectibles/magazines-books-comics"
+        },
+        {
+          "name": "Dexerto – Magazines, books and comics",
+          "url": "https://www.dexerto.com/wikis/gta-6/magazine-book-and-comic-locations/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        }
+      ]
+    },
+    {
+      "id": "messages-in-a-bottle",
+      "group": "collectible",
+      "name": {
+        "en": "Messages in a Bottle",
+        "ru": "Послания в бутылках"
+      },
+      "counts": [
+        {
+          "source": "GTABase",
+          "count": 6,
+          "what": "pins"
+        },
+        {
+          "source": "TheClick.gg",
+          "count": 6,
+          "what": "bottles"
+        },
+        {
+          "source": "GamesHorizon",
+          "count": 6,
+          "what": "bottles"
+        }
+      ],
+      "required100": {
+        "needed": false,
+        "rule": {
+          "en": "Not on the checklist; no reward.",
+          "ru": "В чек-листе нет; награды нет."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "No source reports anything missable.",
+          "ru": "Ни один источник не сообщает о пропускаемых."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=message-bottle",
+          "filter": "feature=message-bottle"
+        }
+      ],
+      "layer": "collectibles",
+      "sources": [
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "TheClick.gg – Messages in a bottle",
+          "url": "https://www.theclick.gg/?p=131488"
+        },
+        {
+          "name": "GamesHorizon – Messages in a bottle",
+          "url": "https://gameshorizon.com/guides/gta-6-all-6-messages-in-a-bottle-locations/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        }
+      ]
+    },
+    {
+      "id": "luxury-watches",
+      "group": "collectible",
+      "name": {
+        "en": "Luxury Watches",
+        "ru": "Элитные часы"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 34,
+          "what": "watches (29 located)"
+        },
+        {
+          "source": "Beebom",
+          "count": 34,
+          "what": "watches"
+        },
+        {
+          "source": "GTABase",
+          "count": 37,
+          "what": "pins"
+        },
+        {
+          "source": "Dexerto",
+          "count": 33,
+          "what": "watches"
+        }
+      ],
+      "required100": {
+        "needed": "partial",
+        "rule": {
+          "en": "Discover 70 of 79 Styles (13 Jason magazine styles + 15 Lucia magazine styles + 17 tattoo magazines + 34 luxury watches).",
+          "ru": "Открыть 70 из 79 стилей (13 журналов Джейсона + 15 журналов Лусии + 17 тату-журналов + 34 элитных часов)."
+        }
+      },
+      "missable": {
+        "any": null,
+        "note": {
+          "en": "One watch comes from a random encounter and another from a morning-only beach event; no source says either is permanently lost.",
+          "ru": "Одни часы дают за случайную встречу, другие — за утреннее событие на пляже; ни один источник не пишет, что их можно потерять навсегда."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=luxury-watch",
+          "filter": "feature=luxury-watch"
+        },
+        {
+          "name": "GTABoss",
+          "url": "https://www.gtaboss.gg/gta-6/map?category=luxury-watches",
+          "filter": "category=luxury-watches"
+        }
+      ],
+      "layer": "collectibles",
+      "sources": [
+        {
+          "name": "PowerPyx – Luxury Watches",
+          "url": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+        },
+        {
+          "name": "Beebom – Luxury watches",
+          "url": "https://beebom.com/gta-6-luxury-watches-locations/"
+        },
+        {
+          "name": "Dexerto – Watch locations",
+          "url": "https://www.dexerto.com/wikis/gta-6/watch-locations/"
+        },
+        {
+          "name": "PowerPyx – Styles",
+          "url": "https://www.powerpyx.com/gta-6-all-styles-locations/"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – collectibles hub",
+          "url": "https://www.gtaboss.gg/gta-6/collectibles"
+        }
+      ]
+    },
+    {
+      "id": "style-magazines",
+      "group": "collectible",
+      "name": {
+        "en": "Style Magazines (Jason styles, Lucia styles, tattoo magazines)",
+        "ru": "Журналы стилей (Джейсон, Лусия, тату)"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 45,
+          "what": "13 Jason + 15 Lucia + 17 tattoo"
+        },
+        {
+          "source": "GTABase",
+          "count": 45,
+          "what": "pins"
+        },
+        {
+          "source": "KeenGamer",
+          "count": 28,
+          "what": "Jason + Lucia only"
+        },
+        {
+          "source": "Beebom",
+          "count": 17,
+          "what": "tattoo magazines"
+        },
+        {
+          "source": "GTABoss",
+          "count": 32,
+          "what": "mapped (8 + 11 + 13)"
+        }
+      ],
+      "required100": {
+        "needed": "partial",
+        "rule": {
+          "en": "Discover 70 of 79 Styles (13 Jason magazine styles + 15 Lucia magazine styles + 17 tattoo magazines + 34 luxury watches).",
+          "ru": "Открыть 70 из 79 стилей (13 журналов Джейсона + 15 журналов Лусии + 17 тату-журналов + 34 элитных часов)."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "No source reports anything missable.",
+          "ru": "Ни один источник не сообщает о пропускаемых."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=style-magazine",
+          "filter": "feature=style-magazine"
+        },
+        {
+          "name": "GTABoss",
+          "url": "https://www.gtaboss.gg/gta-6/map?category=jason-magazine-styles,lucia-magazine-styles,magazine-tattoos",
+          "filter": "category=jason-magazine-styles,lucia-magazine-styles,magazine-tattoos"
+        }
+      ],
+      "layer": "collectibles",
+      "sources": [
+        {
+          "name": "PowerPyx – Styles",
+          "url": "https://www.powerpyx.com/gta-6-all-styles-locations/"
+        },
+        {
+          "name": "KeenGamer – Magazine Styles",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-all-magazine-style-locations/"
+        },
+        {
+          "name": "Beebom – Tattoo magazines",
+          "url": "https://beebom.com/gta-6-tattoo-magazine-locations/"
+        },
+        {
+          "name": "GTABoss – Discovered Styles",
+          "url": "https://www.gtaboss.gg/gta-6/collectibles/discovered-styles"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        }
+      ]
+    },
+    {
+      "id": "wymans-cars",
+      "group": "collectible",
+      "name": {
+        "en": "Wyman's Cars (classic car wrecks)",
+        "ru": "Машины Уаймана (обломки классических авто)"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 15,
+          "what": "wreck scans for 4 cars, plus a 5th car (Deviant) bought without scans"
+        },
+        {
+          "source": "GTABase",
+          "count": 15,
+          "what": "pins"
+        },
+        {
+          "source": "GTABoss",
+          "count": 15,
+          "what": "pins"
+        }
+      ],
+      "required100": {
+        "needed": false,
+        "rule": {
+          "en": "Not on the checklist (GTABoss FAQ).",
+          "ru": "В чек-листе нет (FAQ GTABoss)."
+        }
+      },
+      "missable": {
+        "any": true,
+        "note": {
+          "en": "Ultimate Edition only. Reported bug: the job may break if started around Chapter 4.",
+          "ru": "Только Ultimate Edition. Сообщают о баге: задание может сломаться, если начать его примерно в главе 4."
+        }
+      },
+      "unlock": {
+        "en": "Chapter 2, after collecting Wyman's Dominator buggy",
+        "ru": "Глава 2, после забора багги Dominator для Уаймана"
+      },
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=wyman-car",
+          "filter": "feature=wyman-car"
+        },
+        {
+          "name": "GTABoss",
+          "url": "https://www.gtaboss.gg/gta-6/map?category=wymans-cars",
+          "filter": "category=wymans-cars"
+        }
+      ],
+      "layer": "collectibles",
+      "sources": [
+        {
+          "name": "PowerPyx – Find Cars for Wyman",
+          "url": "https://www.powerpyx.com/gta-6-find-cars-for-wyman-walkthrough-all-wyman-car-locations/"
+        },
+        {
+          "name": "GTABase – Wyman's Classic Car Collection",
+          "url": "https://www.gtabase.com/side-missions/gta-6/wyman-s-classic-car-collection"
+        },
+        {
+          "name": "GTABoss – collectibles hub",
+          "url": "https://www.gtaboss.gg/gta-6/collectibles"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        }
+      ]
+    },
+    {
+      "id": "stunt-jumps",
+      "group": "activity",
+      "name": {
+        "en": "Stunt Jumps",
+        "ru": "Трюковые прыжки"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 130,
+          "what": ""
+        },
+        {
+          "source": "GTABase",
+          "count": 130,
+          "what": ""
+        },
+        {
+          "source": "GTABoss",
+          "count": 130,
+          "what": ""
+        }
+      ],
+      "required100": {
+        "needed": "partial",
+        "rule": {
+          "en": "Part of 'Complete 300 of 397 stunts' (stunt jumps + under the bridge + knife flights + BASE jumps).",
+          "ru": "Входит в «300 из 397 трюков» (прыжки + пролёты под мостами + knife flights + бейсджампинг)."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "No source reports anything missable.",
+          "ru": "Ни один источник не сообщает о пропускаемых."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=stunt-jumps",
+          "filter": "feature=stunt-jumps"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – GTA 6 guide index",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – locations by category",
+          "url": "https://www.gtaboss.gg/gta-6/map/locations"
+        }
+      ]
+    },
+    {
+      "id": "under-the-bridge",
+      "group": "activity",
+      "name": {
+        "en": "Under the Bridge",
+        "ru": "Пролёты под мостами"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 202,
+          "what": ""
+        },
+        {
+          "source": "GTABase",
+          "count": 202,
+          "what": ""
+        },
+        {
+          "source": "GTABoss",
+          "count": 200,
+          "what": ""
+        }
+      ],
+      "required100": {
+        "needed": "partial",
+        "rule": {
+          "en": "Part of 'Complete 300 of 397 stunts' (stunt jumps + under the bridge + knife flights + BASE jumps).",
+          "ru": "Входит в «300 из 397 трюков» (прыжки + пролёты под мостами + knife flights + бейсджампинг)."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "No source reports anything missable.",
+          "ru": "Ни один источник не сообщает о пропускаемых."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=under-the-bridge",
+          "filter": "feature=under-the-bridge"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – GTA 6 guide index",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – locations by category",
+          "url": "https://www.gtaboss.gg/gta-6/map/locations"
+        }
+      ]
+    },
+    {
+      "id": "knife-flights",
+      "group": "activity",
+      "name": {
+        "en": "Knife Flights",
+        "ru": "Knife Flights (пролёты на ребре крыла)"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 40,
+          "what": ""
+        },
+        {
+          "source": "GTABase",
+          "count": 40,
+          "what": ""
+        },
+        {
+          "source": "GTABoss",
+          "count": 40,
+          "what": ""
+        }
+      ],
+      "required100": {
+        "needed": "partial",
+        "rule": {
+          "en": "Part of 'Complete 300 of 397 stunts' (stunt jumps + under the bridge + knife flights + BASE jumps).",
+          "ru": "Входит в «300 из 397 трюков» (прыжки + пролёты под мостами + knife flights + бейсджампинг)."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "No source reports anything missable.",
+          "ru": "Ни один источник не сообщает о пропускаемых."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=knife-flight",
+          "filter": "feature=knife-flight"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – GTA 6 guide index",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – locations by category",
+          "url": "https://www.gtaboss.gg/gta-6/map/locations"
+        }
+      ]
+    },
+    {
+      "id": "base-jumps",
+      "group": "activity",
+      "name": {
+        "en": "BASE Jumps",
+        "ru": "Бейсджампинг"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 25,
+          "what": ""
+        },
+        {
+          "source": "GTABase",
+          "count": 25,
+          "what": ""
+        },
+        {
+          "source": "GTABoss",
+          "count": 25,
+          "what": ""
+        }
+      ],
+      "required100": {
+        "needed": "partial",
+        "rule": {
+          "en": "Part of 'Complete 300 of 397 stunts' (stunt jumps + under the bridge + knife flights + BASE jumps).",
+          "ru": "Входит в «300 из 397 трюков» (прыжки + пролёты под мостами + knife flights + бейсджампинг)."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "No source reports anything missable.",
+          "ru": "Ни один источник не сообщает о пропускаемых."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=base-jump",
+          "filter": "feature=base-jump"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – GTA 6 guide index",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – locations by category",
+          "url": "https://www.gtaboss.gg/gta-6/map/locations"
+        }
+      ]
+    },
+    {
+      "id": "random-events",
+      "group": "activity",
+      "name": {
+        "en": "Random Events",
+        "ru": "Случайные события"
+      },
+      "counts": [
+        {
+          "source": "GTABase",
+          "count": 560,
+          "what": "pins"
+        },
+        {
+          "source": "GTABoss",
+          "count": 535,
+          "what": "pins"
+        }
+      ],
+      "required100": {
+        "needed": false,
+        "rule": {
+          "en": "Not on the 100% Completion checklist.",
+          "ru": "Не входит в чек-лист 100%."
+        }
+      },
+      "missable": {
+        "any": null,
+        "note": {
+          "en": "Not stated.",
+          "ru": "Не указано."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=random-event",
+          "filter": "feature=random-event"
+        },
+        {
+          "name": "GTABoss",
+          "url": "https://www.gtaboss.gg/gta-6/map?category=random-events",
+          "filter": "category=random-events"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – locations by category",
+          "url": "https://www.gtaboss.gg/gta-6/map/locations"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        }
+      ]
+    },
+    {
+      "id": "easter-eggs",
+      "group": "activity",
+      "name": {
+        "en": "Easter Eggs",
+        "ru": "Пасхалки"
+      },
+      "counts": [
+        {
+          "source": "GTABase",
+          "count": 166,
+          "what": "pins"
+        }
+      ],
+      "required100": {
+        "needed": false,
+        "rule": {
+          "en": "Not on the 100% Completion checklist.",
+          "ru": "Не входит в чек-лист 100%."
+        }
+      },
+      "missable": {
+        "any": null,
+        "note": {
+          "en": "Not stated.",
+          "ru": "Не указано."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs",
+          "filter": "feature=easter-eggs"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        }
+      ]
+    },
+    {
+      "id": "parachute-pickups",
+      "group": "collectible",
+      "name": {
+        "en": "Parachute Pickups",
+        "ru": "Парашюты"
+      },
+      "counts": [
+        {
+          "source": "GTABase",
+          "count": 26,
+          "what": "pins"
+        },
+        {
+          "source": "GTABoss",
+          "count": 19,
+          "what": "pins"
+        }
+      ],
+      "required100": {
+        "needed": false,
+        "rule": {
+          "en": "Not on the 100% Completion checklist.",
+          "ru": "Не входит в чек-лист 100%."
+        }
+      },
+      "missable": {
+        "any": null,
+        "note": {
+          "en": "Not stated.",
+          "ru": "Не указано."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=parachuting",
+          "filter": "feature=parachuting"
+        },
+        {
+          "name": "GTABoss",
+          "url": "https://www.gtaboss.gg/gta-6/map?category=parachutes",
+          "filter": "category=parachutes"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – locations by category",
+          "url": "https://www.gtaboss.gg/gta-6/map/locations"
+        }
+      ]
+    },
+    {
+      "id": "safes",
+      "group": "robbery",
+      "name": {
+        "en": "Safes",
+        "ru": "Сейфы"
+      },
+      "counts": [
+        {
+          "source": "GTABase",
+          "count": 312,
+          "what": "pins"
+        },
+        {
+          "source": "GTABoss",
+          "count": 306,
+          "what": "pins"
+        }
+      ],
+      "required100": {
+        "needed": false,
+        "rule": {
+          "en": "No line of their own (bank, smash 'n' grab and gang-operation safes count inside those lines).",
+          "ru": "Отдельного пункта нет (сейфы банков, ювелирных и бандитских операций входят в эти пункты)."
+        }
+      },
+      "missable": {
+        "any": null,
+        "note": {
+          "en": "Not stated.",
+          "ru": "Не указано."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=safe",
+          "filter": "feature=safe"
+        },
+        {
+          "name": "GTABoss",
+          "url": "https://www.gtaboss.gg/gta-6/map?category=safes",
+          "filter": "category=safes"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – locations by category",
+          "url": "https://www.gtaboss.gg/gta-6/map/locations"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        }
+      ]
+    },
+    {
+      "id": "towable-atms",
+      "group": "robbery",
+      "name": {
+        "en": "Towable ATMs",
+        "ru": "Банкоматы для буксировки"
+      },
+      "counts": [
+        {
+          "source": "GTABase",
+          "count": 127,
+          "what": "pins"
+        },
+        {
+          "source": "GTABoss",
+          "count": 127,
+          "what": "pins"
+        }
+      ],
+      "required100": {
+        "needed": false,
+        "rule": {
+          "en": "Not on the 100% Completion checklist.",
+          "ru": "Не входит в чек-лист 100%."
+        }
+      },
+      "missable": {
+        "any": null,
+        "note": {
+          "en": "Not stated.",
+          "ru": "Не указано."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=towable-atm",
+          "filter": "feature=towable-atm"
+        },
+        {
+          "name": "GTABoss",
+          "url": "https://www.gtaboss.gg/gta-6/map?category=towable-atms",
+          "filter": "category=towable-atms"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – locations by category",
+          "url": "https://www.gtaboss.gg/gta-6/map/locations"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        }
+      ]
+    },
+    {
+      "id": "kitty-litter-labs",
+      "group": "robbery",
+      "name": {
+        "en": "Kitty Litter Labs",
+        "ru": "Лаборатории «кошачьего наполнителя»"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 14,
+          "what": "labs"
+        },
+        {
+          "source": "GTABase",
+          "count": 20,
+          "what": "pins"
+        },
+        {
+          "source": "GTABoss",
+          "count": 20,
+          "what": "pins"
+        }
+      ],
+      "required100": {
+        "needed": false,
+        "rule": {
+          "en": "No line of their own; Tyrone's lab jobs count toward the 100 optional tasks.",
+          "ru": "Отдельного пункта нет; задания Тайрона по лабораториям идут в 100 необязательных задач."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "Labs can still be destroyed after the story.",
+          "ru": "Лаборатории можно уничтожать и после сюжета."
+        }
+      },
+      "unlock": {
+        "en": "Chapter 3 mission Here, Kitty Kitty",
+        "ru": "Миссия главы 3 Here, Kitty Kitty"
+      },
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=kitty-litter-lab",
+          "filter": "feature=kitty-litter-lab"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – Kitty Litter Labs",
+          "url": "https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – locations by category",
+          "url": "https://www.gtaboss.gg/gta-6/map/locations"
+        }
+      ]
+    },
+    {
+      "id": "illegal-operations",
+      "group": "robbery",
+      "name": {
+        "en": "Illegal (Gang) Operations",
+        "ru": "Нелегальные операции банд"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 39,
+          "what": "operations of 9 gangs"
+        },
+        {
+          "source": "GTABase",
+          "count": 40,
+          "what": "pins"
+        },
+        {
+          "source": "GTABoss",
+          "count": 40,
+          "what": "pins"
+        }
+      ],
+      "required100": {
+        "needed": true,
+        "rule": {
+          "en": "Clear 39 of 39 gang operations.",
+          "ru": "Зачистить 39 из 39 операций."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "Not missable; missed valuables respawn after a long time.",
+          "ru": "Не пропускаются; несобранные ценности появляются снова через долгое время."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=gang-operation",
+          "filter": "feature=gang-operation"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – GTA 6 guide index",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – 100% completion guide",
+          "url": "https://gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – locations by category",
+          "url": "https://www.gtaboss.gg/gta-6/map/locations"
+        }
+      ]
+    },
+    {
+      "id": "smash-n-grabs",
+      "group": "robbery",
+      "name": {
+        "en": "Smash 'n' Grabs (jewelry stores and pawn shops)",
+        "ru": "Ограбления витрин (ювелирные и ломбарды)"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 35,
+          "what": "15 pawn shops + 20 jewelry stores"
+        },
+        {
+          "source": "GTABase",
+          "count": 35,
+          "what": "pins"
+        },
+        {
+          "source": "GTABoss",
+          "count": 32,
+          "what": "10 low-end + 8 high-end jewelry + 14 pawn shops"
+        }
+      ],
+      "required100": {
+        "needed": true,
+        "rule": {
+          "en": "Fully complete 34 of 35 (cases and back-room safe). GTABoss writes 34 of 34.",
+          "ru": "Полностью ограбить 34 из 35 (витрины и сейф в подсобке). У GTABoss — 34 из 34."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "No source reports anything missable.",
+          "ru": "Ни один источник не сообщает о пропускаемых."
+        }
+      },
+      "unlock": {
+        "en": "Pawn shops after Coffee Break (Ch. 2); jewelry stores after Yasmani's Jewelry Jobs (Ch. 3)",
+        "ru": "Ломбарды — после Coffee Break (гл. 2); ювелирные — после Yasmani's Jewelry Jobs (гл. 3)"
+      },
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=smash-n-grab",
+          "filter": "feature=smash-n-grab"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – Smash 'n' Grabs",
+          "url": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABoss – 100% completion checklist",
+          "url": "https://www.gtaboss.gg/gta-6/100-percent-completion-checklist"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – locations by category",
+          "url": "https://www.gtaboss.gg/gta-6/map/locations"
+        }
+      ]
+    },
+    {
+      "id": "fences",
+      "group": "robbery",
+      "name": {
+        "en": "Fences",
+        "ru": "Скупщики краденого"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 7,
+          "what": "fence contacts"
+        },
+        {
+          "source": "GTABase",
+          "count": 14,
+          "what": "pins"
+        },
+        {
+          "source": "GTABoss",
+          "count": 10,
+          "what": "pins"
+        }
+      ],
+      "required100": {
+        "needed": true,
+        "rule": {
+          "en": "Fence $100,000 narcotics, $100,000 jewelry, $250,000 marked bills and $200,000 in vehicles.",
+          "ru": "Сбыть наркотиков на $100 000, ювелирки на $100 000, меченых купюр на $250 000 и машин на $200 000."
+        }
+      },
+      "missable": {
+        "any": true,
+        "note": {
+          "en": "Brian and Donnie stop buying after Chapter 1; the other fences stay.",
+          "ru": "Брайан и Донни перестают скупать после главы 1; остальные остаются."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=fence",
+          "filter": "feature=fence"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – Fences",
+          "url": "https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – locations by category",
+          "url": "https://www.gtaboss.gg/gta-6/map/locations"
+        }
+      ]
+    },
+    {
+      "id": "banks",
+      "group": "robbery",
+      "name": {
+        "en": "Banks (bank jobs and vaults)",
+        "ru": "Банки (ограбления и хранилища)"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 22,
+          "what": "bank jobs, 8 of them with vaults"
+        },
+        {
+          "source": "GTABase",
+          "count": 22,
+          "what": "pins"
+        },
+        {
+          "source": "GTABoss",
+          "count": 22,
+          "what": "pins"
+        }
+      ],
+      "required100": {
+        "needed": true,
+        "rule": {
+          "en": "Complete 22 of 22 bank jobs and hit 8 of 8 vaults.",
+          "ru": "Выполнить 22 из 22 ограблений банков и 8 из 8 хранилищ."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "No source reports anything missable.",
+          "ru": "Ни один источник не сообщает о пропускаемых."
+        }
+      },
+      "unlock": {
+        "en": "Chapter 3 mission Credit Check; vaults need the Chapter 4 optional mission That's Where The Money Is...",
+        "ru": "Миссия главы 3 Credit Check; хранилища — после необязательной миссии главы 4 That's Where The Money Is..."
+      },
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=bank",
+          "filter": "feature=bank"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – GTA 6 guide index",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – 100% completion guide",
+          "url": "https://gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – locations by category",
+          "url": "https://www.gtaboss.gg/gta-6/map/locations"
+        }
+      ]
+    },
+    {
+      "id": "payday-loans",
+      "group": "robbery",
+      "name": {
+        "en": "Payday Loans",
+        "ru": "Микрозаймы (Payday Loans)"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 7,
+          "what": ""
+        },
+        {
+          "source": "GTABase",
+          "count": 7,
+          "what": ""
+        },
+        {
+          "source": "GTABoss",
+          "count": 7,
+          "what": ""
+        }
+      ],
+      "required100": {
+        "needed": true,
+        "rule": {
+          "en": "Complete 7 of 7.",
+          "ru": "Выполнить 7 из 7."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "No source reports anything missable.",
+          "ru": "Ни один источник не сообщает о пропускаемых."
+        }
+      },
+      "unlock": {
+        "en": "Chapter 3 mission Credit Check",
+        "ru": "Миссия главы 3 Credit Check"
+      },
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=payday-loan",
+          "filter": "feature=payday-loan"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – Collectible Guide / Progress Database",
+          "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – 100% completion guide",
+          "url": "https://gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – locations by category",
+          "url": "https://www.gtaboss.gg/gta-6/map/locations"
+        }
+      ]
+    },
+    {
+      "id": "stick-ups",
+      "group": "robbery",
+      "name": {
+        "en": "Stick Ups (stores)",
+        "ru": "Налёты на магазины"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 91,
+          "what": "stick-up targets"
+        },
+        {
+          "source": "GTABase",
+          "count": 73,
+          "what": "convenience-store pins (plus 14 liquor stores)"
+        }
+      ],
+      "required100": {
+        "needed": true,
+        "rule": {
+          "en": "Complete 50 of 91.",
+          "ru": "Выполнить 50 из 91."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "No source reports anything missable.",
+          "ru": "Ни один источник не сообщает о пропускаемых."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=convenience-store",
+          "filter": "feature=convenience-store"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – 100% completion guide",
+          "url": "https://gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        }
+      ]
+    },
+    {
+      "id": "brets-target-decks",
+      "group": "activity",
+      "name": {
+        "en": "Bret's Target Decks (hunting)",
+        "ru": "Охотничьи вышки Брета"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 15,
+          "what": ""
+        }
+      ],
+      "required100": {
+        "needed": true,
+        "rule": {
+          "en": "Complete 15 of 15 (Jason only).",
+          "ru": "Выполнить 15 из 15 (только Джейсон)."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "Jason only, from Chapter 2; still available after the story.",
+          "ru": "Только Джейсон, с главы 2; доступны и после сюжета."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=hunting",
+          "filter": "feature=hunting"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – GTA 6 guide index",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABoss – 100% completion checklist",
+          "url": "https://www.gtaboss.gg/gta-6/100-percent-completion-checklist"
+        }
+      ]
+    },
+    {
+      "id": "animals",
+      "group": "activity",
+      "name": {
+        "en": "Animals (study with binoculars)",
+        "ru": "Животные (изучение в бинокль)"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 255,
+          "what": "animals (incl. 9 unique Snapmatic animals and 35 fish)"
+        }
+      ],
+      "required100": {
+        "needed": "partial",
+        "rule": {
+          "en": "Study 100 of 255.",
+          "ru": "Изучить 100 из 255."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "No source reports anything missable.",
+          "ru": "Ни один источник не сообщает о пропускаемых."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=fishing",
+          "filter": "feature=fishing / feature=hunting"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – Collectible Guide / Progress Database",
+          "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        }
+      ]
+    },
+    {
+      "id": "basketball-hoops",
+      "group": "activity",
+      "name": {
+        "en": "Basketball Hoops",
+        "ru": "Баскетбольные кольца"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 100,
+          "what": ""
+        },
+        {
+          "source": "GTABase",
+          "count": 100,
+          "what": ""
+        },
+        {
+          "source": "GTABoss",
+          "count": 100,
+          "what": ""
+        }
+      ],
+      "required100": {
+        "needed": "partial",
+        "rule": {
+          "en": "Score at 90 of 100 different hoops.",
+          "ru": "Забить в 90 из 100 разных колец."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "No source reports anything missable.",
+          "ru": "Ни один источник не сообщает о пропускаемых."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=basketball",
+          "filter": "feature=basketball"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – Collectible Guide / Progress Database",
+          "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – locations by category",
+          "url": "https://www.gtaboss.gg/gta-6/map/locations"
+        }
+      ]
+    },
+    {
+      "id": "drone-races",
+      "group": "activity",
+      "name": {
+        "en": "Top Fun Drone Races",
+        "ru": "Гонки дронов Top Fun"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 42,
+          "what": "time trials at 14 locations"
+        },
+        {
+          "source": "GTABase",
+          "count": 42,
+          "what": ""
+        },
+        {
+          "source": "GTABoss",
+          "count": 42,
+          "what": ""
+        }
+      ],
+      "required100": {
+        "needed": true,
+        "rule": {
+          "en": "Complete 42 of 42.",
+          "ru": "Пройти 42 из 42."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "No source reports anything missable.",
+          "ru": "Ни один источник не сообщает о пропускаемых."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=drone-race",
+          "filter": "feature=drone-race"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – GTA 6 guide index",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – locations by category",
+          "url": "https://www.gtaboss.gg/gta-6/map/locations"
+        }
+      ]
+    },
+    {
+      "id": "unique-races",
+      "group": "activity",
+      "name": {
+        "en": "Unique Races",
+        "ru": "Уникальные гонки"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 40,
+          "what": ""
+        },
+        {
+          "source": "GTABase",
+          "count": 41,
+          "what": ""
+        },
+        {
+          "source": "GTABoss",
+          "count": 40,
+          "what": ""
+        }
+      ],
+      "required100": {
+        "needed": "partial",
+        "rule": {
+          "en": "Win 30 of 40.",
+          "ru": "Выиграть 30 из 40."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "No source reports anything missable.",
+          "ru": "Ни один источник не сообщает о пропускаемых."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=race",
+          "filter": "feature=race"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – GTA 6 guide index",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – locations by category",
+          "url": "https://www.gtaboss.gg/gta-6/map/locations"
+        }
+      ]
+    },
+    {
+      "id": "race-challenges",
+      "group": "activity",
+      "name": {
+        "en": "Race Challenges",
+        "ru": "Гоночные испытания"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 13,
+          "what": ""
+        },
+        {
+          "source": "GTABase",
+          "count": 13,
+          "what": ""
+        },
+        {
+          "source": "GTABoss",
+          "count": 13,
+          "what": ""
+        }
+      ],
+      "required100": {
+        "needed": "partial",
+        "rule": {
+          "en": "Earn 10 of 13 gold medals.",
+          "ru": "Получить 10 из 13 золотых медалей."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "No source reports anything missable.",
+          "ru": "Ни один источник не сообщает о пропускаемых."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=race-challenge",
+          "filter": "feature=race-challenge"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – Collectible Guide / Progress Database",
+          "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – locations by category",
+          "url": "https://www.gtaboss.gg/gta-6/map/locations"
+        }
+      ]
+    },
+    {
+      "id": "shooting-ranges",
+      "group": "activity",
+      "name": {
+        "en": "Shooting Ranges",
+        "ru": "Тиры"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 14,
+          "what": "ranges with 42 gold medals (index page says 12 locations)"
+        },
+        {
+          "source": "GTABase",
+          "count": 15,
+          "what": ""
+        },
+        {
+          "source": "GTABoss",
+          "count": 15,
+          "what": ""
+        }
+      ],
+      "required100": {
+        "needed": true,
+        "rule": {
+          "en": "Earn 42 of 42 gold medals.",
+          "ru": "Получить 42 из 42 золотых медалей."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "No source reports anything missable.",
+          "ru": "Ни один источник не сообщает о пропускаемых."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=shooting-range",
+          "filter": "feature=shooting-range"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – GTA 6 guide index",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi/"
+        },
+        {
+          "name": "PowerPyx – Collectible Guide / Progress Database",
+          "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – locations by category",
+          "url": "https://www.gtaboss.gg/gta-6/map/locations"
+        }
+      ]
+    },
+    {
+      "id": "video-games",
+      "group": "activity",
+      "name": {
+        "en": "Video Games (arcade)",
+        "ru": "Видеоигры (аркады)"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 4,
+          "what": "games"
+        },
+        {
+          "source": "GTABase",
+          "count": 31,
+          "what": "arcade machine pins"
+        },
+        {
+          "source": "GTABoss",
+          "count": 31,
+          "what": "arcade machine pins"
+        }
+      ],
+      "required100": {
+        "needed": true,
+        "rule": {
+          "en": "Play 4 of 4.",
+          "ru": "Сыграть во все 4."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "Temporarily unavailable during part of Chapter 2.",
+          "ru": "Временно недоступны в части главы 2."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=arcade",
+          "filter": "feature=arcade"
+        },
+        {
+          "name": "GTABoss",
+          "url": "https://www.gtaboss.gg/gta-6/map?category=arcade-machines",
+          "filter": "category=arcade-machines"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – GTA 6 guide index",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – locations by category",
+          "url": "https://www.gtaboss.gg/gta-6/map/locations"
+        }
+      ]
+    },
+    {
+      "id": "pool",
+      "group": "activity",
+      "name": {
+        "en": "Pool Opponents",
+        "ru": "Соперники в бильярде"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 7,
+          "what": "opponents"
+        },
+        {
+          "source": "GTABase",
+          "count": 17,
+          "what": "pool table pins"
+        },
+        {
+          "source": "GTABoss",
+          "count": 17,
+          "what": "pool pins"
+        }
+      ],
+      "required100": {
+        "needed": "partial",
+        "rule": {
+          "en": "Defeat 5 of 7.",
+          "ru": "Обыграть 5 из 7."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "No source reports anything missable.",
+          "ru": "Ни один источник не сообщает о пропускаемых."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=pool",
+          "filter": "feature=pool"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – Collectible Guide / Progress Database",
+          "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – locations by category",
+          "url": "https://www.gtaboss.gg/gta-6/map/locations"
+        }
+      ]
+    },
+    {
+      "id": "mini-golf",
+      "group": "activity",
+      "name": {
+        "en": "Mini Golf",
+        "ru": "Мини-гольф"
+      },
+      "counts": [
+        {
+          "source": "GTABase",
+          "count": 3,
+          "what": ""
+        },
+        {
+          "source": "GTABoss",
+          "count": 3,
+          "what": ""
+        }
+      ],
+      "required100": {
+        "needed": "partial",
+        "rule": {
+          "en": "Play 2 of 3 mini-golf courses (full golf courses do not count).",
+          "ru": "Сыграть на 2 из 3 полей мини-гольфа (большой гольф не считается)."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "No source reports anything missable.",
+          "ru": "Ни один источник не сообщает о пропускаемых."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=mini-golf",
+          "filter": "feature=mini-golf"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – 100% completion guide",
+          "url": "https://gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – locations by category",
+          "url": "https://www.gtaboss.gg/gta-6/map/locations"
+        }
+      ]
+    },
+    {
+      "id": "challenges",
+      "group": "activity",
+      "name": {
+        "en": "Challenges",
+        "ru": "Испытания"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 80,
+          "what": ""
+        }
+      ],
+      "required100": {
+        "needed": "partial",
+        "rule": {
+          "en": "Complete 70 of 80.",
+          "ru": "Выполнить 70 из 80."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "No source reports anything missable.",
+          "ru": "Ни один источник не сообщает о пропускаемых."
+        }
+      },
+      "unlock": null,
+      "maps": [],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – GTA 6 guide index",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        }
+      ]
+    },
+    {
+      "id": "vehicles",
+      "group": "discovery",
+      "name": {
+        "en": "Vehicles (WAiNK scans)",
+        "ru": "Транспорт (сканы WAiNK)"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 277,
+          "what": "base models (+280 standout)"
+        },
+        {
+          "source": "GTABase",
+          "count": 262,
+          "what": "standout vehicle pins"
+        },
+        {
+          "source": "GTABoss",
+          "count": 282,
+          "what": "standout vehicle pins"
+        }
+      ],
+      "required100": {
+        "needed": "partial",
+        "rule": {
+          "en": "Scan 200 of 277 base models; standout vehicles do not count.",
+          "ru": "Отсканировать 200 из 277 базовых моделей; особые машины не считаются."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "No source reports anything missable.",
+          "ru": "Ни один источник не сообщает о пропускаемых."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle",
+          "filter": "feature=standout-vehicle"
+        },
+        {
+          "name": "GTABoss",
+          "url": "https://www.gtaboss.gg/gta-6/map?category=standout-vehicles",
+          "filter": "category=standout-vehicles"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – Collectible Guide / Progress Database",
+          "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/"
+        },
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "GTABoss – locations by category",
+          "url": "https://www.gtaboss.gg/gta-6/map/locations"
+        }
+      ]
+    },
+    {
+      "id": "standard-weapons",
+      "group": "discovery",
+      "name": {
+        "en": "Standard-issue Weapons",
+        "ru": "Стандартное оружие"
+      },
+      "counts": [
+        {
+          "source": "PowerPyx",
+          "count": 66,
+          "what": "53 guns + 9 melee + 4 explosives"
+        },
+        {
+          "source": "GTABase",
+          "count": 61,
+          "what": "weapon pickup pins"
+        }
+      ],
+      "required100": {
+        "needed": "partial",
+        "rule": {
+          "en": "Find 50 of 66.",
+          "ru": "Найти 50 из 66."
+        }
+      },
+      "missable": {
+        "any": false,
+        "note": {
+          "en": "No source reports anything missable.",
+          "ru": "Ни один источник не сообщает о пропускаемых."
+        }
+      },
+      "unlock": null,
+      "maps": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=weapon-spawn",
+          "filter": "feature=weapon-spawn"
+        }
+      ],
+      "layer": null,
+      "sources": [
+        {
+          "name": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "name": "GTABase – interactive map (category list and counts)",
+          "url": "https://www.gtabase.com/gta-6/map/"
+        }
+      ]
+    }
+  ]
+}

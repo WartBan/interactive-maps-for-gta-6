@@ -169,5 +169,6 @@
   "kind.melee": "melee",
   "ch.only": "chapter {n} only",
   "pos.county": "Very approximate: the area is not on the map, so the marker sits in {c}.",
-  "pos.basis": "Approximate, placed by hand from the description: \"{b}\"."
+  "pos.basis": "Approximate, placed by hand from the description: \"{b}\".",
+  "filter.labels": "Map labels in my language"
 }

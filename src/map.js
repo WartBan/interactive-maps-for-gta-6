@@ -17,7 +17,7 @@ export class MapView {
     this.n = 0; this.xs = new Float32Array(0); this.ys = new Float32Array(0); this.layer = new Uint8Array(0);
     this.subset = new Uint32Array(0); this.state = new Uint8Array(0); this.styles = [];
     this.cluster = new ClusterIndex(46); this.grid = null;
-    this.route = null; this.selected = -1; this.hover = -1;
+    this.route = null; this.selected = -1; this.hover = -1; this.labels = [];
     this.hits = { x: new Float32Array(4096), y: new Float32Array(4096), r: new Float32Array(4096), k: new Uint8Array(4096), id: new Int32Array(4096), n: 0 };
     this.frameMs = new Float32Array(240); this.frameI = 0; this.frames = 0;
     this.onPick = null; this.onView = null; this.onHover = null; this.onClusterPick = null;
@@ -41,6 +41,9 @@ export class MapView {
   }
   setState(i, v) { if (this.state[i] !== v) { this.state[i] = v; this.needs = true; } }
   setRoute(r) { this.route = r; this.needs = true; }
+  // Place names drawn by us in the chosen language. Each covers the label printed
+  // on the poster (box pw x ph in world units) so other languages stay readable.
+  setLabels(list) { this.labels = list || []; this.needs = true; }
   select(i) { this.selected = i; this.needs = true; }
 
   // ---------- base map ----------
@@ -206,6 +209,7 @@ export class MapView {
     const [vx0, vy0] = this.toWorld(0, 0), [vx1, vy1] = this.toWorld(css.w, css.h);
     this.drawBase(vx0, vy0, vx1, vy1);
     this.hits.n = 0;
+    this.drawLabels(vx0, vy0, vx1, vy1);
     this.drawRoute();
     this.drawMarkers(vx0, vy0, vx1, vy1, t0);
     const ms = performance.now() - t0;
@@ -251,6 +255,39 @@ export class MapView {
         ctx.drawImage(t.img, dx, dy, tw + .5, th + .5);
       }
     }
+  }
+  drawLabels(vx0, vy0, vx1, vy1) {
+    const { ctx, cam } = this, s = cam.s, L = this.labels;
+    if (!L.length) return;
+    const SPEC = {
+      xl: { min: 0, max: 1.1, font: '800 FPXpx Unbounded,Onest,system-ui,sans-serif', size: Math.min(26, Math.max(12, 64 * s * .55)), up: true },
+      l: { min: .28, max: 99, font: '800 FPXpx Onest,system-ui,sans-serif', size: Math.min(20, Math.max(11, 42 * s * .6)), up: false },
+      s: { min: .55, max: 99, font: '700 FPXpx Onest,system-ui,sans-serif', size: Math.min(15, Math.max(10, 24 * s * .75)), up: false }
+    };
+    const taken = [];
+    ctx.save(); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    for (const lb of L) {
+      const sp = SPEC[lb.ls] || SPEC.s;
+      if (s < sp.min || s > sp.max) continue;
+      if (lb.x < vx0 - 300 || lb.x > vx1 + 300 || lb.y < vy0 - 100 || lb.y > vy1 + 100) continue;
+      const [sx, sy] = this.toScreen(lb.x, lb.y);
+      ctx.font = sp.font.replace('FPX', sp.size.toFixed(1));
+      const text = sp.up ? lb.text.toUpperCase() : lb.text;
+      const tw = ctx.measureText(text).width;
+      const w = Math.max(tw + 14, lb.cover ? lb.pw * s : 0), h = Math.max(sp.size + 8, lb.cover ? lb.ph * s : 0);
+      const box = [sx - w / 2, sy - h / 2, sx + w / 2, sy + h / 2];
+      if (taken.some(b => box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1])) continue;
+      taken.push(box);
+      if (lb.cover) {
+        ctx.fillStyle = 'rgba(20,10,38,.8)';
+        ctx.beginPath(); ctx.roundRect(box[0], box[1], w, h, Math.min(10, h / 2)); ctx.fill();
+      }
+      ctx.lineJoin = 'round'; ctx.lineWidth = 4; ctx.strokeStyle = 'rgba(20,10,38,.9)';
+      ctx.strokeText(text, sx, sy + .5);
+      ctx.fillStyle = lb.ls === 'xl' ? '#ffd166' : '#ffffff';
+      ctx.fillText(text, sx, sy + .5);
+    }
+    ctx.restore();
   }
   drawRoute() {
     const r = this.route; if (!r || r.pts.length < 1) return;
