@@ -386,6 +386,21 @@ function openCard(it, noFly) {
     }
     card.append(gl, gc);
   }
+  // "Exact spot": the same item on another map (link only)
+  const ex = db.exact[it.id];
+  if (ex && !masked) {
+    const box = el('div', 'exact');
+    const urls = (Array.isArray(ex.u) ? ex.u : [ex.u]).filter(u => /^https:\/\//.test(u));
+    const link = (u, txt, cls) => { const a = el('a', cls, txt); a.href = u; a.target = '_blank'; a.rel = 'noopener'; return a; };
+    if (ex.q === 'candidates') {
+      box.append(el('span', 'lay', t('card.exactCands', { n: urls.length, s: db.exactSite })));
+      urls.forEach((u, k) => box.append(link(u, `${k + 1} ↗`, 'btn exbtn')));
+    } else {
+      box.append(link(urls[0], t(ex.q === 'category' ? 'card.exactCat' : ex.q === 'site' ? 'card.exactSite' : 'card.exact', { s: db.exactSite }) + ' ↗', 'btn exbtn' + (ex.q === 'category' ? '' : ' hot')));
+      if (ex.q === 'category') box.append(el('span', 'lay', t('card.exactCatNote')));
+    }
+    card.append(box);
+  }
   const acts = el('div', 'acts');
   const mk = (key, on, fn, hot) => { const b = el('button', 'btn' + (on ? ' on' : '') + (hot ? ' hot' : ''), t(key)); b.onclick = fn; acts.append(b); return b; };
   mk(s.found[it.id] ? 'card.unfound' : 'card.found', !!s.found[it.id], () => setFound(it, !S().found[it.id]), !s.found[it.id]);

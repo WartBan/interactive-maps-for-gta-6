@@ -7,7 +7,7 @@
 // full-resolution file, your own tiles) is lined up with `fit`: the pixel box in
 // that image where the reference frame's corners (0,0) and (1,1) fall.
 export const CONFIG = {
-  version: '0.2.0',
+  version: '0.2.1',
   map: {
     ref: { w: 2805, h: 3840 },
     // Tried in order; the first one that loads is used.

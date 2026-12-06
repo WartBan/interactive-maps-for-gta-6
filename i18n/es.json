@@ -213,5 +213,10 @@
   "reset.chapterNote": "Por capítulo solo se reinicia lo que tiene capítulo indicado.",
   "card.when": "Cuándo",
   "card.ifMissed": "Si te lo pierdes",
-  "map.src.hosted-tiles": "Mapa: el mapa oficial de Rockstar a resolución completa (teselas del proyecto)."
+  "map.src.hosted-tiles": "Mapa: el mapa oficial de Rockstar a resolución completa (teselas del proyecto).",
+  "card.exact": "Lugar exacto en {s}",
+  "card.exactSite": "Punto de buceo en {s}",
+  "card.exactCat": "Categoría en {s}",
+  "card.exactCatNote": "No hay coincidencia clara en {s}: se abre la categoría entera.",
+  "card.exactCands": "Lugar exacto en {s}: uno de {n} puntos con la misma referencia"
 }
