@@ -52,7 +52,7 @@ export class MapView {
     img.src = url;
     await img.decode();
     this.base = { kind: 'image', img, rect: this.rectFor(img.naturalWidth, img.naturalHeight, fit) };
-    this.needs = true;
+    this.clampCam(); this.needs = true;
   }
   // io (optional): { readText(path), urlFor(path) } to read tiles from disk or a picked folder.
   async setBaseTiles(metaUrl, io) {
@@ -97,12 +97,15 @@ export class MapView {
 
   // ---------- camera ----------
   fitScale() { return Math.min(this.css.w / this.W, this.css.h / this.H) * .96; }
+  // Never magnify the map image past 2x its real pixels: beyond that it only gets blurrier.
+  maxS() { return this.base ? Math.min(S_MAX, 2 / this.base.rect.kx) : S_MAX; }
+  rawS() { return Math.min(S_RAW, this.maxS() * .8); }
   fitAll() { this.cam = { x: this.W / 2, y: this.H / 2, s: this.fitScale() }; this.changed(); }
   toScreen(x, y) { const c = this.cam; return [(x - c.x) * c.s + this.css.w / 2, (y - c.y) * c.s + this.css.h / 2]; }
   toWorld(sx, sy) { const c = this.cam; return [(sx - this.css.w / 2) / c.s + c.x, (sy - this.css.h / 2) / c.s + c.y]; }
   clampCam() {
     const c = this.cam, fs = this.fitScale();
-    c.s = Math.min(S_MAX, Math.max(fs * .7, c.s));
+    c.s = Math.min(this.maxS(), Math.max(fs * .7, c.s));
     const mx = this.css.w / 2 / c.s, my = this.css.h / 2 / c.s;
     c.x = Math.min(this.W + mx * .5, Math.max(-mx * .5, c.x));
     c.y = Math.min(this.H + my * .5, Math.max(-my * .5, c.y));
@@ -114,7 +117,7 @@ export class MapView {
     this.cam.x += wx - nx; this.cam.y += wy - ny; this.clampCam(); this.changed();
   }
   flyTo(x, y, s, ms = 420) {
-    const from = { ...this.cam }, to = { x, y, s: Math.min(S_MAX, s ?? Math.max(this.cam.s, 2)) };
+    const from = { ...this.cam }, to = { x, y, s: Math.min(this.maxS(), s ?? Math.max(this.cam.s, 2)) };
     if (reduceMotion) { this.cam = to; this.clampCam(); this.changed(); return; }
     const t0 = performance.now();
     this.anim = (now) => {
@@ -344,7 +347,7 @@ export class MapView {
       ctx.drawImage(spr, sx - spr.width / dpr / 2, sy - spr.height / dpr / 2, spr.width / dpr, spr.height / dpr);
       this.addHit(sx, sy, half, 0, i);
     };
-    if (cam.s >= S_RAW) {
+    if (cam.s >= this.rawS()) {
       this.grid.query(X0, Y0, X1, Y1, drawPoint);
     } else {
       const s0 = this.fitScale();

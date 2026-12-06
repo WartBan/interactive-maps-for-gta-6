@@ -213,5 +213,5 @@
   "reset.chapterNote": "A chapter reset only touches items with a stated chapter.",
   "card.when": "When",
   "card.ifMissed": "If you miss it",
-  "check.names": "Mission titles are shown in English."
+  "map.src.hosted-tiles": "Map: Rockstar's official map in full resolution (project tiles)."
 }

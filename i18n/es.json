@@ -213,5 +213,5 @@
   "reset.chapterNote": "Por capítulo solo se reinicia lo que tiene capítulo indicado.",
   "card.when": "Cuándo",
   "card.ifMissed": "Si te lo pierdes",
-  "check.names": "Los títulos de misión van en inglés hasta confirmar la traducción oficial."
+  "map.src.hosted-tiles": "Mapa: el mapa oficial de Rockstar a resolución completa (teselas del proyecto)."
 }

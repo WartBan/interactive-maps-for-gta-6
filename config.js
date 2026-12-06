@@ -16,6 +16,9 @@ export const CONFIG = {
       { id: 'local-tiles', type: 'tiles', meta: 'map-local/tiles/meta.json' },
       // A single local image (any size of the same map)
       { id: 'local-image', type: 'image', url: 'map-local/leonida.jpg', fit: null },
+      // The official printable map cut into tiles, hosted in its own repository so a takedown
+      // touches only the image: https://github.com/WartBan/gta6-map-tiles
+      { id: 'hosted-tiles', type: 'tiles', meta: 'https://wartban.github.io/gta6-map-tiles/tiles/meta.json' },
       // Rockstar's own hosted preview (not copied: loaded straight from Rockstar)
       {
         id: 'rockstar',

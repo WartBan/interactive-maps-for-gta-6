@@ -311,7 +311,7 @@ function itemRow(it, cls) {
   return b;
 }
 function kindName(k) { const s = t('kind.' + k); return s === 'kind.' + k ? k : s; }
-function maxUsefulZoom() { const b = map.base; if (!b) return 2; return b.kind === 'tiles' ? 8 : Math.max(1.5, 2 * b.rect.iw / CONFIG.map.ref.w); }
+function maxUsefulZoom() { return map.maxS() * .8; }
 function deadlineText(it) {
   const d = it.deadline; if (!d || !d.mission) return '';
   return t(d.when === 'during' ? 'dl.during' : 'dl.before', { m: missionName(d.mission, getLang()) });
@@ -500,7 +500,6 @@ function renderChecklist() {
   const p = ponrText(chapterInfo(ch));
   const head = $('checkHead'); head.replaceChildren(el('h3', 'sub', t('check.title', { n: ch })), el('p', 'hint', p && p.mission ? t('check.hint', { m: p.mission }) : t('check.hintNo')));
   if (p && p.note) head.append(el('p', 'hint', p.note));
-  head.append(el('p', 'hint', t('check.names')));
   if (p && p.locks && p.locks.length) { const ul = el('ul', 'hint'); ul.style.paddingLeft = '18px'; for (const x of p.locks) ul.append(el('li', null, x)); head.append(el('div', 'lay', t('check.locks')), ul); }
   const items = db.items.filter(it => losesThisChapter(it, ch)).sort((a, b) => (S().found[a.id] ? 1 : 0) - (S().found[b.id] ? 1 : 0) || (a._layer - b._layer) || mtext(a).title.localeCompare(mtext(b).title));
   if (!checkList) checkList = new VList($('checkList'), 50, (it) => {
