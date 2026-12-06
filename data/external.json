@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "items": [
+    { "id": "gtabase-unique", "site": "GTABase", "url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon", "name": { "ru": "Все уникальное оружие (122)", "en": "All unique weapons (122)", "es": "Todas las armas únicas (122)", "zh": "全部独特武器（122）" } },
+    { "id": "gtaboss-cards", "site": "GTABoss", "url": "https://www.gtaboss.gg/gta-6/map?category=collectible-cards", "name": { "ru": "Карточки на карте (фильтр County)", "en": "Cards on the map (County filter)", "es": "Cartas en el mapa (filtro County)", "zh": "地图上的卡牌（County 筛选）" } },
+    { "id": "gtaboss-mags", "site": "GTABoss", "url": "https://www.gtaboss.gg/gta-6/map?category=magazines-books-comics", "name": { "ru": "Журналы, книги, комиксы", "en": "Magazines, books, comics", "es": "Revistas, libros, cómics", "zh": "杂志、书籍、漫画" } },
+    { "id": "gtaboss-kenton", "site": "GTABoss", "url": "https://www.gtaboss.gg/gta-6/map?category=kentons-treasures", "name": { "ru": "Сокровища Кентона", "en": "Kenton's treasures", "es": "Tesoros de Kenton", "zh": "Kenton 的宝藏" } },
+    { "id": "gtaboss-flamingos", "site": "GTABoss", "url": "https://www.gtaboss.gg/gta-6/map?category=cocaine-flamingos", "name": { "ru": "Кокаиновые фламинго", "en": "Cocaine flamingos", "es": "Flamencos de cocaína", "zh": "可卡因火烈鸟" } },
+    { "id": "gtaboss-waink", "site": "GTABoss", "url": "https://www.gtaboss.gg/gta-6/map?category=waink-curiosities", "name": { "ru": "WAiNK: диковинки", "en": "WAiNK curiosities", "es": "WAiNK: curiosidades", "zh": "WAiNK 奇物" } },
+    { "id": "gtabase-stunts", "site": "GTABase", "url": "https://www.gtabase.com/gta-6/map/?feature=stunt-jump", "name": { "ru": "Трюковые прыжки (130)", "en": "Stunt jumps (130)", "es": "Saltos acrobáticos (130)", "zh": "特技跳跃（130）" } },
+    { "id": "gtabase-fences", "site": "GTABase", "url": "https://www.gtabase.com/gta-6/map/?feature=fence", "name": { "ru": "Скупщики", "en": "Fences", "es": "Peristas", "zh": "销赃商" } },
+    { "id": "gtabase-eggs", "site": "GTABase", "url": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs", "name": { "ru": "Пасхалки (166)", "en": "Easter eggs (166)", "es": "Easter eggs (166)", "zh": "彩蛋（166）" } },
+    { "id": "gtabase-atm", "site": "GTABase", "url": "https://www.gtabase.com/gta-6/map/?feature=atm", "name": { "ru": "Банкоматы", "en": "ATMs", "es": "Cajeros", "zh": "ATM" } },
+    { "id": "finalboss-cards", "site": "FinalBoss", "url": "https://finalboss.io/game/gta-6/map/collectible-cards", "name": { "ru": "Карточки (фильтр Area)", "en": "Cards (Area filter)", "es": "Cartas (filtro Area)", "zh": "卡牌（Area 筛选）" } },
+    { "id": "vicecity-app", "site": "vice-city.app", "url": "https://vice-city.app/map", "name": { "ru": "Самая полная фан-карта (6 800+ точек)", "en": "Largest fan map (6,800+ pins)", "es": "Mapa de fans más completo (6.800+)", "zh": "最全的粉丝地图（6800+ 点）" } }
+  ]
+}

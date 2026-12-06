@@ -1,0 +1,1527 @@
+{
+ "layer": "missables",
+ "version": 1,
+ "items": [
+  {
+   "id": "mis-ch1-family-savings",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "money",
+   "deadline": {
+    "mission": "Tourist Trap",
+    "when": "before"
+   },
+   "text": {
+    "en": {
+     "title": "Put up to $5,000 into Family Savings",
+     "where": "BuckMe app",
+     "how": "BuckMe > Checking Account > Buck Yourself. Only Family Savings carries into chapter 2 (up to $5,000, cannot be withdrawn).",
+     "note": "Cash and the whole Checking balance are lost, not just the amount above $5,000."
+    },
+    "ru": {
+     "title": "Перевести до $5,000 на Family Savings",
+     "where": "приложение BuckMe",
+     "how": "BuckMe → Checking Account → Buck Yourself. Во 2-ю главу переходит только Family Savings (до $5,000, снять нельзя).",
+     "note": "Сгорают наличные и весь Checking, а не только сумма сверх $5,000."
+    }
+   },
+   "src": [
+    {
+     "name": "KeenGamer: carry-over",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-lost-money-what-carries-over-and-how-to-get-it-back/"
+    },
+    {
+     "name": "Output Lag",
+     "url": "https://outputlag.com/guides/gta-6-missables/"
+    },
+    {
+     "name": "KeenGamer",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-save-slots",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "disputed",
+   "char": null,
+   "kind": "other",
+   "deadline": {
+    "mission": "Tourist Trap",
+    "when": "before"
+   },
+   "text": {
+    "en": {
+     "title": "Two manual saves in separate slots",
+     "where": "Pause menu",
+     "how": "There is no story mission replay. Save before Recalibration and again before accepting the call that starts Tourist Trap.",
+     "note": "Guides differ on which of the two is the right moment, so make both."
+    },
+    "ru": {
+     "title": "Два ручных сохранения в разных слотах",
+     "where": "меню паузы",
+     "how": "Перезапуска сюжетных миссий нет. Сохраниться перед Recalibration и ещё раз перед звонком, с которого начинается Tourist Trap.",
+     "note": "Гайды расходятся, какой момент правильный, поэтому сделайте оба."
+    }
+   },
+   "src": [
+    {
+     "name": "KeenGamer",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/"
+    },
+    {
+     "name": "Beebom",
+     "url": "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+    },
+    {
+     "name": "Output Lag",
+     "url": "https://outputlag.com/guides/gta-6-missables/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-floor-stash",
+   "layer": "missables",
+   "county": "mariana",
+   "area": "jasons-house",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "money",
+   "deadline": {
+    "mission": "Tourist Trap",
+    "when": "before"
+   },
+   "text": {
+    "en": {
+     "title": "Floorboard cash stash",
+     "where": "Jason's bedroom, under a floorboard",
+     "how": "Take the cash and move it to Family Savings or spend it on weapons.",
+     "note": "No source states the $1,000 amount some summaries give."
+    },
+    "ru": {
+     "title": "Наличные в тайнике под половицей",
+     "where": "спальня Джейсона, под половицей",
+     "how": "Забрать и положить на Family Savings или потратить на оружие.",
+     "note": "Сумму $1,000 ни один источник не называет."
+    }
+   },
+   "src": [
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+    },
+    {
+     "name": "KeenGamer",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/"
+    },
+    {
+     "name": "Output Lag",
+     "url": "https://outputlag.com/guides/gta-6-missables/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-lost-drugs",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "money",
+   "deadline": {
+    "mission": "Swamped",
+    "when": "before"
+   },
+   "text": {
+    "en": {
+     "title": "Find the Lost Drugs (4 packages)",
+     "where": "Around Mariana County",
+     "how": "Phone call after Down to Earth. Sell the four packages to a fence, up to $3,400.",
+     "note": "Donnie stops fencing after Swamped; the job itself closes by Clear Skies or Tourist Trap."
+    },
+    "ru": {
+     "title": "Find the Lost Drugs: четыре пакета",
+     "where": "по Mariana County",
+     "how": "Звонок после Down to Earth. Продать четыре пакета скупщику, до $3,400.",
+     "note": "Донни перестаёт скупать после Swamped; задание закрывается к Clear Skies или Tourist Trap."
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom",
+     "url": "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+    },
+    {
+     "name": "KeenGamer",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/"
+    },
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-donnie-lost-drugs",
+   "layer": "missables",
+   "county": "mariana",
+   "area": "corsair-key",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "single",
+   "char": null,
+   "kind": "money",
+   "deadline": {
+    "mission": "Tourist Trap",
+    "when": "before"
+   },
+   "text": {
+    "en": {
+     "title": "Donnie's Lost Drugs",
+     "where": "Donnie's sunken boat off Corsair Key",
+     "how": "After Don Gone, search the sunken boat. About $1,200.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Donnie's Lost Drugs",
+     "where": "затонувшая лодка Донни у Corsair Key",
+     "how": "После Don Gone осмотреть затонувшую лодку. Около $1,200.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-parrot-stash",
+   "layer": "missables",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "money",
+   "deadline": {
+    "mission": "Tourist Trap",
+    "when": "before"
+   },
+   "text": {
+    "en": {
+     "title": "Stash behind Three Sheets Liquor",
+     "where": "Behind the liquor store, by the parrot cages",
+     "how": "About $1,300. Shirley's rum errand leads there.",
+     "note": "Screen Rant is unsure the stash is missable."
+    },
+    "ru": {
+     "title": "Тайник за Three Sheets Liquor",
+     "where": "за магазином, у клеток с попугаями",
+     "how": "Около $1,300. Туда ведёт поручение с ромом для Ширли.",
+     "note": "Screen Rant не уверен, что тайник пропадает."
+    }
+   },
+   "src": [
+    {
+     "name": "Output Lag",
+     "url": "https://outputlag.com/guides/gta-6-missables/"
+    },
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-brian-bag",
+   "layer": "missables",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "single",
+   "char": null,
+   "kind": "money",
+   "deadline": {
+    "mission": "Tourist Trap",
+    "when": "before"
+   },
+   "text": {
+    "en": {
+     "title": "Money from Brian's bag",
+     "where": "Mailbox",
+     "how": "Arrives in the mailbox after Brian's next mission (usually Hey Arnold!).",
+     "note": ""
+    },
+    "ru": {
+     "title": "Деньги из сумки Брайана",
+     "where": "почтовый ящик",
+     "how": "Приходят в ящик после следующей миссии Брайана (обычно Hey Arnold!).",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Output Lag",
+     "url": "https://outputlag.com/guides/gta-6-missables/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-trailer-cash",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "money",
+   "deadline": {
+    "mission": "Gone Fishing",
+    "when": "during"
+   },
+   "text": {
+    "en": {
+     "title": "Cash in the Kingfishers' camp trailer",
+     "where": "White and red trailer at the camp",
+     "how": "During Gone Fishing, search the trailer before leaving.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Наличные в трейлере лагеря Kingfishers",
+     "where": "бело-красный трейлер в лагере",
+     "how": "В миссии Gone Fishing обыскать трейлер до ухода.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/grand-theft-auto-vi-what-to-do-before-chapter-2-missables-guide"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-ultimate-items",
+   "layer": "missables",
+   "county": "mariana",
+   "area": "jasons-house",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "vehicle",
+   "deadline": {
+    "mission": "Tourist Trap",
+    "when": "before"
+   },
+   "text": {
+    "en": {
+     "title": "Ultimate Edition: Enduro, kayak, Retro Build",
+     "where": "Under Jason's house, by the water; Coastal Auto Care",
+     "how": "The Dinka Enduro and the Crest kayak vanish when the chapter ends. The free Retro Build goes on the Ganado at Coastal Auto Care (Pro Builds).",
+     "note": "Jason's car and its mods do not carry over either."
+    },
+    "ru": {
+     "title": "Ultimate Edition: мотоцикл, каяк, Retro Build",
+     "where": "под домом Джейсона, у воды; Coastal Auto Care",
+     "how": "Dinka Enduro и каяк Crest исчезают с концом главы. Retro Build для Ganado бесплатно ставится в Coastal Auto Care (Pro Builds).",
+     "note": "Машина Джейсона и её тюнинг тоже не переходят."
+    }
+   },
+   "src": [
+    {
+     "name": "Output Lag",
+     "url": "https://outputlag.com/guides/gta-6-missables/"
+    },
+    {
+     "name": "KeenGamer",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/"
+    },
+    {
+     "name": "KeenGamer: carry-over",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-lost-money-what-carries-over-and-how-to-get-it-back/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/grand-theft-auto-vi-what-to-do-before-chapter-2-missables-guide"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-necklace",
+   "layer": "missables",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "clothing",
+   "deadline": {
+    "mission": "Coming Home",
+    "when": "before"
+   },
+   "text": {
+    "en": {
+     "title": "Necklace for Lucia ($475)",
+     "where": "The Siren's Chest, south-west Key Lento, by the hair salon",
+     "how": "Buy after Feng Shui (timed errand).",
+     "note": "FinalBoss: it is used later as collateral in chapter 2."
+    },
+    "ru": {
+     "title": "Ожерелье для Люсии ($475)",
+     "where": "The Siren's Chest, юго-запад Key Lento, у парикмахерской",
+     "how": "Купить после Feng Shui (поручение с таймером).",
+     "note": "FinalBoss: во 2-й главе ожерелье пригодится как залог."
+    }
+   },
+   "src": [
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+    },
+    {
+     "name": "Beebom",
+     "url": "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+    },
+    {
+     "name": "KeenGamer",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/grand-theft-auto-vi-what-to-do-before-chapter-2-missables-guide"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-lucia-glasses",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "clothing",
+   "deadline": {
+    "mission": "Day Release",
+    "when": "during"
+   },
+   "text": {
+    "en": {
+     "title": "Lucia's sunglasses",
+     "where": "The yacht's middle deck",
+     "how": "During Day Release, talk to the couple by the stairs.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Солнечные очки Люсии",
+     "where": "средняя палуба яхты",
+     "how": "В Day Release поговорить с парой у лестницы.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+    },
+    {
+     "name": "Beebom",
+     "url": "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-donnie-aviators",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "clothing",
+   "deadline": {
+    "mission": "Don Gone",
+    "when": "during"
+   },
+   "text": {
+    "en": {
+     "title": "Donnie's aviators",
+     "where": "Bathroom shelf in Donnie's trailer",
+     "how": "Pick them up during Don Gone.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Авиаторы Донни",
+     "where": "полка в ванной трейлера Донни",
+     "how": "Взять в миссии Don Gone.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+    },
+    {
+     "name": "Beebom",
+     "url": "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-rusty-anchor",
+   "layer": "missables",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "clothing",
+   "deadline": {
+    "mission": "Swamped",
+    "when": "before"
+   },
+   "text": {
+    "en": {
+     "title": "Rusty Anchor T-shirt and cap",
+     "where": "The Rusty Anchor bar",
+     "how": "After Day Release, Cal texts you (Ring the Bell!). Drink with him, choose Give Ride Home and drive him home; the items are then sold at the bar.",
+     "note": "Refusing twice or ditching Cal fails it. Lost when you meet Brian at the marina (start of Swamped)."
+    },
+    "ru": {
+     "title": "Футболка и кепка Rusty Anchor",
+     "where": "бар The Rusty Anchor",
+     "how": "После Day Release Кэл присылает сообщение (Ring the Bell!). Выпить, выбрать Give Ride Home и довезти его; потом вещи продаются в баре.",
+     "note": "Два отказа или брошенный по дороге Кэл — провал. Пропадает при встрече с Брайаном на пристани (начало Swamped)."
+    }
+   },
+   "src": [
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/don-t-miss-ring-the-bell-in-gta-6-cal-the-rusty-anchor-and-when-you-lose-it-in-chapter-1"
+    },
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+    },
+    {
+     "name": "Beebom",
+     "url": "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/grand-theft-auto-vi-what-to-do-before-chapter-2-missables-guide"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-andy-jacket",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "clothing",
+   "deadline": {
+    "mission": "Home Sweet Home",
+    "when": "during"
+   },
+   "text": {
+    "en": {
+     "title": "Andy's jacket",
+     "where": "Final chapter 1 sequence",
+     "how": "In Home Sweet Home, call Andy for a ride and reach the car unseen.",
+     "note": "This is after the point of no return, inside the mission."
+    },
+    "ru": {
+     "title": "Куртка Энди",
+     "where": "финальная цепочка главы",
+     "how": "В Home Sweet Home позвонить Энди и дойти до машины незамеченным.",
+     "note": "Это уже после точки невозврата, внутри миссии."
+    }
+   },
+   "src": [
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+    },
+    {
+     "name": "Beebom",
+     "url": "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-mag-ashes",
+   "layer": "missables",
+   "county": "mariana",
+   "area": "jasons-house",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "single",
+   "char": null,
+   "kind": "collectible",
+   "deadline": {
+    "mission": "Tourist Trap",
+    "when": "before"
+   },
+   "text": {
+    "en": {
+     "title": "Magazine: Ashes of Glory",
+     "where": "Jason's house, bedside table",
+     "how": "Read it.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Журнал «Ashes of Glory»",
+     "where": "дом Джейсона, столик у кровати",
+     "how": "Прочитать.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/grand-theft-auto-vi-what-to-do-before-chapter-2-missables-guide"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-mag-lethal",
+   "layer": "missables",
+   "county": "mariana",
+   "area": "jasons-house",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "collectible",
+   "deadline": {
+    "mission": "Tourist Trap",
+    "when": "before"
+   },
+   "text": {
+    "en": {
+     "title": "Lethal By Design: A Liberty City Memoir",
+     "where": "Jason's house, living-room table",
+     "how": "Read it.",
+     "note": ""
+    },
+    "ru": {
+     "title": "«Lethal By Design: A Liberty City Memoir»",
+     "where": "дом Джейсона, стол в гостиной",
+     "how": "Прочитать.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+    },
+    {
+     "name": "KeenGamer",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-mag-orca",
+   "layer": "missables",
+   "county": "mariana",
+   "area": "jasons-house",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "single",
+   "char": null,
+   "kind": "collectible",
+   "deadline": {
+    "mission": "Tourist Trap",
+    "when": "before"
+   },
+   "text": {
+    "en": {
+     "title": "Magazine: Orca: A Whole Different Animal",
+     "where": "Jason's house, table by the east living-room window",
+     "how": "Read it.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Журнал «Orca: A Whole Different Animal»",
+     "where": "дом Джейсона, столик у восточного окна гостиной",
+     "how": "Прочитать.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-mag-hook",
+   "layer": "missables",
+   "county": "mariana",
+   "area": "jasons-house",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "collectible",
+   "deadline": {
+    "mission": "Tourist Trap",
+    "when": "before"
+   },
+   "text": {
+    "en": {
+     "title": "Magazine: Off the Hook",
+     "where": "Tool shed under Jason's house, workbench",
+     "how": "Read it.",
+     "note": "Outside, not in the house."
+    },
+    "ru": {
+     "title": "Журнал «Off the Hook»",
+     "where": "сарай под домом Джейсона, верстак",
+     "how": "Прочитать.",
+     "note": "Снаружи, не в доме."
+    }
+   },
+   "src": [
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+    },
+    {
+     "name": "KeenGamer",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-mag-body",
+   "layer": "missables",
+   "county": "mariana",
+   "area": "jasons-house",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "collectible",
+   "deadline": {
+    "mission": "Tourist Trap",
+    "when": "before"
+   },
+   "text": {
+    "en": {
+     "title": "Magazine: Body Copy",
+     "where": "Jason's back deck, table by the gym gear",
+     "how": "Read it.",
+     "note": "Outside, not in the house."
+    },
+    "ru": {
+     "title": "Журнал «Body Copy»",
+     "where": "задняя веранда, стол у тренажёров",
+     "how": "Прочитать.",
+     "note": "Снаружи, не в доме."
+    }
+   },
+   "src": [
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+    },
+    {
+     "name": "KeenGamer",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-tomas-photo",
+   "layer": "missables",
+   "county": "mariana",
+   "area": "jasons-house",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "single",
+   "char": null,
+   "kind": "collectible",
+   "deadline": {
+    "mission": "Home Sweet Home",
+    "when": "during"
+   },
+   "text": {
+    "en": {
+     "title": "Photo of Tomás Caminos",
+     "where": "Shelf by the front door of Jason's house",
+     "how": "Inspect the shelf.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Фото Томаса Каминоса",
+     "where": "полка у входной двери дома Джейсона",
+     "how": "Осмотреть полку.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-macizo-cigars",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "disputed",
+   "char": null,
+   "kind": "collectible",
+   "deadline": {
+    "mission": "Pipework",
+    "when": "during"
+   },
+   "text": {
+    "en": {
+     "title": "Macizo cigars (3)",
+     "where": "Mandy's yard",
+     "how": "During Pipework, Mandy throws the cigar box into her yard; pick it up.",
+     "note": "Summaries saying \"out of the window\" do not match the guides. One guide says such cigars are also sold in stores."
+    },
+    "ru": {
+     "title": "Сигары Macizo (3 шт.)",
+     "where": "двор Мэнди",
+     "how": "В Pipework Мэнди выбрасывает коробку во двор, подобрать её.",
+     "note": "Версия «из окна» гайдам не соответствует. По одному гайду сигары продаются и в магазинах."
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom",
+     "url": "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+    },
+    {
+     "name": "FinalBoss walkthrough",
+     "url": "https://finalboss.io/gta-6-chapter-1-walkthrough"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-meditation",
+   "layer": "missables",
+   "county": "mariana",
+   "area": "jasons-house",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "disputed",
+   "char": null,
+   "kind": "side",
+   "deadline": {
+    "mission": "Tourist Trap",
+    "when": "before"
+   },
+   "text": {
+    "en": {
+     "title": "Balcony meditation with Lucia",
+     "where": "Jason's house",
+     "how": "Accept Lucia's invitation the morning after Down to Earth.",
+     "note": "PowerPyx: not needed for Positive Mental Attitude; Beebom and KeenGamer: the trophy may depend on it."
+    },
+    "ru": {
+     "title": "Медитация с Люсией на балконе",
+     "where": "дом Джейсона",
+     "how": "Принять приглашение Люсии наутро после Down to Earth.",
+     "note": "PowerPyx: для трофея Positive Mental Attitude не нужна; Beebom и KeenGamer: может понадобиться."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+    },
+    {
+     "name": "Beebom",
+     "url": "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+    },
+    {
+     "name": "KeenGamer",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/"
+    },
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+    },
+    {
+     "name": "Output Lag",
+     "url": "https://outputlag.com/guides/gta-6-missables/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-shirley-rum",
+   "layer": "missables",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "side",
+   "deadline": {
+    "mission": "Tourist Trap",
+    "when": "before"
+   },
+   "text": {
+    "en": {
+     "title": "Get Shirley's Rum",
+     "where": "Three Sheets Liquor",
+     "how": "After Pipework, buy Salty Squid Rum and bring it to Shirley.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Get Shirley's Rum",
+     "where": "магазин Three Sheets Liquor",
+     "how": "После Pipework купить Salty Squid Rum и отнести Ширли.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+    },
+    {
+     "name": "Beebom",
+     "url": "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+    },
+    {
+     "name": "KeenGamer",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/grand-theft-auto-vi-what-to-do-before-chapter-2-missables-guide"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-shirley-scooter",
+   "layer": "missables",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "side",
+   "deadline": {
+    "mission": "Tourist Trap",
+    "when": "before"
+   },
+   "text": {
+    "en": {
+     "title": "Steal the Scooter",
+     "where": "Neighbour Peggy's scooter",
+     "how": "Shirley's second favour. KeenGamer: both favours reward Shirley's Penumbra sports car.",
+     "note": "The car does not come back if wrecked or abandoned."
+    },
+    "ru": {
+     "title": "Steal the Scooter",
+     "where": "скутер соседки Пегги",
+     "how": "Второе поручение Ширли. KeenGamer: награда за оба — спорткар Ширли Penumbra.",
+     "note": "Если машину разбить или бросить, она не вернётся."
+    }
+   },
+   "src": [
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+    },
+    {
+     "name": "KeenGamer",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/grand-theft-auto-vi-what-to-do-before-chapter-2-missables-guide"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-clock-out",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "side",
+   "deadline": {
+    "mission": "Tourist Trap",
+    "when": "before"
+   },
+   "text": {
+    "en": {
+     "title": "Clock Out",
+     "where": "Lucia's workplace",
+     "how": "After Day Release Lucia calls to be picked up from work: get there before 4 PM that day.",
+     "note": "Declining the call can lose it."
+    },
+    "ru": {
+     "title": "Clock Out",
+     "where": "работа Люсии",
+     "how": "После Day Release Люсия звонит, чтобы её забрали: успеть до 16:00 того же дня.",
+     "note": "Если отклонить звонок, задание можно потерять."
+    }
+   },
+   "src": [
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/grand-theft-auto-vi-what-to-do-before-chapter-2-missables-guide"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-homecoming-errands",
+   "layer": "missables",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "side",
+   "deadline": {
+    "mission": "Coming Home",
+    "when": "before"
+   },
+   "text": {
+    "en": {
+     "title": "Errands for Lucia's homecoming",
+     "where": "Around Key Lento",
+     "how": "Timed: groceries, flowers, Jason's haircut (Get the Chop), Lucia's clothes from Andy (after Feng Shui).",
+     "note": "Raise the relationship."
+    },
+    "ru": {
+     "title": "Поручения к возвращению Люсии",
+     "where": "по Key Lento",
+     "how": "С таймером: продукты, цветы, стрижка Джейсона (Get the Chop), одежда Люсии от Энди (после Feng Shui).",
+     "note": "Повышают отношения."
+    }
+   },
+   "src": [
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+    },
+    {
+     "name": "KeenGamer",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/grand-theft-auto-vi-what-to-do-before-chapter-2-missables-guide"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-house-repairs",
+   "layer": "missables",
+   "county": "mariana",
+   "area": "jasons-house",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "side",
+   "deadline": {
+    "mission": "Coming Home",
+    "when": "before"
+   },
+   "text": {
+    "en": {
+     "title": "House repairs",
+     "where": "Jason's house",
+     "how": "Outside steps, leaky roof, deck railing, bedroom wall and paint.",
+     "note": "The relationship bonus only counts before Coming Home."
+    },
+    "ru": {
+     "title": "Ремонт дома",
+     "where": "дом Джейсона",
+     "how": "Наружные ступени, крыша, перила, стена и покраска в спальне.",
+     "note": "Бонус к отношениям — только до Coming Home."
+    }
+   },
+   "src": [
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+    },
+    {
+     "name": "KeenGamer",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/grand-theft-auto-vi-what-to-do-before-chapter-2-missables-guide"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-hey-arnold",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "confirmed",
+   "char": null,
+   "kind": "choice",
+   "deadline": {
+    "mission": "Hey Arnold!",
+    "when": "during"
+   },
+   "text": {
+    "en": {
+     "title": "Hey Arnold!: Arnold's fate",
+     "where": "Mission choice",
+     "how": "The choice is permanent. Screen Rant: letting him go gives the Restrained Criminal profile and reportedly $10,000 later.",
+     "note": "Save before the mission."
+    },
+    "ru": {
+     "title": "Hey Arnold!: судьба Арнольда",
+     "where": "выбор в миссии",
+     "how": "Выбор необратим. Screen Rant: если отпустить — профиль Restrained Criminal и, по сообщениям, $10,000 позже.",
+     "note": "Сохранитесь перед миссией."
+    }
+   },
+   "src": [
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+    },
+    {
+     "name": "Output Lag",
+     "url": "https://outputlag.com/guides/gta-6-missables/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-dobbs-shark",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "single",
+   "char": null,
+   "kind": "side",
+   "deadline": {
+    "mission": "Island Dreams",
+    "when": "during"
+   },
+   "text": {
+    "en": {
+     "title": "Island Dreams: save Dobbs from the shark",
+     "where": "Mission",
+     "how": "Gives different dialogue.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Island Dreams: спасти Доббса от акулы",
+     "where": "миссия",
+     "how": "Даёт другой диалог.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-day-release-moments",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "single",
+   "char": null,
+   "kind": "side",
+   "deadline": {
+    "mission": "Day Release",
+    "when": "during"
+   },
+   "text": {
+    "en": {
+     "title": "Day Release: moments with Lucia",
+     "where": "Mission",
+     "how": "Ride the jet ski together, hit all three champagne bottles, dance at the club, jump into the pool holding hands.",
+     "note": "Relationship and unique lines."
+    },
+    "ru": {
+     "title": "Day Release: моменты с Люсией",
+     "where": "миссия",
+     "how": "Гидроцикл вместе, все три бутылки шампанского, танец в клубе, прыжок в бассейн за руку.",
+     "note": "Отношения и уникальные реплики."
+    }
+   },
+   "src": [
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-race-yago",
+   "layer": "missables",
+   "county": "unknown",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "disputed",
+   "char": null,
+   "kind": "side",
+   "deadline": {
+    "mission": "Tourist Trap",
+    "when": "before"
+   },
+   "text": {
+    "en": {
+     "title": "Race Against Yago",
+     "where": "Not stated",
+     "how": "FinalBoss lists it as time-limited in chapter 1.",
+     "note": "Other guides list it under chapter 3."
+    },
+    "ru": {
+     "title": "Race Against Yago",
+     "where": "место не указано",
+     "how": "FinalBoss относит её к ограниченным по времени заданиям 1-й главы.",
+     "note": "Другие гайды относят её к 3-й главе."
+    }
+   },
+   "src": [
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/grand-theft-auto-vi-what-to-do-before-chapter-2-missables-guide"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-random-encounters",
+   "layer": "missables",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "single",
+   "char": null,
+   "kind": "side",
+   "deadline": {
+    "mission": "Tourist Trap",
+    "when": "before"
+   },
+   "text": {
+    "en": {
+     "title": "Key Lento random encounters",
+     "where": "Around Key Lento",
+     "how": "Beebom suggests driving around Key Lento before Tourist Trap.",
+     "note": "No guide has a full list."
+    },
+    "ru": {
+     "title": "Случайные встречи в Key Lento",
+     "where": "по Key Lento",
+     "how": "Beebom советует объехать Key Lento до Tourist Trap.",
+     "note": "Полного списка ни у кого нет."
+    }
+   },
+   "src": [
+    {
+     "name": "Beebom",
+     "url": "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+    }
+   ]
+  },
+  {
+   "id": "mis-ch1-dolores-photos",
+   "layer": "missables",
+   "county": "mariana",
+   "area": "jasons-house",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": 1
+   },
+   "missable": true,
+   "status": "single",
+   "char": null,
+   "kind": "side",
+   "deadline": {
+    "mission": "Tourist Trap",
+    "when": "before"
+   },
+   "text": {
+    "en": {
+     "title": "Jason's house: Dolores and the military photos",
+     "where": "Jason's house",
+     "how": "Optional interactions.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Дом Джейсона: Долорес и военные фото",
+     "where": "дом Джейсона",
+     "how": "Необязательные взаимодействия.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+    }
+   ]
+  }
+ ]
+}

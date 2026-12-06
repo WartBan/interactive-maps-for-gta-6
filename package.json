@@ -1,0 +1,7 @@
+{
+  "name": "interactive-maps-gta6",
+  "private": true,
+  "type": "module",
+  "description": "Unofficial fan map of GTA 6 Leonida. Static site, no build step.",
+  "license": "MIT"
+}

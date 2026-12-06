@@ -1,0 +1,255 @@
+{
+  "version": 1,
+  "updated": "2026-12-06",
+  "notes": {
+    "en": "Story structure, points of no return (PONR), bases and carry-over rules per chapter. Every fact has its own status: confirmed = two or more independent sources agree; single = one source; disputed = sources disagree (see note). The game has no mission replay or chapter select: keep a manual save before each PONR.",
+    "ru": "Структура сюжета, точки невозврата (PONR), базы и правила переноса по главам. У каждого факта свой статус: confirmed — согласны два и более независимых источника; single — один источник; disputed — источники расходятся (см. примечание). Повтора миссий и выбора главы в игре нет: перед каждой точкой невозврата делайте ручное сохранение."
+  },
+  "sources": {
+    "KG": { "name": "KeenGamer: walkthrough, all chapters in order", "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/" },
+    "FWL": { "name": "FandomWire: chapter list, every story mission", "url": "https://fandomwire.com/gta-6-chapter-list-every-story-mission-in-order/" },
+    "FW": { "name": "FandomWire: missables checklist", "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/" },
+    "CQ": { "name": "ConquestCapped: missables", "url": "https://conquestcapped.com/guides/gta-6/missables/" },
+    "LH": { "name": "Leonida Hub: missable missions and PONR", "url": "https://leonidahub.org/en/news/all-missable-missions-in-gta-6-and-the-point-of-no-return-what-you-lose-in-each-chapter" },
+    "GTM": { "name": "Gamertag Mythras: points of no return", "url": "https://gamertagmythras.com/blog/gta-6/gta-6-points-of-no-return-missables" },
+    "GTM5": { "name": "Gamertag Mythras: Chapter 5 walkthrough", "url": "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough" },
+    "FB": { "name": "FinalBoss: missables checklist", "url": "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5" },
+    "CB": { "name": "ComicBook: every major missable", "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/" },
+    "NX": { "name": "Nexzy: missables and PONR", "url": "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/gta-6-missables-and-points-of-no-return" },
+    "BR": { "name": "GTA6 Briefing: missables", "url": "https://gta6briefing.com/guides/gta-6-missables" },
+    "PP": { "name": "PowerPyx: trophy guide and roadmap", "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/" },
+    "KG2": { "name": "KeenGamer: Chapter 2 missables before Checking Out", "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/" },
+    "BB2": { "name": "Beebom: Chapter 2 missables", "url": "https://beebom.com/gta-6-chapter-2-missables-items/" },
+    "BB3": { "name": "Beebom: Chapter 3 missables", "url": "https://beebom.com/gta-6-chapter-3-missables-items/" },
+    "BB4": { "name": "Beebom: Chapter 4 missables", "url": "https://beebom.com/gta-6-chapter-4-missables-items/" },
+    "GR": { "name": "GameRiv: all points of no return", "url": "https://gameriv.com/gta-6-all-points-of-no-return/" },
+    "GR3": { "name": "GameRiv: Chapter 3 missables", "url": "https://gameriv.com/gta-6-chapter-3-all-missables/" },
+    "GG": { "name": "GuruGamer: tasks before each PONR", "url": "https://gurugamer.com/pc-console/gta-6-guide-missions-and-tasks-to-finish-before-each-point-of-no-return-27643" },
+    "GG4": { "name": "GuruGamer: Chapter 4 mistakes to avoid", "url": "https://gurugamer.com/pc-console/critical-mistakes-to-avoid-in-gta-6-chapter-4-27609" },
+    "GGS4": { "name": "games.gg: Chapter 4 missables", "url": "https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/" },
+    "GGSS": { "name": "games.gg: safehouses by chapter", "url": "https://games.gg/grand-theft-auto-vi/guides/all-safehouse-locations-grand-theft-auto-6-by-chapter/" },
+    "TDG": { "name": "The Droid Guy: safehouse list", "url": "https://thedroidguy.com/gta-6-safehouses-list-unlock-1295219" }
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "id": "ch1",
+      "name": { "value": "Just Like Paradise", "status": "confirmed", "src": ["KG", "FWL"] },
+      "missions": {
+        "list": ["Prologue", "Gone Fishing", "Gear Up", "Unwanted Attention", "Pipework", "Lab Fees", "Just a Scratch", "Hey Arnold!", "Island Dreams", "Feng Shui", "Coming Home", "Clean Up After Donnie", "Buck Me", "Down to Earth", "Day Release", "Clear Skies", "Building a Life", "Swamped", "Don Gone", "Recalibration", "Tourist Trap", "Home Sweet Home", "Discharge Time"],
+        "status": "confirmed",
+        "note": {
+          "en": "All 23 names appear in the sources. KeenGamer and FandomWire list 22 (no Building a Life, which some guides treat as a side activity) and give a different order for a few early missions: Just a Scratch and Lab Fees before Unwanted Attention, Buck Me before Clean Up After Donnie, Clear Skies before Day Release. Several of these unlock in parallel, so the order varies between playthroughs.",
+          "ru": "Все 23 названия есть в источниках. KeenGamer и FandomWire дают 22 миссии (без Building a Life, которую часть гайдов считает побочным занятием) и другой порядок нескольких ранних миссий: Just a Scratch и Lab Fees до Unwanted Attention, Buck Me до Clean Up After Donnie, Clear Skies до Day Release. Часть миссий открывается параллельно, поэтому порядок может отличаться."
+        },
+        "src": ["KG", "FWL"]
+      },
+      "optional": { "list": ["Get Shirley's Rum", "Steal the Scooter", "Clock Out", "Find the Lost Drugs", "Ring the Bell!"], "status": "confirmed", "src": ["KG", "CQ", "FB", "CB"] },
+      "ponr": {
+        "mission": "Tourist Trap",
+        "trigger": { "en": "Accepting Mattia's offer after Recalibration starts Tourist Trap, which runs straight into Home Sweet Home and Discharge Time with no free roam in between.", "ru": "Принятие предложения Маттии после Recalibration запускает Tourist Trap, за которой без свободной игры сразу идут Home Sweet Home и Discharge Time." },
+        "locks": [
+          { "en": "Jason's house in Key Lento as a home", "ru": "Дом Джейсона на Ки-Ленто как жильё" },
+          { "en": "Pocket cash and the BuckMe checking balance", "ru": "Наличные и баланс расчётного счёта BuckMe" },
+          { "en": "Jason's cars and their upgrades, including Ultimate Edition vehicles", "ru": "Машины Джейсона и их тюнинг, включая транспорт Ultimate Edition" },
+          { "en": "Shirley's favours (Get Shirley's Rum, Steal the Scooter), homecoming errands, the balcony meditation, the magazines in the house", "ru": "Поручения Ширли (Get Shirley's Rum, Steal the Scooter), дела к возвращению Лусии, медитация на балконе, журналы в доме" }
+        ],
+        "status": "confirmed",
+        "note": { "en": "Jason's fitness is also reset for a while (Nexzy, FandomWire).", "ru": "Физическая форма Джейсона на время сбрасывается (Nexzy, FandomWire)." },
+        "src": ["CQ", "NX", "GTM", "LH", "FW", "GR", "GG", "KG", "CB", "BR", "FB"]
+      },
+      "softCutoffs": [
+        { "mission": "Swamped", "locks": { "en": "Donnie stops buying drugs; only Brian's lower-paying drop-off remains.", "ru": "Донни перестаёт скупать наркотики; остаётся только менее выгодная точка Брайана." }, "status": "disputed", "note": { "en": "ConquestCapped and Nexzy say after Swamped; ComicBook says after Clear Skies.", "ru": "ConquestCapped и Nexzy: после Swamped; ComicBook: после Clear Skies." }, "src": ["CQ", "NX", "CB", "BR"] },
+        { "mission": "Coming Home", "locks": { "en": "Lucia's homecoming errands and house repairs.", "ru": "Дела к возвращению Лусии и ремонт дома." }, "status": "confirmed", "src": ["CQ", "CB", "GG", "BR"] }
+      ],
+      "base": {
+        "name": { "en": "Jason's house", "ru": "Дом Джейсона" },
+        "county": "mariana", "area": "key-lento",
+        "lostAt": "Tourist Trap",
+        "status": "confirmed",
+        "note": { "en": "The floorboard stash: ConquestCapped says it can still be collected from Chapter 2 on; Gamertag Mythras and GTA6 Briefing list it as lost.", "ru": "Тайник под полом: по ConquestCapped его можно забрать с главы 2; Gamertag Mythras и GTA6 Briefing считают его потерянным." },
+        "src": ["GGSS", "TDG", "CQ", "KG", "CB"]
+      },
+      "carryOver": {
+        "money": { "text": { "en": "Only BuckMe Family Savings survives, up to $5,000. Cash, checking and the house stash are wiped.", "ru": "Сохраняются только семейные сбережения BuckMe, не более $5,000. Наличные, расчётный счёт и домашний тайник обнуляются." }, "cap": 5000, "status": "confirmed", "note": { "en": "ConquestCapped and Nexzy call $5,000 a cap; KeenGamer and GuruGamer phrase it as the amount to deposit. GTA6 Briefing says the savings limit grows later in the story.", "ru": "ConquestCapped и Nexzy называют $5,000 пределом; KeenGamer и GuruGamer — суммой, которую нужно внести. По GTA6 Briefing лимит сбережений позже растёт." }, "src": ["CQ", "NX", "BR", "KG", "GG", "CB"] },
+        "weapons": { "text": { "en": "Owned weapons and unique weapons (e.g. Donnie's H&L .38) are kept.", "ru": "Купленное и уникальное оружие (например, H&L .38 Донни) сохраняется." }, "status": "confirmed", "src": ["CQ", "NX", "FW", "GTM"] },
+        "clothes": { "text": { "en": "Clothes are kept (ConquestCapped adds tattoos).", "ru": "Одежда сохраняется (ConquestCapped добавляет татуировки)." }, "status": "confirmed", "src": ["CQ", "NX", "GTM"] },
+        "vehicles": { "text": { "en": "Personal vehicles and mods are lost.", "ru": "Личный транспорт и тюнинг теряются." }, "status": "confirmed", "src": ["CQ", "NX", "FW", "GTM", "BR"] },
+        "other": { "text": { "en": "The Jason-Lucia relationship level is kept.", "ru": "Уровень отношений Джейсона и Лусии сохраняется." }, "status": "confirmed", "src": ["CQ", "NX", "FW"] }
+      }
+    },
+    {
+      "n": 2,
+      "id": "ch2",
+      "name": { "value": "Paradise Lost", "status": "confirmed", "src": ["KG", "FWL"] },
+      "missions": {
+        "list": ["What's in the Bag?", "Ambulance Chaser", "Just Moved In", "Girls' Trip", "Moses", "Daily Driver", "Slam Dunk", "Breakfast Run", "Coffee Break", "Afternoon Delight", "Checking Out"],
+        "status": "confirmed",
+        "note": { "en": "Beebom and The Droid Guy also mention a short step called Overnight Charges (the motel check-in), not numbered in these lists.", "ru": "Beebom и The Droid Guy упоминают также короткий этап Overnight Charges (заселение в мотель), которого нет в нумерованных списках." },
+        "src": ["KG", "FWL"]
+      },
+      "optional": { "list": ["Check Out McKittrick Farm", "Thrillbillies", "Twist Wrist, Smash, Grab", "Veteran Hunted", "Capri Cops (secret, after Coffee Break)"], "status": "confirmed", "src": ["KG", "KG2", "CQ", "NX"] },
+      "ponr": {
+        "mission": "Checking Out",
+        "trigger": { "en": "Shown on the map as Move to Vice City. It appears after the other Chapter 2 story missions (including Afternoon Delight) once you hold $15,000; it starts when you use the bathroom door in the motel room.", "ru": "На карте отмечена как Move to Vice City. Появляется после остальных сюжетных миссий главы 2 (включая Afternoon Delight), когда у вас есть $15,000; стартует при взаимодействии с дверью ванной в номере мотеля." },
+        "requirement": { "money": 15000, "status": "confirmed", "src": ["KG2", "BB2", "GG", "BR", "CQ", "GTM", "KG"] },
+        "locks": [
+          { "en": "The Starlet Motel room, bed, wardrobe and save point", "ru": "Номер в мотеле Starlet, кровать, гардероб и точка сохранения" },
+          { "en": "Everything still lying in the motel: 3 cards, 2 publications", "ru": "Всё, что осталось в мотеле: 3 карточки и 2 издания" },
+          { "en": "Wyman's Dominator favour and paying Linda to get Lucia's necklace back", "ru": "Помощь Уайману с Dominator и выкуп ожерелья Лусии у Линды" }
+        ],
+        "status": "confirmed",
+        "note": { "en": "ConquestCapped says the $15,000 must be in BuckMe checking. KeenGamer suggests waiting a day after Afternoon Delight for Vicki's $10,000 and selling cars to Moses for the rest.", "ru": "По ConquestCapped $15,000 должны лежать на расчётном счёте BuckMe. KeenGamer советует подождать день после Afternoon Delight ради $10,000 от Вики, а остаток добрать продажей машин Мозесу." },
+        "src": ["KG2", "BB2", "LH", "GG", "GR", "CQ", "FW", "BR", "GTM"]
+      },
+      "softCutoffs": [
+        { "mission": "Girls' Trip", "locks": { "en": "Vicki's dance at Delights is only offered right after this mission.", "ru": "Танец Вики в Delights доступен только сразу после этой миссии." }, "status": "confirmed", "src": ["CQ", "NX", "FW", "BR"] },
+        { "mission": "Slam Dunk", "locks": { "en": "Dr. Bill's extra cash at the airstrip; KeenGamer also advises paying Linda's bill before this mission so it does not grow.", "ru": "Дополнительные деньги доктора Билла на взлётной полосе; KeenGamer также советует оплатить счёт Линды до этой миссии, чтобы он не вырос." }, "status": "confirmed", "src": ["KG2", "FW", "BR"] }
+      ],
+      "base": {
+        "name": { "en": "Starlet Motel", "ru": "Мотель Starlet" },
+        "county": "kelly", "area": "port-gellhorn",
+        "lostAt": "Checking Out",
+        "status": "confirmed",
+        "note": { "en": "KeenGamer places it on US-183. Port Gellhorn itself stays reachable.", "ru": "KeenGamer указывает трассу US-183. Сам Порт-Геллхорн остаётся доступен." },
+        "src": ["KG2", "BB2", "GGSS", "TDG", "CB"]
+      },
+      "carryOver": {
+        "money": { "text": { "en": "Pocket cash and bank balance carry over; no cap is reported.", "ru": "Наличные и банковский баланс переносятся; ограничений не сообщается." }, "cap": null, "status": "confirmed", "src": ["KG2", "CQ"] },
+        "weapons": { "text": { "en": "Owned weapons carry over.", "ru": "Купленное оружие переносится." }, "status": "confirmed", "src": ["CQ", "BR"] },
+        "clothes": { "text": { "en": "Owned items, clothes included, carry over.", "ru": "Купленные вещи, включая одежду, переносятся." }, "status": "single", "src": ["CQ"] },
+        "vehicles": { "text": { "en": "Registered vehicles are kept; impounded cars stay at the Port Gellhorn impound.", "ru": "Зарегистрированный транспорт сохраняется; машины со штрафстоянки остаются в Порт-Геллхорне." }, "status": "disputed", "note": { "en": "GTA6 Briefing advises collecting impounded cars before Checking Out; Leonida Hub says the free first registration with Moses is lost.", "ru": "GTA6 Briefing советует забрать машины со штрафстоянки до Checking Out; Leonida Hub пишет, что бесплатная первая регистрация у Мозеса теряется." }, "src": ["KG2", "CQ", "BR", "LH"] }
+      }
+    },
+    {
+      "n": 3,
+      "id": "ch3",
+      "name": { "value": "Tits Ass Drug Money", "status": "confirmed", "src": ["KG", "FWL"] },
+      "missions": {
+        "list": ["Welcome to Vice City", "Dealer's Choice", "Meet the Heders", "Dubious Provenance", "Mami Knows Best", "South Leonida Real Estate", "Tyrone", "Here, Kitty Kitty", "Car Service", "Top Billing", "Boobie Time", "First Impressions", "Caught Slipping", "Crosstown Traffic", "Credit Check", "Steal the Zorrusso for Randy", "Sinfrontera National Bank", "Security Expert", "Ride or Die", "Company Property", "The Missing Link", "Safe Word", "Cooties", "Bricked Up", "Hidden Charges", "The Cartel Heist"],
+        "status": "confirmed",
+        "note": { "en": "Spelling varies (Car Service / Car Services, Zorrusso / Zorruso). PowerPyx names a mission Makin' GS with the objective Steal the Zorrusso for Randy, lists Here, Kitty Kitty with the objective Speak with Tyrone, and also names Clonin' Keys, which is not in these lists. Some entries may be map objectives rather than mission titles.", "ru": "Написание различается (Car Service / Car Services, Zorrusso / Zorruso). PowerPyx называет миссию Makin' GS с целью Steal the Zorrusso for Randy, даёт Here, Kitty Kitty с целью Speak with Tyrone и упоминает Clonin' Keys, которой нет в этих списках. Часть пунктов может быть целями на карте, а не названиями миссий." },
+        "src": ["KG", "FWL", "PP"]
+      },
+      "optional": { "list": ["Join a Street Race", "Race Against Yago (timed)", "Brother to Brother", "Dubious Provenance parts 2-3 (Halifax)", "Collect Chemicals for Kyle", "Buddy?"], "status": "confirmed", "src": ["KG", "KG2", "CB", "BB3"] },
+      "ponr": {
+        "mission": "The Cartel Heist",
+        "trigger": { "en": "No forced lock is announced. At the end of The Cartel Heist, Go Now moves straight on; Hang Out leaves a short free-roam window. The Bayside flat is finally lost when Ocean Beach (first Chapter 4 mission) starts.", "ru": "Принудительной блокировки нет. В конце The Cartel Heist вариант Go Now сразу ведёт дальше, а Hang Out оставляет короткое окно свободной игры. Квартира в Бэйсайде окончательно теряется при старте Ocean Beach (первая миссия главы 4)." },
+        "locks": [
+          { "en": "Boobie's Bayside flat, its laptop puzzle (free Del Rio Boulevard garage and Vanessa's Growler) and its two magazines", "ru": "Квартира Буби в Бэйсайде, загадка с ноутбуком (бесплатный гараж на Del Rio Boulevard и Growler Ванессы) и два журнала" },
+          { "en": "Halifax follow-ups, Race Against Yago, Bricked Up bag, Chapter 3 mission weapons, the Y Hotel driveway cars", "ru": "Продолжения истории Галифакса, Race Against Yago, сумка в Bricked Up, оружие из миссий главы 3, машины у отеля Y" }
+        ],
+        "status": "disputed",
+        "note": { "en": "ConquestCapped, FinalBoss, GameRiv and KeenGamer treat The Cartel Heist as the cut-off; Beebom, Gamertag Mythras and Leonida Hub say there is no hard lock; Nexzy, games.gg, GuruGamer and FandomWire tie the flat to Ocean Beach. Safe advice: finish everything before starting The Cartel Heist.", "ru": "ConquestCapped, FinalBoss, GameRiv и KeenGamer считают рубежом The Cartel Heist; Beebom, Gamertag Mythras и Leonida Hub — что жёсткой блокировки нет; Nexzy, games.gg, GuruGamer и FandomWire связывают потерю квартиры с Ocean Beach. Безопасно: всё закончить до старта The Cartel Heist." },
+        "src": ["CQ", "FB", "GR", "GR3", "KG", "BB3", "GTM", "LH", "NX", "GGS4", "GG4", "FW", "GG"]
+      },
+      "softCutoffs": [
+        { "mission": "Sinfrontera National Bank", "locks": { "en": "The 1010 mural photo activity disappears once the bank-job build-up begins.", "ru": "Фотоактивность с муралами 1010 исчезает, когда начинается подготовка к ограблению банка." }, "status": "confirmed", "src": ["CB", "FW"] }
+      ],
+      "base": {
+        "name": { "en": "Boobie's apartment (Bayside, Vice City)", "ru": "Квартира Буби (Бэйсайд, Вайс-Сити)" },
+        "county": "vice-dale", "area": "bayside",
+        "lostAt": "The Cartel Heist / Ocean Beach",
+        "status": "confirmed",
+        "note": { "en": "games.gg puts it on Catalan Boulevard, Bayside; PowerPyx (via The Droid Guy) places it near the Jack of Hearts club in Crosstown.", "ru": "games.gg указывает Catalan Boulevard в Бэйсайде; PowerPyx (по The Droid Guy) — рядом с клубом Jack of Hearts в Кросстауне." },
+        "src": ["BB3", "GGSS", "CQ", "BR", "CB", "TDG"]
+      },
+      "carryOver": {
+        "money": { "text": { "en": "All money carries over; no cap reported.", "ru": "Все деньги переносятся; ограничений не сообщается." }, "cap": null, "status": "confirmed", "src": ["CQ", "BR"] },
+        "weapons": { "text": { "en": "Owned weapons carry over; unique weapons not picked up during their missions are gone.", "ru": "Купленное оружие переносится; уникальное оружие, не подобранное в своей миссии, потеряно." }, "status": "confirmed", "src": ["CQ", "FB"] },
+        "clothes": { "text": { "en": "Owned items carry over.", "ru": "Купленные вещи переносятся." }, "status": "single", "src": ["CQ"] },
+        "vehicles": { "text": { "en": "Owned cars carry over; the Del Rio Boulevard garage, once opened, stays yours.", "ru": "Свои машины переносятся; открытый гараж на Del Rio Boulevard остаётся вашим." }, "status": "confirmed", "src": ["CQ", "GGS4"] }
+      }
+    },
+    {
+      "n": 4,
+      "id": "ch4",
+      "name": { "value": "Vice City, Baby", "status": "confirmed", "src": ["KG", "FWL"] },
+      "missions": {
+        "list": ["Ocean Beach", "Another Life", "Company Cars", "Lawyer Up", "Party Hard", "Heavy Lifting", "Photo/Shoot", "Making Gainz", "Watch It", "Cash Injections", "Amateur Hour", "Dirty Work", "Too Much Baggage", "Adventures in Babysitting", "Fresh Evidence", "Power Play", "Child's Play", "Headliners", "Close Surveillance", "Delivery Method", "Team Building", "Fully Catered", "VCIA Takedown", "Sunset", "Starting From Zero"],
+        "status": "confirmed",
+        "note": { "en": "FandomWire hides the last title as a spoiler; PowerPyx's trophy text confirms Starting From Zero closes Chapter 4. ConquestCapped and GuruGamer also refer to a Pool Day step that is not in these lists. Beebom and games.gg mention a $75,000 payment to Abe's law firm that is required in this chapter.", "ru": "FandomWire скрывает последнее название как спойлер; текст трофея у PowerPyx подтверждает, что глава 4 заканчивается Starting From Zero. ConquestCapped и GuruGamer упоминают также этап Pool Day, которого нет в списках. Beebom и games.gg пишут об обязательном в этой главе платеже $75,000 юристам Эйба." },
+        "src": ["KG", "FWL", "PP", "BB4"]
+      },
+      "optional": { "list": ["Bad Driver!", "Collect Felipe's Gift", "This Is a Free Call From... (Lucia, timed)", "That's Where The Money Is...", "The Last Mile: Passing the Torch (Pilot Pete)", "Eddie Acosta's party"], "status": "confirmed", "src": ["KG", "BB4", "GG4", "CQ", "CB"] },
+      "ponr": {
+        "mission": "Sunset",
+        "trigger": { "en": "Picking up the note at the Y Hotel front desk starts Sunset.", "ru": "Сюжетная миссия Sunset начинается, когда вы берёте записку на стойке регистрации отеля Y." },
+        "locks": [
+          { "en": "The Y Hotel suite (Chapter 4 home)", "ru": "Номер в отеле Y (жильё главы 4)" },
+          { "en": "Free roam until Operation Savage Glory in Chapter 5, under a fixed 5-star wanted level", "ru": "Свободная игра до Operation Savage Glory в главе 5, с постоянным розыском 5 звёзд" },
+          { "en": "Remaining Chapter 4 timed side jobs and the Ultimate Edition boat", "ru": "Оставшиеся ограниченные по времени побочки главы 4 и лодка Ultimate Edition" }
+        ],
+        "status": "confirmed",
+        "src": ["LH", "GG", "GR", "BB4", "GGS4", "FB", "CB", "BR", "CQ", "NX"]
+      },
+      "softCutoffs": [
+        { "mission": "Company Cars", "locks": { "en": "Ask the Y Hotel concierge about hotel services here to hear about the free Status Auto Imports cars.", "ru": "Спросите здесь консьержа отеля Y об услугах отеля, чтобы узнать о бесплатных машинах Status Auto Imports." }, "status": "single", "src": ["GG4"] },
+        { "mission": "Power Play", "locks": { "en": "Bad Driver! (Felipe) disappears when Power Play starts.", "ru": "Bad Driver! (Фелипе) исчезает с началом Power Play." }, "status": "confirmed", "src": ["CQ", "GG4", "BB4", "CB", "FW", "GR", "FB"] },
+        { "mission": "VCIA Takedown", "locks": { "en": "Kordell's Three Plate Club area at Ajax Gym closes (other gyms stay open).", "ru": "Зона Three Plate Club Корделла в Ajax Gym закрывается (другие спортзалы работают)." }, "status": "confirmed", "src": ["CQ", "NX", "GGS4"] }
+      ],
+      "base": {
+        "name": { "en": "Y Hotel suite (Ocean Beach, Vice Beach)", "ru": "Номер в отеле Y (Оушен-Бич, Вайс-Бич)" },
+        "county": "vice-dale", "area": "ocean-beach",
+        "lostAt": "Sunset",
+        "status": "confirmed",
+        "note": { "en": "games.gg gives room 701 and also lists a Vice City penthouse that is used into Chapter 5.", "ru": "games.gg указывает номер 701 и упоминает пентхаус в Вайс-Сити, который используется и в главе 5." },
+        "src": ["GGSS", "TDG", "BB3", "CB", "BR", "GGS4"]
+      },
+      "carryOver": {
+        "money": { "text": { "en": "Money carries over, but BuckMe checking is frozen for a stretch around the Chapter 4/5 switch and comes back with the same balance.", "ru": "Деньги переносятся, но расчётный счёт BuckMe на время замораживается на стыке глав 4 и 5 и затем возвращается с тем же балансом." }, "cap": null, "status": "confirmed", "note": { "en": "Beebom is unsure whether the freeze starts at the Y Hotel note or at the start of Chapter 5; it advises carrying some cash.", "ru": "Beebom не уверен, начинается ли заморозка с записки в отеле Y или с начала главы 5; советует держать немного наличных." }, "src": ["CQ", "LH", "BB4"] },
+        "weapons": { "text": { "en": "Owned weapons carry over; unpicked mission weapons are lost.", "ru": "Купленное оружие переносится; неподобранное оружие из миссий теряется." }, "status": "single", "src": ["CQ"] },
+        "clothes": { "text": { "en": "Owned items carry over.", "ru": "Купленные вещи переносятся." }, "status": "single", "src": ["CQ"] },
+        "vehicles": { "text": { "en": "Owned and registered cars carry over.", "ru": "Свои и зарегистрированные машины переносятся." }, "status": "single", "src": ["CQ"] }
+      }
+    },
+    {
+      "n": 5,
+      "id": "ch5",
+      "name": { "value": "Top of the World, Ma", "status": "confirmed", "src": ["KG", "FWL"] },
+      "missions": {
+        "list": ["Bird in the Hand", "Taking Liberties", "VC Baby", "Doggie Bag", "Operation Savage Glory", "Protective Custody", "The End of the Road"],
+        "status": "confirmed",
+        "note": { "en": "Gamertag Mythras reports that the order of VC Baby and Doggie Bag differs between guides, and adds free-roam steps between Operation Savage Glory and Protective Custody: Honest Abe, Unfinished Business and Pay Abe's Fee. FandomWire hides the last title as a spoiler.", "ru": "Gamertag Mythras отмечает, что порядок VC Baby и Doggie Bag в гайдах разный, и добавляет этапы свободной игры между Operation Savage Glory и Protective Custody: Honest Abe, Unfinished Business и Pay Abe's Fee. FandomWire скрывает последнее название как спойлер." },
+        "src": ["KG", "FWL", "GTM5"]
+      },
+      "ponr": {
+        "mission": "Protective Custody",
+        "trigger": { "en": "After Honest Abe and Unfinished Business, pay Abe's $150,000 fee to his law firm through BuckMe, then go to Abe's office (Meet Abe). Choosing Proceed starts Protective Custody and The End of the Road back to back; Postpone keeps the marker. Paying alone does not lock anything.", "ru": "После Honest Abe и Unfinished Business оплатите через BuckMe гонорар Эйба $150,000 его юридической фирме и придите в его офис (Meet Abe). Выбор Proceed запускает подряд Protective Custody и The End of the Road; Postpone оставляет метку. Сама оплата ничего не блокирует." },
+        "requirement": { "money": 150000, "status": "confirmed", "note": { "en": "Gamertag Mythras traces the $150,000 figure to PowerPyx alone; GuruGamer and GameRiv state the same amount.", "ru": "Gamertag Mythras считает, что сумма $150,000 известна только от PowerPyx; GuruGamer и GameRiv называют ту же сумму." }, "src": ["GG", "GR", "GTM5"] },
+        "locks": [
+          { "en": "Relationship level, both Criminal Profiles and Family Savings are read for the ending at this moment", "ru": "В этот момент для концовки фиксируются уровень отношений, оба криминальных профиля и семейные сбережения" },
+          { "en": "Money left in BuckMe checking is lost; Family Savings is kept", "ru": "Деньги на расчётном счёте BuckMe сгорают; семейные сбережения остаются" }
+        ],
+        "status": "confirmed",
+        "note": { "en": "A soft lock: after the credits the game drops you back just before the Meet Abe prompt, but the relationship level stays as it was. For the best ending guides cite over $2,000,000 in Family Savings, a top relationship level and clean profiles.", "ru": "Мягкая блокировка: после титров игра возвращает вас прямо перед выбором у Эйба, но уровень отношений остаётся прежним. Для лучшей концовки гайды называют более $2,000,000 в семейных сбережениях, максимальные отношения и чистые профили." },
+        "src": ["CQ", "NX", "FW", "GG", "GR", "CB", "LH", "GTM5", "GTM"]
+      },
+      "softCutoffs": [
+        { "mission": "Operation Savage Glory", "locks": { "en": "Free roam returns only after this mission; the first five Chapter 5 missions run as a chain.", "ru": "Свободная игра возвращается только после этой миссии; первые пять миссий главы 5 идут цепочкой." }, "status": "confirmed", "src": ["CQ", "NX", "GGS4", "GTM5"] }
+      ],
+      "base": {
+        "name": { "en": "Vice City penthouse", "ru": "Пентхаус в Вайс-Сити" },
+        "county": "vice-dale", "area": "unknown",
+        "lostAt": null,
+        "status": "confirmed",
+        "note": { "en": "The Droid Guy (from GTABase) names it Pegassi Towers Residence in Tequesta Retreat; that name is single-source.", "ru": "The Droid Guy (по данным GTABase) называет его Pegassi Towers Residence в Текуэста-Ретрит; это название из одного источника." },
+        "src": ["GGSS", "GTM5", "TDG"]
+      },
+      "carryOver": {
+        "money": { "text": { "en": "Into the post-game: Family Savings is kept, checking is emptied when the finale starts.", "ru": "В постгейм: семейные сбережения остаются, расчётный счёт обнуляется при старте финала." }, "cap": null, "status": "confirmed", "src": ["GTM5", "GTM", "GG"] },
+        "weapons": { "text": { "en": "Not covered by the sources; no loss is reported.", "ru": "В источниках не описано; потерь не сообщается." }, "status": "unconfirmed", "src": [] },
+        "clothes": { "text": { "en": "Not covered by the sources; no loss is reported.", "ru": "В источниках не описано; потерь не сообщается." }, "status": "unconfirmed", "src": [] }
+      }
+    }
+  ],
+  "postGame": {
+    "facts": [
+      { "text": { "en": "After the credits you are returned to the moment before the Meet Abe prompt, with free roam and both characters.", "ru": "После титров вы возвращаетесь к моменту перед выбором у Эйба, со свободной игрой и обоими персонажами." }, "status": "confirmed", "src": ["CQ", "GG", "GR", "NX", "GTM5"] },
+      { "text": { "en": "There is no mission replay; content missed in Chapters 1-4 does not come back. Only older manual saves recover it.", "ru": "Повтора миссий нет; пропущенное в главах 1-4 не возвращается. Вернуть можно только загрузкой старых ручных сохранений." }, "status": "confirmed", "src": ["GTM", "CQ", "FB", "PP"] },
+      { "text": { "en": "The 100% checklist unlocks after the story; PowerPyx says nothing required for 100% or any trophy is missable.", "ru": "Чек-лист 100% открывается после сюжета; по PowerPyx ничего, нужного для 100% или трофеев, пропустить нельзя." }, "status": "confirmed", "src": ["PP", "GTM", "CQ"] },
+      { "text": { "en": "With $2,000,000 in Family Savings before the finale, BuckMe pays $200,000 bonus interest into checking after the credits.", "ru": "Если перед финалом в семейных сбережениях $2,000,000, после титров BuckMe начисляет на расчётный счёт $200,000 бонусных процентов." }, "status": "single", "src": ["CQ"] },
+      { "text": { "en": "Brian's garage in Hamlet becomes available, with Brian's pistol; Jason's first car waits there if Mendez's deal was refused.", "ru": "Становится доступен гараж Брайана в Хамлете с пистолетом Брайана; если сделка с Мендесом была отклонена, там же стоит первая машина Джейсона." }, "status": "single", "src": ["CQ"] }
+    ]
+  }
+}

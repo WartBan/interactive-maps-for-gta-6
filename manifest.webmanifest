@@ -1,0 +1,11 @@
+{
+  "name": "Interactive Maps for GTA 6",
+  "short_name": "GTA 6 Map",
+  "description": "Unofficial fan map of Leonida: unique weapons, cards, missables by chapter, routes.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#140a26",
+  "theme_color": "#140a26",
+  "icons": [ { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" } ]
+}

@@ -1,0 +1,513 @@
+import { CONFIG } from '../config.js';
+import { MapView } from './map.js';
+import { db, loadRegistry, loadLayer, availability, losesThisChapter, areaName } from './data.js';
+import { store, readHash, writeHash } from './store.js';
+import { t, setLang, getLang, pickLang, mtext, applyStatic } from './i18n.js';
+import { iconURL } from './icons.js';
+import { VList } from './vlist.js';
+import { planRoute, costFor, routeLength } from './route.js';
+import { setupOverlay } from './overlay.js';
+
+const $ = id => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const S = () => store.s;
+const layerOf = it => db.layers[it._layer];
+const icons = new Map();
+const icon = L => { if (!icons.has(L.id)) icons.set(L.id, iconURL(L.color, L.glyph)); return icons.get(L.id); };
+const revealed = new Set();
+let map, mask = null, results, checkList, pickingStart = false, mapSourceId = null;
+
+// ---------------- boot ----------------
+(async function boot() {
+  store.load();
+  const h = readHash();
+  const lang = pickLang(h.lang || S().lang);
+  if (h.ch && +h.ch >= 1 && +h.ch <= 5) S().chapter = +h.ch;
+  if (h.l) S().layers = h.l.split(',').filter(Boolean);
+  await setLang(lang); S().lang = lang;
+  applyStatic();
+  $('lang').value = lang;
+  await loadRegistry();
+  map = new MapView($('map'), CONFIG.map.ref);
+  if (/[?&]debug\b/.test(location.search)) Object.assign(window, { __map: map, __db: db, __store: store });
+  wireMap(); wireUI(); buildChapters(); buildLayerList(); buildExternal();
+  setupBase();
+  await Promise.all(S().layers.map(loadLayer));
+  syncPoints();
+  if (h.v) { const [x, y, s] = h.v.split(',').map(Number); if (isFinite(x + y + s)) { map.cam = { x, y, s }; map.clampCam(); map.changed(); } }
+  if (h.m) { await loadAll(); const it = db.byId.get(h.m); if (it) openCard(it, true); }
+  if (h.r) { await loadAll(); activateRoute(h.r); } else if (S().activeRoute) { await loadAll(); activateRoute(S().activeRoute, true); }
+  store.connectAccount(() => { applyAll(); }).then(where => { if (where === 'account') $('ioMsg').textContent = t('sync.account'); });
+  setupOverlay($('overlayBox'), store, t);
+  registerSW();
+  $('perf').textContent = '';
+})();
+
+function loadAll() { return Promise.all(db.layers.map(L => loadLayer(L.id))).then(syncPoints); }
+
+function registerSW() {
+  if (!('serviceWorker' in navigator) || window.claude || location.protocol === 'file:') return;
+  if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) { navigator.serviceWorker.getRegistrations().then(rs => rs.forEach(r => r.unregister())).catch(() => {}); return; }
+  try { navigator.serviceWorker.register('sw.js').catch(() => {}); } catch (e) { /* sandboxed */ }
+}
+
+// ---------------- base map ----------------
+async function setupBase() {
+  for (const src of CONFIG.map.sources) {
+    try {
+      if (src.type === 'tiles') await map.setBaseTiles(src.meta);
+      else await Promise.race([map.setBaseImage(src.url, src.fit), new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), 20000))]);
+      mapSourceId = src.id; break;
+    } catch (e) { /* try next */ }
+  }
+  showMapNote();
+  mask = buildMask();
+}
+function showMapNote() {
+  const k = mapSourceId ? 'map.src.' + mapSourceId : 'map.src.none';
+  $('mapnote').textContent = t(k);
+  $('mapInfo').textContent = t(k) + ' ' + t('map.how');
+}
+// Coarse land/water grid read from a same-origin base map (local copy only).
+function buildMask() {
+  const b = map.base; if (!b) return null;
+  try {
+    const W = 220, H = Math.round(220 * CONFIG.map.ref.h / CONFIG.map.ref.w);
+    const c = document.createElement('canvas'); c.width = W; c.height = H;
+    const x = c.getContext('2d', { willReadFrequently: true });
+    const R = b.rect, img = b.kind === 'image' ? b.img : null;
+    if (!img) return null;
+    x.drawImage(img, R.x0 / CONFIG.map.ref.w * W, R.y0 / CONFIG.map.ref.h * H, (R.x1 - R.x0) / CONFIG.map.ref.w * W, (R.y1 - R.y0) / CONFIG.map.ref.h * H);
+    const d = x.getImageData(0, 0, W, H).data, land = new Uint8Array(W * H);
+    const wc = CONFIG.map.water || { r: [0, 140], g: [80, 210], b: [120, 255] };
+    for (let i = 0; i < W * H; i++) {
+      const r = d[i * 4], g = d[i * 4 + 1], bl = d[i * 4 + 2];
+      const water = r >= wc.r[0] && r <= wc.r[1] && g >= wc.g[0] && g <= wc.g[1] && bl >= wc.b[0] && bl <= wc.b[1] && bl > r + 30;
+      land[i] = water ? 0 : 1;
+    }
+    const sx = W / CONFIG.map.ref.w, sy = H / CONFIG.map.ref.h;
+    return { step: CONFIG.map.ref.w / W, land: (px, py) => land[Math.min(H - 1, Math.max(0, (py * sy) | 0)) * W + Math.min(W - 1, Math.max(0, (px * sx) | 0))] === 1 };
+  } catch (e) { return null; } // cross-origin image: no mask
+}
+
+// ---------------- points & filters ----------------
+function syncPoints() {
+  map.setPoints(db.xs, db.ys, db.layerOf);
+  map.setStyles(db.layers.map(L => ({ color: L.color, glyph: L.glyph })));
+  refilter();
+}
+function itemState(it) {
+  if (S().found[it.id]) return 1;
+  if (availability(it, S().chapter) === 'future' && S().spoiler === 'blur' && !revealed.has(it.id)) return 2;
+  return 0;
+}
+function visible(it) {
+  const s = S(), av = availability(it, s.chapter);
+  if (!s.layers.includes(layerOf(it).id)) return false;
+  if (av === 'future' && s.spoiler === 'hide') return false;
+  if (s.onlyAvail && av !== 'now') return false;
+  if (s.hideFound && s.found[it.id]) return false;
+  return true;
+}
+function refilter() {
+  const idx = [];
+  for (const it of db.items) {
+    map.setState(it._i, itemState(it));
+    if (db.placed[it._i] && visible(it)) idx.push(it._i);
+  }
+  map.setSubset(Uint32Array.from(idx));
+  updateLayerCounts(); updatePonr(); renderChecklist(); renderProgress(); saveHash();
+  if (results && $('q').value.trim()) runSearch();
+}
+function applyAll() {
+  $('lang').value = getLang();
+  for (const b of $('chapters').children) b.setAttribute('aria-checked', +b.dataset.ch === S().chapter);
+  $('onlyAvail').checked = S().onlyAvail; $('hideFound').checked = S().hideFound; $('spoiler').value = S().spoiler; $('transport').value = S().transport;
+  buildLayerList(); refilter(); renderRoutes();
+}
+
+// ---------------- panel ----------------
+function wireUI() {
+  for (const b of document.querySelectorAll('.tabs button')) b.onclick = () => showTab(b.dataset.tab);
+  $('lang').onchange = async e => { await setLang(e.target.value); store.set({ lang: e.target.value }); applyStatic(); buildChapters(); buildExternal(); showMapNote(); applyAll(); if (current) openCard(current, true); };
+  $('onlyAvail').checked = S().onlyAvail; $('hideFound').checked = S().hideFound; $('spoiler').value = S().spoiler; $('transport').value = S().transport;
+  $('onlyAvail').onchange = e => { store.set({ onlyAvail: e.target.checked }); refilter(); };
+  $('hideFound').onchange = e => { store.set({ hideFound: e.target.checked }); refilter(); };
+  $('spoiler').onchange = e => { store.set({ spoiler: e.target.value }); refilter(); };
+  let qt = 0; $('q').oninput = () => { clearTimeout(qt); qt = setTimeout(runSearch, 120); };
+  $('zin').onclick = () => map.zoomAt(map.css.w / 2, map.css.h / 2, 1.6);
+  $('zout').onclick = () => map.zoomAt(map.css.w / 2, map.css.h / 2, 1 / 1.6);
+  $('zfit').onclick = () => map.fitAll();
+  $('ptoggle').onclick = () => document.body.classList.toggle('collapsed');
+  $('exportBtn').onclick = () => showIO(store.exportJSON(), 'more.exported');
+  $('corrBtn').onclick = () => showIO(store.exportCorrections(), 'more.corrExported');
+  $('importBtn').onclick = () => {
+    const io = $('io');
+    if (io.hidden || !io.value.trim() || io.dataset.mode !== 'import') { io.hidden = false; io.value = ''; io.dataset.mode = 'import'; io.focus(); $('ioMsg').textContent = t('more.pasteHint'); return; }
+    try { store.importJSON(io.value); applyAll(); $('ioMsg').textContent = t('more.imported'); } catch (e) { $('ioMsg').textContent = t('more.importBad'); }
+  };
+  $('transport').onchange = e => { store.set({ transport: e.target.value }); replan(); };
+  $('replan').onclick = () => replan();
+  $('pickStart').onclick = () => { pickingStart = true; $('pickHint').hidden = false; };
+  $('routeClose').onclick = () => { store.set({ activeRoute: null }); map.setRoute(null); $('routeActive').hidden = true; saveHash(); };
+  addEventListener('keydown', e => { if (e.key === 'Escape') { closeCard(); pickingStart = false; $('pickHint').hidden = true; } });
+}
+async function showIO(text, msgKey) {
+  const io = $('io'); io.hidden = false; io.value = text; io.dataset.mode = 'export'; io.select();
+  try { await navigator.clipboard.writeText(text); $('ioMsg').textContent = t(msgKey); } catch (e) { $('ioMsg').textContent = t('more.copyManual'); }
+}
+function showTab(name) {
+  for (const b of document.querySelectorAll('.tabs button')) b.setAttribute('aria-selected', b.dataset.tab === name);
+  for (const p of document.querySelectorAll('.pane')) p.hidden = p.id !== 'pane-' + name;
+  if (name === 'routes' || name === 'check' || name === 'more') loadAll().then(() => { if (name === 'routes') renderRoutes(); if (name === 'check') renderChecklist(); if (name === 'more') renderProgress(); });
+  document.body.classList.remove('collapsed');
+}
+function buildChapters() {
+  const box = $('chapters'); box.replaceChildren();
+  for (const ch of CONFIG.chapters) {
+    const b = el('button', null, String(ch)); b.dataset.ch = ch; b.setAttribute('role', 'radio');
+    b.setAttribute('aria-checked', ch === S().chapter); b.title = t('chapter.n', { n: ch });
+    b.onclick = () => { store.set({ chapter: ch }); for (const x of box.children) x.setAttribute('aria-checked', x === b); refilter(); renderRoutes(); };
+    box.append(b);
+  }
+}
+function buildLayerList() {
+  const box = $('layerList'); box.replaceChildren();
+  for (const L of db.layers) {
+    const r = el('div', 'lrow'); r.setAttribute('role', 'button'); r.tabIndex = 0; r.dataset.id = L.id;
+    r.setAttribute('aria-pressed', S().layers.includes(L.id));
+    const img = el('img'); img.src = icon(L); img.alt = '';
+    const mid = el('div'); mid.append(el('div', 'nm', t('layer.' + L.id)), el('div', 'ct', t('layerd.' + L.id)));
+    const bar = el('div', 'bar'); const fill = el('i'); fill.style.width = '0%'; bar.append(fill); mid.append(bar);
+    r.append(img, mid, el('div', 'num', '…'));
+    const toggle = async () => {
+      const on = !S().layers.includes(L.id);
+      store.set({ layers: on ? [...S().layers, L.id] : S().layers.filter(x => x !== L.id) });
+      r.setAttribute('aria-pressed', on);
+      if (on) { await loadLayer(L.id); syncPoints(); } else refilter();
+    };
+    r.onclick = toggle; r.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } };
+    box.append(r);
+  }
+  updateLayerCounts();
+}
+function updateLayerCounts() {
+  const ch = S().chapter;
+  for (const r of $('layerList').children) {
+    const L = db.layers[db.layerIndex.get(r.dataset.id)];
+    if (!db.loaded.has(L.id)) { r.querySelector('.num').textContent = ''; continue; }
+    const its = db.items.filter(it => it._layer === db.layerIndex.get(L.id));
+    const found = its.filter(it => S().found[it.id]).length;
+    const now = its.filter(it => availability(it, ch) === 'now').length;
+    r.querySelector('.num').textContent = `${found}/${its.length}`;
+    r.querySelector('.ct').textContent = t('layer.countNow', { n: now });
+    r.querySelector('.bar i').style.width = (its.length ? found / its.length * 100 : 0) + '%';
+  }
+}
+function buildExternal() {
+  const box = $('external'); box.replaceChildren();
+  for (const x of db.external) {
+    if (!/^https:\/\//.test(x.url)) continue;
+    const a = el('a'); a.href = x.url; a.target = '_blank'; a.rel = 'noopener';
+    a.append(el('b', null, (x.name && (x.name[getLang()] || x.name.en)) || x.id), el('span', null, x.site));
+    box.append(a);
+  }
+}
+
+// ---------------- search ----------------
+function runSearch() {
+  const q = $('q').value.trim().toLowerCase();
+  const box = $('results');
+  if (!q) { box.hidden = true; return; }
+  loadAll().then(() => {
+    const hits = [];
+    for (const it of db.items) {
+      const tx = mtext(it);
+      const hay = ((tx.title || '') + ' ' + (tx.where || '') + ' ' + (it.area || '') + ' ' + (it.kind || '') + ' ' + (it.text?.en?.title || '')).toLowerCase();
+      if (hay.includes(q)) hits.push(it);
+      if (hits.length > 5000) break;
+    }
+    box.hidden = false;
+    if (!results) results = new VList(box, 48, (it) => itemRow(it, 'ritem'));
+    results.set(hits.length ? hits : [null]);
+  });
+}
+function itemRow(it, cls) {
+  if (!it) { const e = el('div', 'hint', t('search.none')); e.style.padding = '12px'; return e; }
+  const L = layerOf(it), tx = mtext(it), fut = itemState(it) === 2;
+  const b = el('button', cls + (S().found[it.id] ? ' done' : '')); b.type = 'button';
+  const img = el('img'); img.src = icon(L); img.alt = '';
+  const mid = el('div'); mid.append(el('div', 't', fut ? t('spoiler.title', { n: it.chapter.from }) : tx.title), el('div', 's', areaName(it.area, getLang()) || areaName(it.county, getLang())));
+  b.append(img, mid, el('div', 'x', chapterShort(it)));
+  b.onclick = () => openCard(it);
+  return b;
+}
+function kindName(k) { const s = t('kind.' + k); return s === 'kind.' + k ? k : s; }
+function maxUsefulZoom() { const b = map.base; if (!b) return 2; return b.kind === 'tiles' ? 8 : Math.max(1.5, 2 * b.rect.iw / CONFIG.map.ref.w); }
+function deadlineText(it) {
+  const d = it.deadline; if (!d || !d.mission) return '';
+  return t(d.when === 'during' ? 'dl.during' : 'dl.before', { m: d.mission });
+}
+function chapterShort(it) {
+  const f = it.chapter?.from, to = it.chapter?.to;
+  if (it.missable && to) return t('ch.until', { n: to });
+  if (f) return t('ch.from', { n: f });
+  return '';
+}
+
+// ---------------- map events ----------------
+function wireMap() {
+  map.onPick = (i, sx, sy) => {
+    if (pickingStart) {
+      const [x, y] = map.toWorld(sx, sy); pickingStart = false; $('pickHint').hidden = true;
+      store.set({ start: [x / CONFIG.map.ref.w, y / CONFIG.map.ref.h] }); replan(); return;
+    }
+    if (i < 0) { closeCard(); return; }
+    openCard(db.items[i]);
+  };
+  map.onHover = (i, sx, sy) => {
+    const tip = $('tip');
+    if (i < 0) { tip.hidden = true; return; }
+    const it = db.items[i];
+    tip.textContent = itemState(it) === 2 ? t('spoiler.title', { n: it.chapter.from }) : mtext(it).title;
+    tip.hidden = false; tip.style.left = Math.min(sx + 16, map.css.w - 290) + 'px'; tip.style.top = (sy + 14) + 'px';
+  };
+  map.onView = () => saveHash();
+}
+
+// ---------------- marker passport ----------------
+let current = null;
+function openCard(it, noFly) {
+  current = it;
+  const card = $('card'), L = layerOf(it), tx = mtext(it), s = S();
+  const fut = availability(it, s.chapter) === 'future', masked = fut && s.spoiler !== 'off' && !revealed.has(it.id);
+  card.replaceChildren();
+  const top = el('div', 'top'); const img = el('img'); img.src = icon(L); img.alt = '';
+  const hd = el('div'); hd.append(el('div', 'lay', t('layer.' + L.id) + (it.kind && !masked ? ' · ' + kindName(it.kind) : '')), el('h2', null, masked ? t('spoiler.title', { n: it.chapter.from }) : tx.title));
+  const x = el('button', 'x', '×'); x.title = t('card.close'); x.onclick = closeCard;
+  top.append(img, hd, x); card.append(top);
+  const chips = el('div', 'chips');
+  chips.append(el('span', 'chip c-' + (it.status || 'unconfirmed'), t('status.' + (it.status || 'unconfirmed'))));
+  const f = it.chapter?.from, to = it.chapter?.to;
+  chips.append(el('span', 'chip c-ch', f ? (to ? (f === to ? t('ch.only', { n: f }) : t('ch.range', { a: f, b: to })) : t('ch.fromLong', { n: f })) : (to ? t('ch.untilLong', { n: to }) : t('ch.unknown'))));
+  if (it.missable) chips.append(el('span', 'chip c-miss', t('card.missable')));
+  if (it.char) chips.append(el('span', 'chip c-ch', t('char.' + it.char)));
+  card.append(chips);
+  if (masked) {
+    const sp = el('div', 'spoil', t('spoiler.text', { n: it.chapter.from }));
+    const b = el('button', 'btn', t('spoiler.reveal')); b.style.marginTop = '8px';
+    b.onclick = () => { revealed.add(it.id); map.setState(it._i, itemState(it)); openCard(it, true); };
+    sp.append(el('br'), b); card.append(sp);
+  } else {
+    const dl = el('dl');
+    const add = (k, v) => { if (v) dl.append(el('dt', null, t(k)), el('dd', null, v)); };
+    add('card.where', [areaName(it.area, getLang()), tx.where].filter(Boolean).join(' — '));
+    add('card.how', tx.how); add('card.deadline', deadlineText(it)); add('card.note', tx.note);
+    add('card.pos', !db.placed[it._i] ? t('pos.none') : it._byArea ? (it._anchor === 'county' ? t('pos.county', { c: areaName(it.county, getLang()) }) : t('pos.area', { a: areaName(it.area, getLang()) })) : it.posQuality === 'exact' ? t('pos.exact') : it._basis ? t('pos.basis', { b: it._basis }) : t('pos.approx'));
+    if (tx.fallback) add('card.lang', t('card.fallback'));
+    card.append(dl);
+    const src = el('div', 'src'); src.append(el('div', 'lay', t('card.sources')));
+    for (const sx of it.src || []) if (/^https:\/\//.test(sx.url)) { const a = el('a', null, sx.name || new URL(sx.url).hostname); a.href = sx.url; a.target = '_blank'; a.rel = 'noopener'; src.append(a); }
+    card.append(src);
+    const gl = el('div', 'lay', t('card.game')); gl.style.marginTop = '8px';
+    const gc = el('div', 'gc'); const gv = s.game[it.id] || it.game || {};
+    for (const k of ['x', 'y', 'z']) {
+      const inp = el('input'); inp.inputMode = 'decimal'; inp.placeholder = k; inp.value = gv[k] ?? ''; inp.id = 'gc-' + k; inp.setAttribute('aria-label', k);
+      inp.onchange = () => { const g = { ...(s.game[it.id] || {}) }; g[k] = inp.value === '' ? undefined : +inp.value; store.set({ game: { ...s.game, [it.id]: g } }, true); };
+      gc.append(inp);
+    }
+    card.append(gl, gc);
+  }
+  const acts = el('div', 'acts');
+  const mk = (key, on, fn, hot) => { const b = el('button', 'btn' + (on ? ' on' : '') + (hot ? ' hot' : ''), t(key)); b.onclick = fn; acts.append(b); return b; };
+  mk(s.found[it.id] ? 'card.unfound' : 'card.found', !!s.found[it.id], () => { store.toggle('found', it.id); map.setState(it._i, itemState(it)); refilter(); renderStops(); openCard(it, true); }, !s.found[it.id]);
+  mk('card.here', !!s.here[it.id], () => { store.toggle('here', it.id); openCard(it, true); });
+  mk('card.notHere', !!s.notHere[it.id], () => { store.toggle('notHere', it.id); openCard(it, true); });
+  mk('card.addRoute', false, () => addToMyRoute(it));
+  mk('card.link', false, async () => { const u = location.href.split('#')[0] + '#' + hashString({ m: it.id }); try { await navigator.clipboard.writeText(u); } catch (e) { /* ignore */ } });
+  card.append(acts);
+  card.hidden = false;
+  map.select(it._i);
+  if (!noFly && db.placed[it._i]) map.flyTo(db.xs[it._i], db.ys[it._i], Math.max(map.cam.s, Math.min(3.4, maxUsefulZoom())));
+  saveHash();
+}
+function closeCard() { current = null; $('card').hidden = true; map.select(-1); saveHash(); }
+
+// ---------------- chapter warnings & checklist ----------------
+function chapterInfo(ch) {
+  const c = db.chapters; if (!c) return null;
+  const list = c.chapters || c;
+  return Array.isArray(list) ? list.find(x => (x.n ?? x.number ?? x.chapter) === ch) : null;
+}
+function ponrText(ci) {
+  if (!ci) return null;
+  const p = ci.ponr;
+  if (!p) return null;
+  if (typeof p === 'string') return { mission: p };
+  const lang = getLang(), pick = o => (o && typeof o === 'object') ? (o[lang] || o.en || '') : (o || '');
+  const mission = typeof p.mission === 'object' ? pick(p.mission.value || p.mission) : (p.mission || '');
+  return { mission, note: pick(p.trigger), locks: Array.isArray(p.locks) ? p.locks.map(pick).filter(Boolean) : [] };
+}
+function updatePonr() {
+  const ch = S().chapter, box = $('ponr');
+  const p = ponrText(chapterInfo(ch));
+  const left = db.items.filter(it => losesThisChapter(it, ch) && !S().found[it.id]).length;
+  if (!p && !left) { box.hidden = true; return; }
+  box.replaceChildren();
+  const b = el('b', null, p && p.mission ? t('ponr.title', { m: p.mission }) : t('ponr.titleNo'));
+  box.append(b, el('div', null, t('ponr.left', { n: left })));
+  const go = el('button', 'btn', t('ponr.open')); go.onclick = () => showTab('check'); box.append(go);
+  box.hidden = false;
+}
+function renderChecklist() {
+  const pane = $('pane-check'); if (pane.hidden) return;
+  const ch = S().chapter;
+  const p = ponrText(chapterInfo(ch));
+  const head = $('checkHead'); head.replaceChildren(el('h3', 'sub', t('check.title', { n: ch })), el('p', 'hint', p && p.mission ? t('check.hint', { m: p.mission }) : t('check.hintNo')));
+  if (p && p.note) head.append(el('p', 'hint', p.note));
+  if (p && p.locks && p.locks.length) { const ul = el('ul', 'hint'); ul.style.paddingLeft = '18px'; for (const x of p.locks) ul.append(el('li', null, x)); head.append(el('div', 'lay', t('check.locks')), ul); }
+  const items = db.items.filter(it => losesThisChapter(it, ch)).sort((a, b) => (S().found[a.id] ? 1 : 0) - (S().found[b.id] ? 1 : 0) || (a._layer - b._layer) || mtext(a).title.localeCompare(mtext(b).title));
+  if (!checkList) checkList = new VList($('checkList'), 50, (it) => {
+    if (!it) { const e = el('div', 'hint', t('check.empty')); e.style.padding = '12px'; return e; }
+    const row = el('div', 'chk' + (S().found[it.id] ? ' done' : ''));
+    const ck = el('input', 'ck'); ck.type = 'checkbox'; ck.checked = !!S().found[it.id]; ck.id = 'ck-' + it.id; ck.setAttribute('aria-label', mtext(it).title);
+    ck.onchange = () => { store.toggle('found', it.id); map.setState(it._i, itemState(it)); refilter(); };
+    const mid = el('div'); const tt = el('div', 't', mtext(it).title); tt.onclick = () => openCard(it);
+    mid.append(tt, el('div', 's', [deadlineText(it), t('layer.' + layerOf(it).id), mtext(it).where].filter(Boolean).join(' · ')));
+    row.append(ck, mid); return row;
+  });
+  checkList.set(items.length ? items : [null]);
+}
+function renderProgress() {
+  const box = $('progress'); if ($('pane-more').hidden) return;
+  box.replaceChildren();
+  for (const L of db.layers) {
+    const its = db.items.filter(it => it._layer === db.layerIndex.get(L.id));
+    if (!its.length) continue;
+    const f = its.filter(it => S().found[it.id]).length;
+    const r = el('div', 'prow'); const bar = el('div', 'bar'); const i = el('i'); i.style.width = (f / its.length * 100) + '%'; bar.append(i);
+    r.append(el('span', null, t('layer.' + L.id)), el('span', 'num', `${f} / ${its.length}`), bar); box.append(r);
+  }
+  const st = map.stats();
+  $('perf').textContent = t('perf.line', { n: db.items.length, p50: st.p50.toFixed(1), p95: st.p95.toFixed(1) });
+}
+
+// ---------------- routes ----------------
+const ROUTE_LAYERS = ['unique-weapons', 'cards', 'collectibles', 'secrets', 'animals', 'missables'];
+// Chapter 1 region: the Leonida Keys, Key Lento and the Hamlet / Pelican Valley marshes.
+const CH1_AREAS = new Set(['key-lento', 'jasons-house', 'permit-keys', 'riquezas-keys', 'goose-key', 'mile-zero-air-station', 'southwind', 'maroon-key', 'abismo-key', 'corsair-key', 'shoreless-keys', 'shoeless-keys', 'gambit-bay', 'hamlet', 'th-power-station', 'turtle-head-power-station', 'pelican-valley', 'cottonmouth-lake', 'wetman-bay', 'watson-bay', 'grassrivers', 'gullet-marsh', 'southpoint-airfield', 'leonida-straits', 'pelican-river', 'gloriana-key']);
+const inCh1Region = it => CH1_AREAS.has(it.area) || it.county === 'mariana';
+function routeCandidates() {
+  const ch = S().chapter, out = [];
+  const ok = it => db.placed[it._i] && availability(it, ch) === 'now' && !(ch === 1 && (it.kind === 'money'));
+  const lose = db.items.filter(it => ok(it) && losesThisChapter(it, ch));
+  if (lose.length) out.push({ id: `lose-${ch}`, group: 'chapter', name: t('route.lose', { n: ch }), ids: lose.map(i => i.id), icon: db.layers[db.layerIndex.get('missables')] });
+  if (ch === 1) {
+    const region = db.items.filter(it => ok(it) && inCh1Region(it) && ['unique-weapons', 'cards', 'collectibles', 'secrets', 'missables'].includes(layerOf(it).id));
+    if (region.length) out.push({ id: 'ch1-region', group: 'chapter', name: t('route.ch1region'), ids: region.map(i => i.id), icon: db.layers[db.layerIndex.get('unique-weapons')] });
+    const guns = db.items.filter(it => ok(it) && layerOf(it).id === 'unique-weapons' && (it.ch1Reachable === true || (it.ch1Reachable !== false && inCh1Region(it))));
+    if (guns.length) out.push({ id: 'ch1-guns', group: 'chapter', name: t('route.ch1guns'), ids: guns.map(i => i.id), icon: db.layers[db.layerIndex.get('unique-weapons')] });
+  }
+  for (const lid of ROUTE_LAYERS) {
+    const L = db.layers[db.layerIndex.get(lid)]; if (!L) continue;
+    const by = new Map();
+    for (const it of db.items) if (it._layer === db.layerIndex.get(lid) && ok(it)) { const k = it.county || 'unknown'; if (!by.has(k)) by.set(k, []); by.get(k).push(it); }
+    for (const [county, list] of by) if (list.length >= 2 && county !== 'unknown') out.push({ id: `${lid}~${county}`, group: lid, name: t('route.layerCounty', { l: t('layer.' + lid), c: areaName(county, getLang()) }), ids: list.map(i => i.id), icon: L });
+  }
+  const my = S().routes.my;
+  if (my && my.ids.length) out.unshift({ id: 'my', group: 'mine', name: t('route.mine'), ids: my.ids, icon: db.layers[0] });
+  return out;
+}
+function renderRoutes() {
+  if ($('pane-routes').hidden) return;
+  const box = $('routeList'); box.replaceChildren();
+  let group = '';
+  for (const r of routeCandidates()) {
+    if (r.group !== group) { group = r.group; box.append(el('div', 'rgroup', t('rgroup.' + (['chapter', 'mine'].includes(group) ? group : 'layer'), { l: t('layer.' + group) }))); }
+    const b = el('button', 'rcard'); b.type = 'button';
+    const img = el('img'); img.src = icon(r.icon); img.alt = '';
+    const left = r.ids.filter(id => !S().found[id]).length;
+    const mid = el('div'); mid.append(el('b', null, r.name), el('small', null, t('route.count', { n: r.ids.length, left })));
+    b.append(img, mid, el('span', 'num', '›'));
+    b.onclick = () => activateRoute(r.id);
+    box.append(b);
+  }
+  if (!box.children.length) box.append(el('p', 'hint', t('route.none')));
+  if (S().activeRoute) renderStops();
+}
+let active = null;
+function activateRoute(id, keepOrder) {
+  const cand = routeCandidates().find(r => r.id === id);
+  const saved = S().routes[id];
+  if (!cand && !saved) return;
+  active = { id, name: cand ? cand.name : saved.name, ids: (keepOrder && saved ? saved.ids : cand ? cand.ids : saved.ids).filter(x => db.byId.has(x)) };
+  $('routeActive').hidden = false; $('routeName').textContent = active.name;
+  if (!(keepOrder && saved)) replan(true); else { store.set({ activeRoute: id }, true); drawRoute(); renderStops(); }
+  showTabIfHidden();
+}
+function showTabIfHidden() { if ($('pane-routes').hidden) showTab('routes'); }
+function replan(silent) {
+  if (!active) return;
+  const items = active.ids.map(id => db.byId.get(id)).filter(it => it && db.placed[it._i]);
+  const pts = items.map(it => [db.xs[it._i], db.ys[it._i]]);
+  const st = startPoint();
+  const order = planRoute(pts, st, costFor(S().transport, mask));
+  active.ids = order.map(k => items[k].id);
+  store.set({ routes: { ...S().routes, [active.id]: { name: active.name, ids: active.ids } }, activeRoute: active.id }, true);
+  drawRoute(); renderStops();
+  if (!silent) saveHash();
+}
+// Where a route starts: the point picked on the map, else Jason's house for chapter 1 routes.
+function startPoint() {
+  if (S().start) return [S().start[0] * CONFIG.map.ref.w, S().start[1] * CONFIG.map.ref.h];
+  const home = db.areas.get('jasons-house');
+  if (active && /^(ch1|lose-1)/.test(active.id) && home) return [home.anchor[0] * CONFIG.map.ref.w, home.anchor[1] * CONFIG.map.ref.h];
+  return null;
+}
+function drawRoute() {
+  if (!active) return;
+  const its = active.ids.map(id => db.byId.get(id)).filter(it => it && db.placed[it._i]);
+  const st = startPoint();
+  const pts = its.map(it => [db.xs[it._i], db.ys[it._i]]);
+  map.setRoute({ pts: st ? [st, ...pts] : pts, start: st, done: (st ? [false] : []).concat(its.map(it => !!S().found[it.id])) });
+  const len = routeLength(st ? [st, ...pts] : pts) / CONFIG.map.ref.w;
+  $('routeInfo').textContent = t('route.info', { n: its.length, len: len.toFixed(2), tr: t('tr.' + S().transport) }) + (mask ? '' : ' ' + t('route.noMask'));
+  saveHash();
+}
+function renderStops() {
+  if (!active) return;
+  const ol = $('stops'); ol.replaceChildren();
+  active.ids.forEach((id, k) => {
+    const it = db.byId.get(id); if (!it) return;
+    const li = el('li', 'stop' + (S().found[id] ? ' done' : ''));
+    const ck = el('input', 'ck'); ck.type = 'checkbox'; ck.checked = !!S().found[id]; ck.setAttribute('aria-label', mtext(it).title);
+    ck.onchange = () => { store.toggle('found', id); map.setState(it._i, itemState(it)); refilter(); drawRoute(); renderStops(); };
+    const tt = el('div', 't', itemState(it) === 2 ? t('spoiler.title', { n: it.chapter.from }) : mtext(it).title);
+    tt.append(el('small', null, areaName(it.area, getLang()) || areaName(it.county, getLang())));
+    tt.onclick = () => openCard(it);
+    const mv = el('div', 'mv');
+    const btn = (txt, title, fn) => { const b = el('button', null, txt); b.title = title; b.setAttribute('aria-label', title); b.onclick = fn; mv.append(b); };
+    btn('↑', t('route.up'), () => move(k, -1)); btn('↓', t('route.down'), () => move(k, 1)); btn('×', t('route.remove'), () => { active.ids.splice(k, 1); saveActive(); });
+    li.append(el('span', 'n', String(k + 1)), ck, tt, mv); ol.append(li);
+  });
+}
+function move(k, d) { const j = k + d; if (j < 0 || j >= active.ids.length) return; [active.ids[k], active.ids[j]] = [active.ids[j], active.ids[k]]; saveActive(); }
+function saveActive() { store.set({ routes: { ...S().routes, [active.id]: { name: active.name, ids: active.ids } } }, true); drawRoute(); renderStops(); }
+function addToMyRoute(it) {
+  const my = S().routes.my || { name: t('route.mine'), ids: [] };
+  if (!my.ids.includes(it.id)) my.ids.push(it.id);
+  store.set({ routes: { ...S().routes, my: { ...my } } });
+  showTab('routes'); activateRoute('my', true);
+}
+
+// ---------------- URL state ----------------
+function hashString(extra = {}) {
+  const c = map.cam;
+  const o = { l: S().layers.join(','), ch: S().chapter, lang: getLang(), m: current ? current.id : '', r: S().activeRoute || '', v: [c.x.toFixed(0), c.y.toFixed(0), c.s.toFixed(3)].join(','), ...extra };
+  return Object.entries(o).filter(([, v]) => v !== '' && v != null).map(([k, v]) => k + '=' + encodeURIComponent(v).replace(/%2C/g, ',')).join('&');
+}
+function saveHash() {
+  if (!map) return;
+  const c = map.cam;
+  writeHash({ l: S().layers.join(','), ch: S().chapter, lang: getLang(), m: current ? current.id : '', r: S().activeRoute || '', v: [c.x.toFixed(0), c.y.toFixed(0), c.s.toFixed(3)].join(',') });
+}

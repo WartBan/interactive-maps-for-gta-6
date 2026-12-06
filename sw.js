@@ -1,0 +1,20 @@
+// Offline cache for the app shell and data. The base map image is cached too
+// when it comes from your local copy; Rockstar's own image is fetched from Rockstar.
+const V = 'im6-v0.1.0';
+const SHELL = ['./', 'index.html', 'app.css', 'config.js', 'manifest.webmanifest', 'assets/icon.svg',
+  'src/main.js', 'src/map.js', 'src/cluster.js', 'src/icons.js', 'src/route.js', 'src/store.js', 'src/i18n.js', 'src/data.js', 'src/vlist.js', 'src/overlay.js',
+  'i18n/ru.json', 'i18n/en.json', 'i18n/es.json', 'i18n/zh.json', 'data/layers.json', 'data/areas.json', 'data/external.json'];
+self.addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())));
+self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())));
+self.addEventListener('fetch', e => {
+  const u = new URL(e.request.url);
+  if (e.request.method !== 'GET') return;
+  const same = u.origin === location.origin;
+  if (!same && !/fonts\.(googleapis|gstatic)\.com$/.test(u.hostname)) return;
+  // stale-while-revalidate
+  e.respondWith(caches.open(V).then(async c => {
+    const hit = await c.match(e.request);
+    const net = fetch(e.request).then(r => { if (r.ok || r.type === 'opaque') c.put(e.request, r.clone()); return r; }).catch(() => hit);
+    return hit || net;
+  }));
+});

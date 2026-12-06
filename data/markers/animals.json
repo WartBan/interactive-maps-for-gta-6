@@ -1,0 +1,1505 @@
+{
+  "layer": "animals",
+  "version": 1,
+  "items": [
+    {
+      "id": "ani-unique-panther",
+      "layer": "animals",
+      "county": "mariana",
+      "area": "belpoint-island",
+      "pos": null,
+      "posQuality": "approx",
+      "game": null,
+      "chapter": {
+        "from": 2,
+        "to": null
+      },
+      "missable": false,
+      "status": "confirmed",
+      "char": "jason",
+      "kind": "legendary",
+      "text": {
+        "en": {
+          "title": "Unique Panther",
+          "where": "Belpoint Island, west of Capri; along the main road through the island",
+          "how": "Bret's Target Deck 13. Reach the island by boat or helicopter, follow tracks and drop it with a headshot from range (SM-69), then photograph it for Bret.",
+          "note": "Aggressive. Pays up to $15,000. Hunting needs Jason, solo, from Chapter 2."
+        },
+        "ru": {
+          "title": "Уникальная пантера",
+          "where": "Остров Белпойнт, западнее Капри; вдоль главной дороги острова",
+          "how": "Колода Брета №13. Добраться на лодке или вертолёте, идти по следам и уложить выстрелом в голову издалека (SM-69), затем сфотографировать для Брета.",
+          "note": "Нападает. До $15 000. Охота — только Джейсоном, в одиночку, с главы 2."
+        }
+      },
+      "src": [
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/?p=383519"
+        },
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+        },
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+        },
+        {
+          "name": "GameLeap",
+          "url": "https://www.gameleap.com/articles/gta-6-hunting-fishing-animals"
+        },
+        {
+          "name": "GamesFuze",
+          "url": "https://gamesfuze.com/guides/every-legendary-animal-location-in-gta-6/"
+        }
+      ]
+    },
+    {
+      "id": "ani-unique-black-bear",
+      "layer": "animals",
+      "county": "mariana",
+      "area": "hamlet",
+      "pos": null,
+      "posQuality": "approx",
+      "game": null,
+      "chapter": {
+        "from": 2,
+        "to": null
+      },
+      "missable": false,
+      "status": "confirmed",
+      "char": "jason",
+      "kind": "legendary",
+      "text": {
+        "en": {
+          "title": "Unique Black Bear",
+          "where": "Rocky treeline and woods on the southern edge of Hamlet (below Boone Speedway per KeenGamer)",
+          "how": "Unique (Snapmatic) animal for Bret Vogel's hunting line. Spawns only after Bret's clue and not in rain. Shoot from range with a scoped rifle and photograph the body.",
+          "note": "Charges at you. Pays up to $12,000."
+        },
+        "ru": {
+          "title": "Уникальный чёрный медведь",
+          "where": "Каменистая опушка и лес на южной окраине Хэмлета (ниже Boone Speedway по KeenGamer)",
+          "how": "Уникальное (Snapmatic) животное из охотничьей линии Брета Фогеля. Появляется только после подсказки Брета и не в дождь. Стрелять издалека из винтовки с прицелом и сфотографировать тушу.",
+          "note": "Бросается в атаку. До $12 000."
+        }
+      },
+      "src": [
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/?p=383519"
+        },
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+        },
+        {
+          "name": "GameLeap",
+          "url": "https://www.gameleap.com/articles/gta-6-hunting-fishing-animals"
+        },
+        {
+          "name": "GamesFuze",
+          "url": "https://gamesfuze.com/guides/every-legendary-animal-location-in-gta-6/"
+        }
+      ]
+    },
+    {
+      "id": "ani-unique-crocodile",
+      "layer": "animals",
+      "county": "mariana",
+      "area": "wetman-bay",
+      "pos": null,
+      "posQuality": "approx",
+      "game": null,
+      "chapter": {
+        "from": 2,
+        "to": null
+      },
+      "missable": false,
+      "status": "confirmed",
+      "char": "jason",
+      "kind": "legendary",
+      "text": {
+        "en": {
+          "title": "Unique Crocodile",
+          "where": "Mangrove shore of an island between Wetman Bay and Cottonmouth Lake, Grassrivers",
+          "how": "Unique (Snapmatic) animal for Bret Vogel's hunting line. Spawns only after Bret's clue and not in rain. Go by boat; it is too heavy to carry, so photograph it where it falls.",
+          "note": "Best payout of the hunts, up to $28,250. PowerPyx and GameLeap call it an alligator; KeenGamer, GamesFuze and Dexerto a crocodile."
+        },
+        "ru": {
+          "title": "Уникальный крокодил",
+          "where": "Мангровый берег острова между заливом Уэтман и озером Коттонмаут, Грассриверс",
+          "how": "Уникальное (Snapmatic) животное из охотничьей линии Брета Фогеля. Появляется только после подсказки Брета и не в дождь. Плыть на лодке; тушу не унести, поэтому фотографировать на месте.",
+          "note": "Самая дорогая охота, до $28 250. PowerPyx и GameLeap называют его аллигатором; KeenGamer, GamesFuze и Dexerto — крокодилом."
+        }
+      },
+      "src": [
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/?p=383519"
+        },
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+        },
+        {
+          "name": "GameLeap",
+          "url": "https://www.gameleap.com/articles/gta-6-hunting-fishing-animals"
+        },
+        {
+          "name": "GamesFuze",
+          "url": "https://gamesfuze.com/guides/every-legendary-animal-location-in-gta-6/"
+        }
+      ]
+    },
+    {
+      "id": "ani-golf-course-alligator",
+      "layer": "animals",
+      "county": "vice-dale",
+      "area": "leaf-links",
+      "pos": null,
+      "posQuality": "approx",
+      "game": null,
+      "chapter": {
+        "from": 2,
+        "to": null
+      },
+      "missable": false,
+      "status": "confirmed",
+      "char": "jason",
+      "kind": "legendary",
+      "text": {
+        "en": {
+          "title": "Golf Course Alligator",
+          "where": "Pond by the 4th hole, Leaf Links golf course (north-east of Vice City)",
+          "how": "Unique (Snapmatic) animal for Bret Vogel's hunting line. Spawns only after Bret's clue and not in rain. Come early in the morning, use a suppressed rifle, photograph it fast and leave.",
+          "note": "Armed visitors anger security and draw police. Pays up to $25,000. PowerPyx doubts it counts for Legendary Hunter."
+        },
+        "ru": {
+          "title": "Аллигатор с поля для гольфа",
+          "where": "Пруд у 4-й лунки, гольф-клуб Leaf Links (северо-восточнее Вайс-Сити)",
+          "how": "Уникальное (Snapmatic) животное из охотничьей линии Брета Фогеля. Появляется только после подсказки Брета и не в дождь. Прийти рано утром, стрелять с глушителем, быстро сфотографировать и уйти.",
+          "note": "Охрана реагирует на оружие и вызывает полицию. До $25 000. Засчитывается ли в Legendary Hunter — неясно."
+        }
+      },
+      "src": [
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/?p=383519"
+        },
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+        },
+        {
+          "name": "GameLeap",
+          "url": "https://www.gameleap.com/articles/gta-6-hunting-fishing-animals"
+        },
+        {
+          "name": "GamesFuze",
+          "url": "https://gamesfuze.com/guides/every-legendary-animal-location-in-gta-6/"
+        }
+      ]
+    },
+    {
+      "id": "ani-unique-coyote",
+      "layer": "animals",
+      "county": "leonard",
+      "area": "belville",
+      "pos": null,
+      "posQuality": "approx",
+      "game": null,
+      "chapter": {
+        "from": 2,
+        "to": null
+      },
+      "missable": false,
+      "status": "confirmed",
+      "char": "jason",
+      "kind": "legendary",
+      "text": {
+        "en": {
+          "title": "Unique Coyote",
+          "where": "Farm fields north of Belville and the water-filled ditch to the east",
+          "how": "Bret's Target Deck 14. Use a scoped Mediator; the carcass must be hauled to Bret's shop.",
+          "note": "Hard to see in tall grass. Pays up to $16,750."
+        },
+        "ru": {
+          "title": "Уникальный койот",
+          "where": "Поля ферм севернее Белвилла и канава с водой к востоку",
+          "how": "Колода Брета №14. Mediator с прицелом; тушу нужно привезти в магазин Брета.",
+          "note": "Плохо видно в траве. До $16 750."
+        }
+      },
+      "src": [
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/?p=383519"
+        },
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+        },
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+        },
+        {
+          "name": "GameLeap",
+          "url": "https://www.gameleap.com/articles/gta-6-hunting-fishing-animals"
+        },
+        {
+          "name": "GamesFuze",
+          "url": "https://gamesfuze.com/guides/every-legendary-animal-location-in-gta-6/"
+        }
+      ]
+    },
+    {
+      "id": "ani-unique-white-fox",
+      "layer": "animals",
+      "county": "kelly",
+      "area": "emerald-springs",
+      "pos": null,
+      "posQuality": "approx",
+      "game": null,
+      "chapter": {
+        "from": 2,
+        "to": null
+      },
+      "missable": false,
+      "status": "confirmed",
+      "char": "jason",
+      "kind": "legendary",
+      "text": {
+        "en": {
+          "title": "Unique White Fox",
+          "where": "Ponds and woods around Howe Dairy, northern Emerald Springs (between the highway and the amusement park)",
+          "how": "Bret's Target Deck 15. Use the Mediator's scope; it often sits by small ponds near the highway.",
+          "note": "Pays up to $18,250; finishing the deck also gives Bret's Rebel truck (PowerPyx)."
+        },
+        "ru": {
+          "title": "Уникальная белая лиса",
+          "where": "Пруды и лес у молочной фермы Howe, север Эмералд-Спрингс (между трассой и парком аттракционов)",
+          "how": "Колода Брета №15. Mediator с прицелом; часто сидит у прудов рядом с трассой.",
+          "note": "До $18 250; за колоду ещё пикап Rebel Брета (PowerPyx)."
+        }
+      },
+      "src": [
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/?p=383519"
+        },
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+        },
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+        },
+        {
+          "name": "GameLeap",
+          "url": "https://www.gameleap.com/articles/gta-6-hunting-fishing-animals"
+        },
+        {
+          "name": "GamesFuze",
+          "url": "https://gamesfuze.com/guides/every-legendary-animal-location-in-gta-6/"
+        }
+      ]
+    },
+    {
+      "id": "ani-unique-wild-boar",
+      "layer": "animals",
+      "county": "kelly",
+      "area": "wild-hog-point",
+      "pos": null,
+      "posQuality": "approx",
+      "game": null,
+      "chapter": {
+        "from": 2,
+        "to": null
+      },
+      "missable": false,
+      "status": "confirmed",
+      "char": "jason",
+      "kind": "legendary",
+      "text": {
+        "en": {
+          "title": "Unique Wild Boar",
+          "where": "Muddy brush south of the old radar station on Wild Hog Point, west of Port Gellhorn",
+          "how": "Unique (Snapmatic) animal for Bret Vogel's hunting line. Spawns only after Bret's clue and not in rain. Shoot from mid-range; deliver it or send a photo.",
+          "note": "Charges when spooked. Pays up to $18,250. KeenGamer says south-west of Port Gellhorn, GamesFuze west."
+        },
+        "ru": {
+          "title": "Уникальный кабан",
+          "where": "Грязные заросли южнее старой радарной станции на мысе Уайлд-Хог, западнее Порт-Геллхорна",
+          "how": "Уникальное (Snapmatic) животное из охотничьей линии Брета Фогеля. Появляется только после подсказки Брета и не в дождь. Стрелять со средней дистанции; привезти тушу или отправить фото.",
+          "note": "Если спугнуть — атакует. До $18 250. KeenGamer: юго-западнее Порт-Геллхорна, GamesFuze: западнее."
+        }
+      },
+      "src": [
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/?p=383519"
+        },
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+        },
+        {
+          "name": "GameLeap",
+          "url": "https://www.gameleap.com/articles/gta-6-hunting-fishing-animals"
+        },
+        {
+          "name": "GamesFuze",
+          "url": "https://gamesfuze.com/guides/every-legendary-animal-location-in-gta-6/"
+        }
+      ]
+    },
+    {
+      "id": "ani-unique-swamp-alligator",
+      "layer": "animals",
+      "county": "kelly",
+      "area": "buckskin-swamp",
+      "pos": null,
+      "posQuality": "approx",
+      "game": null,
+      "chapter": {
+        "from": 2,
+        "to": null
+      },
+      "missable": false,
+      "status": "confirmed",
+      "char": "jason",
+      "kind": "legendary",
+      "text": {
+        "en": {
+          "title": "Unique Swamp Alligator",
+          "where": "Mudbanks by the sunken shack in the middle of Buckskin Swamp",
+          "how": "Unique (Snapmatic) animal for Bret Vogel's hunting line. Spawns only after Bret's clue and not in rain. An airboat helps; aim behind the eyes and photograph the body.",
+          "note": "Watch for ambushes from the water. Pays up to $13,750."
+        },
+        "ru": {
+          "title": "Уникальный болотный аллигатор",
+          "where": "Илистые отмели у затонувшей хижины в центре болота Бакскин",
+          "how": "Уникальное (Snapmatic) животное из охотничьей линии Брета Фогеля. Появляется только после подсказки Брета и не в дождь. Удобнее на аэролодке; целиться за глаза и сфотографировать тушу.",
+          "note": "Может напасть из воды. До $13 750."
+        }
+      },
+      "src": [
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/?p=383519"
+        },
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+        },
+        {
+          "name": "GameLeap",
+          "url": "https://www.gameleap.com/articles/gta-6-hunting-fishing-animals"
+        },
+        {
+          "name": "GamesFuze",
+          "url": "https://gamesfuze.com/guides/every-legendary-animal-location-in-gta-6/"
+        }
+      ]
+    },
+    {
+      "id": "ani-unique-buck",
+      "layer": "animals",
+      "county": "lummox",
+      "area": "grayson",
+      "pos": null,
+      "posQuality": "approx",
+      "game": null,
+      "chapter": {
+        "from": 2,
+        "to": null
+      },
+      "missable": false,
+      "status": "confirmed",
+      "char": "jason",
+      "kind": "legendary",
+      "text": {
+        "en": {
+          "title": "Unique Buck",
+          "where": "Wooded clearings past the coastal cliffs north-east of Grayson (San Malo Bay coast)",
+          "how": "Unique (Snapmatic) animal for Bret Vogel's hunting line. Spawns only after Bret's clue and not in rain. Take a clean headshot with a scoped rifle and drive the carcass to Bret's shop.",
+          "note": "Bolts if startled. Pays up to $11,250."
+        },
+        "ru": {
+          "title": "Уникальный олень",
+          "where": "Лесные поляны за прибрежными скалами северо-восточнее Грейсона (побережье залива Сан-Мало)",
+          "how": "Уникальное (Snapmatic) животное из охотничьей линии Брета Фогеля. Появляется только после подсказки Брета и не в дождь. Чисто попасть в голову из винтовки с прицелом и отвезти тушу в магазин Брета.",
+          "note": "Убегает, если спугнуть. До $11 250."
+        }
+      },
+      "src": [
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/?p=383519"
+        },
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+        },
+        {
+          "name": "GameLeap",
+          "url": "https://www.gameleap.com/articles/gta-6-hunting-fishing-animals"
+        },
+        {
+          "name": "GamesFuze",
+          "url": "https://gamesfuze.com/guides/every-legendary-animal-location-in-gta-6/"
+        }
+      ]
+    },
+    {
+      "id": "ani-karkinos-giant-crab",
+      "layer": "animals",
+      "county": "mariana",
+      "area": "wetman-bay",
+      "pos": null,
+      "posQuality": "approx",
+      "game": null,
+      "chapter": {
+        "from": null,
+        "to": null
+      },
+      "missable": false,
+      "status": "disputed",
+      "char": null,
+      "kind": "legendary",
+      "text": {
+        "en": {
+          "title": "Karkinos (giant crab)",
+          "where": "Island in Wetman Bay north of Key Lento and west of Cottonmouth Lake",
+          "how": "Trigger the research-outpost crab event first (see secrets layer), then hunt it on the island and send Bret a photo.",
+          "note": "Disputed: GamesFuze lists it as a secret huntable legendary; Dexerto says the crab cannot be killed and does not return."
+        },
+        "ru": {
+          "title": "Каркинос (гигантский краб)",
+          "where": "Остров в заливе Уэтман севернее Ки-Ленто и западнее озера Коттонмаут",
+          "how": "Сначала запустить событие с крабом на исследовательской станции (см. слой секретов), затем выследить его на острове и отправить фото Брету.",
+          "note": "Спорно: GamesFuze считает его секретной легендарной дичью; Dexerto пишет, что краба нельзя убить и он не возвращается."
+        }
+      },
+      "src": [
+        {
+          "name": "GamesFuze",
+          "url": "https://gamesfuze.com/guides/every-legendary-animal-location-in-gta-6/"
+        },
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/giant-crab-easter-egg/"
+        }
+      ]
+    },
+    {
+      "id": "ani-gang-panther-frampton",
+      "layer": "animals",
+      "county": "unknown",
+      "area": "frampton-islands",
+      "pos": null,
+      "posQuality": "approx",
+      "game": null,
+      "chapter": {
+        "from": null,
+        "to": null
+      },
+      "missable": false,
+      "status": "single",
+      "char": null,
+      "kind": "legendary",
+      "text": {
+        "en": {
+          "title": "Gang Panther",
+          "where": "South-east side of the Frampton Islands, north-east Leonida",
+          "how": "Find a black panther wearing a beaded collar, kill it with a strong rifle and deliver the carcass to Bret's shop.",
+          "note": "Very aggressive. No Bret clue; single source."
+        },
+        "ru": {
+          "title": "Бандитская пантера",
+          "where": "Юго-восточная часть островов Фрэмптон, северо-восток Леониды",
+          "how": "Найти чёрную пантеру в ошейнике из бусин, убить мощной винтовкой и привезти тушу Брету.",
+          "note": "Очень агрессивна. Подсказки Брета нет; один источник."
+        }
+      },
+      "src": [
+        {
+          "name": "GamesFuze",
+          "url": "https://gamesfuze.com/guides/every-legendary-animal-location-in-gta-6/"
+        }
+      ]
+    },
+    {
+      "id": "ani-albino-american-alligator",
+      "layer": "animals",
+      "county": "unknown",
+      "area": "hamlet",
+      "pos": null,
+      "posQuality": "area",
+      "game": null,
+      "chapter": {
+        "from": 2,
+        "to": null
+      },
+      "missable": false,
+      "status": "single",
+      "char": null,
+      "kind": "rare",
+      "text": {
+        "en": {
+          "title": "Albino American Alligator",
+          "where": "Wetlands around Hamlet",
+          "how": "Look for it floating in water; engage from range with the SM-69. Part of Bret's Deck 10.",
+          "note": "Uncommon, chance encounter. Dexerto only says Leonida's wetlands. Up to $3,650 (KeenGamer)."
+        },
+        "ru": {
+          "title": "Американский аллигатор-альбинос",
+          "where": "Болота вокруг Хэмлета",
+          "how": "Искать в воде; стрелять издалека из SM-69. Входит в колоду Брета №10.",
+          "note": "Встречается нечасто. Dexerto пишет лишь «болота Леониды». До $3650 (KeenGamer)."
+        }
+      },
+      "src": [
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+        },
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+        },
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/albino-american-alligator/"
+        }
+      ]
+    },
+    {
+      "id": "ani-piebald-whitetail-buck",
+      "layer": "animals",
+      "county": "unknown",
+      "area": "hamlet",
+      "pos": null,
+      "posQuality": "area",
+      "game": null,
+      "chapter": {
+        "from": 2,
+        "to": null
+      },
+      "missable": false,
+      "status": "single",
+      "char": null,
+      "kind": "rare",
+      "text": {
+        "en": {
+          "title": "Piebald Whitetail Buck",
+          "where": "Bret's Hamlet hunting area, near the waterfront",
+          "how": "Check groups of white-tailed deer. Part of Bret's Deck 11.",
+          "note": "Up to $2,250 (KeenGamer)."
+        },
+        "ru": {
+          "title": "Пегий белохвостый олень",
+          "where": "Охотничий участок Брета у Хэмлета, рядом с водой",
+          "how": "Проверять стада белохвостых оленей. Колода Брета №11.",
+          "note": "До $2250 (KeenGamer)."
+        }
+      },
+      "src": [
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+        },
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+        }
+      ]
+    },
+    {
+      "id": "ani-leonida-black-bobcat",
+      "layer": "animals",
+      "county": "mariana",
+      "area": "bobcat-key",
+      "pos": null,
+      "posQuality": "approx",
+      "game": null,
+      "chapter": {
+        "from": 2,
+        "to": null
+      },
+      "missable": false,
+      "status": "single",
+      "char": null,
+      "kind": "rare",
+      "text": {
+        "en": {
+          "title": "Leonida Black Bobcat",
+          "where": "Central Bobcat Key, north of the circular road",
+          "how": "Search wooded patches; PowerPyx says one per wooded area. Part of Bret's Deck 9.",
+          "note": "Up to $2,050 (KeenGamer)."
+        },
+        "ru": {
+          "title": "Леонидская чёрная рысь",
+          "where": "Центр Бобкэт-Ки, севернее кольцевой дороги",
+          "how": "Искать в перелесках; по PowerPyx — по одной на участок леса. Колода Брета №9.",
+          "note": "До $2050 (KeenGamer)."
+        }
+      },
+      "src": [
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+        },
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+        }
+      ]
+    },
+    {
+      "id": "ani-northern-albino-raccoon",
+      "layer": "animals",
+      "county": "unknown",
+      "area": "saputka-river",
+      "pos": null,
+      "posQuality": "approx",
+      "game": null,
+      "chapter": {
+        "from": 2,
+        "to": null
+      },
+      "missable": false,
+      "status": "single",
+      "char": null,
+      "kind": "rare",
+      "text": {
+        "en": {
+          "title": "Northern Albino Raccoon",
+          "where": "Saputka River, north-west of Walker Farm",
+          "how": "Hunt it at night (after 19:30 per PowerPyx) near water and heavy trees. Part of Bret's Deck 7.",
+          "note": "Location from KeenGamer only."
+        },
+        "ru": {
+          "title": "Северный енот-альбинос",
+          "where": "Река Сапутка, северо-западнее фермы Уокера",
+          "how": "Охотиться ночью (после 19:30 по PowerPyx) у воды и в густом лесу. Колода Брета №7.",
+          "note": "Место — только у KeenGamer."
+        }
+      },
+      "src": [
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+        },
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+        }
+      ]
+    },
+    {
+      "id": "ani-northern-silver-coyote",
+      "layer": "animals",
+      "county": "mariana",
+      "area": "watson-bay",
+      "pos": null,
+      "posQuality": "area",
+      "game": null,
+      "chapter": {
+        "from": 2,
+        "to": null
+      },
+      "missable": false,
+      "status": "single",
+      "char": null,
+      "kind": "rare",
+      "text": {
+        "en": {
+          "title": "Northern Silver Coyote",
+          "where": "Marshland between Watson Bay and Hamlet",
+          "how": "Look among ordinary coyotes in treed areas. Part of Bret's Deck 12.",
+          "note": "Location from KeenGamer only."
+        },
+        "ru": {
+          "title": "Северный серебристый койот",
+          "where": "Болота между Уотсон-Бей и Хэмлетом",
+          "how": "Искать среди обычных койотов в лесистых местах. Колода Брета №12.",
+          "note": "Место — только у KeenGamer."
+        }
+      },
+      "src": [
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+        },
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+        }
+      ]
+    },
+    {
+      "id": "ani-leonida-black-panther",
+      "layer": "animals",
+      "county": "kelly",
+      "area": "north-kelly-county",
+      "pos": null,
+      "posQuality": "area",
+      "game": null,
+      "chapter": {
+        "from": 2,
+        "to": null
+      },
+      "missable": false,
+      "status": "single",
+      "char": null,
+      "kind": "rare",
+      "text": {
+        "en": {
+          "title": "Leonida Black Panther",
+          "where": "Woodland in Bret's North Kelly County hunting area",
+          "how": "Search the densest trees. Part of Bret's Deck 5.",
+          "note": "Location from KeenGamer only."
+        },
+        "ru": {
+          "title": "Леонидская чёрная пантера",
+          "where": "Лес на охотничьем участке Брета на севере округа Келли",
+          "how": "Искать в самой густой чаще. Колода Брета №5.",
+          "note": "Место — только у KeenGamer."
+        }
+      },
+      "src": [
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+        },
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+        }
+      ]
+    },
+    {
+      "id": "ani-leonida-wild-white-tom",
+      "layer": "animals",
+      "county": "lummox",
+      "area": "mount-kalaga",
+      "pos": null,
+      "posQuality": "area",
+      "game": null,
+      "chapter": {
+        "from": 2,
+        "to": null
+      },
+      "missable": false,
+      "status": "single",
+      "char": null,
+      "kind": "rare",
+      "text": {
+        "en": {
+          "title": "Leonida Wild White Tom",
+          "where": "Mount Kalaga, Adler Creek and Bonanza",
+          "how": "Small-game shot with the W-22. Part of Bret's Deck 2.",
+          "note": "Location from KeenGamer only."
+        },
+        "ru": {
+          "title": "Леонидский белый дикий индюк",
+          "where": "Маунт-Калага, Адлер-Крик и Бонанза",
+          "how": "Мелкая дичь, стрелять из W-22. Колода Брета №2.",
+          "note": "Место — только у KeenGamer."
+        }
+      },
+      "src": [
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+        },
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+        }
+      ]
+    },
+    {
+      "id": "ani-super-red-iguana",
+      "layer": "animals",
+      "county": "unknown",
+      "area": "hamlet",
+      "pos": null,
+      "posQuality": "area",
+      "game": null,
+      "chapter": {
+        "from": 2,
+        "to": null
+      },
+      "missable": false,
+      "status": "single",
+      "char": null,
+      "kind": "rare",
+      "text": {
+        "en": {
+          "title": "Super Red Iguana",
+          "where": "Shallow water and grassy banks in Bret's Hamlet hunting area",
+          "how": "Look near green or blue iguanas. Part of Bret's Deck 11.",
+          "note": "Location from KeenGamer only."
+        },
+        "ru": {
+          "title": "Супер-красная игуана",
+          "where": "Мелководье и травянистые берега на охотничьем участке Брета у Хэмлета",
+          "how": "Искать рядом с зелёными или синими игуанами. Колода Брета №11.",
+          "note": "Место — только у KeenGamer."
+        }
+      },
+      "src": [
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+        },
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+        }
+      ]
+    },
+    {
+      "id": "ani-soot-spotted-cottontail",
+      "layer": "animals",
+      "county": "mariana",
+      "area": "pelican-river",
+      "pos": null,
+      "posQuality": "area",
+      "game": null,
+      "chapter": {
+        "from": 2,
+        "to": null
+      },
+      "missable": false,
+      "status": "single",
+      "char": null,
+      "kind": "rare",
+      "text": {
+        "en": {
+          "title": "Soot-Spotted Cottontail Rabbit",
+          "where": "Pelican River, north-west of Hamlet",
+          "how": "Check roadsides and marsh edges. Part of Bret's Deck 12.",
+          "note": "PowerPyx gives roadsides and Gullet Marsh instead of a single spot."
+        },
+        "ru": {
+          "title": "Кролик с сажевыми пятнами",
+          "where": "Река Пеликан, северо-западнее Хэмлета",
+          "how": "Проверять обочины и края болот. Колода Брета №12.",
+          "note": "PowerPyx называет обочины и Галлет-Марш, а не одну точку."
+        }
+      },
+      "src": [
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+        },
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+        }
+      ]
+    },
+    {
+      "id": "ani-mosaic-mottled-duck",
+      "layer": "animals",
+      "county": "mariana",
+      "area": "grassrivers",
+      "pos": null,
+      "posQuality": "area",
+      "game": null,
+      "chapter": {
+        "from": 2,
+        "to": null
+      },
+      "missable": false,
+      "status": "single",
+      "char": null,
+      "kind": "rare",
+      "text": {
+        "en": {
+          "title": "Mosaic Mottled Duck",
+          "where": "Grassrivers wetlands (also Kelly County ponds)",
+          "how": "Look inside duck flocks on the water. Part of Bret's Deck 10.",
+          "note": "Location from KeenGamer only."
+        },
+        "ru": {
+          "title": "Мозаичная крапчатая утка",
+          "where": "Болота Грассриверс (а также пруды округа Келли)",
+          "how": "Искать в утиных стаях на воде. Колода Брета №10.",
+          "note": "Место — только у KeenGamer."
+        }
+      },
+      "src": [
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+        },
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+        }
+      ]
+    },
+    {
+      "id": "ani-candy-fish-lake-leonida",
+      "layer": "animals",
+      "county": "kelly",
+      "area": "lake-leonida",
+      "pos": null,
+      "posQuality": "approx",
+      "game": null,
+      "chapter": {
+        "from": null,
+        "to": null
+      },
+      "missable": false,
+      "status": "confirmed",
+      "char": null,
+      "kind": "fish",
+      "text": {
+        "en": {
+          "title": "Candy Fish (special catch)",
+          "where": "Open water of Lake Leonida, north-east of Ambrosia (past the reeds by Anakala Sam's tiki bar)",
+          "how": "Fish from a boat with the Candy Cane Lure; it ignores every other lure.",
+          "note": "The tiki-bar dock has a boat you can take (XboxPlay). No legendary-fish tier exists in the guides checked."
+        },
+        "ru": {
+          "title": "Конфетная рыба (особый улов)",
+          "where": "Открытая вода озера Леонида, северо-восточнее Амброзии (за камышами у тики-бара Anakala Sam's)",
+          "how": "Ловить с лодки на приманку Candy Cane; на другие приманки не клюёт.",
+          "note": "У причала бара есть лодка (XboxPlay). Уровня «легендарных рыб» в проверенных гайдах нет."
+        }
+      },
+      "src": [
+        {
+          "name": "GTABoss",
+          "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-fishing"
+        },
+        {
+          "name": "XboxPlay",
+          "url": "https://xboxplay.games/gta-6/gta-6-how-to-catch-the-candy-fish-candy-cane-lure-77730"
+        }
+      ]
+    },
+    {
+      "id": "ani-candy-cane-lure",
+      "layer": "animals",
+      "county": "kelly",
+      "area": "ambrosia",
+      "pos": null,
+      "posQuality": "approx",
+      "game": null,
+      "chapter": {
+        "from": null,
+        "to": null
+      },
+      "missable": false,
+      "status": "confirmed",
+      "char": null,
+      "kind": "other",
+      "text": {
+        "en": {
+          "title": "Candy Cane Lure pickup",
+          "where": "Detached white garage of the 'Anti Sugar' house, west/south-west Ambrosia",
+          "how": "Enter by the side door near the bins and take the lure from the tackle box on the workbench.",
+          "note": "Not sold in shops. A red Sirius '61 Sungrazer is parked in the same garage (XboxPlay)."
+        },
+        "ru": {
+          "title": "Приманка Candy Cane",
+          "where": "Отдельный белый гараж дома «Anti Sugar», запад/юго-запад Амброзии",
+          "how": "Зайти через боковую дверь у мусорных баков и взять приманку из ящика на верстаке.",
+          "note": "В магазинах не продаётся. В том же гараже стоит красный Sirius '61 Sungrazer (XboxPlay)."
+        }
+      },
+      "src": [
+        {
+          "name": "GTABoss",
+          "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-fishing"
+        },
+        {
+          "name": "XboxPlay",
+          "url": "https://xboxplay.games/gta-6/gta-6-how-to-catch-the-candy-fish-candy-cane-lure-77730"
+        }
+      ]
+    },
+    {
+      "id": "ani-cal-dare-stoplight-parrotfish",
+      "layer": "animals",
+      "county": "mariana",
+      "area": "gambit-bay",
+      "pos": null,
+      "posQuality": "approx",
+      "game": null,
+      "chapter": {
+        "from": 1,
+        "to": null
+      },
+      "missable": false,
+      "status": "confirmed",
+      "char": null,
+      "kind": "fish",
+      "text": {
+        "en": {
+          "title": "Cal's dare: Stoplight Parrotfish over 2 lb",
+          "where": "Purple-circled spot in Gambit Bay, west of Key Lento; boat from Jason's jetty",
+          "how": "After Cal's photo text (after Feng Shui, Chapter 1), anchor and fish with the small saltwater lure until one tops 2 lb, then snap a photo for Cal.",
+          "note": "Unlocks the Baited My Tackle trophy and raises Focus."
+        },
+        "ru": {
+          "title": "Вызов Кэла: рыба-попугай тяжелее 2 фунтов",
+          "where": "Место в фиолетовом круге в заливе Гамбит, западнее Ки-Ленто; лодка от причала Джейсона",
+          "how": "После сообщения Кэла с фото (после Feng Shui, глава 1) встать на якорь и ловить на малую морскую приманку, пока не попадётся рыба тяжелее 2 фунтов, и сфотографировать для Кэла.",
+          "note": "Даёт трофей Baited My Tackle и повышает концентрацию."
+        }
+      },
+      "src": [
+        {
+          "name": "GTABoss",
+          "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-fishing"
+        },
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-fishing-guide-how-to-fish-and-catch-bigger-fish/"
+        },
+        {
+          "name": "Red Bull",
+          "url": "https://www.redbull.com/gb-en/gta-6-fishing-guide"
+        },
+        {
+          "name": "GameLeap",
+          "url": "https://www.gameleap.com/articles/gta-6-hunting-fishing-animals"
+        }
+      ]
+    },
+    {
+      "id": "ani-cal-dare-atlantic-spadefish",
+      "layer": "animals",
+      "county": "mariana",
+      "area": "leonida-straits",
+      "pos": null,
+      "posQuality": "approx",
+      "game": null,
+      "chapter": {
+        "from": null,
+        "to": null
+      },
+      "missable": false,
+      "status": "single",
+      "char": null,
+      "kind": "fish",
+      "text": {
+        "en": {
+          "title": "Cal's dare: Atlantic Spadefish over 6 lb",
+          "where": "Leonida Straits, south of Key Lento",
+          "how": "Use the medium saltwater lure and keep catching until one is heavy enough.",
+          "note": "Single source."
+        },
+        "ru": {
+          "title": "Вызов Кэла: атлантическая лопатовидная рыба тяжелее 6 фунтов",
+          "where": "Пролив Леонида, южнее Ки-Ленто",
+          "how": "Ловить на среднюю морскую приманку, пока не попадётся достаточно тяжёлая.",
+          "note": "Один источник."
+        }
+      },
+      "src": [
+        {
+          "name": "GTABoss",
+          "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-fishing"
+        }
+      ]
+    },
+    {
+      "id": "ani-great-barracuda-spot",
+      "layer": "animals",
+      "county": "mariana",
+      "area": "key-lento",
+      "pos": null,
+      "posQuality": "approx",
+      "game": null,
+      "chapter": {
+        "from": null,
+        "to": null
+      },
+      "missable": false,
+      "status": "single",
+      "char": null,
+      "kind": "fish",
+      "text": {
+        "en": {
+          "title": "Great Barracuda Spot",
+          "where": "East side of Key Lento",
+          "how": "Read the 'Off the Hook' magazine to unlock the spot, then fish with a large lure.",
+          "note": "Large lures are sold at Chuck's Tackle & Shot in Key Lento."
+        },
+        "ru": {
+          "title": "Место большой барракуды",
+          "where": "Восточная сторона Ки-Ленто",
+          "how": "Прочитать журнал «Off the Hook», чтобы открыть место, и ловить на большую приманку.",
+          "note": "Большие приманки продаются в Chuck's Tackle & Shot в Ки-Ленто."
+        }
+      },
+      "src": [
+        {
+          "name": "Red Bull",
+          "url": "https://www.redbull.com/gb-en/gta-6-fishing-guide"
+        }
+      ]
+    },
+    {
+      "id": "ani-yellowfin-tuna-belpoint",
+      "layer": "animals",
+      "county": "mariana",
+      "area": "belpoint",
+      "pos": null,
+      "posQuality": "approx",
+      "game": null,
+      "chapter": {
+        "from": null,
+        "to": null
+      },
+      "missable": false,
+      "status": "single",
+      "char": null,
+      "kind": "fish",
+      "text": {
+        "en": {
+          "title": "Yellowfin tuna grounds",
+          "where": "Deep water south of Belpoint",
+          "how": "Trophy fish; use a large saltwater lure from a boat.",
+          "note": "GTABoss says large saltwater lures unlock in Chapter 3 or later."
+        },
+        "ru": {
+          "title": "Место желтопёрого тунца",
+          "where": "Глубокая вода южнее Белпойнта",
+          "how": "Трофейная рыба; ловить с лодки на большую морскую приманку.",
+          "note": "GTABoss: большие морские приманки открываются с главы 3."
+        }
+      },
+      "src": [
+        {
+          "name": "Red Bull",
+          "url": "https://www.redbull.com/gb-en/gta-6-fishing-guide"
+        }
+      ]
+    },
+    {
+      "id": "ani-mahi-mahi-goose-key",
+      "layer": "animals",
+      "county": "unknown",
+      "area": "goose-key",
+      "pos": null,
+      "posQuality": "approx",
+      "game": null,
+      "chapter": {
+        "from": null,
+        "to": null
+      },
+      "missable": false,
+      "status": "single",
+      "char": null,
+      "kind": "fish",
+      "text": {
+        "en": {
+          "title": "Mahi-mahi reefs",
+          "where": "South-west reefs of Goose Key",
+          "how": "Fish the reefs with deep-sea tackle.",
+          "note": "Single source."
+        },
+        "ru": {
+          "title": "Рифы махи-махи",
+          "where": "Юго-западные рифы Гус-Ки",
+          "how": "Ловить у рифов на глубоководную снасть.",
+          "note": "Один источник."
+        }
+      },
+      "src": [
+        {
+          "name": "Red Bull",
+          "url": "https://www.redbull.com/gb-en/gta-6-fishing-guide"
+        }
+      ]
+    },
+    {
+      "id": "ani-tarpon-draper-island",
+      "layer": "animals",
+      "county": "unknown",
+      "area": "draper-island",
+      "pos": null,
+      "posQuality": "approx",
+      "game": null,
+      "chapter": {
+        "from": null,
+        "to": null
+      },
+      "missable": false,
+      "status": "single",
+      "char": null,
+      "kind": "fish",
+      "text": {
+        "en": {
+          "title": "Tarpon under the Draper Island bridge",
+          "where": "Beneath the bridge at Draper Island",
+          "how": "Cast under the bridge for Atlantic tarpon.",
+          "note": "Single fetched source; Dexerto's fishing map only says off the Mariana County coast."
+        },
+        "ru": {
+          "title": "Тарпон под мостом Дрейпер-Айленд",
+          "where": "Под мостом у острова Дрейпер",
+          "how": "Забрасывать под мост, чтобы поймать атлантического тарпона.",
+          "note": "Один проверенный источник; карта Dexerto пишет лишь «у побережья Марианы»."
+        }
+      },
+      "src": [
+        {
+          "name": "Red Bull",
+          "url": "https://www.redbull.com/gb-en/gta-6-fishing-guide"
+        }
+      ]
+    },
+    {
+      "id": "ani-channel-catfish-buckskin",
+      "layer": "animals",
+      "county": "kelly",
+      "area": "buckskin-swamp",
+      "pos": null,
+      "posQuality": "approx",
+      "game": null,
+      "chapter": {
+        "from": null,
+        "to": null
+      },
+      "missable": false,
+      "status": "single",
+      "char": null,
+      "kind": "fish",
+      "text": {
+        "en": {
+          "title": "Channel Catfish (Cal's dare)",
+          "where": "Buckskin Swamp, south Kelly County",
+          "how": "Use the medium freshwater lure.",
+          "note": "Listed as one of Cal's dares by GTABoss; no weight target given."
+        },
+        "ru": {
+          "title": "Канальный сом (вызов Кэла)",
+          "where": "Болото Бакскин, юг округа Келли",
+          "how": "Ловить на среднюю пресноводную приманку.",
+          "note": "GTABoss относит к вызовам Кэла; целевой вес не указан."
+        }
+      },
+      "src": [
+        {
+          "name": "GTABoss",
+          "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-fishing"
+        }
+      ]
+    },
+    {
+      "id": "ani-bret-veteran-hunted-cabin",
+      "layer": "animals",
+      "county": "lummox",
+      "area": "mount-kalaga",
+      "pos": null,
+      "posQuality": "approx",
+      "game": null,
+      "chapter": {
+        "from": 2,
+        "to": null
+      },
+      "missable": false,
+      "status": "confirmed",
+      "char": "jason",
+      "kind": "hunting-spot",
+      "text": {
+        "en": {
+          "title": "Bret Vogel: Veteran Hunted (hunting unlock)",
+          "where": "Meet Bret marker and his hunting cabin by Mount Kalaga National Park, Lummox County",
+          "how": "After Coffee Break (Chapter 2), wait for Bret's text and go alone as Jason. Finishing gives $500 and the Killtelligence SM-69; Bret then sends the 15 Target Decks.",
+          "note": "Sell carcasses at his Killtelligence Provisions shop. Legendary Hunter needs the 8 unique animals."
+        },
+        "ru": {
+          "title": "Брет Фогель: Veteran Hunted (открытие охоты)",
+          "where": "Точка встречи с Бретом и его охотничья хижина у нацпарка Маунт-Калага, округ Ламмокс",
+          "how": "После Coffee Break (глава 2) дождаться сообщения Брета и приехать одному Джейсоном. Награда — $500 и Killtelligence SM-69; затем Брет присылает 15 колод целей.",
+          "note": "Туши сдаются в его магазине Killtelligence Provisions. Для Legendary Hunter нужны 8 уникальных животных."
+        }
+      },
+      "src": [
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+        },
+        {
+          "name": "GameLeap",
+          "url": "https://www.gameleap.com/articles/gta-6-hunting-fishing-animals"
+        },
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+        }
+      ]
+    },
+    {
+      "id": "ani-mount-kalaga-deer-grounds",
+      "layer": "animals",
+      "county": "lummox",
+      "area": "mount-kalaga",
+      "pos": null,
+      "posQuality": "area",
+      "game": null,
+      "chapter": {
+        "from": 2,
+        "to": null
+      },
+      "missable": false,
+      "status": "confirmed",
+      "char": null,
+      "kind": "hunting-spot",
+      "text": {
+        "en": {
+          "title": "Mount Kalaga hunting grounds",
+          "where": "Mount Kalaga National Park, Kalaga River and the abandoned concrete plant",
+          "how": "White-tailed deer for Bret's first deck; the park's north is set aside for hunting and fishing.",
+          "note": "Deck 1 pays $885 and the W-22 (PowerPyx)."
+        },
+        "ru": {
+          "title": "Охотничьи угодья Маунт-Калаги",
+          "where": "Нацпарк Маунт-Калага, река Калага и заброшенный бетонный завод",
+          "how": "Белохвостые олени для первой колоды Брета; север парка отведён под охоту и рыбалку.",
+          "note": "Колода 1: $885 и W-22 (PowerPyx)."
+        }
+      },
+      "src": [
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+        },
+        {
+          "name": "Red Bull",
+          "url": "https://www.redbull.com/gb-en/gta-6-fishing-guide"
+        }
+      ]
+    },
+    {
+      "id": "ani-bret-hamlet-hunting-area",
+      "layer": "animals",
+      "county": "unknown",
+      "area": "hamlet",
+      "pos": null,
+      "posQuality": "area",
+      "game": null,
+      "chapter": {
+        "from": 2,
+        "to": null
+      },
+      "missable": false,
+      "status": "single",
+      "char": null,
+      "kind": "hunting-spot",
+      "text": {
+        "en": {
+          "title": "Bret's Hamlet hunting area",
+          "where": "Waterfront woods and banks around Hamlet",
+          "how": "Rare piebald bucks and super red iguanas turn up here.",
+          "note": "Hamlet's county differs between guides."
+        },
+        "ru": {
+          "title": "Охотничий участок Брета у Хэмлета",
+          "where": "Прибрежные леса и берега вокруг Хэмлета",
+          "how": "Здесь встречаются пегие олени и супер-красные игуаны.",
+          "note": "Округ Хэмлета в гайдах разный."
+        }
+      },
+      "src": [
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+        }
+      ]
+    },
+    {
+      "id": "ani-bret-north-kelly-hunting-area",
+      "layer": "animals",
+      "county": "kelly",
+      "area": "north-kelly-county",
+      "pos": null,
+      "posQuality": "area",
+      "game": null,
+      "chapter": {
+        "from": 2,
+        "to": null
+      },
+      "missable": false,
+      "status": "single",
+      "char": null,
+      "kind": "hunting-spot",
+      "text": {
+        "en": {
+          "title": "Bret's North Kelly County hunting area",
+          "where": "Woodland in northern Kelly County",
+          "how": "Home of the Leonida Black Panther.",
+          "note": "Single source."
+        },
+        "ru": {
+          "title": "Охотничий участок Брета на севере Келли",
+          "where": "Леса на севере округа Келли",
+          "how": "Здесь водится леонидская чёрная пантера.",
+          "note": "Один источник."
+        }
+      },
+      "src": [
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+        }
+      ]
+    },
+    {
+      "id": "ani-tootsie-talking-cow",
+      "layer": "animals",
+      "county": "kelly",
+      "area": "unknown",
+      "pos": null,
+      "posQuality": "area",
+      "game": null,
+      "chapter": {
+        "from": null,
+        "to": null
+      },
+      "missable": false,
+      "status": "disputed",
+      "char": null,
+      "kind": "other",
+      "text": {
+        "en": {
+          "title": "Tootsie the talking cow",
+          "where": "Field across from a distressed farmer, Kelly County",
+          "how": "Chase the runaway pageant cow, calm and pet her (she whispers 'Save me'), then free her or load her into the farmer's truck.",
+          "note": "Spot differs: orchard near McKittrick Farm (Fextralife) vs south Kelly County near Port Gellhorn (Gfinity). Fextralife: up to $1,000."
+        },
+        "ru": {
+          "title": "Тутси — говорящая корова",
+          "where": "Поле напротив расстроенного фермера, округ Келли",
+          "how": "Догнать сбежавшую корову-участницу конкурсов, успокоить и погладить (она шепчет «Save me»), затем отпустить или погрузить в грузовик фермера.",
+          "note": "Место расходится: сад у фермы Маккитрика (Fextralife) или юг Келли у Порт-Геллхорна (Gfinity). Fextralife: до $1000."
+        }
+      },
+      "src": [
+        {
+          "name": "Gfinity",
+          "url": "https://www.gfinityesports.com/article/gta-6-how-to-find-the-talking-cow-tootsie-save-her"
+        },
+        {
+          "name": "Fextralife GTA 6 Wiki",
+          "url": "https://gta6.wiki.fextralife.com/All_Secrets_and_Easter_Eggs_in_GTA_6"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1503 @@
+{
+ "version": 1,
+ "source": "Read by eye from the official Leonida map poster (rockstargames.com/VI/media). Approximate.",
+ "areas": [
+  {
+   "id": "mariana",
+   "kind": "county",
+   "county": null,
+   "anchor": [
+    0.4118,
+    0.7297
+   ],
+   "r": 0.0927,
+   "name": {
+    "en": "Mariana County",
+    "ru": "округ Мариана",
+    "es": "Condado de Mariana",
+    "zh": "马里亚纳县"
+   },
+   "aliases": []
+  },
+  {
+   "id": "vice-dale",
+   "kind": "county",
+   "county": null,
+   "anchor": [
+    0.7216,
+    0.5742
+   ],
+   "r": 0.0713,
+   "name": {
+    "en": "Vice-Dale County",
+    "ru": "округ Вайс-Дейл",
+    "es": "Condado de Vice-Dale",
+    "zh": "维斯-戴尔县"
+   },
+   "aliases": [
+    "vice-dale-county"
+   ]
+  },
+  {
+   "id": "kelly",
+   "kind": "county",
+   "county": null,
+   "anchor": [
+    0.4228,
+    0.3943
+   ],
+   "r": 0.0927,
+   "name": {
+    "en": "Kelly County",
+    "ru": "округ Келли",
+    "es": "Condado de Kelly",
+    "zh": "凯利县"
+   },
+   "aliases": [
+    "kelly-county"
+   ]
+  },
+  {
+   "id": "leonard",
+   "kind": "county",
+   "county": null,
+   "anchor": [
+    0.6988,
+    0.3578
+   ],
+   "r": 0.0784,
+   "name": {
+    "en": "Leonard County",
+    "ru": "округ Леонард",
+    "es": "Condado de Leonard",
+    "zh": "伦纳德县"
+   },
+   "aliases": [
+    "leonard-county"
+   ]
+  },
+  {
+   "id": "lummox",
+   "kind": "county",
+   "county": null,
+   "anchor": [
+    0.4973,
+    0.199
+   ],
+   "r": 0.0927,
+   "name": {
+    "en": "Lummox County",
+    "ru": "округ Ламмокс",
+    "es": "Condado de Lummox",
+    "zh": "拉莫克斯县"
+   },
+   "aliases": [
+    "lummox-county"
+   ]
+  },
+  {
+   "id": "key-lento",
+   "kind": "area",
+   "county": "mariana",
+   "anchor": [
+    0.5658,
+    0.8232
+   ],
+   "r": 0.0339,
+   "name": {
+    "en": "Key Lento",
+    "ru": "Ки-Ленто",
+    "es": "Key Lento",
+    "zh": "基伦托"
+   },
+   "aliases": [
+    "key-lento-island"
+   ]
+  },
+  {
+   "id": "jasons-house",
+   "kind": "area",
+   "county": "mariana",
+   "anchor": [
+    0.5561,
+    0.8294
+   ],
+   "r": 0.0078,
+   "name": {
+    "en": "Jason's house (Key Lento)",
+    "ru": "дом Джейсона (Ки-Ленто)",
+    "es": "Casa de Jason (Key Lento)",
+    "zh": "杰森的家（基伦托）"
+   },
+   "aliases": [
+    "jason-house",
+    "jasons-house-key-lento"
+   ]
+  },
+  {
+   "id": "permit-keys",
+   "kind": "area",
+   "county": "mariana",
+   "anchor": [
+    0.3622,
+    0.8398
+   ],
+   "r": 0.025,
+   "name": {
+    "en": "Permit Keys",
+    "ru": "острова Пермит",
+    "es": "Permit Keys",
+    "zh": "珀米特群岛"
+   },
+   "aliases": [
+    "permit-key"
+   ]
+  },
+  {
+   "id": "riquezas-keys",
+   "kind": "area",
+   "county": "mariana",
+   "anchor": [
+    0.2171,
+    0.843
+   ],
+   "r": 0.0339,
+   "name": {
+    "en": "Riquezas Keys",
+    "ru": "острова Рикесас",
+    "es": "Riquezas Keys",
+    "zh": "里克萨斯群岛"
+   },
+   "aliases": [
+    "riquezas-key"
+   ]
+  },
+  {
+   "id": "goose-key",
+   "kind": "area",
+   "county": "mariana",
+   "anchor": [
+    0.2795,
+    0.849
+   ],
+   "r": 0.025,
+   "name": {
+    "en": "Goose Key / Mile Zero Air Station",
+    "ru": "Гус-Ки / авиабаза Майл-Зиро",
+    "es": "Goose Key / Mile Zero",
+    "zh": "古斯岛 / 零英里航空站"
+   },
+   "aliases": [
+    "mile-zero-air-station",
+    "mile-zero",
+    "mile-zero-air-base"
+   ]
+  },
+  {
+   "id": "southwind",
+   "kind": "area",
+   "county": "mariana",
+   "anchor": [
+    0.3251,
+    0.8549
+   ],
+   "r": 0.0107,
+   "name": {
+    "en": "Southwind",
+    "ru": "Саутвинд",
+    "es": "Southwind",
+    "zh": "南风"
+   },
+   "aliases": []
+  },
+  {
+   "id": "maroon-key",
+   "kind": "area",
+   "county": "mariana",
+   "anchor": [
+    0.4496,
+    0.8607
+   ],
+   "r": 0.0107,
+   "name": {
+    "en": "Maroon Key",
+    "ru": "Марун-Ки",
+    "es": "Maroon Key",
+    "zh": "马龙岛"
+   },
+   "aliases": []
+  },
+  {
+   "id": "abismo-key",
+   "kind": "area",
+   "county": "mariana",
+   "anchor": [
+    0.441,
+    0.8839
+   ],
+   "r": 0.0196,
+   "name": {
+    "en": "Abismo Key",
+    "ru": "Абисмо-Ки",
+    "es": "Abismo Key",
+    "zh": "阿比斯莫岛"
+   },
+   "aliases": []
+  },
+  {
+   "id": "corsair-key",
+   "kind": "area",
+   "county": "mariana",
+   "anchor": [
+    0.6713,
+    0.7385
+   ],
+   "r": 0.0214,
+   "name": {
+    "en": "Corsair Key",
+    "ru": "Корсар-Ки",
+    "es": "Corsair Key",
+    "zh": "海盗岛"
+   },
+   "aliases": []
+  },
+  {
+   "id": "shoreless-keys",
+   "kind": "area",
+   "county": "mariana",
+   "anchor": [
+    0.6043,
+    0.7586
+   ],
+   "r": 0.0143,
+   "name": {
+    "en": "Shoreless Keys",
+    "ru": "Шорлесс-Кис",
+    "es": "Shoreless Keys",
+    "zh": "无岸群岛"
+   },
+   "aliases": [
+    "shoeless-keys"
+   ]
+  },
+  {
+   "id": "gambit-bay",
+   "kind": "area",
+   "county": "mariana",
+   "anchor": [
+    0.5611,
+    0.7872
+   ],
+   "r": 0.0143,
+   "name": {
+    "en": "Gambit Bay",
+    "ru": "залив Гамбит",
+    "es": "Gambit Bay",
+    "zh": "甘比特湾"
+   },
+   "aliases": []
+  },
+  {
+   "id": "hamlet",
+   "kind": "area",
+   "county": "mariana",
+   "anchor": [
+    0.5611,
+    0.6927
+   ],
+   "r": 0.0214,
+   "name": {
+    "en": "Hamlet",
+    "ru": "Хамлет",
+    "es": "Hamlet",
+    "zh": "哈姆雷特"
+   },
+   "aliases": []
+  },
+  {
+   "id": "th-power-station",
+   "kind": "area",
+   "county": "mariana",
+   "anchor": [
+    0.6303,
+    0.7109
+   ],
+   "r": 0.0107,
+   "name": {
+    "en": "T.H. Power Station",
+    "ru": "электростанция T.H.",
+    "es": "Central T.H.",
+    "zh": "T.H. 发电站"
+   },
+   "aliases": [
+    "turtle-head-power-station"
+   ]
+  },
+  {
+   "id": "pelican-valley",
+   "kind": "area",
+   "county": "mariana",
+   "anchor": [
+    0.5223,
+    0.7323
+   ],
+   "r": 0.0214,
+   "name": {
+    "en": "Pelican Valley",
+    "ru": "долина Пеликан",
+    "es": "Pelican Valley",
+    "zh": "鹈鹕谷"
+   },
+   "aliases": []
+  },
+  {
+   "id": "cottonmouth-lake",
+   "kind": "area",
+   "county": "mariana",
+   "anchor": [
+    0.508,
+    0.7664
+   ],
+   "r": 0.0125,
+   "name": {
+    "en": "Cottonmouth Lake",
+    "ru": "озеро Коттонмаут",
+    "es": "Lago Cottonmouth",
+    "zh": "棉口湖"
+   },
+   "aliases": []
+  },
+  {
+   "id": "wetman-bay",
+   "kind": "area",
+   "county": "mariana",
+   "anchor": [
+    0.4553,
+    0.7503
+   ],
+   "r": 0.016,
+   "name": {
+    "en": "Wetman Bay",
+    "ru": "залив Ветман",
+    "es": "Bahía Wetman",
+    "zh": "韦特曼湾"
+   },
+   "aliases": []
+  },
+  {
+   "id": "watson-bay",
+   "kind": "area",
+   "county": "mariana",
+   "anchor": [
+    0.431,
+    0.7039
+   ],
+   "r": 0.0196,
+   "name": {
+    "en": "Watson Bay",
+    "ru": "Уотсон-Бэй",
+    "es": "Watson Bay",
+    "zh": "沃森湾"
+   },
+   "aliases": []
+  },
+  {
+   "id": "grassrivers",
+   "kind": "area",
+   "county": "mariana",
+   "anchor": [
+    0.4499,
+    0.663
+   ],
+   "r": 0.025,
+   "name": {
+    "en": "Grassrivers",
+    "ru": "Грассриверс",
+    "es": "Grassrivers",
+    "zh": "草河"
+   },
+   "aliases": [
+    "grass-rivers"
+   ]
+  },
+  {
+   "id": "bobcat-key",
+   "kind": "area",
+   "county": "mariana",
+   "anchor": [
+    0.3251,
+    0.6456
+   ],
+   "r": 0.0107,
+   "name": {
+    "en": "Bobcat Key",
+    "ru": "Бобкэт-Ки",
+    "es": "Bobcat Key",
+    "zh": "山猫岛"
+   },
+   "aliases": []
+  },
+  {
+   "id": "big-pine",
+   "kind": "area",
+   "county": "mariana",
+   "anchor": [
+    0.3954,
+    0.6219
+   ],
+   "r": 0.0143,
+   "name": {
+    "en": "Big Pine",
+    "ru": "Биг-Пайн",
+    "es": "Big Pine",
+    "zh": "大松"
+   },
+   "aliases": []
+  },
+  {
+   "id": "breakwater-quarry",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.4335,
+    0.5823
+   ],
+   "r": 0.016,
+   "name": {
+    "en": "Breakwater Quarry",
+    "ru": "карьер Брейкуотер",
+    "es": "Cantera Breakwater",
+    "zh": "防波堤采石场"
+   },
+   "aliases": []
+  },
+  {
+   "id": "bluegrass",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.5601,
+    0.6344
+   ],
+   "r": 0.0143,
+   "name": {
+    "en": "Bluegrass",
+    "ru": "Блюграсс",
+    "es": "Bluegrass",
+    "zh": "蓝草"
+   },
+   "aliases": []
+  },
+  {
+   "id": "capri",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.287,
+    0.5273
+   ],
+   "r": 0.0196,
+   "name": {
+    "en": "Capri",
+    "ru": "Капри",
+    "es": "Capri",
+    "zh": "卡普里"
+   },
+   "aliases": []
+  },
+  {
+   "id": "vice-city",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.6692,
+    0.5201
+   ],
+   "r": 0.0321,
+   "name": {
+    "en": "Vice City",
+    "ru": "Вайс-Сити",
+    "es": "Vice City",
+    "zh": "罪恶都市"
+   },
+   "aliases": []
+  },
+  {
+   "id": "downtown",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.702,
+    0.5344
+   ],
+   "r": 0.0125,
+   "name": {
+    "en": "Downtown Vice City",
+    "ru": "даунтаун",
+    "es": "Downtown",
+    "zh": "市中心"
+   },
+   "aliases": [
+    "downtown-vice-city"
+   ]
+  },
+  {
+   "id": "little-cuba",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.6602,
+    0.5326
+   ],
+   "r": 0.0107,
+   "name": {
+    "en": "Little Cuba",
+    "ru": "Литл-Куба",
+    "es": "Little Cuba",
+    "zh": "小古巴"
+   },
+   "aliases": []
+  },
+  {
+   "id": "salton",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.6203,
+    0.5404
+   ],
+   "r": 0.0107,
+   "name": {
+    "en": "Salton",
+    "ru": "Солтон",
+    "es": "Salton",
+    "zh": "索尔顿"
+   },
+   "aliases": []
+  },
+  {
+   "id": "rockridge",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.6524,
+    0.4974
+   ],
+   "r": 0.0107,
+   "name": {
+    "en": "Rockridge",
+    "ru": "Рокридж",
+    "es": "Rockridge",
+    "zh": "岩脊"
+   },
+   "aliases": []
+  },
+  {
+   "id": "crosstown",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.697,
+    0.4961
+   ],
+   "r": 0.0107,
+   "name": {
+    "en": "Crosstown",
+    "ru": "Кросстаун",
+    "es": "Crosstown",
+    "zh": "跨城"
+   },
+   "aliases": []
+  },
+  {
+   "id": "balsero",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.5854,
+    0.5
+   ],
+   "r": 0.0125,
+   "name": {
+    "en": "Balsero",
+    "ru": "Бальсеро",
+    "es": "Balsero",
+    "zh": "巴尔塞罗"
+   },
+   "aliases": []
+  },
+  {
+   "id": "la-perle",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.6795,
+    0.4638
+   ],
+   "r": 0.0107,
+   "name": {
+    "en": "La Perle",
+    "ru": "Ла-Перль",
+    "es": "La Perle",
+    "zh": "拉佩尔"
+   },
+   "aliases": []
+  },
+  {
+   "id": "bayside",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.7187,
+    0.4721
+   ],
+   "r": 0.0107,
+   "name": {
+    "en": "Bayside",
+    "ru": "Бэйсайд",
+    "es": "Bayside",
+    "zh": "湾畔"
+   },
+   "aliases": []
+  },
+  {
+   "id": "stockyard",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.7237,
+    0.4497
+   ],
+   "r": 0.0089,
+   "name": {
+    "en": "Stockyard",
+    "ru": "Стокъярд",
+    "es": "Stockyard",
+    "zh": "畜栏"
+   },
+   "aliases": []
+  },
+  {
+   "id": "decor-district",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.7269,
+    0.4333
+   ],
+   "r": 0.0089,
+   "name": {
+    "en": "Decor District",
+    "ru": "Декор-Дистрикт",
+    "es": "Decor District",
+    "zh": "装饰区"
+   },
+   "aliases": []
+  },
+  {
+   "id": "leaf-links",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.775,
+    0.4174
+   ],
+   "r": 0.0125,
+   "name": {
+    "en": "Leaf Links",
+    "ru": "Лиф-Линкс",
+    "es": "Leaf Links",
+    "zh": "叶链"
+   },
+   "aliases": []
+  },
+  {
+   "id": "vice-beach",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.852,
+    0.4896
+   ],
+   "r": 0.0214,
+   "name": {
+    "en": "Vice Beach",
+    "ru": "Вайс-Бич",
+    "es": "Vice Beach",
+    "zh": "罪恶海滩"
+   },
+   "aliases": []
+  },
+  {
+   "id": "washington-beach",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.8652,
+    0.4445
+   ],
+   "r": 0.0125,
+   "name": {
+    "en": "Washington Beach",
+    "ru": "Вашингтон-Бич",
+    "es": "Washington Beach",
+    "zh": "华盛顿海滩"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ocean-beach",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.862,
+    0.5227
+   ],
+   "r": 0.0125,
+   "name": {
+    "en": "Ocean Beach",
+    "ru": "Оушен-Бич",
+    "es": "Ocean Beach",
+    "zh": "海洋海滩"
+   },
+   "aliases": []
+  },
+  {
+   "id": "starfish-island",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.7836,
+    0.5122
+   ],
+   "r": 0.0107,
+   "name": {
+    "en": "Starfish Island",
+    "ru": "остров Старфиш",
+    "es": "Isla Starfish",
+    "zh": "海星岛"
+   },
+   "aliases": []
+  },
+  {
+   "id": "port-vice-city",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.805,
+    0.5555
+   ],
+   "r": 0.0143,
+   "name": {
+    "en": "Port Vice City",
+    "ru": "порт Вайс-Сити",
+    "es": "Puerto de Vice City",
+    "zh": "罪恶都市港"
+   },
+   "aliases": [
+    "port-of-vice-city"
+   ]
+  },
+  {
+   "id": "tequesta",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.6709,
+    0.5938
+   ],
+   "r": 0.0125,
+   "name": {
+    "en": "Tequesta",
+    "ru": "Текеста",
+    "es": "Tequesta",
+    "zh": "特奎斯塔"
+   },
+   "aliases": []
+  },
+  {
+   "id": "vcia",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.5665,
+    0.5703
+   ],
+   "r": 0.0214,
+   "name": {
+    "en": "Vice City International Airport",
+    "ru": "аэропорт VCIA",
+    "es": "Aeropuerto VCIA",
+    "zh": "罪恶都市国际机场"
+   },
+   "aliases": [
+    "vice-city-international-airport"
+   ]
+  },
+  {
+   "id": "port-gellhorn",
+   "kind": "area",
+   "county": "kelly",
+   "anchor": [
+    0.3048,
+    0.3573
+   ],
+   "r": 0.0214,
+   "name": {
+    "en": "Port Gellhorn",
+    "ru": "Порт-Геллхорн",
+    "es": "Port Gellhorn",
+    "zh": "盖尔霍恩港"
+   },
+   "aliases": [
+    "starlet-motel"
+   ]
+  },
+  {
+   "id": "draper-island",
+   "kind": "area",
+   "county": "kelly",
+   "anchor": [
+    0.2453,
+    0.299
+   ],
+   "r": 0.016,
+   "name": {
+    "en": "Draper Island",
+    "ru": "остров Дрейпер",
+    "es": "Isla Draper",
+    "zh": "德雷珀岛"
+   },
+   "aliases": []
+  },
+  {
+   "id": "frogswater",
+   "kind": "area",
+   "county": "kelly",
+   "anchor": [
+    0.4435,
+    0.3435
+   ],
+   "r": 0.0125,
+   "name": {
+    "en": "Frogswater",
+    "ru": "Фрогсуотер",
+    "es": "Frogswater",
+    "zh": "蛙水"
+   },
+   "aliases": [
+    "frogwater"
+   ]
+  },
+  {
+   "id": "emerald-springs",
+   "kind": "area",
+   "county": "kelly",
+   "anchor": [
+    0.4595,
+    0.4198
+   ],
+   "r": 0.0125,
+   "name": {
+    "en": "Emerald Springs",
+    "ru": "Эмералд-Спрингс",
+    "es": "Emerald Springs",
+    "zh": "翡翠泉"
+   },
+   "aliases": [
+    "emerald-river"
+   ]
+  },
+  {
+   "id": "ambrosia",
+   "kind": "area",
+   "county": "leonard",
+   "anchor": [
+    0.554,
+    0.3565
+   ],
+   "r": 0.0196,
+   "name": {
+    "en": "Ambrosia",
+    "ru": "Амброзия",
+    "es": "Ambrosia",
+    "zh": "安布罗西亚"
+   },
+   "aliases": []
+  },
+  {
+   "id": "belville",
+   "kind": "area",
+   "county": "leonard",
+   "anchor": [
+    0.657,
+    0.3958
+   ],
+   "r": 0.0143,
+   "name": {
+    "en": "Belville",
+    "ru": "Белвилл",
+    "es": "Belville",
+    "zh": "贝尔维尔"
+   },
+   "aliases": [
+    "beiville"
+   ]
+  },
+  {
+   "id": "lake-leonida",
+   "kind": "area",
+   "county": "leonard",
+   "anchor": [
+    0.6043,
+    0.3125
+   ],
+   "r": 0.0214,
+   "name": {
+    "en": "Lake Leonida",
+    "ru": "озеро Леонида",
+    "es": "Lago Leonida",
+    "zh": "莱昂尼达湖"
+   },
+   "aliases": []
+  },
+  {
+   "id": "waning-sands",
+   "kind": "area",
+   "county": "leonard",
+   "anchor": [
+    0.7387,
+    0.3229
+   ],
+   "r": 0.0143,
+   "name": {
+    "en": "Waning Sands",
+    "ru": "Уэйнинг-Сэндс",
+    "es": "Waning Sands",
+    "zh": "残沙"
+   },
+   "aliases": []
+  },
+  {
+   "id": "millport",
+   "kind": "area",
+   "county": "leonard",
+   "anchor": [
+    0.6585,
+    0.2294
+   ],
+   "r": 0.016,
+   "name": {
+    "en": "Millport",
+    "ru": "Миллпорт",
+    "es": "Millport",
+    "zh": "米尔波特"
+   },
+   "aliases": []
+  },
+  {
+   "id": "grayson",
+   "kind": "area",
+   "county": "lummox",
+   "anchor": [
+    0.3793,
+    0.2177
+   ],
+   "r": 0.0143,
+   "name": {
+    "en": "Grayson",
+    "ru": "Грейсон",
+    "es": "Grayson",
+    "zh": "格雷森"
+   },
+   "aliases": []
+  },
+  {
+   "id": "bonanza",
+   "kind": "area",
+   "county": "lummox",
+   "anchor": [
+    0.4788,
+    0.1401
+   ],
+   "r": 0.0143,
+   "name": {
+    "en": "Bonanza",
+    "ru": "Бонанза",
+    "es": "Bonanza",
+    "zh": "富矿"
+   },
+   "aliases": []
+  },
+  {
+   "id": "mount-kalaga",
+   "kind": "area",
+   "county": "lummox",
+   "anchor": [
+    0.4977,
+    0.225
+   ],
+   "r": 0.0285,
+   "name": {
+    "en": "Mount Kalaga National Park",
+    "ru": "нацпарк Маунт-Калага",
+    "es": "Parque nacional Mount Kalaga",
+    "zh": "卡拉加山国家公园"
+   },
+   "aliases": [
+    "mount-kalaga-national-park"
+   ]
+  },
+  {
+   "id": "north-kelly-county",
+   "kind": "area",
+   "county": "kelly",
+   "anchor": [
+    0.4913,
+    0.2784
+   ],
+   "r": 0.0178,
+   "name": {
+    "en": "North Kelly County",
+    "ru": "север округа Келли",
+    "es": "Norte del condado de Kelly",
+    "zh": "凯利县北部"
+   },
+   "aliases": []
+  },
+  {
+   "id": "south-kelly-county",
+   "kind": "area",
+   "county": "kelly",
+   "anchor": [
+    0.3936,
+    0.5047
+   ],
+   "r": 0.0178,
+   "name": {
+    "en": "South Kelly County",
+    "ru": "юг округа Келли",
+    "es": "Sur del condado de Kelly",
+    "zh": "凯利县南部"
+   },
+   "aliases": []
+  },
+  {
+   "id": "gellhorn",
+   "kind": "area",
+   "county": "kelly",
+   "anchor": [
+    0.3519,
+    0.4469
+   ],
+   "r": 0.0143,
+   "name": {
+    "en": "Gellhorn",
+    "ru": "Геллхорн",
+    "es": "Gellhorn",
+    "zh": "盖尔霍恩"
+   },
+   "aliases": []
+  },
+  {
+   "id": "leonida-state-prison",
+   "kind": "area",
+   "county": "kelly",
+   "anchor": [
+    0.4032,
+    0.4615
+   ],
+   "r": 0.0089,
+   "name": {
+    "en": "Leonida State Prison",
+    "ru": "тюрьма штата Леонида",
+    "es": "Prisión estatal de Leonida",
+    "zh": "莱昂尼达州立监狱"
+   },
+   "aliases": [
+    "state-prison"
+   ]
+  },
+  {
+   "id": "buckskin-swamp",
+   "kind": "area",
+   "county": "kelly",
+   "anchor": [
+    0.4774,
+    0.4742
+   ],
+   "r": 0.0178,
+   "name": {
+    "en": "Buckskin Swamp",
+    "ru": "болото Бакскин",
+    "es": "Pantano Buckskin",
+    "zh": "鹿皮沼泽"
+   },
+   "aliases": []
+  },
+  {
+   "id": "wild-hog-point",
+   "kind": "area",
+   "county": "kelly",
+   "anchor": [
+    0.2456,
+    0.3883
+   ],
+   "r": 0.0125,
+   "name": {
+    "en": "Wild Hog Point",
+    "ru": "Уайлд-Хог-Пойнт",
+    "es": "Wild Hog Point",
+    "zh": "野猪角"
+   },
+   "aliases": [
+    "wild-hog-airfield"
+   ]
+  },
+  {
+   "id": "manifest-canyon",
+   "kind": "area",
+   "county": "kelly",
+   "anchor": [
+    0.3889,
+    0.2945
+   ],
+   "r": 0.0125,
+   "name": {
+    "en": "Manifest Canyon",
+    "ru": "каньон Манифест",
+    "es": "Cañón Manifest",
+    "zh": "显现峡谷"
+   },
+   "aliases": []
+  },
+  {
+   "id": "north-leonard-county",
+   "kind": "area",
+   "county": "leonard",
+   "anchor": [
+    0.5979,
+    0.2518
+   ],
+   "r": 0.016,
+   "name": {
+    "en": "North Leonard County",
+    "ru": "север округа Леонард",
+    "es": "Norte del condado de Leonard",
+    "zh": "伦纳德县北部"
+   },
+   "aliases": []
+  },
+  {
+   "id": "little-hardin-island",
+   "kind": "area",
+   "county": "leonard",
+   "anchor": [
+    0.7768,
+    0.2451
+   ],
+   "r": 0.0107,
+   "name": {
+    "en": "Little Hardin Island",
+    "ru": "остров Литл-Хардин",
+    "es": "Isla Little Hardin",
+    "zh": "小哈丁岛"
+   },
+   "aliases": []
+  },
+  {
+   "id": "lake-tallaloko",
+   "kind": "area",
+   "county": "lummox",
+   "anchor": [
+    0.631,
+    0.2047
+   ],
+   "r": 0.0143,
+   "name": {
+    "en": "Lake Tallaloko",
+    "ru": "озеро Таллалоко",
+    "es": "Lago Tallaloko",
+    "zh": "塔拉洛科湖"
+   },
+   "aliases": [
+    "tallaloko",
+    "tallaloko-lakeside-resort"
+   ]
+  },
+  {
+   "id": "east-lummox-county",
+   "kind": "area",
+   "county": "lummox",
+   "anchor": [
+    0.6371,
+    0.1768
+   ],
+   "r": 0.016,
+   "name": {
+    "en": "East Lummox County",
+    "ru": "восток округа Ламмокс",
+    "es": "Este del condado de Lummox",
+    "zh": "拉莫克斯县东部"
+   },
+   "aliases": []
+  },
+  {
+   "id": "moreau",
+   "kind": "area",
+   "county": "lummox",
+   "anchor": [
+    0.5155,
+    0.1656
+   ],
+   "r": 0.0125,
+   "name": {
+    "en": "Moreau",
+    "ru": "Моро",
+    "es": "Moreau",
+    "zh": "莫罗"
+   },
+   "aliases": []
+  },
+  {
+   "id": "macalister-gold-mine",
+   "kind": "area",
+   "county": "lummox",
+   "anchor": [
+    0.4709,
+    0.169
+   ],
+   "r": 0.0089,
+   "name": {
+    "en": "MacAlister Gold Mine",
+    "ru": "золотой рудник Макалистер",
+    "es": "Mina de oro MacAlister",
+    "zh": "麦卡利斯特金矿"
+   },
+   "aliases": []
+  },
+  {
+   "id": "hyde-island",
+   "kind": "area",
+   "county": "lummox",
+   "anchor": [
+    0.5743,
+    0.1151
+   ],
+   "r": 0.0143,
+   "name": {
+    "en": "Hyde Island",
+    "ru": "остров Хайд",
+    "es": "Isla Hyde",
+    "zh": "海德岛"
+   },
+   "aliases": []
+  },
+  {
+   "id": "saint-attaway-islands",
+   "kind": "area",
+   "county": "lummox",
+   "anchor": [
+    0.5283,
+    0.1305
+   ],
+   "r": 0.0107,
+   "name": {
+    "en": "Saint Attaway Islands",
+    "ru": "острова Сент-Аттауэй",
+    "es": "Islas Saint Attaway",
+    "zh": "圣阿特维群岛"
+   },
+   "aliases": []
+  },
+  {
+   "id": "frampton-islands",
+   "kind": "area",
+   "county": "lummox",
+   "anchor": [
+    0.6428,
+    0.1461
+   ],
+   "r": 0.0143,
+   "name": {
+    "en": "Frampton Islands",
+    "ru": "острова Фрэмптон",
+    "es": "Islas Frampton",
+    "zh": "弗兰普顿群岛"
+   },
+   "aliases": []
+  },
+  {
+   "id": "featherstone-islands",
+   "kind": "area",
+   "county": "lummox",
+   "anchor": [
+    0.3804,
+    0.1565
+   ],
+   "r": 0.016,
+   "name": {
+    "en": "Featherstone Islands",
+    "ru": "острова Фезерстоун",
+    "es": "Islas Featherstone",
+    "zh": "羽石群岛"
+   },
+   "aliases": []
+  },
+  {
+   "id": "belpoint",
+   "kind": "area",
+   "county": "mariana",
+   "anchor": [
+    0.175,
+    0.5484
+   ],
+   "r": 0.016,
+   "name": {
+    "en": "Belpoint",
+    "ru": "Белпойнт",
+    "es": "Belpoint",
+    "zh": "贝尔角"
+   },
+   "aliases": [
+    "belpoint-island"
+   ]
+  },
+  {
+   "id": "bobcat-bight",
+   "kind": "area",
+   "county": "mariana",
+   "anchor": [
+    0.2774,
+    0.5919
+   ],
+   "r": 0.0143,
+   "name": {
+    "en": "Bobcat Bight",
+    "ru": "бухта Бобкэт",
+    "es": "Bahía Bobcat",
+    "zh": "山猫湾"
+   },
+   "aliases": []
+  },
+  {
+   "id": "tola-bay",
+   "kind": "area",
+   "county": "mariana",
+   "anchor": [
+    0.3447,
+    0.6292
+   ],
+   "r": 0.0107,
+   "name": {
+    "en": "Tola Bay",
+    "ru": "залив Тола",
+    "es": "Bahía Tola",
+    "zh": "托拉湾"
+   },
+   "aliases": []
+  },
+  {
+   "id": "leonida-straits",
+   "kind": "area",
+   "county": "mariana",
+   "anchor": [
+    0.4007,
+    0.9375
+   ],
+   "r": 0.0285,
+   "name": {
+    "en": "Leonida Straits",
+    "ru": "пролив Леонида",
+    "es": "Estrecho de Leonida",
+    "zh": "莱昂尼达海峡"
+   },
+   "aliases": []
+  },
+  {
+   "id": "west-vice-dale-county",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.4556,
+    0.5359
+   ],
+   "r": 0.0178,
+   "name": {
+    "en": "West Vice-Dale County",
+    "ru": "запад округа Вайс-Дейл",
+    "es": "Oeste del condado de Vice-Dale",
+    "zh": "维斯-戴尔县西部"
+   },
+   "aliases": []
+  },
+  {
+   "id": "vespucci-island",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.774,
+    0.4859
+   ],
+   "r": 0.0071,
+   "name": {
+    "en": "Vespucci Island",
+    "ru": "остров Веспуччи",
+    "es": "Isla Vespucci",
+    "zh": "韦斯普奇岛"
+   },
+   "aliases": []
+  },
+  {
+   "id": "waxman-island",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.7708,
+    0.5326
+   ],
+   "r": 0.0071,
+   "name": {
+    "en": "Waxman Island",
+    "ru": "остров Уэксман",
+    "es": "Isla Waxman",
+    "zh": "韦克斯曼岛"
+   },
+   "aliases": []
+  },
+  {
+   "id": "washington-island",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.8292,
+    0.4333
+   ],
+   "r": 0.0071,
+   "name": {
+    "en": "Washington Island",
+    "ru": "остров Вашингтон",
+    "es": "Isla Washington",
+    "zh": "华盛顿岛"
+   },
+   "aliases": []
+  },
+  {
+   "id": "casanova-island",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.7957,
+    0.4737
+   ],
+   "r": 0.0071,
+   "name": {
+    "en": "Casanova Island",
+    "ru": "остров Казанова",
+    "es": "Isla Casanova",
+    "zh": "卡萨诺瓦岛"
+   },
+   "aliases": []
+  }
+ ]
+}

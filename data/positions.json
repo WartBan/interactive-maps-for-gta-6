@@ -1,0 +1,62 @@
+{
+ "version": 1,
+ "note": "Approximate spots placed by hand on the official map from each guide description. Not measured in game.",
+ "items": {
+  "uw-unpacked-comshot-12": {
+   "pos": [
+    0.5611,
+    0.8203
+   ],
+   "basis": "house on the north-west shore of Key Lento"
+  },
+  "uw-gun-nut-sms-01": {
+   "pos": [
+    0.5458,
+    0.8438
+   ],
+   "basis": "collector house in south / south-east Key Lento"
+  },
+  "uw-assassin-nipper-38": {
+   "pos": [
+    0.379,
+    0.8549
+   ],
+   "basis": "wrecked boat on the south-east edge of Permit Keys, Mile Zero to the west"
+  },
+  "uw-smuggler-gorse-425": {
+   "pos": [
+    0.3519,
+    0.8177
+   ],
+   "basis": "beached boat on the northernmost small Permit Keys island"
+  },
+  "uw-drug-mule-kz-59": {
+   "pos": [
+    0.2299,
+    0.8203
+   ],
+   "basis": "underwater off the north shore of Riquezas Keys"
+  },
+  "uw-kingfishers-w-22": {
+   "pos": [
+    0.451,
+    0.7539
+   ],
+   "basis": "shack on an isolated island in Wetman Bay, Hamlet to the north-east"
+  },
+  "mis-ch1-rusty-anchor": {
+   "pos": [
+    0.5918,
+    0.7982
+   ],
+   "basis": "The Rusty Anchor bar, northern Key Lento"
+  },
+  "mis-ch1-necklace": {
+   "pos": [
+    0.5312,
+    0.8503
+   ],
+   "basis": "The Siren's Chest, south-west Key Lento"
+  }
+ }
+}

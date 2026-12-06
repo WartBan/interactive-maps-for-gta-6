@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "layers": [
+    { "id": "unique-weapons", "file": "markers/unique-weapons.json", "color": "#ffc23d", "glyph": "gun" },
+    { "id": "missables", "files": ["markers/missables-ch1.json", "markers/missables.json"], "color": "#ff6a3d", "glyph": "hourglass" },
+    { "id": "cards", "file": "markers/cards.json", "color": "#ff4fa3", "glyph": "card" },
+    { "id": "collectibles", "file": "markers/collectibles.json", "color": "#2ee6d6", "glyph": "star" },
+    { "id": "secrets", "file": "markers/secrets.json", "color": "#b48cff", "glyph": "eye" },
+    { "id": "animals", "file": "markers/animals.json", "color": "#8fe36b", "glyph": "paw" }
+  ]
+}

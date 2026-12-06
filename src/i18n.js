@@ -1,0 +1,49 @@
+// UI strings per language, loaded on demand. Marker texts live inside the data
+// files (text.<lang>), with English, then Russian, as the fallback.
+import { CONFIG } from '../config.js';
+
+let dict = {}, fallback = {}, lang = 'en';
+const loaded = {};
+
+async function fetchLang(l) {
+  if (!loaded[l]) loaded[l] = fetch(`i18n/${l}.json`).then(r => r.json()).catch(() => ({}));
+  return loaded[l];
+}
+
+export function pickLang(wanted) {
+  const ok = CONFIG.languages;
+  if (wanted && ok.includes(wanted)) return wanted;
+  for (const l of navigator.languages || [navigator.language || 'en']) {
+    const short = String(l).slice(0, 2).toLowerCase();
+    if (ok.includes(short)) return short;
+  }
+  return CONFIG.defaultLang;
+}
+
+export async function setLang(l) {
+  lang = l;
+  [dict, fallback] = await Promise.all([fetchLang(l), fetchLang('en')]);
+  document.documentElement.lang = l === 'zh' ? 'zh-Hans' : l;
+  return l;
+}
+
+export function getLang() { return lang; }
+
+export function t(key, vars) {
+  let s = dict[key] ?? fallback[key] ?? key;
+  if (vars) s = s.replace(/\{(\w+)\}/g, (_, k) => (vars[k] ?? ''));
+  return s;
+}
+
+// Text of a marker in the current language; tells whether it fell back.
+export function mtext(item) {
+  const tx = item.text || {};
+  const v = tx[lang] || tx.en || tx.ru || {};
+  return { ...v, fallback: !tx[lang] };
+}
+
+export function applyStatic(root = document) {
+  for (const el of root.querySelectorAll('[data-i18n]')) el.textContent = t(el.dataset.i18n);
+  for (const el of root.querySelectorAll('[data-i18n-ph]')) el.placeholder = t(el.dataset.i18nPh);
+  for (const el of root.querySelectorAll('[data-i18n-title]')) { el.title = t(el.dataset.i18nTitle); el.setAttribute('aria-label', el.title); }
+}
