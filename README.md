@@ -8,7 +8,7 @@ An unofficial fan map of Leonida for Grand Theft Auto VI: unique weapons, collec
 
 ## What it does
 
-- **Layers:** unique weapons, missables (chapters 1–5), collectible cards, collections, secrets & easter eggs, animals. Turn each on or off; progress per layer.
+- **Layers:** unique weapons, missables (chapters 1–5), collectible cards, Kenton's treasures, cocaine flamingos, WAiNK scans, Ahol street art, hidden packages, collections (meditation, murals, watches, magazines, Wyman's cars…), secrets & easter eggs, animals. Each layer has sub-filters by kind (card set, collection set, weapon type) and its own progress.
 - **Chapters:** pick the chapter you are in. "Only what my chapter allows" hides the rest; spoiler mode blurs or hides markers from later chapters.
 - **Point-of-no-return warnings:** the panel shows the chapter's lock mission and how many missables you have not collected yet; the *Missables* tab lists them with deadlines.
 - **Marker passport:** sources with links, status (confirmed by two or more sources / one source / sources disagree / unconfirmed), chapter range, missable flag, how exact the position is, buttons *Collected*, *Found it here*, *Not here*, *+ To route*, and a field for exact in-game coordinates.
@@ -16,6 +16,8 @@ An unofficial fan map of Leonida for Grand Theft Auto VI: unique weapons, collec
 - **Shareable state:** layers, chapter, language, open marker, route and view live in the URL.
 - **Languages:** Russian, English, Spanish, Simplified Chinese (UI). Marker texts are English and Russian for now and fall back to English.
 - **Offline / install:** works as a PWA from GitHub Pages; can also be installed as a Windows app through Claude with an overlay mode (always on top, opacity, click-through, hotkeys Alt+Shift+M / Alt+Shift+C).
+- **Map labels in your language:** place names are drawn by the app over the map (official Rockstar names where they exist, English otherwise), covering the printed English label.
+- **Your own full-resolution map:** in any browser pick the tiles folder made by `tools/make_tiles.py`; in the installed desktop app point it at a folder on disk once. Nothing is uploaded.
 
 ## Honest limits
 

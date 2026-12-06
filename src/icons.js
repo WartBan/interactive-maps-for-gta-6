@@ -36,6 +36,32 @@ const GLYPHS = {
   dollar(c, r) {
     c.font = `800 ${r * 1.3}px system-ui,sans-serif`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('$', 0, r * .05);
   },
+  chest(c, r) { // treasure chest
+    c.beginPath(); c.roundRect(-r * .7, -r * .15, r * 1.4, r * .75, r * .08); c.fill();
+    c.beginPath(); c.moveTo(-r * .7, -r * .2); c.quadraticCurveTo(0, -r * .85, r * .7, -r * .2); c.closePath(); c.fill();
+    c.save(); c.fillStyle = 'rgba(12,6,28,.92)'; c.fillRect(-r * .12, -r * .22, r * .24, r * .3); c.restore();
+  },
+  flamingo(c, r) { // standing bird: body, S-neck, head, leg
+    c.beginPath(); c.ellipse(-r * .12, r * .05, r * .42, r * .24, -.25, 0, 7); c.fill();
+    c.beginPath(); c.moveTo(r * .2, -r * .05); c.quadraticCurveTo(r * .55, -r * .3, r * .3, -r * .55); c.quadraticCurveTo(r * .15, -r * .75, r * .38, -r * .78); c.stroke();
+    c.beginPath(); c.arc(r * .4, -r * .76, r * .1, 0, 7); c.fill();
+    c.beginPath(); c.moveTo(-r * .1, r * .25); c.lineTo(-r * .1, r * .85); c.stroke();
+  },
+  camera(c, r) {
+    c.beginPath(); c.roundRect(-r * .72, -r * .38, r * 1.44, r * .95, r * .14); c.fill();
+    c.beginPath(); c.roundRect(-r * .25, -r * .58, r * .5, r * .25, r * .06); c.fill();
+    c.save(); c.fillStyle = 'rgba(12,6,28,.92)'; c.beginPath(); c.arc(0, r * .1, r * .3, 0, 7); c.fill(); c.restore();
+  },
+  spray(c, r) { // spray can with a puff
+    c.beginPath(); c.roundRect(-r * .28, -r * .25, r * .56, r * 1.0, r * .1); c.fill();
+    c.beginPath(); c.roundRect(-r * .12, -r * .45, r * .24, r * .2, r * .04); c.fill();
+    for (const [x, y] of [[.45, -.55], [.62, -.38], [.55, -.72], [.75, -.6]]) { c.beginPath(); c.arc(x * r, y * r, r * .07, 0, 7); c.fill(); }
+  },
+  box(c, r) { // package
+    c.beginPath(); c.moveTo(0, -r * .7); c.lineTo(r * .65, -r * .35); c.lineTo(r * .65, r * .4); c.lineTo(0, r * .75); c.lineTo(-r * .65, r * .4); c.lineTo(-r * .65, -r * .35); c.closePath(); c.fill();
+    c.save(); c.strokeStyle = 'rgba(12,6,28,.92)'; c.lineWidth = r * .12;
+    c.beginPath(); c.moveTo(-r * .65, -r * .35); c.lineTo(0, 0); c.lineTo(r * .65, -r * .35); c.moveTo(0, 0); c.lineTo(0, r * .75); c.stroke(); c.restore();
+  },
   dot(c, r) { c.beginPath(); c.arc(0, 0, r * .3, 0, 7); c.fill(); }
 };
 

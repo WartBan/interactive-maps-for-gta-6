@@ -4,8 +4,13 @@
     { "id": "unique-weapons", "file": "markers/unique-weapons.json", "color": "#ffc23d", "glyph": "gun" },
     { "id": "missables", "files": ["markers/missables-ch1.json", "markers/missables.json"], "color": "#ff6a3d", "glyph": "hourglass" },
     { "id": "cards", "file": "markers/cards.json", "color": "#ff4fa3", "glyph": "card" },
+    { "id": "kenton", "file": "markers/kenton.json", "color": "#f2b84b", "glyph": "chest" },
+    { "id": "flamingos", "file": "markers/flamingos.json", "color": "#ff8fc7", "glyph": "flamingo" },
+    { "id": "waink", "file": "markers/waink.json", "color": "#5ad1ff", "glyph": "camera" },
+    { "id": "street-art", "file": "markers/street-art.json", "color": "#ff9b3d", "glyph": "spray" },
+    { "id": "packages", "file": "markers/packages.json", "color": "#c9b38a", "glyph": "box" },
     { "id": "collectibles", "file": "markers/collectibles.json", "color": "#2ee6d6", "glyph": "star" },
-    { "id": "secrets", "file": "markers/easter-eggs.json", "color": "#b48cff", "glyph": "eye" },
+    { "id": "secrets", "files": ["markers/easter-eggs.json", "markers/easter-eggs-2.json"], "color": "#b48cff", "glyph": "eye" },
     { "id": "animals", "file": "markers/animals.json", "color": "#8fe36b", "glyph": "paw" }
   ]
 }

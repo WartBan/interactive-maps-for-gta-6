@@ -123,7 +123,9 @@ function itemState(it) {
 }
 function visible(it) {
   const s = S(), av = availability(it, s.chapter);
-  if (!s.layers.includes(layerOf(it).id)) return false;
+  const lid = layerOf(it).id;
+  if (!s.layers.includes(lid)) return false;
+  if (s.hiddenKinds && s.hiddenKinds[lid] && s.hiddenKinds[lid].includes(it.kind || '')) return false;
   if (av === 'future' && s.spoiler === 'hide') return false;
   if (s.onlyAvail && av !== 'now') return false;
   if (s.hideFound && s.found[it.id]) return false;
@@ -137,6 +139,7 @@ function refilter() {
   }
   map.setSubset(Uint32Array.from(idx));
   updateLayerCounts(); updatePonr(); renderChecklist(); renderProgress(); saveHash();
+  for (const k of document.querySelectorAll('.kinds:not([hidden])')) renderKinds(k.dataset.id, k);
   if (results && $('q').value.trim()) runSearch();
 }
 function applyAll() {
@@ -201,21 +204,47 @@ function buildLayerList() {
     const img = el('img'); img.src = icon(L); img.alt = '';
     const mid = el('div'); mid.append(el('div', 'nm', t('layer.' + L.id)), el('div', 'ct', t('layerd.' + L.id)));
     const bar = el('div', 'bar'); const fill = el('i'); fill.style.width = '0%'; bar.append(fill); mid.append(bar);
-    r.append(img, mid, el('div', 'num', '…'));
+    const right = el('div', 'rt'); right.append(el('div', 'num', '…'));
+    const ex = el('button', 'exp', '▾'); ex.type = 'button'; ex.title = t('layer.kinds'); ex.setAttribute('aria-label', t('layer.kinds')); ex.setAttribute('aria-expanded', 'false');
+    right.append(ex); r.append(img, mid, right);
+    const kinds = el('div', 'kinds'); kinds.hidden = true; kinds.dataset.id = L.id;
+    ex.onclick = async e => {
+      e.stopPropagation();
+      const open = kinds.hidden; kinds.hidden = !open; ex.setAttribute('aria-expanded', String(open));
+      if (open) { await loadLayer(L.id); syncPoints(); renderKinds(L.id, kinds); }
+    };
     const toggle = async () => {
       const on = !S().layers.includes(L.id);
       store.set({ layers: on ? [...S().layers, L.id] : S().layers.filter(x => x !== L.id) });
       r.setAttribute('aria-pressed', on);
       if (on) { await loadLayer(L.id); syncPoints(); } else refilter();
     };
-    r.onclick = toggle; r.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } };
-    box.append(r);
+    r.onclick = toggle; r.onkeydown = e => { if (e.target === r && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); toggle(); } };
+    box.append(r, kinds);
   }
   updateLayerCounts();
 }
+function kindLabel(it) { return it.set || kindName(it.kind || 'other'); }
+// Sub-filters inside a layer: one chip per kind (card set, collection set, weapon type...).
+function renderKinds(lid, box) {
+  const li = db.layerIndex.get(lid), by = new Map();
+  for (const it of db.items) if (it._layer === li) { const k = it.kind || ''; if (!by.has(k)) by.set(k, { label: kindLabel(it), n: 0, f: 0 }); const o = by.get(k); o.n++; if (S().found[it.id]) o.f++; }
+  box.replaceChildren();
+  const hidden = new Set((S().hiddenKinds || {})[lid] || []);
+  for (const [k, o] of [...by].sort((a, b) => b[1].n - a[1].n)) {
+    const c = el('button', 'kchip', `${o.label} · ${o.f}/${o.n}`); c.type = 'button'; c.setAttribute('aria-pressed', String(!hidden.has(k)));
+    c.onclick = () => {
+      const hk = { ...(S().hiddenKinds || {}) }, set = new Set(hk[lid] || []);
+      if (set.has(k)) set.delete(k); else set.add(k);
+      hk[lid] = [...set]; store.set({ hiddenKinds: hk });
+      c.setAttribute('aria-pressed', String(!set.has(k))); refilter();
+    };
+    box.append(c);
+  }
+}
 function updateLayerCounts() {
   const ch = S().chapter;
-  for (const r of $('layerList').children) {
+  for (const r of $('layerList').querySelectorAll('.lrow')) {
     const L = db.layers[db.layerIndex.get(r.dataset.id)];
     if (!db.loaded.has(L.id)) { r.querySelector('.num').textContent = ''; continue; }
     const its = db.items.filter(it => it._layer === db.layerIndex.get(L.id));
@@ -430,7 +459,8 @@ function renderProgress() {
 }
 
 // ---------------- routes ----------------
-const ROUTE_LAYERS = ['unique-weapons', 'cards', 'collectibles', 'secrets', 'animals', 'missables'];
+const ROUTE_LAYERS = ['unique-weapons', 'cards', 'kenton', 'flamingos', 'waink', 'street-art', 'packages', 'collectibles', 'secrets', 'animals', 'missables'];
+const REGION_LAYERS = ['unique-weapons', 'cards', 'kenton', 'flamingos', 'waink', 'street-art', 'packages', 'collectibles', 'secrets', 'missables'];
 // Chapter 1 region: the Leonida Keys, Key Lento and the Hamlet / Pelican Valley marshes.
 const CH1_AREAS = new Set(['key-lento', 'jasons-house', 'permit-keys', 'riquezas-keys', 'goose-key', 'mile-zero-air-station', 'southwind', 'maroon-key', 'abismo-key', 'corsair-key', 'shoreless-keys', 'shoeless-keys', 'gambit-bay', 'hamlet', 'th-power-station', 'turtle-head-power-station', 'pelican-valley', 'cottonmouth-lake', 'wetman-bay', 'watson-bay', 'grassrivers', 'gullet-marsh', 'southpoint-airfield', 'leonida-straits', 'pelican-river', 'gloriana-key']);
 const inCh1Region = it => CH1_AREAS.has(it.area) || it.county === 'mariana';
@@ -440,7 +470,7 @@ function routeCandidates() {
   const lose = db.items.filter(it => ok(it) && losesThisChapter(it, ch));
   if (lose.length) out.push({ id: `lose-${ch}`, group: 'chapter', name: t('route.lose', { n: ch }), ids: lose.map(i => i.id), icon: db.layers[db.layerIndex.get('missables')] });
   if (ch === 1) {
-    const region = db.items.filter(it => ok(it) && inCh1Region(it) && ['unique-weapons', 'cards', 'collectibles', 'secrets', 'missables'].includes(layerOf(it).id));
+    const region = db.items.filter(it => ok(it) && inCh1Region(it) && REGION_LAYERS.includes(layerOf(it).id));
     if (region.length) out.push({ id: 'ch1-region', group: 'chapter', name: t('route.ch1region'), ids: region.map(i => i.id), icon: db.layers[db.layerIndex.get('unique-weapons')] });
     const guns = db.items.filter(it => ok(it) && layerOf(it).id === 'unique-weapons' && (it.ch1Reachable === true || (it.ch1Reachable !== false && inCh1Region(it))));
     if (guns.length) out.push({ id: 'ch1-guns', group: 'chapter', name: t('route.ch1guns'), ids: guns.map(i => i.id), icon: db.layers[db.layerIndex.get('unique-weapons')] });
@@ -450,6 +480,13 @@ function routeCandidates() {
     const by = new Map();
     for (const it of db.items) if (it._layer === db.layerIndex.get(lid) && ok(it)) { const k = it.county || 'unknown'; if (!by.has(k)) by.set(k, []); by.get(k).push(it); }
     for (const [county, list] of by) if (list.length >= 2 && county !== 'unknown') out.push({ id: `${lid}~${county}`, group: lid, name: t('route.layerCounty', { l: t('layer.' + lid), c: areaName(county, getLang()) }), ids: list.map(i => i.id), icon: L });
+    // per district: the Chapter 1 region from 3 stops, elsewhere from 6
+    const byArea = new Map();
+    for (const it of db.items) if (it._layer === db.layerIndex.get(lid) && ok(it) && it._anchor === 'area' && it.area) { if (!byArea.has(it.area)) byArea.set(it.area, []); byArea.get(it.area).push(it); }
+    for (const [area, list] of byArea) {
+      const need = CH1_AREAS.has(area) ? 3 : 6;
+      if (list.length >= need && list.length < (by.get(list[0].county) || []).length) out.push({ id: `${lid}@${area}`, group: lid, name: t('route.layerCounty', { l: t('layer.' + lid), c: areaName(area, getLang()) }), ids: list.map(i => i.id), icon: L, ch1: CH1_AREAS.has(area) });
+    }
   }
   const my = S().routes.my;
   if (my && my.ids.length) out.unshift({ id: 'my', group: 'mine', name: t('route.mine'), ids: my.ids, icon: db.layers[0] });
