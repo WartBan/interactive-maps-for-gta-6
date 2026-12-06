@@ -1,0 +1,1687 @@
+{
+ "layer": "packages",
+ "version": 1,
+ "items": [
+  {
+   "id": "pkg-meteorite-burg-facility-5-key-lento",
+   "layer": "packages",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – BURG Facility 5 (east of Key Lento)",
+     "where": "Underwater BURG research station in the sea east of Key Lento, off the side where Kenton's Island Dreams shop is; marked by a yellow platform. The rock lies on the counter beside the computer.",
+     "how": "Take a boat and scuba gear, stop at the yellow platform, dive and swim up into the station through the hatch underneath (by the Do Not Enter sign). Reading the WhatUp chats on the computer adds the Locate Underwater Meteorite task.",
+     "note": "Scuba gear is on Kenton's boat after the Chapter 1 mission Island Dreams, on Jason's boat at his house, or later boats (Power Up Gaming)."
+    },
+    "ru": {
+     "title": "Метеорит – станция BURG Facility 5 (к востоку от Key Lento)",
+     "where": "Подводная исследовательская станция BURG в море к востоку от Key Lento, со стороны магазина Кентона Island Dreams; над ней жёлтая платформа. Камень лежит на стойке рядом с компьютером.",
+     "how": "Возьмите лодку и акваланг, остановитесь у жёлтой платформы, нырните и заплывите в станцию через люк снизу (у таблички Do Not Enter). Если прочитать переписку WhatUp на компьютере, появится задание Locate Underwater Meteorite.",
+     "note": "Акваланг есть на лодке Кентона после миссии главы 1 Island Dreams, на лодке Джейсона у его дома или на более поздних лодках (Power Up Gaming)."
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – Underwater Research Lab",
+     "url": "https://www.theclick.gg/gta-6-underwater-research-lab/"
+    },
+    {
+     "name": "Magic Game World – underwater meteorite",
+     "url": "https://www.magicgameworld.com/gta-6-underwater-meteorite-guide/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-burg-facility-1-safe",
+   "layer": "packages",
+   "county": "mariana",
+   "area": "mile-zero-air-station",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – BURG Facility 1 safe (west of Mile Zero)",
+     "where": "Underwater BURG station west of Mile Zero Air Station and south of Riquezas Keys, below a yellow platform. The meteorite is in the small keypad safe on the counter near the sleeping area.",
+     "how": "Take a boat and scuba gear, stop at the yellow platform, dive and swim up into the station through the hatch underneath (by the Do Not Enter sign). Open the safe with code 80085 (also in the terminal messages) and take the rock out; opening the door alone does not collect it.",
+     "note": "Finishes the Locate Underwater Meteorite task. Critical Hits says every BURG station has a safe with this code; The Click and Magic Game World mention a safe only here."
+    },
+    "ru": {
+     "title": "Метеорит – сейф станции BURG Facility 1 (к западу от Mile Zero)",
+     "where": "Подводная станция BURG к западу от Mile Zero Air Station и к югу от Riquezas Keys, под жёлтой платформой. Метеорит в маленьком кодовом сейфе на стойке возле спального места.",
+     "how": "Возьмите лодку и акваланг, остановитесь у жёлтой платформы, нырните и заплывите в станцию через люк снизу (у таблички Do Not Enter). Откройте сейф кодом 80085 (он есть и в сообщениях на терминале) и заберите камень; просто открыть дверцу недостаточно.",
+     "note": "Завершает задание Locate Underwater Meteorite. Critical Hits пишет, что сейф с этим кодом есть на каждой станции BURG; The Click и Magic Game World упоминают сейф только здесь."
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – Underwater Research Lab",
+     "url": "https://www.theclick.gg/gta-6-underwater-research-lab/"
+    },
+    {
+     "name": "Magic Game World – underwater meteorite",
+     "url": "https://www.magicgameworld.com/gta-6-underwater-meteorite-guide/"
+    },
+    {
+     "name": "XboxPlay.Games – BURG facility",
+     "url": "https://xboxplay.games/gta-6/gta-6-underwater-meteorite-burg-facility-locations-77660"
+    },
+    {
+     "name": "Critical Hits (pt) – meteoritos",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-vender-meteoritos-em-leonida/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-burg-facility-1-seabed",
+   "layer": "packages",
+   "county": "mariana",
+   "area": "mile-zero-air-station",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – seabed under BURG Facility 1",
+     "where": "On the seabed right below the BURG station west of Mile Zero Air Station.",
+     "how": "Take a boat and scuba gear; dive down and pick up the glowing rock. Circle the base of the structure and keep an eye on your air.",
+     "note": "Scuba gear is on Kenton's boat after the Chapter 1 mission Island Dreams, on Jason's boat at his house, or later boats (Power Up Gaming)."
+    },
+    "ru": {
+     "title": "Метеорит – дно под станцией BURG Facility 1",
+     "where": "На дне прямо под станцией BURG к западу от Mile Zero Air Station.",
+     "how": "Нужны лодка и акваланг; нырните и подберите светящийся камень. Обплывите основание станции и следите за запасом воздуха.",
+     "note": "Акваланг есть на лодке Кентона после миссии главы 1 Island Dreams, на лодке Джейсона у его дома или на более поздних лодках (Power Up Gaming)."
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – Underwater Research Lab",
+     "url": "https://www.theclick.gg/gta-6-underwater-research-lab/"
+    },
+    {
+     "name": "Magic Game World – underwater meteorite",
+     "url": "https://www.magicgameworld.com/gta-6-underwater-meteorite-guide/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-burg-facility-4-mile-zero-north",
+   "layer": "packages",
+   "county": "mariana",
+   "area": "mile-zero-air-station",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – BURG Facility 4 (north of Mile Zero)",
+     "where": "Underwater BURG station in the water north of Mile Zero Air Station, under a yellow platform. The rock is on a table inside.",
+     "how": "Take a boat and scuba gear, stop at the yellow platform, dive and swim up into the station through the hatch underneath (by the Do Not Enter sign).",
+     "note": "Only The Click names the meteorite inside; Magic Game World confirms a BURG station here. Scuba gear is on Kenton's boat after the Chapter 1 mission Island Dreams, on Jason's boat at his house, or later boats (Power Up Gaming)."
+    },
+    "ru": {
+     "title": "Метеорит – станция BURG Facility 4 (к северу от Mile Zero)",
+     "where": "Подводная станция BURG в воде к северу от Mile Zero Air Station, под жёлтой платформой. Камень лежит на столе внутри.",
+     "how": "Возьмите лодку и акваланг, остановитесь у жёлтой платформы, нырните и заплывите в станцию через люк снизу (у таблички Do Not Enter).",
+     "note": "Метеорит внутри называет только The Click; Magic Game World подтверждает, что здесь есть станция BURG. Акваланг есть на лодке Кентона после миссии главы 1 Island Dreams, на лодке Джейсона у его дома или на более поздних лодках (Power Up Gaming)."
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – Underwater Research Lab",
+     "url": "https://www.theclick.gg/gta-6-underwater-research-lab/"
+    },
+    {
+     "name": "Magic Game World – underwater meteorite",
+     "url": "https://www.magicgameworld.com/gta-6-underwater-meteorite-guide/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-abismo-key-carcass",
+   "layer": "packages",
+   "county": "mariana",
+   "area": "abismo-key",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – Abismo Key carcass",
+     "where": "Southern end of Abismo Key, next to the strange carcass, straight south of the blimp.",
+     "how": "Walk up to the glowing purple rock and pick it up; it is far easier to spot at night. The carcass also has a WAiNK Curiosity scan; that is a separate discovery.",
+     "note": "Power Up Gaming lists Abismo Key among the meteorite clusters of the Keys without the exact spot."
+    },
+    "ru": {
+     "title": "Метеорит – туша на Abismo Key",
+     "where": "Южная оконечность Abismo Key, рядом со странной тушей, строго к югу от дирижабля.",
+     "how": "Подойдите к светящемуся фиолетовому камню и подберите его; ночью его гораздо легче заметить. У туши есть ещё скан WAiNK Curiosity, это отдельная находка.",
+     "note": "Power Up Gaming называет Abismo Key среди скоплений метеоритов на Леонида-Кис, но без точного места."
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-key-lento-south-islet-fallen-tree",
+   "layer": "packages",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – islet south of Key Lento (fallen tree)",
+     "where": "Small island just south of Key Lento: under a fallen tree.",
+     "how": "Walk up to the glowing purple rock and pick it up; it is far easier to spot at night.",
+     "note": "The Click calls these islet spots reported finds, not a full count; Power Up Gaming only says to search the islands and south/east shores around Key Lento."
+    },
+    "ru": {
+     "title": "Метеорит – островок к югу от Key Lento (упавшее дерево)",
+     "where": "Маленький остров сразу к югу от Key Lento: под упавшим деревом.",
+     "how": "Подойдите к светящемуся фиолетовому камню и подберите его; ночью его гораздо легче заметить.",
+     "note": "The Click называет точки на островках сообщениями игроков, а не полным списком; Power Up Gaming лишь советует искать на островах и южном/восточном берегу у Key Lento."
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-key-lento-south-islet-shore-rocks",
+   "layer": "packages",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – islet south of Key Lento (shore rocks)",
+     "where": "Same small island south of Key Lento: among the stones along its shoreline.",
+     "how": "Walk up to the glowing purple rock and pick it up; it is far easier to spot at night.",
+     "note": "Reported find (The Click); Power Up Gaming points to rocky shorelines around Key Lento in general."
+    },
+    "ru": {
+     "title": "Метеорит – островок к югу от Key Lento (камни у берега)",
+     "where": "Тот же островок к югу от Key Lento: среди камней у кромки берега.",
+     "how": "Подойдите к светящемуся фиолетовому камню и подберите его; ночью его гораздо легче заметить.",
+     "note": "Сообщение игроков (The Click); Power Up Gaming в целом указывает на каменистые берега вокруг Key Lento."
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-key-lento-south-islet-tree-roots",
+   "layer": "packages",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – islet south of Key Lento (tree roots)",
+     "where": "Same small island south of Key Lento: in the exposed roots of a tree.",
+     "how": "Walk up to the glowing purple rock and pick it up; it is far easier to spot at night.",
+     "note": "Reported find (The Click)."
+    },
+    "ru": {
+     "title": "Метеорит – островок к югу от Key Lento (корни дерева)",
+     "where": "Тот же островок к югу от Key Lento: среди обнажённых корней дерева.",
+     "how": "Подойдите к светящемуся фиолетовому камню и подберите его; ночью его гораздо легче заметить.",
+     "note": "Сообщение игроков (The Click)."
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-key-lento-east-islet-driftwood",
+   "layer": "packages",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – islet east of Key Lento (driftwood)",
+     "where": "Islet just east of Key Lento: by a piece of driftwood.",
+     "how": "Walk up to the glowing purple rock and pick it up; it is far easier to spot at night.",
+     "note": "Reported find (The Click); Power Up Gaming also advises checking under driftwood on the shores around Key Lento."
+    },
+    "ru": {
+     "title": "Метеорит – островок к востоку от Key Lento (коряга)",
+     "where": "Островок сразу к востоку от Key Lento: у выброшенной на берег коряги.",
+     "how": "Подойдите к светящемуся фиолетовому камню и подберите его; ночью его гораздо легче заметить.",
+     "note": "Сообщение игроков (The Click); Power Up Gaming тоже советует смотреть под корягами на берегах у Key Lento."
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-key-lento-east-islet-campsite-tree",
+   "layer": "packages",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – islet east of Key Lento (campsite tree)",
+     "where": "Same islet east of Key Lento: at the tree by the campsite.",
+     "how": "Walk up to the glowing purple rock and pick it up; it is far easier to spot at night.",
+     "note": "Reported find (The Click)."
+    },
+    "ru": {
+     "title": "Метеорит – островок к востоку от Key Lento (дерево у стоянки)",
+     "where": "Тот же островок к востоку от Key Lento: у дерева возле стоянки.",
+     "how": "Подойдите к светящемуся фиолетовому камню и подберите его; ночью его гораздо легче заметить.",
+     "note": "Сообщение игроков (The Click)."
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-kenton-yacht-wreck",
+   "layer": "packages",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – sunken yacht east of Kenton's",
+     "where": "Underwater, at the big crashed yacht east of Kenton's place.",
+     "how": "Take a boat and scuba gear; dive down and pick up the glowing rock.",
+     "note": "Scuba gear is on Kenton's boat after the Chapter 1 mission Island Dreams, on Jason's boat at his house, or later boats (Power Up Gaming)."
+    },
+    "ru": {
+     "title": "Метеорит – затонувшая яхта к востоку от Кентона",
+     "where": "Под водой, у большой разбитой яхты к востоку от места Кентона.",
+     "how": "Нужны лодка и акваланг; нырните и подберите светящийся камень.",
+     "note": "Акваланг есть на лодке Кентона после миссии главы 1 Island Dreams, на лодке Джейсона у его дома или на более поздних лодках (Power Up Gaming)."
+    }
+   },
+   "src": [
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-kenton-helicopter-wreck",
+   "layer": "packages",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – helicopter wreck east of Kenton's",
+     "where": "Underwater, at the crashed helicopter east of the southern tip of the island that lies east of Kenton's.",
+     "how": "Take a boat and scuba gear; dive down and pick up the glowing rock.",
+     "note": "Scuba gear is on Kenton's boat after the Chapter 1 mission Island Dreams, on Jason's boat at his house, or later boats (Power Up Gaming)."
+    },
+    "ru": {
+     "title": "Метеорит – обломки вертолёта к востоку от Кентона",
+     "where": "Под водой, у упавшего вертолёта к востоку от южного мыса острова, что лежит восточнее места Кентона.",
+     "how": "Нужны лодка и акваланг; нырните и подберите светящийся камень.",
+     "note": "Акваланг есть на лодке Кентона после миссии главы 1 Island Dreams, на лодке Джейсона у его дома или на более поздних лодках (Power Up Gaming)."
+    }
+   },
+   "src": [
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-cargo-ship-wreck-southeast",
+   "layer": "packages",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – sunken cargo ship",
+     "where": "Underwater, at the sunken cargo ship south-east of the helicopter wreck east of Kenton's.",
+     "how": "Take a boat and scuba gear; dive down and pick up the glowing rock.",
+     "note": "Scuba gear is on Kenton's boat after the Chapter 1 mission Island Dreams, on Jason's boat at his house, or later boats (Power Up Gaming)."
+    },
+    "ru": {
+     "title": "Метеорит – затонувший грузовой корабль",
+     "where": "Под водой, у затонувшего грузового судна к юго-востоку от обломков вертолёта (восточнее Кентона).",
+     "how": "Нужны лодка и акваланг; нырните и подберите светящийся камень.",
+     "note": "Акваланг есть на лодке Кентона после миссии главы 1 Island Dreams, на лодке Джейсона у его дома или на более поздних лодках (Power Up Gaming)."
+    }
+   },
+   "src": [
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-corsair-key-plane-wreck",
+   "layer": "packages",
+   "county": "mariana",
+   "area": "corsair-key",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – plane wreck off Corsair Key",
+     "where": "Underwater, at the crashed plane east of the small island off Corsair Key's east side.",
+     "how": "Take a boat and scuba gear; dive down and pick up the glowing rock.",
+     "note": "Scuba gear is on Kenton's boat after the Chapter 1 mission Island Dreams, on Jason's boat at his house, or later boats (Power Up Gaming)."
+    },
+    "ru": {
+     "title": "Метеорит – обломки самолёта у Corsair Key",
+     "where": "Под водой, у разбитого самолёта к востоку от островка у восточного берега Corsair Key.",
+     "how": "Нужны лодка и акваланг; нырните и подберите светящийся камень.",
+     "note": "Акваланг есть на лодке Кентона после миссии главы 1 Island Dreams, на лодке Джейсона у его дома или на более поздних лодках (Power Up Gaming)."
+    }
+   },
+   "src": [
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-sos-island-letters",
+   "layer": "packages",
+   "county": "mariana",
+   "area": "bobcat-key",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – SOS island (SOS letters)",
+     "where": "Lone island south of Bobcat Key in western Leonida Bay: at the SOS letters laid out on the beach.",
+     "how": "Walk up to the glowing purple rock and pick it up; it is far easier to spot at night.",
+     "note": "The Click counts two fragments on this island; Power Up Gaming names the island as the first stop of its Leonida Bay route."
+    },
+    "ru": {
+     "title": "Метеорит – остров SOS (буквы SOS)",
+     "where": "Одинокий остров к югу от Bobcat Key на западе Leonida Bay: у выложенных на пляже букв SOS.",
+     "how": "Подойдите к светящемуся фиолетовому камню и подберите его; ночью его гораздо легче заметить.",
+     "note": "The Click насчитывает на острове два осколка; Power Up Gaming называет остров первой точкой маршрута по Leonida Bay."
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-sos-island-far-beach",
+   "layer": "packages",
+   "county": "mariana",
+   "area": "bobcat-key",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – SOS island (far beach)",
+     "where": "Same island south of Bobcat Key: on the beach on the side opposite the SOS letters.",
+     "how": "Walk up to the glowing purple rock and pick it up; it is far easier to spot at night.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Метеорит – остров SOS (дальний пляж)",
+     "where": "Тот же остров к югу от Bobcat Key: на пляже с противоположной от букв SOS стороны.",
+     "how": "Подойдите к светящемуся фиолетовому камню и подберите его; ночью его гораздо легче заметить.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-leonida-bay-lighthouse",
+   "layer": "packages",
+   "county": "mariana",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – Leonida Bay lighthouse",
+     "where": "Lighthouse island in western Leonida Bay: around the base of the lighthouse.",
+     "how": "Walk up to the glowing purple rock and pick it up; it is far easier to spot at night.",
+     "note": "Neither guide names the island. County is inferred: Power Up Gaming visits it between the island south of Bobcat Key and Belpoint."
+    },
+    "ru": {
+     "title": "Метеорит – маяк в Leonida Bay",
+     "where": "Остров с маяком на западе Leonida Bay: у основания маяка.",
+     "how": "Подойдите к светящемуся фиолетовому камню и подберите его; ночью его гораздо легче заметить.",
+     "note": "Ни один гайд не называет остров. Округ выведен косвенно: Power Up Gaming заходит туда между островом к югу от Bobcat Key и Belpoint."
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-belpoint-north-pier",
+   "layer": "packages",
+   "county": "mariana",
+   "area": "belpoint",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – Belpoint north pier",
+     "where": "Belpoint Island, west of Capri: underneath the pier on the north side.",
+     "how": "Walk up to the glowing purple rock and pick it up; it is far easier to spot at night.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Метеорит – северный пирс Belpoint",
+     "where": "Остров Belpoint к западу от Capri: под пирсом на северной стороне.",
+     "how": "Подойдите к светящемуся фиолетовому камню и подберите его; ночью его гораздо легче заметить.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-capri-underwater-trenches",
+   "layer": "packages",
+   "county": "vice-dale",
+   "area": "capri",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – underwater trenches near Capri",
+     "where": "Underwater trenches in the sea near Capri.",
+     "how": "Take a boat and scuba gear; dive down and pick up the glowing rock.",
+     "note": "Power Up Gaming gives only this general spot; no exact position or count."
+    },
+    "ru": {
+     "title": "Метеорит – подводные впадины у Capri",
+     "where": "Подводные впадины в море у Capri.",
+     "how": "Нужны лодка и акваланг; нырните и подберите светящийся камень.",
+     "note": "Power Up Gaming указывает только общее место, без точной позиции и количества."
+    }
+   },
+   "src": [
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-sandbars-south-island-hovercraft",
+   "layer": "packages",
+   "county": "kelly",
+   "area": "sandbars",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – Sandbars south island (hovercraft wreck)",
+     "where": "Southernmost island of the Sandbars: on its north beach near the wrecked hovercraft.",
+     "how": "Walk up to the glowing purple rock and pick it up; it is far easier to spot at night.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Метеорит – южный остров Sandbars (обломки судна на воздушной подушке)",
+     "where": "Самый южный остров Sandbars: на северном пляже у разбитого судна на воздушной подушке.",
+     "how": "Подойдите к светящемуся фиолетовому камню и подберите его; ночью его гораздо легче заметить.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-sandbars-north-island-dock",
+   "layer": "packages",
+   "county": "kelly",
+   "area": "sandbars",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – Sandbars north island (dock)",
+     "where": "Largest island at the north of the Sandbars: under its dock.",
+     "how": "Walk up to the glowing purple rock and pick it up; it is far easier to spot at night.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Метеорит – северный остров Sandbars (причал)",
+     "where": "Самый большой остров на севере Sandbars: под его причалом.",
+     "how": "Подойдите к светящемуся фиолетовому камню и подберите его; ночью его гораздо легче заметить.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-sandbars-east-island-north-end",
+   "layer": "packages",
+   "county": "kelly",
+   "area": "sandbars",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – Sandbars east island (north end)",
+     "where": "Easternmost island of the Sandbars: at its northern end.",
+     "how": "Walk up to the glowing purple rock and pick it up; it is far easier to spot at night.",
+     "note": "Power Up Gaming only says to check the whole eastern cluster."
+    },
+    "ru": {
+     "title": "Метеорит – восточный остров Sandbars (северный край)",
+     "where": "Самый восточный остров Sandbars: на его северном краю.",
+     "how": "Подойдите к светящемуся фиолетовому камню и подберите его; ночью его гораздо легче заметить.",
+     "note": "Power Up Gaming лишь советует обыскать всю восточную группу."
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-sandbars-small-island-south-end",
+   "layer": "packages",
+   "county": "kelly",
+   "area": "sandbars",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – Sandbars small island (south end)",
+     "where": "Small island just below the eastern Sandbars group: at its southern end.",
+     "how": "Walk up to the glowing purple rock and pick it up; it is far easier to spot at night.",
+     "note": "Power Up Gaming only says to check the whole eastern cluster."
+    },
+    "ru": {
+     "title": "Метеорит – малый остров Sandbars (южный край)",
+     "where": "Маленький остров чуть ниже восточной группы Sandbars: на южном краю.",
+     "how": "Подойдите к светящемуся фиолетовому камню и подберите его; ночью его гораздо легче заметить.",
+     "note": "Power Up Gaming лишь советует обыскать всю восточную группу."
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-selkie-hole",
+   "layer": "packages",
+   "county": "kelly",
+   "area": "emerald-springs",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "disputed",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorites – Selkie Hole cave (several)",
+     "where": "Selkie Hole flooded cave: dive spot on the western edge of Emerald Springs, by buildings with a small lake behind them. The fragments lie along the underwater passages.",
+     "how": "Bring scuba gear (Power Up Gaming says gear is also at the entrance dock). For the third fragment and the ones after it, surface inside the cavern, then dive through the large opening in the middle.",
+     "note": "The Click and Power Up Gaming count 5 fragments here; Critical Hits says almost a dozen in the spring."
+    },
+    "ru": {
+     "title": "Метеориты – пещера Selkie Hole (несколько)",
+     "where": "Затопленная пещера Selkie Hole: место для погружения на западном краю Emerald Springs, у построек с маленьким озером позади. Осколки лежат вдоль подводных ходов.",
+     "how": "Возьмите акваланг (по Power Up Gaming, снаряжение есть и на причале у входа). Чтобы добраться до третьего осколка и дальше, всплывите внутри пещеры и нырните в большой проём посередине.",
+     "note": "The Click и Power Up Gaming насчитывают здесь 5 осколков; Critical Hits пишет почти о дюжине в источнике."
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    },
+    {
+     "name": "Critical Hits (pt) – meteoritos",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-vender-meteoritos-em-leonida/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-burg-facility-3-wild-hog-point",
+   "layer": "packages",
+   "county": "kelly",
+   "area": "wild-hog-point",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – BURG Facility 3 (west of Wild Hog Point)",
+     "where": "Deep underwater BURG station west of Wild Hog Point, under a yellow platform. The rock is on the counter next to the action figures.",
+     "how": "Take a boat and scuba gear, stop at the yellow platform, dive and swim up into the station through the hatch underneath (by the Do Not Enter sign).",
+     "note": "Only The Click names the meteorite; Magic Game World confirms a BURG station here. A long dive, so watch your air."
+    },
+    "ru": {
+     "title": "Метеорит – станция BURG Facility 3 (к западу от Wild Hog Point)",
+     "where": "Глубокая подводная станция BURG к западу от Wild Hog Point, под жёлтой платформой. Камень на стойке рядом с фигурками.",
+     "how": "Возьмите лодку и акваланг, остановитесь у жёлтой платформы, нырните и заплывите в станцию через люк снизу (у таблички Do Not Enter).",
+     "note": "Метеорит называет только The Click; Magic Game World подтверждает, что здесь есть станция BURG. Погружение глубокое, следите за воздухом."
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – Underwater Research Lab",
+     "url": "https://www.theclick.gg/gta-6-underwater-research-lab/"
+    },
+    {
+     "name": "Magic Game World – underwater meteorite",
+     "url": "https://www.magicgameworld.com/gta-6-underwater-meteorite-guide/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-burg-facility-2-little-hardin",
+   "layer": "packages",
+   "county": "leonard",
+   "area": "little-hardin-island",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – BURG Facility 2 (east of Little Hardin Island)",
+     "where": "Underwater BURG station out at sea east of Little Hardin Island (the island with St. Lucia Lighthouse), under a yellow platform. The rock is inside the station.",
+     "how": "Take a boat and scuba gear, stop at the yellow platform, dive and swim up into the station through the hatch underneath (by the Do Not Enter sign).",
+     "note": "An Ancient Bracelet from Kenton's Belpoint Strait treasure set lies on the seabed below (The Click)."
+    },
+    "ru": {
+     "title": "Метеорит – станция BURG Facility 2 (к востоку от Little Hardin Island)",
+     "where": "Подводная станция BURG в море к востоку от Little Hardin Island (остров с маяком St. Lucia), под жёлтой платформой. Камень внутри станции.",
+     "how": "Возьмите лодку и акваланг, остановитесь у жёлтой платформы, нырните и заплывите в станцию через люк снизу (у таблички Do Not Enter).",
+     "note": "На дне под станцией лежит Ancient Bracelet из набора сокровищ Кентона Belpoint Strait (The Click)."
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – Underwater Research Lab",
+     "url": "https://www.theclick.gg/gta-6-underwater-research-lab/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    },
+    {
+     "name": "Magic Game World – underwater meteorite",
+     "url": "https://www.magicgameworld.com/gta-6-underwater-meteorite-guide/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-belville-garage-bed",
+   "layer": "packages",
+   "county": "leonard",
+   "area": "belville",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – Belville garage",
+     "where": "North edge of Belville's town centre, middle group of houses, second house from the left: in the garage, under the bed.",
+     "how": "Walk up to the glowing purple rock and pick it up; it is far easier to spot at night.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Метеорит – гараж в Belville",
+     "where": "Северный край центра Belville, средняя группа домов, второй дом слева: в гараже под кроватью.",
+     "how": "Подойдите к светящемуся фиолетовому камню и подберите его; ночью его гораздо легче заметить.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-sands-of-time-office",
+   "layer": "packages",
+   "county": "leonard",
+   "area": "waning-sands",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – Sands of Time retirement home",
+     "where": "Sands of Time retirement home in Waning Sands: go downstairs, past the pool table, into the office; it is on the desk.",
+     "how": "Walk up to the glowing purple rock and pick it up; it is far easier to spot at night.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Метеорит – дом престарелых Sands of Time",
+     "where": "Дом престарелых Sands of Time в Waning Sands: спуститесь вниз, пройдите мимо бильярдного стола в офис; камень на столе.",
+     "how": "Подойдите к светящемуся фиолетовому камню и подберите его; ночью его гораздо легче заметить.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-hillside-campsite-crater",
+   "layer": "packages",
+   "county": "lummox",
+   "area": "mount-kalaga",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – Hillside Campsite crash crater",
+     "where": "Hillside Campsite in Mount Kalaga National Park, south-west of Dawson Dam: in the smoking crater next to the flattened tents.",
+     "how": "Leave the vehicle and walk to the crater until the pickup prompt appears; it is a pickup, not a WAiNK scan. The purple smoke and glow stand out best at night.",
+     "note": "Free roam; no mission needed (The Click)."
+    },
+    "ru": {
+     "title": "Метеорит – кратер у Hillside Campsite",
+     "where": "Hillside Campsite в Mount Kalaga National Park, к юго-западу от Dawson Dam: в дымящемся кратере рядом с примятыми палатками.",
+     "how": "Выйдите из машины и подойдите к кратеру, пока не появится подсказка подбора; это предмет, а не скан WAiNK. Фиолетовый дым и свечение лучше видны ночью.",
+     "note": "Свободная игра; миссия не нужна (The Click)."
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    },
+    {
+     "name": "The Click – meteorite crash site",
+     "url": "https://www.theclick.gg/gta-6-meteorite-crash-site/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-killtelligence-tower-rocks",
+   "layer": "packages",
+   "county": "lummox",
+   "area": "mount-kalaga",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – tower by Killtelligence Provisions",
+     "where": "Tower south-east of Killtelligence Provisions, near Hillside Campsite: among the rocks at its foot.",
+     "how": "Walk up to the glowing purple rock and pick it up; it is far easier to spot at night.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Метеорит – вышка у Killtelligence Provisions",
+     "where": "Вышка к юго-востоку от Killtelligence Provisions, недалеко от Hillside Campsite: среди камней у её подножия.",
+     "how": "Подойдите к светящемуся фиолетовому камню и подберите его; ночью его гораздо легче заметить.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    },
+    {
+     "name": "The Click – meteorite crash site",
+     "url": "https://www.theclick.gg/gta-6-meteorite-crash-site/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-east-lummox-island-timber",
+   "layer": "packages",
+   "county": "lummox",
+   "area": "east-lummox-county",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – East Lummox islet (fallen timber)",
+     "where": "Small island directly north of the letter M in the county name on the map (East Lummox County): among the fallen timber.",
+     "how": "Walk up to the glowing purple rock and pick it up; it is far easier to spot at night.",
+     "note": "Power Up Gaming names East Lummox County only."
+    },
+    "ru": {
+     "title": "Метеорит – островок East Lummox (упавшие брёвна)",
+     "where": "Маленький остров прямо к северу от буквы M в названии округа на карте (East Lummox County): среди упавших брёвен.",
+     "how": "Подойдите к светящемуся фиолетовому камню и подберите его; ночью его гораздо легче заметить.",
+     "note": "Power Up Gaming называет только East Lummox County."
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-featherstone-meerwunder-wreck",
+   "layer": "packages",
+   "county": "lummox",
+   "area": "featherstone-islands",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – Featherstone Islands (Meerwunder wreck)",
+     "where": "Featherstone Islands: next to the Meerwunder wreck, near its fallen mast.",
+     "how": "Walk up to the glowing purple rock and pick it up; it is far easier to spot at night.",
+     "note": "Power Up Gaming names the island group only."
+    },
+    "ru": {
+     "title": "Метеорит – Featherstone Islands (обломки Meerwunder)",
+     "where": "Featherstone Islands: рядом с обломками Meerwunder, у упавшей мачты.",
+     "how": "Подойдите к светящемуся фиолетовому камню и подберите его; ночью его гораздо легче заметить.",
+     "note": "Power Up Gaming называет только группу островов."
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-saint-attaway-west-islet",
+   "layer": "packages",
+   "county": "lummox",
+   "area": "saint-attaway-islands",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – Saint Attaway Islands (west islet)",
+     "where": "Small western island of the Saint Attaway Islands.",
+     "how": "Walk up to the glowing purple rock and pick it up; it is far easier to spot at night.",
+     "note": "Power Up Gaming names the island group only."
+    },
+    "ru": {
+     "title": "Метеорит – Saint Attaway Islands (западный островок)",
+     "where": "Маленький западный остров группы Saint Attaway Islands.",
+     "how": "Подойдите к светящемуся фиолетовому камню и подберите его; ночью его гораздо легче заметить.",
+     "note": "Power Up Gaming называет только группу островов."
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-saint-attaway-southeast-high-ground",
+   "layer": "packages",
+   "county": "lummox",
+   "area": "saint-attaway-islands",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – Saint Attaway Islands (south-east high ground)",
+     "where": "South-eastern island of the Saint Attaway Islands: by the trees on the high ground.",
+     "how": "Walk up to the glowing purple rock and pick it up; it is far easier to spot at night.",
+     "note": "Power Up Gaming names the island group only."
+    },
+    "ru": {
+     "title": "Метеорит – Saint Attaway Islands (возвышенность на юго-востоке)",
+     "where": "Юго-восточный остров Saint Attaway Islands: у деревьев на возвышенности.",
+     "how": "Подойдите к светящемуся фиолетовому камню и подберите его; ночью его гораздо легче заметить.",
+     "note": "Power Up Gaming называет только группу островов."
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-hyde-island-bridge",
+   "layer": "packages",
+   "county": "lummox",
+   "area": "hyde-island",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – Hyde Island bridge",
+     "where": "Hyde Island, western inlet: under the bridge just north of the small dock.",
+     "how": "Walk up to the glowing purple rock and pick it up; it is far easier to spot at night.",
+     "note": "Power Up Gaming names the island only."
+    },
+    "ru": {
+     "title": "Метеорит – мост на Hyde Island",
+     "where": "Hyde Island, западная бухта: под мостом чуть севернее маленького причала.",
+     "how": "Подойдите к светящемуся фиолетовому камню и подберите его; ночью его гораздо легче заметить.",
+     "note": "Power Up Gaming называет только остров."
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-frampton-main-west-coast",
+   "layer": "packages",
+   "county": "lummox",
+   "area": "frampton-islands",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – Frampton main island (west coast)",
+     "where": "Main Frampton island: on its west coast.",
+     "how": "Walk up to the glowing purple rock and pick it up; it is far easier to spot at night.",
+     "note": "The Click counts two on this coast; Power Up Gaming names the island group only."
+    },
+    "ru": {
+     "title": "Метеорит – главный остров Frampton (западный берег)",
+     "where": "Главный остров Frampton: на западном берегу.",
+     "how": "Подойдите к светящемуся фиолетовому камню и подберите его; ночью его гораздо легче заметить.",
+     "note": "The Click насчитывает на этом берегу два; Power Up Gaming называет только группу островов."
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-frampton-main-north-cliff",
+   "layer": "packages",
+   "county": "lummox",
+   "area": "frampton-islands",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – Frampton main island (north cliff)",
+     "where": "Main Frampton island, west coast: near the cliff at the north.",
+     "how": "Walk up to the glowing purple rock and pick it up; it is far easier to spot at night.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Метеорит – главный остров Frampton (северный утёс)",
+     "where": "Главный остров Frampton, западный берег: у утёса на севере.",
+     "how": "Подойдите к светящемуся фиолетовому камню и подберите его; ночью его гораздо легче заметить.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-frampton-southeast-tip",
+   "layer": "packages",
+   "county": "lummox",
+   "area": "frampton-islands",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – Frampton south-east island (tip)",
+     "where": "South-eastern Frampton island: at its south-eastern tip.",
+     "how": "Walk up to the glowing purple rock and pick it up; it is far easier to spot at night.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Метеорит – юго-восточный остров Frampton (мыс)",
+     "where": "Юго-восточный остров Frampton: на юго-восточном мысу.",
+     "how": "Подойдите к светящемуся фиолетовому камню и подберите его; ночью его гораздо легче заметить.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-frampton-lower-island-coast",
+   "layer": "packages",
+   "county": "lummox",
+   "area": "frampton-islands",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – Frampton island below the south-east one",
+     "where": "Island just below the south-eastern Frampton island: along the matching stretch of its coast.",
+     "how": "Walk up to the glowing purple rock and pick it up; it is far easier to spot at night.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Метеорит – остров Frampton южнее юго-восточного",
+     "where": "Остров сразу ниже юго-восточного острова Frampton: на том же участке побережья.",
+     "how": "Подойдите к светящемуся фиолетовому камню и подберите его; ночью его гораздо легче заметить.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-zephyr-islands-beached-yacht",
+   "layer": "packages",
+   "county": "unknown",
+   "area": "zephyr-islands",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – Zephyr Islands (beached yacht)",
+     "where": "Largest of the Zephyr Islands: on the north-eastern shore, near a beached luxury yacht.",
+     "how": "Walk up to the glowing purple rock and pick it up; it is far easier to spot at night.",
+     "note": "Zephyr Islands are not on the base map list; guides do not name the county. Power Up Gaming names the island group only."
+    },
+    "ru": {
+     "title": "Метеорит – Zephyr Islands (яхта на мели)",
+     "where": "Самый большой из Zephyr Islands: на северо-восточном берегу, у выброшенной на берег роскошной яхты.",
+     "how": "Подойдите к светящемуся фиолетовому камню и подберите его; ночью его гораздо легче заметить.",
+     "note": "Zephyr Islands нет в списке районов базовой карты; округ в гайдах не указан. Power Up Gaming называет только группу островов."
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    },
+    {
+     "name": "Power Up Gaming – meteorite chunk locations",
+     "url": "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    }
+   ]
+  },
+  {
+   "id": "pkg-meteorite-derelict-spy-vessel-beach",
+   "layer": "packages",
+   "county": "unknown",
+   "area": "unknown",
+   "pos": null,
+   "posQuality": "area",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "single",
+   "char": null,
+   "kind": "meteorite",
+   "text": {
+    "en": {
+     "title": "Meteorite – beach by the Derelict Spy Vessel",
+     "where": "On the beach just north of the Derelict Spy Vessel.",
+     "how": "Walk up to the glowing purple rock and pick it up; it is far easier to spot at night.",
+     "note": "Reported find; The Click does not say where the vessel is."
+    },
+    "ru": {
+     "title": "Метеорит – пляж у Derelict Spy Vessel",
+     "where": "На пляже чуть севернее Derelict Spy Vessel.",
+     "how": "Подойдите к светящемуся фиолетовому камню и подберите его; ночью его гораздо легче заметить.",
+     "note": "Сообщение игроков; The Click не уточняет, где находится судно."
+    }
+   },
+   "src": [
+    {
+     "name": "The Click – meteorite locations",
+     "url": "https://www.theclick.gg/gta-6-meteorite-locations/"
+    }
+   ]
+  }
+ ]
+}

@@ -71,6 +71,16 @@ function rebuildPoints() {
   for (const { a, list } of groups.values()) {
     list.sort((p, q) => hash(p.id) - hash(q.id));
     const R = (a.r || .006) * w, m = list.length;
+    if (Array.isArray(a.line)) { // along an island's spine, alternating sides
+      const [x0, y0, x1, y1] = [a.line[0] * w, a.line[1] * h, a.line[2] * w, a.line[3] * h];
+      const len = Math.hypot(x1 - x0, y1 - y0) || 1, nx = -(y1 - y0) / len, ny = (x1 - x0) / len;
+      list.forEach((it, k) => {
+        const tt = (k + .5) / m, side = (k % 3) - 1;
+        db.xs[it._i] = x0 + (x1 - x0) * tt + nx * side * 7; db.ys[it._i] = y0 + (y1 - y0) * tt + ny * side * 7;
+        db.placed[it._i] = 1; it._approx = true; it._byArea = true;
+      });
+      continue;
+    }
     list.forEach((it, k) => {
       const ang = k * 2.399963 + (hash(a.id) % 628) / 100, rad = R * Math.sqrt((k + .5) / m);
       db.xs[it._i] = a.anchor[0] * w + Math.cos(ang) * rad;

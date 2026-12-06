@@ -1,0 +1,408 @@
+{
+ "version": 1,
+ "checked": "2026-12-06",
+ "layer": "street-art",
+ "total": {
+  "value": 112,
+  "note": {
+   "en": "112 painted junk objects by the artist Ahol Sniffs Glue, in 11 sets; the in-game collection is called Ahol Street Art, subtitled Geographies of Trash. The numbers in the names (e.g. Fridge 25) are only IDs, not an order. GTABase's map shows 113 pins, but no text guide names a 113th piece.",
+   "ru": "112 раскрашенных предметов мусора от художника Ahol Sniffs Glue в 11 наборах; в игре коллекция называется Ahol Street Art с подзаголовком Geographies of Trash. Числа в названиях (например, Fridge 25) — лишь номера, а не порядок. На карте GTABase 113 меток, но ни один текстовый гайд не называет 113-й предмет."
+  },
+  "status": "confirmed",
+  "src": [
+   {
+    "name": "PowerPyx – Ahol Street Art overview",
+    "url": "https://www.powerpyx.com/gta-6-all-ahol-street-art-locations-geographies-of-trash/"
+   },
+   {
+    "name": "The Click",
+    "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+   },
+   {
+    "name": "Leonida Hub",
+    "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+   },
+   {
+    "name": "GTA6Guides.cc",
+    "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+   },
+   {
+    "name": "AllThings.How",
+    "url": "https://allthings.how/gta-6-ahol-street-art-locations/"
+   },
+   {
+    "name": "Tech4Gamers GTA 6 wiki",
+    "url": "https://gta.tech4gamers.com/gta-6/collectibles/ahol-street-art/"
+   }
+  ]
+ },
+ "sets": {
+  "value": [
+   {
+    "kind": "mattresses",
+    "name": "Mattresses",
+    "size": 10
+   },
+   {
+    "kind": "tires",
+    "name": "Tires",
+    "size": 8
+   },
+   {
+    "kind": "wheels",
+    "name": "Wheels",
+    "size": 9
+   },
+   {
+    "kind": "fridges",
+    "name": "Fridges",
+    "size": 9
+   },
+   {
+    "kind": "armchairs",
+    "name": "Armchairs",
+    "size": 7
+   },
+   {
+    "kind": "tvs",
+    "name": "TVs",
+    "size": 8
+   },
+   {
+    "kind": "containers",
+    "name": "Containers",
+    "size": 15
+   },
+   {
+    "kind": "cones",
+    "name": "Cones",
+    "size": 13
+   },
+   {
+    "kind": "buckets",
+    "name": "Buckets",
+    "size": 11
+   },
+   {
+    "kind": "pallets",
+    "name": "Pallets",
+    "size": 13
+   },
+   {
+    "kind": "chairs",
+    "name": "Chairs",
+    "size": 9
+   }
+  ],
+  "note": {
+   "en": "Set sizes agree across PowerPyx, The Click, Leonida Hub, GTA6Guides.cc and AllThings.How. The menu counts each set separately but does not show which pieces you have; scanned pieces appear on the map under Exploration > Points of Interest > Ahol Sniffs Glue.",
+   "ru": "Размеры наборов совпадают у PowerPyx, The Click, Leonida Hub, GTA6Guides.cc и AllThings.How. Меню считает каждый набор отдельно, но не показывает, какие именно предметы найдены; отсканированные видны на карте в Exploration > Points of Interest > Ahol Sniffs Glue."
+  },
+  "status": "confirmed",
+  "src": [
+   {
+    "name": "PowerPyx – Ahol Street Art overview",
+    "url": "https://www.powerpyx.com/gta-6-all-ahol-street-art-locations-geographies-of-trash/"
+   },
+   {
+    "name": "PowerPyx – Mattress scans (set page example)",
+    "url": "https://www.powerpyx.com/gta-6-all-ahol-mattress-scan-locations/"
+   },
+   {
+    "name": "The Click",
+    "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+   },
+   {
+    "name": "Leonida Hub",
+    "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+   },
+   {
+    "name": "GTA6Guides.cc",
+    "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+   },
+   {
+    "name": "AllThings.How",
+    "url": "https://allthings.how/gta-6-ahol-street-art-locations/"
+   }
+  ]
+ },
+ "where": {
+  "value": {
+   "region": "vice-city",
+   "counties": [
+    "vice-dale"
+   ],
+   "chapter1Region": 0
+  },
+  "note": {
+   "en": "Vice City only, outdoors and at street level: alleys, empty lots, bin areas, building sites. None are in the Leonida Keys / Key Lento (Chapter 1 region). Ocean Beach has the most (27 to 28 depending on how mislabelled pieces are counted), then Downtown (13) and La Perle (12).",
+   "ru": "Только Вайс-Сити, на улице и на уровне земли: переулки, пустыри, мусорные площадки, стройки. На Леонида-Кис / Key Lento (регион главы 1) их нет. Больше всего в Ocean Beach (27–28 в зависимости от учёта предметов с неверной подписью), затем Downtown (13) и La Perle (12)."
+  },
+  "status": "confirmed",
+  "src": [
+   {
+    "name": "PowerPyx – Ahol Street Art overview",
+    "url": "https://www.powerpyx.com/gta-6-all-ahol-street-art-locations-geographies-of-trash/"
+   },
+   {
+    "name": "Leonida Hub",
+    "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+   },
+   {
+    "name": "GTA6Guides.cc",
+    "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+   },
+   {
+    "name": "The Click",
+    "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+   }
+  ]
+ },
+ "reward": {
+  "value": {
+   "vehicle": "Ahol Blista",
+   "base": "'85 Dinka Blista",
+   "requires": 112,
+   "perSetRewards": null
+  },
+  "note": {
+   "en": "Scanning all 112 unlocks the Ahol Blista, a one-off '85 Dinka Blista in Ahol's paint. No guide names a reward for finishing a single set, and none says where the car is delivered. There is no trophy or achievement for this collection.",
+   "ru": "Скан всех 112 открывает Ahol Blista — уникальный '85 Dinka Blista в раскраске Ahol. Ни один гайд не называет награду за отдельный набор и не говорит, куда доставляется машина. Трофея или достижения за эту коллекцию нет."
+  },
+  "status": "confirmed",
+  "src": [
+   {
+    "name": "The Click",
+    "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+   },
+   {
+    "name": "Leonida Hub",
+    "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+   },
+   {
+    "name": "AllThings.How",
+    "url": "https://allthings.how/gta-6-ahol-street-art-locations/"
+   },
+   {
+    "name": "Tech4Gamers GTA 6 wiki",
+    "url": "https://gta.tech4gamers.com/gta-6/collectibles/ahol-street-art/"
+   },
+   {
+    "name": "GTABase – Ahol Blista vehicle page (cross-check)",
+    "url": "https://www.gtabase.com/gta-6/vehicles/ahol-blista"
+   }
+  ]
+ },
+ "completion100": {
+  "value": {
+   "needed": false,
+   "countsForWainkScans": false
+  },
+  "note": {
+   "en": "Not on the 100% Completion checklist. Although scanned with WAiNK, the pieces do not count toward the 100 WAiNK Locations needed for 100% or for the You WAiNKer! trophy. Do not confuse them with the five 1010 Murals, a separate collection.",
+   "ru": "Не входит в чек-лист 100%. Хотя предметы сканируются в WAiNK, они не идут в зачёт 100 WAiNK Locations для 100% и трофея You WAiNKer!. Не путать с пятью муралами 1010 — это отдельная коллекция."
+  },
+  "status": "confirmed",
+  "src": [
+   {
+    "name": "PowerPyx – Ahol Street Art overview",
+    "url": "https://www.powerpyx.com/gta-6-all-ahol-street-art-locations-geographies-of-trash/"
+   },
+   {
+    "name": "PowerPyx – Collectible Guide / Progress Database",
+    "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/"
+   },
+   {
+    "name": "The Click",
+    "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+   },
+   {
+    "name": "Leonida Hub",
+    "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+   },
+   {
+    "name": "GTA6Guides.cc",
+    "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+   },
+   {
+    "name": "Tech4Gamers GTA 6 wiki",
+    "url": "https://gta.tech4gamers.com/gta-6/collectibles/ahol-street-art/"
+   },
+   {
+    "name": "FinalBoss",
+    "url": "https://finalboss.io/gta-6-ahol-street-art-murals"
+   }
+  ]
+ },
+ "missable": {
+  "value": false,
+  "note": {
+   "en": "No piece is lost for good, and they can be scanned in any order. PowerPyx warns that TV 170 may not appear early in the game.",
+   "ru": "Ни один предмет нельзя потерять навсегда, сканировать можно в любом порядке. PowerPyx предупреждает, что TV 170 может не появиться в начале игры."
+  },
+  "status": "confirmed",
+  "src": [
+   {
+    "name": "Leonida Hub",
+    "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+   },
+   {
+    "name": "PowerPyx – Mattress scans (set page example)",
+    "url": "https://www.powerpyx.com/gta-6-all-ahol-mattress-scan-locations/"
+   },
+   {
+    "name": "GTA6Guides.cc",
+    "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+   }
+  ]
+ },
+ "chapter": {
+  "value": null,
+  "note": {
+   "en": "No source gives a chapter requirement; the pieces are all in Vice City.",
+   "ru": "Ни один источник не называет требование по главе; все предметы находятся в Вайс-Сити."
+  },
+  "status": "unconfirmed",
+  "src": [
+   {
+    "name": "PowerPyx – Ahol Street Art overview",
+    "url": "https://www.powerpyx.com/gta-6-all-ahol-street-art-locations-geographies-of-trash/"
+   },
+   {
+    "name": "Leonida Hub",
+    "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+   }
+  ]
+ },
+ "scanning": {
+  "note": {
+   "en": "Walk on foot until the controller vibrates and WAiNK shows a nearby-scan notice (bottom right), hold D-pad Up to raise WAiNK, then press R1 (RB on Xbox) on the piece. Residents then carry the piece away as art.",
+   "ru": "Идите пешком, пока не завибрирует геймпад и WAiNK не покажет уведомление о скане поблизости (справа внизу), зажмите «вверх» на крестовине и нажмите R1 (RB на Xbox) на предмете. Затем жители уносят предмет как произведение искусства."
+  },
+  "status": "confirmed",
+  "src": [
+   {
+    "name": "PowerPyx – Ahol Street Art overview",
+    "url": "https://www.powerpyx.com/gta-6-all-ahol-street-art-locations-geographies-of-trash/"
+   },
+   {
+    "name": "Leonida Hub",
+    "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+   },
+   {
+    "name": "GTA6Guides.cc",
+    "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+   },
+   {
+    "name": "The Click",
+    "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+   }
+  ]
+ },
+ "labels": {
+  "value": [
+   {
+    "id": "art-mattress-433",
+    "label": "Balsero",
+    "actual": "salton"
+   },
+   {
+    "id": "art-tires-140",
+    "label": "Vice-Dale County",
+    "actual": "vcia"
+   },
+   {
+    "id": "art-tires-188",
+    "label": "Vice Beach",
+    "actual": "ocean-beach"
+   },
+   {
+    "id": "art-fridge-207",
+    "label": "Ocean Beach",
+    "actual": "salton"
+   },
+   {
+    "id": "art-tv-121",
+    "label": "Washington Beach",
+    "actual": "washington-island"
+   },
+   {
+    "id": "art-tv-170",
+    "label": "Washington Beach",
+    "actual": "ocean-beach"
+   },
+   {
+    "id": "art-container-241",
+    "label": "Washington Beach",
+    "actual": "washington-island"
+   },
+   {
+    "id": "art-cone-293",
+    "label": "Starfish Island",
+    "actual": "tequesta"
+   },
+   {
+    "id": "art-chair-98",
+    "label": "Perle",
+    "actual": "la-perle"
+   },
+   {
+    "id": "art-chair-99",
+    "label": "Washington Beach",
+    "actual": "oldby-island"
+   }
+  ],
+  "note": {
+   "en": "Some in-game district labels (as listed by PowerPyx and Leonida Hub) name a neighbouring district. Markers use the district where the piece actually stands (The Click, GTA6Guides.cc); the label is kept in each item's 'label' field.",
+   "ru": "Часть подписей района в игре (по PowerPyx и Leonida Hub) называет соседний район. Маркеры стоят в районе, где предмет находится на самом деле (The Click, GTA6Guides.cc); игровая подпись сохранена в поле 'label'."
+  },
+  "status": "confirmed",
+  "src": [
+   {
+    "name": "The Click",
+    "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+   },
+   {
+    "name": "GTA6Guides.cc",
+    "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+   },
+   {
+    "name": "PowerPyx – Ahol Street Art overview",
+    "url": "https://www.powerpyx.com/gta-6-all-ahol-street-art-locations-geographies-of-trash/"
+   },
+   {
+    "name": "Leonida Hub",
+    "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+   }
+  ]
+ },
+ "numbering": {
+  "note": {
+   "en": "PowerPyx lists Wheel 113; every other guide has Wheel 114 at the same spot (Pedro's Paint & Body Shop, Crosstown). The item id uses 114.",
+   "ru": "У PowerPyx — Wheel 113; во всех остальных гайдах на том же месте (Pedro's Paint & Body Shop, Crosstown) — Wheel 114. В id используется 114."
+  },
+  "status": "disputed",
+  "src": [
+   {
+    "name": "PowerPyx – Ahol Street Art overview",
+    "url": "https://www.powerpyx.com/gta-6-all-ahol-street-art-locations-geographies-of-trash/"
+   },
+   {
+    "name": "The Click",
+    "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+   },
+   {
+    "name": "Leonida Hub",
+    "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+   },
+   {
+    "name": "GTA6Guides.cc",
+    "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+   },
+   {
+    "name": "AllThings.How",
+    "url": "https://allthings.how/gta-6-ahol-street-art-locations/"
+   }
+  ]
+ }
+}

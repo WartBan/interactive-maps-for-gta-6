@@ -1,0 +1,527 @@
+{
+ "version": 1,
+ "checked": "2026-12-06",
+ "layer": "waink",
+ "what": {
+  "note": {
+   "en": "WAiNK is the AI scanner app on the phone. Besides checking cars, it scans fixed points of interest; 108 of them in five sets count as 'WAiNK Locations': Landmarks, Curiosities, Sculptures, Peewees Billboards and No Flusher Tags (pale blue chalk marks on Vice Beach pavements).",
+   "ru": "WAiNK — приложение-сканер с ИИ в телефоне. Кроме проверки машин, оно сканирует неподвижные достопримечательности; 108 из них в пяти наборах считаются «WAiNK Locations»: Landmarks, Curiosities, Sculptures, Peewees Billboards и No Flusher Tags (бледно-голубые меловые метки на тротуарах Vice Beach)."
+  },
+  "src": [
+   {
+    "name": "PowerPyx: all WAiNK scan locations",
+    "url": "https://powerpyx.com/gta-6-all-waink-scan-locations"
+   },
+   {
+    "name": "Gfinity Esports: all WAiNK locations",
+    "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+   },
+   {
+    "name": "Hold To Reset: No Flusher tags",
+    "url": "https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/"
+   }
+  ]
+ },
+ "unlock": {
+  "value": {
+   "chapter": 1,
+   "afterMission": "Gone Fishing",
+   "character": "jason"
+  },
+  "status": {
+   "chapter": "confirmed",
+   "afterMission": "single"
+  },
+  "note": {
+   "en": "gta.wiki lists WAiNK Scans as unlocked after Gone Fishing (Chapter 1, Jason's first mission; it ends with Jason entering his Key Lento house). allthings.how: the first WAiNK help box appears the first time Jason's phone camera opens, inside his house; a second one pops up when you drive past a scan spot, e.g. in Key Lento. ActuGaming notes that Badger R&D Tower and the Grassrivers Visitor Center Statue are passed during Chapter 1 missions. No guide names a later unlock for the app.",
+   "ru": "gta.wiki пишет, что сканы WAiNK открываются после Gone Fishing (глава 1, первая миссия Джейсона; она заканчивается входом Джейсона в его дом на Key Lento). allthings.how: первая подсказка о WAiNK появляется, когда камера телефона Джейсона впервые открывается у него дома; вторая — когда проезжаете мимо точки сканирования, например на Key Lento. ActuGaming отмечает, что мимо Badger R&D Tower и Grassrivers Visitor Center Statue проходят миссии главы 1. Более позднего открытия приложения не называет ни один гайд."
+  },
+  "src": [
+   {
+    "name": "gta.wiki: WAiNK Scans",
+    "url": "https://gta.wiki/w/WAiNK_Scans"
+   },
+   {
+    "name": "gta.wiki: Gone Fishing",
+    "url": "https://gta.wiki/wiki/Gone_Fishing"
+   },
+   {
+    "name": "allthings.how: WAiNK app explained",
+    "url": "https://allthings.how/?p=362899"
+   },
+   {
+    "name": "ActuGaming: landmarks (FR)",
+    "url": "https://www.actugaming.net/?p=835231"
+   },
+   {
+    "name": "ActuGaming: sculptures (FR)",
+    "url": "https://www.actugaming.net/?p=834142"
+   }
+  ]
+ },
+ "setsUnlock": {
+  "value": {
+   "visibleFromStart": [
+    "landmark",
+    "curiosity",
+    "sculpture"
+   ],
+   "hiddenUntilFirstFind": [
+    "peewees-billboard",
+    "no-flusher-tag"
+   ]
+  },
+  "status": "confirmed",
+  "note": {
+   "en": "The Collections page shows Landmarks 0/31, Curiosities 0/35 and Sculptures 0/23 from the start; two more tiles stay locked with no name or count until you scan one of their items (allthings.how; The Droid Guy: some sub-categories appear only after the first find). The Peewees challenge itself is started by Mr Enigma's sponsored post in Snapmatic (games.gg, The Droid Guy citing Push Square). No guide gives a chapter for either set; all No Flusher tags are on Vice Beach.",
+   "ru": "На странице коллекций с начала видны Landmarks 0/31, Curiosities 0/35 и Sculptures 0/23; ещё две плитки закрыты (без названия и счётчика), пока не отсканируете первый предмет из них (allthings.how; The Droid Guy: часть подкатегорий появляется только после первой находки). Сам челлендж Peewees запускается спонсорским постом Mr Enigma в Snapmatic (games.gg, The Droid Guy со ссылкой на Push Square). Главу ни для одного из этих наборов гайды не называют; все метки No Flusher находятся на Vice Beach."
+  },
+  "src": [
+   {
+    "name": "allthings.how: WAiNK app explained",
+    "url": "https://allthings.how/?p=362899"
+   },
+   {
+    "name": "allthings.how: WAiNK locations",
+    "url": "https://allthings.how/?p=371828"
+   },
+   {
+    "name": "The Droid Guy: WAiNK scan locations",
+    "url": "https://thedroidguy.com/gta-6-waink-scan-locations-1295228"
+   },
+   {
+    "name": "games.gg: Peewees billboards",
+    "url": "https://games.gg/grand-theft-auto-vi/guides/all-peewees-billboard-locations-gta-6/"
+   },
+   {
+    "name": "The Droid Guy: Peewees billboards",
+    "url": "https://thedroidguy.com/gta-6-peewees-billboards-locations-1303742"
+   }
+  ]
+ },
+ "scanning": {
+  "value": {
+   "open": "hold D-pad Up",
+   "scan": "hold R1 (PS5) / RB (Xbox) when WAiNK IT shows",
+   "cancel": "Circle / B"
+  },
+  "status": "confirmed",
+  "note": {
+   "en": "Near a spot the pad vibrates, a sound plays and 'Nearby Scan Detected' appears bottom-right. Hold D-pad Up (a short tap opens the phone home screen instead), put the starburst icon inside the brackets and hold R1/RB. If the prompt does not appear, step back so the whole object fits or try another angle (FinalBoss). Works on foot and from a stopped boat deck, not while swimming or steering (allthings.how). No Flusher tags only trigger while walking (Hold To Reset). A scanned spot gets a pause-map icon.",
+   "ru": "Рядом с точкой геймпад вибрирует, звучит сигнал и справа внизу появляется «Nearby Scan Detected». Зажать D-pad вверх (короткое нажатие откроет главный экран телефона), поймать значок-звёздочку в рамку и зажать R1/RB. Если подсказки нет — отойти, чтобы объект целиком влез в кадр, или сменить ракурс (FinalBoss). Работает пешком и с палубы остановленной лодки, но не вплавь и не за штурвалом (allthings.how). Метки No Flusher срабатывают только пешком (Hold To Reset). Отсканированная точка получает значок на карте паузы."
+  },
+  "src": [
+   {
+    "name": "PowerPyx: all WAiNK scan locations",
+    "url": "https://powerpyx.com/gta-6-all-waink-scan-locations"
+   },
+   {
+    "name": "Gfinity Esports: all WAiNK locations",
+    "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+   },
+   {
+    "name": "FinalBoss: WAiNK scan locations",
+    "url": "https://finalboss.io/gta-6-waink-scan-locations"
+   },
+   {
+    "name": "allthings.how: WAiNK app explained",
+    "url": "https://allthings.how/?p=362899"
+   },
+   {
+    "name": "allthings.how: WAiNK locations",
+    "url": "https://allthings.how/?p=371828"
+   },
+   {
+    "name": "Hold To Reset: No Flusher tags",
+    "url": "https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/"
+   }
+  ]
+ },
+ "tracking": {
+  "value": "Pause > Progress > Collections > WAiNK Locations",
+  "note": {
+   "en": "Landmarks, Curiosities and Sculptures list each entry, so you can see what is missing. Peewees Billboards and No Flusher Tags only show a counter, not which ones you have.",
+   "ru": "Для Landmarks, Curiosities и Sculptures видно каждую запись и чего не хватает. Для Peewees Billboards и No Flusher Tags есть только счётчик, без списка найденного."
+  },
+  "src": [
+   {
+    "name": "PowerPyx: Peewees billboards",
+    "url": "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/"
+   },
+   {
+    "name": "PowerPyx: No Flusher tags",
+    "url": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   },
+   {
+    "name": "TheClick: curiosities",
+    "url": "https://www.theclick.gg/?p=134781"
+   },
+   {
+    "name": "TheClick: No Flusher tags",
+    "url": "https://www.theclick.gg/?p=134797"
+   }
+  ]
+ },
+ "sets": {
+  "value": [
+   {
+    "kind": "landmark",
+    "name": "Landmarks",
+    "size": 31
+   },
+   {
+    "kind": "curiosity",
+    "name": "Curiosities",
+    "size": 35
+   },
+   {
+    "kind": "sculpture",
+    "name": "Sculptures",
+    "size": 23
+   },
+   {
+    "kind": "peewees-billboard",
+    "name": "Peewees Billboards",
+    "size": 4
+   },
+   {
+    "kind": "no-flusher-tag",
+    "name": "No Flusher Tags",
+    "size": 15
+   }
+  ],
+  "total": 108,
+  "status": "confirmed",
+  "note": {
+   "en": "31 + 35 + 23 + 4 + 15 = 108 in PowerPyx, Gfinity, FinalBoss and TheClick. The GTABase map shows 36 curiosity and 17 tag pins (111 total), but no text guide names the extra 1 curiosity and 2 tags, so they are not in waink.json. TheClick mentions a possible extra tag on the pavement opposite The Buckingham on Shore Dr but does not count it. The 'order' field is the in-game Collections order (PowerPyx, matching ActuGaming's numbering).",
+   "ru": "31 + 35 + 23 + 4 + 15 = 108 у PowerPyx, Gfinity, FinalBoss и TheClick. На карте GTABase 36 меток диковинок и 17 меток No Flusher (всего 111), но ни один текстовый гайд не называет лишнюю диковинку и две метки, поэтому их нет в waink.json. TheClick упоминает возможную лишнюю метку на тротуаре напротив The Buckingham на Shore Dr, но не считает её. Поле «order» — порядок в меню коллекций игры (PowerPyx, совпадает с нумерацией ActuGaming)."
+  },
+  "src": [
+   {
+    "name": "PowerPyx: all WAiNK scan locations",
+    "url": "https://powerpyx.com/gta-6-all-waink-scan-locations"
+   },
+   {
+    "name": "Gfinity Esports: all WAiNK locations",
+    "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+   },
+   {
+    "name": "FinalBoss: WAiNK scan locations",
+    "url": "https://finalboss.io/gta-6-waink-scan-locations"
+   },
+   {
+    "name": "TheClick: curiosities",
+    "url": "https://www.theclick.gg/?p=134781"
+   },
+   {
+    "name": "TheClick: No Flusher tags",
+    "url": "https://www.theclick.gg/?p=134797"
+   },
+   {
+    "name": "ActuGaming: curiosities (FR)",
+    "url": "https://www.actugaming.net/?p=834147"
+   }
+  ]
+ },
+ "completion100": {
+  "value": {
+   "needed": 100,
+   "of": 108,
+   "anyMix": true
+  },
+  "status": "confirmed",
+  "note": {
+   "en": "100% needs 100 WAiNK Locations in any mix of the five sets, so 8 can be skipped. Only entries under WAiNK Locations count: AHOL Street Art, 1010 Murals, playlist posters, vehicles and QR codes have their own counters.",
+   "ru": "Для 100% нужно 100 WAiNK Locations в любом сочетании пяти наборов, 8 можно пропустить. Считается только то, что в разделе WAiNK Locations: AHOL Street Art, 1010 Murals, постеры плейлистов, машины и QR-коды идут отдельно."
+  },
+  "src": [
+   {
+    "name": "PowerPyx: all WAiNK scan locations",
+    "url": "https://powerpyx.com/gta-6-all-waink-scan-locations"
+   },
+   {
+    "name": "Gfinity Esports: all WAiNK locations",
+    "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+   },
+   {
+    "name": "TheClick: curiosities",
+    "url": "https://www.theclick.gg/?p=134781"
+   },
+   {
+    "name": "TheClick: No Flusher tags",
+    "url": "https://www.theclick.gg/?p=134797"
+   },
+   {
+    "name": "gta.wiki: WAiNK Scans",
+    "url": "https://gta.wiki/w/WAiNK_Scans"
+   }
+  ]
+ },
+ "trophy": {
+  "value": {
+   "name": "You WAiNKer!",
+   "needed": 100
+  },
+  "status": "confirmed",
+  "note": {
+   "en": "Scan 100 WAiNK Locations.",
+   "ru": "Отсканировать 100 WAiNK Locations."
+  },
+  "src": [
+   {
+    "name": "PowerPyx: all WAiNK scan locations",
+    "url": "https://powerpyx.com/gta-6-all-waink-scan-locations"
+   },
+   {
+    "name": "Gfinity Esports: all WAiNK locations",
+    "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+   },
+   {
+    "name": "FinalBoss: WAiNK scan locations",
+    "url": "https://finalboss.io/gta-6-waink-scan-locations"
+   },
+   {
+    "name": "TheClick: curiosities",
+    "url": "https://www.theclick.gg/?p=134781"
+   }
+  ]
+ },
+ "challenge": {
+  "value": {
+   "menu": "Progress > Challenges > Exploration > WAiNK LOCATIONS",
+   "needed": 4
+  },
+  "status": "single",
+  "note": {
+   "en": "Scan any 4 landmarks, curiosities or sculptures (allthings.how only).",
+   "ru": "Отсканировать любые 4 достопримечательности, диковинки или скульптуры (только allthings.how)."
+  },
+  "src": [
+   {
+    "name": "allthings.how: WAiNK app explained",
+    "url": "https://allthings.how/?p=362899"
+   },
+   {
+    "name": "allthings.how: WAiNK locations",
+    "url": "https://allthings.how/?p=371828"
+   }
+  ]
+ },
+ "rewards": {
+  "value": [
+   {
+    "set": "peewees-billboard",
+    "reward": "Mr Enigma x Peewees Cap and T-Shirt",
+    "where": "Peewees, Belville (talk to the manager, Collect Prize)",
+    "bothCharacters": true,
+    "status": "confirmed"
+   },
+   {
+    "set": "no-flusher-tag",
+    "reward": "Andrew Node's Truffade Thrax (free car)",
+    "needed": 10,
+    "status": "confirmed"
+   },
+   {
+    "set": "space-debris",
+    "reward": "Powdered Sugar cheat (after the story)",
+    "status": "confirmed"
+   }
+  ],
+  "note": {
+   "en": "Peewees: Mr Enigma texts a clue after each billboard; two black chickens hide letters on each photo and spell BELVILLE. Go to the Peewees in Belville, speak to the manager and pick Collect Prize; scanning alone is not enough. Both characters get the cap and T-shirt (PowerPyx, games.gg, Insider Gaming). No Flushers: after any 10 tags you are added to a group chat (Hold To Reset and xboxplay.games name the sender CantCloneThis89, Gfinity says Cal), get a pin to the No Flushers HQ in Ocean Beach, open it with the code on the back of a wall note, learn that Andrew Node lives on Sabal Circle, Starfish Island, knock out the two guards there (boat in from the pier) and take the Thrax from the garage. The door code is disputed: 8554013 (Hold To Reset), 85540133 (xboxplay.games), 85584013 (gta.wiki, with a reader reporting 8554013). Hold To Reset: sell value $23,375, registration $70,000, no tracker. Powdered Sugar: 'scan all space debris with WAiNK' (PowerPyx, KeenGamer); cheats only unlock after the story. Probably the three C0-B8 rocket pieces, but no guide says so. No reward is reported for Landmarks, Curiosities or Sculptures besides the trophy.",
+   "ru": "Peewees: после каждого билборда Mr Enigma присылает подсказку; на каждом фото две чёрные курицы закрывают буквы, вместе получается BELVILLE. Нужно прийти в Peewees в Belville, поговорить с менеджером и выбрать Collect Prize — одних сканов мало. Кепку и футболку получают оба героя (PowerPyx, games.gg, Insider Gaming). No Flushers: после любых 10 меток вас добавляют в групповой чат (у Hold To Reset и xboxplay.games пишет CantCloneThis89, у Gfinity — Cal), присылают точку штаба No Flushers в Ocean Beach, дверь открывается кодом с обратной стороны записки на стене; там узнаёте, что Andrew Node живёт на Sabal Circle, Starfish Island; на месте вырубить двух охранников (лучше приплыть от пирса) и забрать Thrax из гаража. Код двери спорный: 8554013 (Hold To Reset), 85540133 (xboxplay.games), 85584013 (gta.wiki, читатель сообщает 8554013). Hold To Reset: продажа $23 375, регистрация $70 000, трекера нет. Powdered Sugar: «отсканировать весь космический мусор через WAiNK» (PowerPyx, KeenGamer); читы открываются только после сюжета. Вероятно, это три обломка ракеты C0-B8, но прямо это нигде не сказано. За Landmarks, Curiosities и Sculptures, кроме трофея, наград не описано."
+  },
+  "src": [
+   {
+    "name": "PowerPyx: Peewees billboards",
+    "url": "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/"
+   },
+   {
+    "name": "games.gg: Peewees billboards",
+    "url": "https://games.gg/grand-theft-auto-vi/guides/all-peewees-billboard-locations-gta-6/"
+   },
+   {
+    "name": "Insider Gaming: Peewees billboards",
+    "url": "https://insider-gaming.com/peewees-billboards-gta-6/"
+   },
+   {
+    "name": "The Droid Guy: Peewees billboards",
+    "url": "https://thedroidguy.com/gta-6-peewees-billboards-locations-1303742"
+   },
+   {
+    "name": "Gfinity Esports: all WAiNK locations",
+    "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+   },
+   {
+    "name": "Hold To Reset: No Flusher tags",
+    "url": "https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/"
+   },
+   {
+    "name": "xboxplay.games: free Thrax / No Flusher tags",
+    "url": "https://xboxplay.games/gta-6/gta-6-free-thrax-guide-no-flusher-tags-code-85540133-77625"
+   },
+   {
+    "name": "TheClick: No Flusher tags",
+    "url": "https://www.theclick.gg/?p=134797"
+   },
+   {
+    "name": "gta.wiki: WAiNK Scans",
+    "url": "https://gta.wiki/w/WAiNK_Scans"
+   },
+   {
+    "name": "PowerPyx: all cheats",
+    "url": "https://powerpyx.com/gta-6-all-cheats"
+   },
+   {
+    "name": "KeenGamer: all cheat codes",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-all-cheat-codes-for-ps5-and-xbox-and-how-to-unlock-them/"
+   }
+  ]
+ },
+ "missables": {
+  "value": {
+   "any": false
+  },
+  "note": {
+   "en": "No guide reports a missable WAiNK location; all stay scannable after the story.",
+   "ru": "Ни один гайд не сообщает о пропускаемых точках WAiNK; все остаются доступны и после сюжета."
+  },
+  "src": [
+   {
+    "name": "PowerPyx: all WAiNK scan locations",
+    "url": "https://powerpyx.com/gta-6-all-waink-scan-locations"
+   },
+   {
+    "name": "Gfinity Esports: all WAiNK locations",
+    "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+   },
+   {
+    "name": "FinalBoss: WAiNK scan locations",
+    "url": "https://finalboss.io/gta-6-waink-scan-locations"
+   }
+  ]
+ },
+ "chapterField": {
+  "note": {
+   "en": "chapter.from = 1 is set only for items in the Leonida Keys / Grassrivers part of Mariana County (Jason's Chapter 1 area), because the app works from Gone Fishing on and guides describe Chapter 1 missions passing these spots. Everything else has chapter.from = null: no guide gives a chapter per item. Capri, Belpoint and Bobcat Key (north-west Mariana) are left null too.",
+   "ru": "chapter.from = 1 стоит только у точек в Леонида-Кис и Грассриверс (район главы 1 у Джейсона), потому что приложение работает с Gone Fishing, а гайды описывают миссии главы 1 рядом с этими местами. У остальных chapter.from = null: по отдельным точкам главу никто не указывает. Capri, Belpoint и Bobcat Key (северо-запад Mariana) тоже оставлены null."
+  }
+ },
+ "countyNotes": {
+  "note": {
+   "en": "County follows the guides where they disagree with areas.json: Capri is in Mariana (PowerPyx, TheClick; areas.json says Vice-Dale), Ambrosia in Kelly (PowerPyx; areas.json says Leonard), Millport in Lummox (PowerPyx, TheClick; areas.json says Leonard). This matches the other marker files. New area ids: south-west-lummox-county (Fairy Lane, Chariot to Valhalla) and salton-memorial-island (Blanco Memorial). Several guides label sub-areas differently (allthings.how often uses other place names); these are listed in each item's note.",
+   "ru": "Где гайды расходятся с areas.json, округ взят из гайдов: Capri — Mariana (PowerPyx, TheClick; в areas.json Vice-Dale), Амброзия — Kelly (PowerPyx; в areas.json Leonard), Millport — Lummox (PowerPyx, TheClick; в areas.json Leonard). Так же сделано в других файлах меток. Новые id районов: south-west-lummox-county (Fairy Lane, Chariot to Valhalla) и salton-memorial-island (Blanco Memorial). Некоторые гайды подписывают районы иначе (особенно allthings.how); это указано в примечании к каждой точке."
+  }
+ },
+ "sources": [
+  {
+   "name": "PowerPyx: all WAiNK scan locations",
+   "url": "https://powerpyx.com/gta-6-all-waink-scan-locations"
+  },
+  {
+   "name": "PowerPyx: landmarks",
+   "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+  },
+  {
+   "name": "PowerPyx: curiosities",
+   "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+  },
+  {
+   "name": "PowerPyx: sculptures",
+   "url": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+  },
+  {
+   "name": "PowerPyx: Peewees billboards",
+   "url": "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/"
+  },
+  {
+   "name": "PowerPyx: No Flusher tags",
+   "url": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+  },
+  {
+   "name": "Gfinity Esports: all WAiNK locations",
+   "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+  },
+  {
+   "name": "FinalBoss: WAiNK scan locations",
+   "url": "https://finalboss.io/gta-6-waink-scan-locations"
+  },
+  {
+   "name": "TheClick: curiosities",
+   "url": "https://www.theclick.gg/?p=134781"
+  },
+  {
+   "name": "TheClick: sculptures",
+   "url": "https://www.theclick.gg/?p=134783"
+  },
+  {
+   "name": "TheClick: No Flusher tags",
+   "url": "https://www.theclick.gg/?p=134797"
+  },
+  {
+   "name": "ActuGaming: landmarks (FR)",
+   "url": "https://www.actugaming.net/?p=835231"
+  },
+  {
+   "name": "ActuGaming: curiosities (FR)",
+   "url": "https://www.actugaming.net/?p=834147"
+  },
+  {
+   "name": "ActuGaming: sculptures (FR)",
+   "url": "https://www.actugaming.net/?p=834142"
+  },
+  {
+   "name": "allthings.how: WAiNK app explained",
+   "url": "https://allthings.how/?p=362899"
+  },
+  {
+   "name": "allthings.how: WAiNK locations",
+   "url": "https://allthings.how/?p=371828"
+  },
+  {
+   "name": "The Droid Guy: WAiNK scan locations",
+   "url": "https://thedroidguy.com/gta-6-waink-scan-locations-1295228"
+  },
+  {
+   "name": "The Droid Guy: Peewees billboards",
+   "url": "https://thedroidguy.com/gta-6-peewees-billboards-locations-1303742"
+  },
+  {
+   "name": "games.gg: Peewees billboards",
+   "url": "https://games.gg/grand-theft-auto-vi/guides/all-peewees-billboard-locations-gta-6/"
+  },
+  {
+   "name": "Insider Gaming: Peewees billboards",
+   "url": "https://insider-gaming.com/peewees-billboards-gta-6/"
+  },
+  {
+   "name": "Hold To Reset: No Flusher tags",
+   "url": "https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/"
+  },
+  {
+   "name": "xboxplay.games: free Thrax / No Flusher tags",
+   "url": "https://xboxplay.games/gta-6/gta-6-free-thrax-guide-no-flusher-tags-code-85540133-77625"
+  },
+  {
+   "name": "PowerPyx: all cheats",
+   "url": "https://powerpyx.com/gta-6-all-cheats"
+  },
+  {
+   "name": "KeenGamer: all cheat codes",
+   "url": "https://www.keengamer.com/articles/guides/gta-6-all-cheat-codes-for-ps5-and-xbox-and-how-to-unlock-them/"
+  },
+  {
+   "name": "gta.wiki: WAiNK Scans",
+   "url": "https://gta.wiki/w/WAiNK_Scans"
+  },
+  {
+   "name": "gta.wiki: Gone Fishing",
+   "url": "https://gta.wiki/wiki/Gone_Fishing"
+  },
+  {
+   "name": "Dexerto: WAiNK scan and landmark locations",
+   "url": "https://www.dexerto.com/wikis/gta-6/waink-scan-and-landmark-locations/"
+  }
+ ]
+}

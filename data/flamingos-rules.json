@@ -1,0 +1,660 @@
+{
+ "version": 1,
+ "checked": "2026-12-06",
+ "layer": "flamingos",
+ "numbering": {
+  "note": {
+   "en": "Marker ids use the PowerPyx numbers (fla-<n>-…): #1–37 Mariana, #38–76 Vice-Dale, #77–95 Kelly, #96–108 Leonard, #109–125 Lummox. In the file, the Leonida Keys flamingos (Chapter 1 region) come first. PowerPyx is the only text guide with all 125; other guides cover subsets.",
+   "ru": "id маркеров используют номера PowerPyx (fla-<n>-…): №1–37 Mariana, №38–76 Vice-Dale, №77–95 Kelly, №96–108 Leonard, №109–125 Lummox. В файле первыми идут фламинго Леонида-Кис (регион главы 1). Все 125 описаны текстом только у PowerPyx; остальные гайды покрывают часть."
+  },
+  "src": [
+   {
+    "name": "PowerPyx – Cocaine Flamingos",
+    "url": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   }
+  ]
+ },
+ "total": {
+  "value": 125,
+  "status": "confirmed",
+  "note": {
+   "en": "125 Cocaine Flamingos. Map sites show fewer pins (GTABase 113, GTABoss 114) — counts only, not used for positions.",
+   "ru": "125 кокаиновых фламинго. На картографических сайтах меток меньше (GTABase 113, GTABoss 114) — взяты только числа, не позиции."
+  },
+  "src": [
+   {
+    "name": "PowerPyx – Cocaine Flamingos",
+    "url": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "name": "ConquestCapped – Collectibles",
+    "url": "https://conquestcapped.com/guides/gta-6/collectibles/"
+   },
+   {
+    "name": "FinalBoss",
+    "url": "https://finalboss.io/gta-6-cocaine-flamingo-locations"
+   },
+   {
+    "name": "games.gg",
+    "url": "https://games.gg/grand-theft-auto-vi/guides/all-cocaine-flamingo-locations-in-gta-6/"
+   },
+   {
+    "name": "Red Bull – 100% Checklist",
+    "url": "https://www.redbull.com/us-en/gta-6-100-percent-checklist"
+   }
+  ]
+ },
+ "countyCounts": {
+  "value": {
+   "mariana": 37,
+   "vice-dale": 39,
+   "kelly": 19,
+   "leonard": 13,
+   "lummox": 17
+  },
+  "status": "confirmed",
+  "note": {
+   "en": "Counties follow the guides' grouping: Capri and Belpoint are counted in Mariana, Hamlet in Vice-Dale and Ambrosia in Kelly. gta6-life files the river mud bank (#89) under Manifest Canyon instead of Port Gellhorn; the county total is the same.",
+   "ru": "Округа — по группировке гайдов: Capri и Belpoint считаются в Mariana, Hamlet — в Vice-Dale, Амброзия — в Kelly. gta6-life относит отмель на реке (№89) к Manifest Canyon, а не к Порт-Геллхорну; итог по округу тот же."
+  },
+  "src": [
+   {
+    "name": "PowerPyx – Cocaine Flamingos",
+    "url": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "name": "ConquestCapped – Collectibles",
+    "url": "https://conquestcapped.com/guides/gta-6/collectibles/"
+   },
+   {
+    "name": "gta6-life",
+    "url": "https://gta6-life.com/en/guides/gta-6-cocaine-flamingos/"
+   }
+  ]
+ },
+ "completion100": {
+  "value": {
+   "required": 100,
+   "total": 125,
+   "spare": 25
+  },
+  "status": "confirmed",
+  "note": {
+   "en": "Needed for 100%: break any 100 of the 125, so 25 can be skipped. Leonard (13) and Lummox (17) together are 30, so you cannot skip both counties entirely.",
+   "ru": "Нужно для 100%: разбить любые 100 из 125, 25 можно пропустить. В Leonard (13) и Lummox (17) вместе 30, так что оба округа целиком пропустить нельзя."
+  },
+  "src": [
+   {
+    "name": "PowerPyx – Cocaine Flamingos",
+    "url": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "name": "PowerPyx – 100% Completion Checklist",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+   },
+   {
+    "name": "ConquestCapped – Collectibles",
+    "url": "https://conquestcapped.com/guides/gta-6/collectibles/"
+   },
+   {
+    "name": "Red Bull – 100% Checklist",
+    "url": "https://www.redbull.com/us-en/gta-6-100-percent-checklist"
+   },
+   {
+    "name": "KeenGamer – Trophy Guide",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"
+   },
+   {
+    "name": "FinalBoss",
+    "url": "https://finalboss.io/gta-6-cocaine-flamingo-locations"
+   }
+  ]
+ },
+ "completionWeight": {
+  "value": "1%",
+  "status": "single",
+  "note": {
+   "en": "The flamingo line is reported as worth 1% of the 100% checklist. Both pages that say so take it from GTABase/IGN, so treat it as one source.",
+   "ru": "Пункт с фламинго, по сообщениям, даёт 1% чек-листа 100%. Обе страницы берут это из GTABase/IGN, поэтому считаем как один источник."
+  },
+  "src": [
+   {
+    "name": "The Droid Guy",
+    "url": "https://thedroidguy.com/gta-6-cocaine-flamingos-1295252"
+   },
+   {
+    "name": "gta6-life",
+    "url": "https://gta6-life.com/en/guides/gta-6-cocaine-flamingos/"
+   }
+  ]
+ },
+ "trophy": {
+  "value": {
+   "name": "A Long Road",
+   "grade": "gold",
+   "direct": false
+  },
+  "status": "confirmed",
+  "note": {
+   "en": "No trophy of its own. The flamingos only feed the 100% checklist, which pays out the gold trophy A Long Road.",
+   "ru": "Отдельного трофея нет. Фламинго идут только в чек-лист 100%, за который дают золотой трофей A Long Road."
+  },
+  "src": [
+   {
+    "name": "KeenGamer – Trophy Guide",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"
+   },
+   {
+    "name": "PowerPyx – 100% Completion Checklist",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+   },
+   {
+    "name": "The Click",
+    "url": "https://www.theclick.gg/?p=125980"
+   }
+  ]
+ },
+ "rewards": {
+  "value": [
+   {
+    "reward": "Inflatable Flamingo cheat (spawns an inflatable flamingo)",
+    "condition": "destroy 50 Cocaine Flamingos"
+   },
+   {
+    "reward": "cocaine package",
+    "condition": "every flamingo you break drops one; sell it to a fence"
+   }
+  ],
+  "status": "confirmed",
+  "note": {
+   "en": "Breaking 50 unlocks the Inflatable Flamingo cheat; flamingos broken during the story count toward it. Nothing extra is reported for all 125.",
+   "ru": "50 разбитых фламинго открывают чит Inflatable Flamingo; разбитые во время сюжета тоже засчитываются. За все 125 ничего дополнительного не сообщается."
+  },
+  "src": [
+   {
+    "name": "PowerPyx – All Cheats",
+    "url": "https://www.powerpyx.com/gta-6-all-cheats/"
+   },
+   {
+    "name": "KeenGamer – All Cheat Codes",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-all-cheat-codes-for-ps5-and-xbox-and-how-to-unlock-them/"
+   },
+   {
+    "name": "ConquestCapped – Collectibles",
+    "url": "https://conquestcapped.com/guides/gta-6/collectibles/"
+   },
+   {
+    "name": "games.gg",
+    "url": "https://games.gg/grand-theft-auto-vi/guides/all-cocaine-flamingo-locations-in-gta-6/"
+   },
+   {
+    "name": "GameOverdrive (pt-BR)",
+    "url": "https://gameoverdrive.com.br/gta-6-flamingos-de-cocaina-localizacao/"
+   }
+  ]
+ },
+ "cheat": {
+  "value": {
+   "name": "Inflatable Flamingo",
+   "unlock": 50,
+   "usableAfterStory": true,
+   "blocksSaving": true,
+   "blocksTrophies": true,
+   "buttonCode": null
+  },
+  "status": "confirmed",
+  "note": {
+   "en": "Cheats only appear in the Progress menu after the final mission. An active cheat turns off trophies and saving, so save first. KeenGamer and GameOverdrive say the button input is not known yet; GTABase reportedly lists one, so the code is left empty here.",
+   "ru": "Читы появляются в меню прогресса только после финальной миссии. Активный чит отключает трофеи и сохранение — сохранитесь заранее. По KeenGamer и GameOverdrive, комбинация кнопок пока неизвестна; у GTABase, по сообщениям, она указана, поэтому здесь код не заполнен."
+  },
+  "src": [
+   {
+    "name": "PowerPyx – All Cheats",
+    "url": "https://www.powerpyx.com/gta-6-all-cheats/"
+   },
+   {
+    "name": "KeenGamer – All Cheat Codes",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-all-cheat-codes-for-ps5-and-xbox-and-how-to-unlock-them/"
+   },
+   {
+    "name": "GameOverdrive (pt-BR)",
+    "url": "https://gameoverdrive.com.br/gta-6-flamingos-de-cocaina-localizacao/"
+   }
+  ]
+ },
+ "identification": {
+  "value": {
+   "realBeak": "black and white",
+   "decoyBeak": "black and yellow"
+  },
+  "status": "confirmed",
+  "note": {
+   "en": "Real ones are pink lawn flamingos with a black-and-white beak. Ones with a black-and-yellow beak are scenery: they do not break and do not count. Real ones often stand in a group of decoys; PowerPyx suggests the focus view (L3 + R3 while not aiming) to highlight them.",
+   "ru": "Настоящие — розовые садовые фламинго с чёрно-белым клювом. С чёрно-жёлтым клювом — декорации: не ломаются и не считаются. Настоящие часто стоят среди обманок; PowerPyx советует режим фокуса (L3 + R3 без прицеливания), чтобы их подсветить."
+  },
+  "src": [
+   {
+    "name": "PowerPyx – Cocaine Flamingos",
+    "url": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "name": "ConquestCapped – Collectibles",
+    "url": "https://conquestcapped.com/guides/gta-6/collectibles/"
+   },
+   {
+    "name": "FinalBoss",
+    "url": "https://finalboss.io/gta-6-cocaine-flamingo-locations"
+   },
+   {
+    "name": "Red Bull – 100% Checklist",
+    "url": "https://www.redbull.com/us-en/gta-6-100-percent-checklist"
+   }
+  ]
+ },
+ "collecting": {
+  "value": {
+   "method": [
+    "shoot the body",
+    "melee / kick"
+   ],
+   "pickupRequired": false
+  },
+  "status": "confirmed",
+  "note": {
+   "en": "Shoot the body (no need to aim at the head); kicks and melee weapons such as a bat also work. The break itself counts; picking up the package is optional.",
+   "ru": "Стрелять в туловище (в голову целиться не нужно); пинок и оружие ближнего боя, например бита, тоже работают. Засчитывается само разбивание; подбирать пакет не обязательно."
+  },
+  "src": [
+   {
+    "name": "PowerPyx – Cocaine Flamingos",
+    "url": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "name": "ConquestCapped – Collectibles",
+    "url": "https://conquestcapped.com/guides/gta-6/collectibles/"
+   },
+   {
+    "name": "Duuro Plays",
+    "url": "https://duuro.net/blog/gta-6-cocaine-flamingos"
+   },
+   {
+    "name": "Push Square",
+    "url": "https://www.pushsquare.com/guides/gta-6-cocaine-flamingo-locations"
+   }
+  ]
+ },
+ "narcotics": {
+  "value": {
+   "checklistTargetUSD": 100000
+  },
+  "status": "confirmed",
+  "note": {
+   "en": "Selling the cocaine counts toward the separate 'narcotics fenced' line of the 100% checklist ($100,000). PowerPyx's checklist mentions $200,000 once in its flamingo paragraph but $100,000 in the list itself. Any fence buys it.",
+   "ru": "Продажа кокаина идёт в отдельный пункт чек-листа 100% «наркотики через скупщика» ($100 000). В чек-листе PowerPyx в абзаце про фламинго один раз сказано $200 000, но в самом списке — $100 000. Кокаин покупает любой скупщик."
+  },
+  "src": [
+   {
+    "name": "ConquestCapped – Collectibles",
+    "url": "https://conquestcapped.com/guides/gta-6/collectibles/"
+   },
+   {
+    "name": "Red Bull – 100% Checklist",
+    "url": "https://www.redbull.com/us-en/gta-6-100-percent-checklist"
+   },
+   {
+    "name": "games.gg",
+    "url": "https://games.gg/grand-theft-auto-vi/guides/all-cocaine-flamingo-locations-in-gta-6/"
+   },
+   {
+    "name": "PowerPyx – 100% Completion Checklist",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+   }
+  ]
+ },
+ "tracking": {
+  "value": {
+   "menu": "Progress > Collections > Exploration > Cocaine Flamingos",
+   "mapIcons": false,
+   "listOfFound": false
+  },
+  "status": "confirmed",
+  "note": {
+   "en": "The counter appears after the first find. The game shows only a total: no map icons and no list of which ones you already broke, so revisit a spot (a broken flamingo stays broken) or compare the counter before and after each shot.",
+   "ru": "Счётчик появляется после первой находки. Игра показывает только общее число: нет значков на карте и списка уже разбитых, поэтому проверяйте место повторно (разбитый фламинго остаётся разбитым) или сравнивайте счётчик до и после выстрела."
+  },
+  "src": [
+   {
+    "name": "PowerPyx – Cocaine Flamingos",
+    "url": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "name": "FinalBoss",
+    "url": "https://finalboss.io/gta-6-cocaine-flamingo-locations"
+   },
+   {
+    "name": "ConquestCapped – Collectibles",
+    "url": "https://conquestcapped.com/guides/gta-6/collectibles/"
+   }
+  ]
+ },
+ "missable": {
+  "value": false,
+  "status": "confirmed",
+  "note": {
+   "en": "Not missable; they stay in the open world after the story.",
+   "ru": "Не пропускаются; остаются в открытом мире после сюжета."
+  },
+  "src": [
+   {
+    "name": "Duuro Plays",
+    "url": "https://duuro.net/blog/gta-6-cocaine-flamingos"
+   },
+   {
+    "name": "ConquestCapped – Collectibles",
+    "url": "https://conquestcapped.com/guides/gta-6/collectibles/"
+   },
+   {
+    "name": "games.gg",
+    "url": "https://games.gg/grand-theft-auto-vi/guides/all-cocaine-flamingo-locations-in-gta-6/"
+   }
+  ]
+ },
+ "availability": {
+  "value": {
+   "chapterFrom": null
+  },
+  "status": "confirmed",
+  "note": {
+   "en": "Guides say they can be broken any time in the open world, from the start; none ties a flamingo to a chapter, so chapter.from is left empty on every marker.",
+   "ru": "По гайдам, их можно разбивать в открытом мире в любой момент, с самого начала; ни один гайд не привязывает фламинго к главе, поэтому chapter.from у маркеров пуст."
+  },
+  "src": [
+   {
+    "name": "PowerPyx – Cocaine Flamingos",
+    "url": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "name": "Duuro Plays",
+    "url": "https://duuro.net/blog/gta-6-cocaine-flamingos"
+   },
+   {
+    "name": "GameOverdrive (pt-BR)",
+    "url": "https://gameoverdrive.com.br/gta-6-flamingos-de-cocaina-localizacao/"
+   }
+  ]
+ },
+ "duplicateDescriptions": {
+  "value": [
+   [
+    36,
+    37
+   ],
+   [
+    48,
+    49
+   ],
+   [
+    99,
+    100
+   ],
+   [
+    121,
+    122
+   ]
+  ],
+  "note": {
+   "en": "PowerPyx gives these pairs word-for-word the same text (with different screenshots). They are kept as two markers each.",
+   "ru": "У PowerPyx эти пары описаны одинаково слово в слово (скриншоты разные). Оставлены как два маркера каждая."
+  },
+  "src": [
+   {
+    "name": "PowerPyx – Cocaine Flamingos",
+    "url": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   }
+  ]
+ },
+ "unmatchedReports": {
+  "note": {
+   "en": "Spots described by other guides that could not be tied to one PowerPyx number with confidence. They are probably among the 125 already written, so no extra markers were made.",
+   "ru": "Места из других гайдов, которые не удалось уверенно сопоставить с номером PowerPyx. Скорее всего, они уже среди 125 записанных, поэтому отдельных маркеров не создано."
+  },
+  "value": [
+   {
+    "source": "FinalBoss",
+    "area": "key-lento",
+    "text": {
+     "en": "Lawn between palm trunks at the end of Key Lento toward Gambit Bay",
+     "ru": "Газон между пальмами в конце Key Lento в сторону Gambit Bay"
+    }
+   },
+   {
+    "source": "FinalBoss",
+    "area": "key-lento",
+    "text": {
+     "en": "Below the window of a pale green house at the waterfront bend of Surfside Dr",
+     "ru": "Под окном бледно-зелёного дома на изгибе Surfside Dr у воды"
+    }
+   },
+   {
+    "source": "FinalBoss",
+    "area": "key-lento",
+    "text": {
+     "en": "Grass by the steps of a porch with purple lights and inflatable pool toys on Surfside Dr (possibly #6)",
+     "ru": "Трава у ступенек крыльца с фиолетовой подсветкой и надувными игрушками на Surfside Dr (возможно, №6)"
+    }
+   },
+   {
+    "source": "Push Square, Duuro Plays",
+    "area": "key-lento",
+    "text": {
+     "en": "Row of lawn flamingos at a house next to a nautical-themed building on Sunset Dr (possibly #8)",
+     "ru": "Ряд садовых фламинго у дома рядом с «морским» зданием на Sunset Dr (возможно, №8)"
+    }
+   },
+   {
+    "source": "Duuro Plays",
+    "area": "key-lento",
+    "text": {
+     "en": "Between two trees by a fire hydrant in north Key Lento",
+     "ru": "Между двумя деревьями у пожарного гидранта на севере Key Lento"
+    }
+   },
+   {
+    "source": "FinalBoss",
+    "area": "southwind",
+    "text": {
+     "en": "Beach camp east of Mile Zero: low, between a hut's yellow door and a blue barrel (possibly #3 or #4)",
+     "ru": "Лагерь на берегу к востоку от Mile Zero: внизу, между жёлтой дверью хижины и синей бочкой (возможно, №3 или №4)"
+    }
+   },
+   {
+    "source": "FinalBoss",
+    "area": "goose-key",
+    "text": {
+     "en": "Between the rocks on the south shore of the military island near the east end of the runways; entering the base area can bring a wanted level",
+     "ru": "Между камнями на южном берегу острова с базой у восточного конца ВПП; заход на территорию базы может дать розыск"
+    }
+   },
+   {
+    "source": "FinalBoss",
+    "area": "capri",
+    "text": {
+     "en": "Lawn by a brick driveway on the outer curve of Vela Rota Dr, west of the roundabout",
+     "ru": "Газон у кирпичной подъездной дорожки на внешнем изгибе Vela Rota Dr, к западу от кольца"
+    }
+   },
+   {
+    "source": "FinalBoss",
+    "area": "capri",
+    "text": {
+     "en": "Group of pink flamingos by a curved front path on Clovis Way, north-west Capri",
+     "ru": "Группа розовых фламинго у изогнутой дорожки на Clovis Way, северо-запад Capri"
+    }
+   },
+   {
+    "source": "Push Square",
+    "area": "port-gellhorn",
+    "text": {
+     "en": "Trailer park opposite La Cascara (#83 or #85); flea market behind a blue tarp (possibly #86); Tanglewood Ln; a bungalow north of Burnout Scooters; Orchard Ave",
+     "ru": "Трейлерный парк напротив La Cascara (№83 или №85); барахолка за синим брезентом (возможно, №86); Tanglewood Ln; бунгало к северу от Burnout Scooters; Orchard Ave"
+    }
+   }
+  ],
+  "src": [
+   {
+    "name": "FinalBoss",
+    "url": "https://finalboss.io/gta-6-cocaine-flamingo-locations"
+   },
+   {
+    "name": "Push Square",
+    "url": "https://www.pushsquare.com/guides/gta-6-cocaine-flamingo-locations"
+   },
+   {
+    "name": "Duuro Plays",
+    "url": "https://duuro.net/blog/gta-6-cocaine-flamingos"
+   }
+  ]
+ },
+ "coverage": {
+  "note": {
+   "en": "How many flamingos each text source describes (checked 2026-12-06).",
+   "ru": "Сколько фламинго описано текстом в каждом источнике (проверено 2026-12-06)."
+  },
+  "value": [
+   {
+    "source": "PowerPyx",
+    "described": 125
+   },
+   {
+    "source": "Duuro Plays",
+    "described": 27
+   },
+   {
+    "source": "FinalBoss",
+    "described": 21
+   },
+   {
+    "source": "Push Square",
+    "described": 14,
+    "remark": "WIP; page refuses automated reading, used via search-result excerpts only"
+   },
+   {
+    "source": "gta6-life",
+    "described": 11,
+    "remark": "area counts plus a few spots, citing IGN and PowerPyx"
+   },
+   {
+    "source": "games.gg, The Click, Bloxodes, Magic Game World, Leonida Atlas, The Droid Guy, GameOverdrive",
+    "described": 8,
+    "remark": "the early PowerPyx set (Belpoint x6, Watson Bay motel, La Perle)"
+   },
+   {
+    "source": "ConquestCapped",
+    "described": 5,
+    "remark": "Key Lento landmarks only"
+   },
+   {
+    "source": "Dexerto",
+    "described": 0,
+    "remark": "8 map pins, no usable text"
+   }
+  ],
+  "src": [
+   {
+    "name": "PowerPyx – Cocaine Flamingos",
+    "url": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "name": "Duuro Plays",
+    "url": "https://duuro.net/blog/gta-6-cocaine-flamingos"
+   },
+   {
+    "name": "FinalBoss",
+    "url": "https://finalboss.io/gta-6-cocaine-flamingo-locations"
+   },
+   {
+    "name": "Push Square",
+    "url": "https://www.pushsquare.com/guides/gta-6-cocaine-flamingo-locations"
+   },
+   {
+    "name": "gta6-life",
+    "url": "https://gta6-life.com/en/guides/gta-6-cocaine-flamingos/"
+   },
+   {
+    "name": "games.gg",
+    "url": "https://games.gg/grand-theft-auto-vi/guides/all-cocaine-flamingo-locations-in-gta-6/"
+   },
+   {
+    "name": "The Click",
+    "url": "https://www.theclick.gg/?p=125980"
+   },
+   {
+    "name": "Bloxodes",
+    "url": "https://bloxodes.com/wiki/gta-6/cocaine-flamingos"
+   },
+   {
+    "name": "Magic Game World",
+    "url": "https://www.magicgameworld.com/?p=150249"
+   },
+   {
+    "name": "Leonida Atlas",
+    "url": "https://leonidaatlas.net/cocaine-flamingos"
+   },
+   {
+    "name": "The Droid Guy",
+    "url": "https://thedroidguy.com/gta-6-cocaine-flamingos-1295252"
+   },
+   {
+    "name": "GameOverdrive (pt-BR)",
+    "url": "https://gameoverdrive.com.br/gta-6-flamingos-de-cocaina-localizacao/"
+   },
+   {
+    "name": "ConquestCapped – Collectibles",
+    "url": "https://conquestcapped.com/guides/gta-6/collectibles/"
+   },
+   {
+    "name": "Dexerto",
+    "url": "https://www.dexerto.com/wikis/gta-6/cocaine-flamingo-locations/"
+   }
+  ]
+ },
+ "failedSources": {
+  "value": [
+   {
+    "source": "Game8",
+    "url": "https://game8.co/games/GTA-6/archives/639239",
+    "reason": "HTTP 403"
+   },
+   {
+    "source": "Push Square",
+    "url": "https://www.pushsquare.com/guides/gta-6-cocaine-flamingo-locations",
+    "reason": "HTTP 403 (only search excerpts used)"
+   },
+   {
+    "source": "IGN",
+    "url": "https://www.ign.com/wikis/gta-6/",
+    "reason": "not reachable by the fetch tool"
+   },
+   {
+    "source": "MetaForge",
+    "url": "https://metaforge.app/gta-6/gta-6-cocaine-flamingos-locations",
+    "reason": "HTTP 403"
+   },
+   {
+    "source": "The Games Wiki",
+    "url": "https://thegameswiki.com/gta6/wiki/cocaine-flamingos",
+    "reason": "HTTP 429"
+   },
+   {
+    "source": "Dexerto",
+    "url": "https://www.dexerto.com/wikis/gta-6/cocaine-flamingo-locations/",
+    "reason": "only 8 map pins, no location text"
+   },
+   {
+    "source": "KeenGamer, GamesRadar, Gfinity, Screen Rant, Red Bull",
+    "url": null,
+    "reason": "no flamingo location guide found (KeenGamer and Red Bull used for rules only)"
+   }
+  ]
+ }
+}

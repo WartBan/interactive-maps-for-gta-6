@@ -1,0 +1,5842 @@
+{
+ "layer": "street-art",
+ "version": 1,
+ "items": [
+  {
+   "id": "art-mattress-62",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Mattresses",
+   "number": 62,
+   "label": "Ocean Beach",
+   "text": {
+    "en": {
+     "title": "Mattress 62",
+     "where": "Shore Ct: in the slim passage between two apartment buildings, propped on a low wall",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Mattress 62 (матрас)",
+     "where": "Shore Ct: в узком проходе между двумя жилыми домами, прислонён к низкой стенке",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Mattresses scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-mattress-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-mattress-72",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "tequesta",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Mattresses",
+   "number": 72,
+   "label": "Tequesta",
+   "text": {
+    "en": {
+     "title": "Mattress 72",
+     "where": "SW 4th St, west side of Tequesta: leaning on the outdoor stairs up to an apartment building's second floor",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Mattress 72 (матрас)",
+     "where": "SW 4th St, запад Tequesta: прислонён к наружной лестнице на второй этаж жилого дома",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Mattresses scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-mattress-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-mattress-74",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Mattresses",
+   "number": 74,
+   "label": "Ocean Beach",
+   "text": {
+    "en": {
+     "title": "Mattress 74",
+     "where": "Back alley behind the Cirque de Cuisine restaurant; enter it from Fig St",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Mattress 74 (матрас)",
+     "where": "Задний переулок за рестораном Cirque de Cuisine; заходить с Fig St",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Mattresses scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-mattress-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-mattress-133",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "southside",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Mattresses",
+   "number": 133,
+   "label": "Southside",
+   "text": {
+    "en": {
+     "title": "Mattress 133",
+     "where": "Bin corner next to the entrance gate of the Violet Villas gated community, off SW 3rd Ave",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Mattress 133 (матрас)",
+     "where": "Мусорный угол у въездных ворот закрытого посёлка Violet Villas, рядом с SW 3rd Ave",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Mattresses scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-mattress-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-mattress-168",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "bayside",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Mattresses",
+   "number": 168,
+   "label": "Bayside",
+   "text": {
+    "en": {
+     "title": "Mattress 168",
+     "where": "Overgrown, never-finished parking structure near Catalan Blvd and NE 4th Ave, resting on a broken concrete wall",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Mattress 168 (матрас)",
+     "where": "Заросшая недостроенная парковка у Catalan Blvd и NE 4th Ave, у разрушенной бетонной стены",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Mattresses scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-mattress-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-mattress-181",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "la-perle",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Mattresses",
+   "number": 181,
+   "label": "La Perle",
+   "text": {
+    "en": {
+     "title": "Mattress 181",
+     "where": "Construction lot at NW 11th Pl and Del Rio Blvd, leaning on a large red skip",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Mattress 181 (матрас)",
+     "where": "Стройплощадка на углу NW 11th Pl и Del Rio Blvd, у большого красного контейнера",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Mattresses scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-mattress-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-mattress-252",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "salton",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Mattresses",
+   "number": 252,
+   "label": "Salton",
+   "text": {
+    "en": {
+     "title": "Mattress 252",
+     "where": "Parking bay beside Expresso Cafe & Liquor, up against the SR-25 overpass",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Mattress 252 (матрас)",
+     "where": "Парковочный карман рядом с Expresso Cafe & Liquor, у эстакады SR-25",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Mattresses scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-mattress-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-mattress-292",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "little-cuba",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Mattresses",
+   "number": 292,
+   "label": "Little Cuba",
+   "text": {
+    "en": {
+     "title": "Mattress 292",
+     "where": "Off NW 5th St: through the fence into the alley, along an apartment building's wall",
+     "how": "Go through the gate in the fence. On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Mattress 292 (матрас)",
+     "where": "У NW 5th St: за забором в переулке, вдоль стены жилого дома",
+     "how": "Пройдите через калитку в заборе. Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Mattresses scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-mattress-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-mattress-318",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "la-perle",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Mattresses",
+   "number": 318,
+   "label": "La Perle",
+   "text": {
+    "en": {
+     "title": "Mattress 318",
+     "where": "Bin enclosure of the Imperial Plaza apartments, off Mirimar Dr",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Mattress 318 (матрас)",
+     "where": "Мусорная площадка жилого комплекса Imperial Plaza у Mirimar Dr",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Mattresses scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-mattress-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-mattress-433",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "salton",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Mattresses",
+   "number": 433,
+   "label": "Balsero",
+   "text": {
+    "en": {
+     "title": "Mattress 433",
+     "where": "Off SW 6th Ave: against a red, beige and yellow building opposite a parking space",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": "In-game label: Balsero; the piece actually sits in Salton (The Click, GTA6Guides.cc)."
+    },
+    "ru": {
+     "title": "Mattress 433 (матрас)",
+     "where": "У SW 6th Ave: у красно-бежево-жёлтого здания напротив парковочного места",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": "В игре подписан как Balsero; на самом деле находится в Salton (The Click, GTA6Guides.cc)."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Mattresses scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-mattress-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-tires-44",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "tequesta",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Tires",
+   "number": 44,
+   "label": "Tequesta",
+   "text": {
+    "en": {
+     "title": "Tires 44",
+     "where": "Empty construction lot on Harbor Sound Dr, in the corner where two concrete barriers meet",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Tires 44 (шины)",
+     "where": "Пустая стройплощадка на Harbor Sound Dr, в углу, где сходятся два бетонных блока",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Tires scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-tire-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-tires-51",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "la-perle",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Tires",
+   "number": 51,
+   "label": "La Perle",
+   "text": {
+    "en": {
+     "title": "Tires 51",
+     "where": "Parking lot of Jeff's Discount Center on NW 11th St, right below the store sign",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Tires 51 (шины)",
+     "where": "Парковка Jeff's Discount Center на NW 11th St, прямо под вывеской",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Tires scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-tire-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-tires-140",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "vcia",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Tires",
+   "number": 140,
+   "label": "Vice-Dale County",
+   "text": {
+    "en": {
+     "title": "Tires 140",
+     "where": "Vacant lot beside the Arrow gas station at Bayside Dr and El Joven Blvd, in the middle of the lot (airport area)",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": "In-game label: Vice-Dale County; the piece actually sits in Vice City International Airport (The Click, GTA6Guides.cc)."
+    },
+    "ru": {
+     "title": "Tires 140 (шины)",
+     "where": "Пустырь рядом с заправкой Arrow на углу Bayside Dr и El Joven Blvd, посередине (район аэропорта)",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": "В игре подписан как Vice-Dale County; на самом деле находится в Vice City International Airport (The Click, GTA6Guides.cc)."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Tires scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-tire-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-tires-186",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "rockridge",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Tires",
+   "number": 186,
+   "label": "Rockridge",
+   "text": {
+    "en": {
+     "title": "Tires 186",
+     "where": "Alley behind the J&M Multi Services building on NW 9th St",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Tires 186 (шины)",
+     "where": "Переулок за зданием J&M Multi Services на NW 9th St",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Tires scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-tire-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-tires-188",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Tires",
+   "number": 188,
+   "label": "Vice Beach",
+   "text": {
+    "en": {
+     "title": "Tires 188",
+     "where": "Car park behind the Beach Rose apartments (Portside Ln / Harborside Ave), wedged between two bins",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": "In-game label: Vice Beach; the piece actually sits in Ocean Beach (The Click, GTA6Guides.cc)."
+    },
+    "ru": {
+     "title": "Tires 188 (шины)",
+     "where": "Парковка за домом Beach Rose (Portside Ln / Harborside Ave), между двумя мусорными баками",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": "В игре подписан как Vice Beach; на самом деле находится в Ocean Beach (The Click, GTA6Guides.cc)."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Tires scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-tire-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-tires-262",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "crosstown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Tires",
+   "number": 262,
+   "label": "Crosstown",
+   "text": {
+    "en": {
+     "title": "Tires 262",
+     "where": "Edge of a parking lot by the roadworks on North Vice Ave; the tires are stacked around a bollard",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Tires 262 (шины)",
+     "where": "Край парковки у дорожных работ на North Vice Ave; шины надеты на столбик",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Tires scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-tire-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-tires-311",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "downtown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Tires",
+   "number": 311,
+   "label": "Downtown",
+   "text": {
+    "en": {
+     "title": "Tires 311",
+     "where": "Under the Mariner's Hwy ramp along NW 4th Ct, against one of the pillars",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Tires 311 (шины)",
+     "where": "Под съездом Mariner's Hwy вдоль NW 4th Ct, у одной из опор",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Tires scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-tire-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-tires-460",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "la-perle",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Tires",
+   "number": 460,
+   "label": "La Perle",
+   "text": {
+    "en": {
+     "title": "Tires 460",
+     "where": "Side lot of Auto Repair & Collision on NW 9th Ave, beside a big bin",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Tires 460 (шины)",
+     "where": "Боковая площадка Auto Repair & Collision на NW 9th Ave, у большого бака",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Tires scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-tire-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-wheel-71",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "la-perle",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Wheels",
+   "number": 71,
+   "label": "La Perle",
+   "text": {
+    "en": {
+     "title": "Wheel 71",
+     "where": "Side wall of the Xero gas station at Coral Ave and Del Rio Blvd",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Wheel 71 (колесо)",
+     "where": "Боковая стена заправки Xero на углу Coral Ave и Del Rio Blvd",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Wheels scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-wheel-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-wheel-78",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "crosstown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Wheels",
+   "number": 78,
+   "label": "Crosstown",
+   "text": {
+    "en": {
+     "title": "Wheel 78",
+     "where": "Alley by the power substation off NE 5th Ave, leaning on Going Spare Imports & Exports",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Wheel 78 (колесо)",
+     "where": "Переулок у электроподстанции возле NE 5th Ave, у стены Going Spare Imports & Exports",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Wheels scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-wheel-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-wheel-114",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "crosstown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Wheels",
+   "number": 114,
+   "label": "Crosstown",
+   "text": {
+    "en": {
+     "title": "Wheel 114",
+     "where": "NW 2nd Ave sidewalk, propped against Pedro's Paint & Body Shop",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": "PowerPyx lists this piece as Wheel 113; The Click, Leonida Hub, GTA6Guides.cc and AllThings.How call it Wheel 114."
+    },
+    "ru": {
+     "title": "Wheel 114 (колесо)",
+     "where": "Тротуар NW 2nd Ave, у стены Pedro's Paint & Body Shop",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": "PowerPyx называет его Wheel 113; The Click, Leonida Hub, GTA6Guides.cc и AllThings.How — Wheel 114."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Wheels scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-wheel-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    },
+    {
+     "name": "AllThings.How",
+     "url": "https://allthings.how/gta-6-ahol-street-art-locations/"
+    }
+   ]
+  },
+  {
+   "id": "art-wheel-216",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "rockridge",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Wheels",
+   "number": 216,
+   "label": "Rockridge",
+   "text": {
+    "en": {
+     "title": "Wheel 216",
+     "where": "Corner of the VCA Motorsports lot on NW 8th St, against a utility pole",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Wheel 216 (колесо)",
+     "where": "Угол площадки VCA Motorsports на NW 8th St, у столба",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Wheels scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-wheel-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-wheel-296",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "la-perle",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Wheels",
+   "number": 296,
+   "label": "La Perle",
+   "text": {
+    "en": {
+     "title": "Wheel 296",
+     "where": "Alley between Simon's Tires and Victor's Autocare on Del Rio Blvd",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Wheel 296 (колесо)",
+     "where": "Переулок между Simon's Tires и Victor's Autocare на Del Rio Blvd",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Wheels scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-wheel-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-wheel-379",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "downtown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Wheels",
+   "number": 379,
+   "label": "Downtown",
+   "text": {
+    "en": {
+     "title": "Wheel 379",
+     "where": "Side alley of the Clinkers Family Jewels shop on NE 1st St",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Wheel 379 (колесо)",
+     "where": "Боковой переулок у магазина Clinkers Family Jewels на NE 1st St",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Wheels scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-wheel-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-wheel-429",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "rockridge",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Wheels",
+   "number": 429,
+   "label": "Rockridge",
+   "text": {
+    "en": {
+     "title": "Wheel 429",
+     "where": "Off NW 10th Ave: on the low wall between Cornerback Sports Bar and the Xero station, below the GAS sign",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Wheel 429 (колесо)",
+     "where": "У NW 10th Ave: на низкой стенке между Cornerback Sports Bar и заправкой Xero, под вывеской GAS",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Wheels scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-wheel-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-wheel-468",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "little-cuba",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Wheels",
+   "number": 468,
+   "label": "Little Cuba",
+   "text": {
+    "en": {
+     "title": "Wheel 468",
+     "where": "Northbrook Dr: in a wall recess by the building site, between Alvaro Auto Shop and Farmacia Tu Salud",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Wheel 468 (колесо)",
+     "where": "Northbrook Dr: в нише стены у стройки, между Alvaro Auto Shop и Farmacia Tu Salud",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Wheels scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-wheel-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-wheel-498",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "little-cuba",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Wheels",
+   "number": 498,
+   "label": "Little Cuba",
+   "text": {
+    "en": {
+     "title": "Wheel 498",
+     "where": "Papaya Ln: against the wall next to the garage door of Euroform Automotive",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Wheel 498 (колесо)",
+     "where": "Papaya Ln: у стены рядом с гаражными воротами Euroform Automotive",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Wheels scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-wheel-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-fridge-25",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Fridges",
+   "number": 25,
+   "label": "Ocean Beach",
+   "text": {
+    "en": {
+     "title": "Fridge 25",
+     "where": "Delivery yard of Hoochie Mama's liquor store off Atlantic Ave, by a bin; the scan point sits on the corner of a green dumpster",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Fridge 25 (холодильник)",
+     "where": "Разгрузочный двор винного магазина Hoochie Mama's у Atlantic Ave, рядом с баком; точка скана на углу зелёного контейнера",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Fridges scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-fridge-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    },
+    {
+     "name": "AllThings.How",
+     "url": "https://allthings.how/gta-6-ahol-street-art-locations/"
+    }
+   ]
+  },
+  {
+   "id": "art-fridge-49",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "balsero",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Fridges",
+   "number": 49,
+   "label": "Balsero",
+   "text": {
+    "en": {
+     "title": "Fridge 49",
+     "where": "NW 17th St: under a utility pole beside Logan's Machine Shop",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Fridge 49 (холодильник)",
+     "where": "NW 17th St: под столбом рядом с Logan's Machine Shop",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Fridges scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-fridge-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-fridge-53",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Fridges",
+   "number": 53,
+   "label": "Ocean Beach",
+   "text": {
+    "en": {
+     "title": "Fridge 53",
+     "where": "Small courtyard off the alley between Trinity Theater and Lickety Split, near a bin",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Fridge 53 (холодильник)",
+     "where": "Маленький дворик у переулка между Trinity Theater и Lickety Split, рядом с баком",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Fridges scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-fridge-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-fridge-136",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "la-perle",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Fridges",
+   "number": 136,
+   "label": "La Perle",
+   "text": {
+    "en": {
+     "title": "Fridge 136",
+     "where": "Del Rio Blvd: beside Tropical Thrift Store, next to the gate to its back lot",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Fridge 136 (холодильник)",
+     "where": "Del Rio Blvd: сбоку от Tropical Thrift Store, у ворот на задний двор",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Fridges scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-fridge-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-fridge-187",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "peacock-bay",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Fridges",
+   "number": 187,
+   "label": "Peacock Bay",
+   "text": {
+    "en": {
+     "title": "Fridge 187",
+     "where": "SW 7th St: alley behind Cafe Peacock and the Ariadne Apartments, by an electrical box",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Fridge 187 (холодильник)",
+     "where": "SW 7th St: переулок за Cafe Peacock и домом Ariadne Apartments, у электрощитка",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Fridges scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-fridge-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-fridge-199",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "peacock-bay",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Fridges",
+   "number": 199,
+   "label": "Peacock Bay",
+   "text": {
+    "en": {
+     "title": "Fridge 199",
+     "where": "Off South Vice Ave: in a wall corner of a white-and-peach apartment complex",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Fridge 199 (холодильник)",
+     "where": "У South Vice Ave: в углу стены бело-персикового жилого комплекса",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Fridges scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-fridge-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-fridge-207",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "salton",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Fridges",
+   "number": 207,
+   "label": "Ocean Beach",
+   "text": {
+    "en": {
+     "title": "Fridge 207",
+     "where": "Back alley west of Westbrook Dr that runs between two rows of houses, near a bin about halfway along",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": "In-game label: Ocean Beach; the piece actually sits in Salton (The Click, GTA6Guides.cc)."
+    },
+    "ru": {
+     "title": "Fridge 207 (холодильник)",
+     "where": "Задний переулок к западу от Westbrook Dr между двумя рядами домов, у бака примерно посередине",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": "В игре подписан как Ocean Beach; на самом деле находится в Salton (The Click, GTA6Guides.cc)."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Fridges scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-fridge-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-fridge-319",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "downtown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Fridges",
+   "number": 319,
+   "label": "Downtown",
+   "text": {
+    "en": {
+     "title": "Fridge 319",
+     "where": "NW 6th St, a short walk from The Vault club: on the sidewalk against steps up to a garage door",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Fridge 319 (холодильник)",
+     "where": "NW 6th St, недалеко от клуба The Vault: на тротуаре у ступенек к гаражной двери",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Fridges scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-fridge-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-fridge-442",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "crosstown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Fridges",
+   "number": 442,
+   "label": "Crosstown",
+   "text": {
+    "en": {
+     "title": "Fridge 442",
+     "where": "Empty corner lot at NE 10th St and Mirimar Dr, at the foot of the billboard",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Fridge 442 (холодильник)",
+     "where": "Пустой угловой участок на NE 10th St и Mirimar Dr, у основания рекламного щита",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Fridges scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-fridge-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-armchair-11",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Armchairs",
+   "number": 11,
+   "label": "Ocean Beach",
+   "text": {
+    "en": {
+     "title": "Armchair 11",
+     "where": "Off Indigo St: corner of the alley car park behind New Shores Apartment Complex",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Armchair 11 (кресло)",
+     "where": "У Indigo St: угол парковки в переулке за жилым комплексом New Shores",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Armchairs scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-armchairs-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-armchair-205",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Armchairs",
+   "number": 205,
+   "label": "Ocean Beach",
+   "text": {
+    "en": {
+     "title": "Armchair 205",
+     "where": "Cul-de-sac off Harborside Ave: bin area between Maritime Court Luxury Apartments and a white-and-blue building",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Armchair 205 (кресло)",
+     "where": "Тупик у Harborside Ave: мусорная площадка между Maritime Court Luxury Apartments и бело-синим домом",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Armchairs scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-armchairs-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    },
+    {
+     "name": "AllThings.How",
+     "url": "https://allthings.how/gta-6-ahol-street-art-locations/"
+    }
+   ]
+  },
+  {
+   "id": "art-armchair-215",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "little-cuba",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Armchairs",
+   "number": 215,
+   "label": "Little Cuba",
+   "text": {
+    "en": {
+     "title": "Armchair 215",
+     "where": "Vacant lot at NE 3rd Ave and NW 4th Ave, beneath a tree",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Armchair 215 (кресло)",
+     "where": "Пустырь на углу NE 3rd Ave и NW 4th Ave, под деревом",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Armchairs scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-armchairs-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-armchair-251",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Armchairs",
+   "number": 251,
+   "label": "Ocean Beach",
+   "text": {
+    "en": {
+     "title": "Armchair 251",
+     "where": "D St: alley corner between a pink-and-white building and the Blue Hamlet",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Armchair 251 (кресло)",
+     "where": "D St: угол переулка между розово-белым домом и Blue Hamlet",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Armchairs scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-armchairs-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-armchair-295",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "bayside",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Armchairs",
+   "number": 295,
+   "label": "Bayside",
+   "text": {
+    "en": {
+     "title": "Armchair 295",
+     "where": "Catalan Blvd: on the patio of the Cospace building, next to a bin",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Armchair 295 (кресло)",
+     "where": "Catalan Blvd: на патио здания Cospace, рядом с урной",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Armchairs scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-armchairs-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-armchair-487",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "rockridge",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Armchairs",
+   "number": 487,
+   "label": "Rockridge",
+   "text": {
+    "en": {
+     "title": "Armchair 487",
+     "where": "Off Santiago Ave: far-left corner of the front wall of the Venture Apartment complex",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Armchair 487 (кресло)",
+     "where": "У Santiago Ave: крайний левый угол передней стены комплекса Venture Apartment",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Armchairs scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-armchairs-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-armchair-489",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "bayside",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Armchairs",
+   "number": 489,
+   "label": "Bayside",
+   "text": {
+    "en": {
+     "title": "Armchair 489",
+     "where": "Nelo Fino Dr: car park of a white-and-teal building, against the fence by the bins",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Armchair 489 (кресло)",
+     "where": "Nelo Fino Dr: парковка бело-бирюзового дома, у забора возле мусорных баков",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Armchairs scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-armchairs-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-tv-121",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "washington-island",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "TVs",
+   "number": 121,
+   "label": "Washington Beach",
+   "text": {
+    "en": {
+     "title": "TV 121",
+     "where": "Oleander Blvd: rubbish pile behind Caliber Watches & Jewelry, near a small utility building",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": "In-game label: Washington Beach; the piece actually sits in Washington Island (The Click, GTA6Guides.cc)."
+    },
+    "ru": {
+     "title": "TV 121 (телевизор)",
+     "where": "Oleander Blvd: куча мусора за Caliber Watches & Jewelry, у небольшой подсобки",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": "В игре подписан как Washington Beach; на самом деле находится в Washington Island (The Click, GTA6Guides.cc)."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol TVs scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-tv-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-tv-170",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "TVs",
+   "number": 170,
+   "label": "Washington Beach",
+   "text": {
+    "en": {
+     "title": "TV 170",
+     "where": "Portside Ln: alley between Ring of Fire Chili House and a blue building, by a bin",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": "In-game label: Washington Beach; the piece actually sits in Ocean Beach (The Click, GTA6Guides.cc). May not appear early in the game (PowerPyx); come back later if it is missing."
+    },
+    "ru": {
+     "title": "TV 170 (телевизор)",
+     "where": "Portside Ln: переулок между Ring of Fire Chili House и синим домом, у бака",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": "В игре подписан как Washington Beach; на самом деле находится в Ocean Beach (The Click, GTA6Guides.cc). Может не появиться в начале игры (PowerPyx); если его нет, вернитесь позже."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol TVs scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-tv-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-tv-240",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "TVs",
+   "number": 240,
+   "label": "Ocean Beach",
+   "text": {
+    "en": {
+     "title": "TV 240",
+     "where": "Barlow St: bin and utility nook between Prestige Firearms and Leonida National Bank",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "TV 240 (телевизор)",
+     "where": "Barlow St: закуток с баками и щитками между Prestige Firearms и Leonida National Bank",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol TVs scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-tv-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-tv-317",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "la-perle",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "TVs",
+   "number": 317,
+   "label": "La Perle",
+   "text": {
+    "en": {
+     "title": "TV 317",
+     "where": "Del Rio Blvd: on the sidewalk next to a pile of old TVs outside Best Priced Electrical Supplies",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "TV 317 (телевизор)",
+     "where": "Del Rio Blvd: на тротуаре у кучи старых телевизоров перед Best Priced Electrical Supplies",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol TVs scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-tv-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-tv-355",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "bayside",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "TVs",
+   "number": 355,
+   "label": "Bayside",
+   "text": {
+    "en": {
+     "title": "TV 355",
+     "where": "Rialto Cswy and Mirimar Dr: outer corner of an abandoned building",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "TV 355 (телевизор)",
+     "where": "Rialto Cswy и Mirimar Dr: внешний угол заброшенного здания",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol TVs scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-tv-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-tv-367",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "decor-district",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "TVs",
+   "number": 367,
+   "label": "Decor District",
+   "text": {
+    "en": {
+     "title": "TV 367",
+     "where": "Crockett Ter: under the entrance canopy of a teal-and-black building",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "TV 367 (телевизор)",
+     "where": "Crockett Ter: под навесом входа бирюзово-чёрного здания",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol TVs scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-tv-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-tv-422",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "tequesta",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "TVs",
+   "number": 422,
+   "label": "Tequesta",
+   "text": {
+    "en": {
+     "title": "TV 422",
+     "where": "SW 5th St: near the side door of Pleonex Real Estate & Brokerage, next to a bin",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "TV 422 (телевизор)",
+     "where": "SW 5th St: у боковой двери Pleonex Real Estate & Brokerage, рядом с урной",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol TVs scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-tv-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-tv-458",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "TVs",
+   "number": 458,
+   "label": "Ocean Beach",
+   "text": {
+    "en": {
+     "title": "TV 458",
+     "where": "Thompson Ct: alley beside the Hobbs Milford building, by a bin",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "TV 458 (телевизор)",
+     "where": "Thompson Ct: переулок у здания Hobbs Milford, рядом с баком",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol TVs scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-tv-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-container-23",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Containers",
+   "number": 23,
+   "label": "Ocean Beach",
+   "text": {
+    "en": {
+     "title": "Container 23",
+     "where": "Shore Dr next to Positano Towers: on top of a stone wall beside a hedge",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Container 23 (канистра)",
+     "where": "Shore Dr рядом с Positano Towers: на каменной стенке у живой изгороди",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Containers scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-container-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-container-54",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "tequesta",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Containers",
+   "number": 54,
+   "label": "Tequesta",
+   "text": {
+    "en": {
+     "title": "Container 54",
+     "where": "Near Barentine Dr: on an electrical box under the north-west stairs of the Peacock Bay train station",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": "The station stairs are on the Tequesta / Peacock Bay border; The Click names both districts."
+    },
+    "ru": {
+     "title": "Container 54 (канистра)",
+     "where": "Возле Barentine Dr: на электрощитке под северо-западной лестницей станции Peacock Bay",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": "Лестница станции на границе Tequesta и Peacock Bay; The Click называет оба района."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Containers scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-container-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-container-73",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "bayside",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Containers",
+   "number": 73,
+   "label": "Bayside",
+   "text": {
+    "en": {
+     "title": "Container 73",
+     "where": "Mirimar Dr by the Mirimar Dr – C bus stop: under the stairs of a green apartment building",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": "After scanning, the map icon may show on the wrong corner of the block (PowerPyx); trust the description."
+    },
+    "ru": {
+     "title": "Container 73 (канистра)",
+     "where": "Mirimar Dr у остановки Mirimar Dr – C: под лестницей зелёного жилого дома",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": "После скана значок на карте может стоять не в том углу квартала (PowerPyx); ориентируйтесь на описание."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Containers scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-container-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-container-97",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "la-perle",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Containers",
+   "number": 97,
+   "label": "La Perle",
+   "text": {
+    "en": {
+     "title": "Container 97",
+     "where": "NW 13th St: on a covered dumpster next to the Grey Matter Ready-Mix cement plant",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Container 97 (канистра)",
+     "where": "NW 13th St: на закрытом контейнере рядом с бетонным заводом Grey Matter Ready-Mix",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Containers scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-container-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-container-211",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "washington-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Containers",
+   "number": 211,
+   "label": "Washington Beach",
+   "text": {
+    "en": {
+     "title": "Container 211",
+     "where": "Walkway behind the Basix grocery, above the dock near the SW 4th St bridge",
+     "how": "Walk round the back of the store to the walkway over the dock. On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Container 211 (канистра)",
+     "where": "Дорожка за магазином Basix, над причалом у моста SW 4th St",
+     "how": "Обойдите магазин сзади к дорожке над причалом. Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Containers scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-container-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-container-241",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "washington-island",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Containers",
+   "number": 241,
+   "label": "Washington Beach",
+   "text": {
+    "en": {
+     "title": "Container 241",
+     "where": "Oleander Blvd: narrow alley between Perfect Arch Vice City and Leonida National Bank, by a ladder",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": "In-game label: Washington Beach; the piece actually sits in Washington Island (The Click, GTA6Guides.cc)."
+    },
+    "ru": {
+     "title": "Container 241 (канистра)",
+     "where": "Oleander Blvd: узкий проход между Perfect Arch Vice City и Leonida National Bank, у лестницы-стремянки",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": "В игре подписан как Washington Beach; на самом деле находится в Washington Island (The Click, GTA6Guides.cc)."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Containers scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-container-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-container-259",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Containers",
+   "number": 259,
+   "label": "Ocean Beach",
+   "text": {
+    "en": {
+     "title": "Container 259",
+     "where": "Alley between Grape St and Fig St behind Palm Leaf Cafe, under a garage door",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Container 259 (канистра)",
+     "where": "Переулок между Grape St и Fig St за Palm Leaf Cafe, под гаражной дверью",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Containers scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-container-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-container-290",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Containers",
+   "number": 290,
+   "label": "Ocean Beach",
+   "text": {
+    "en": {
+     "title": "Container 290",
+     "where": "Off Indigo St: corner of the low wall around the Vice-Dale Health Clinic car park, by an alley",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Container 290 (канистра)",
+     "where": "У Indigo St: угол низкой стены вокруг парковки Vice-Dale Health Clinic, у переулка",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Containers scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-container-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-container-313",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Containers",
+   "number": 313,
+   "label": "Ocean Beach",
+   "text": {
+    "en": {
+     "title": "Container 313",
+     "where": "Thompson Ct: on an electrical box near a bin beside the Celosa Hair & Nail salon",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Container 313 (канистра)",
+     "where": "Thompson Ct: на электрощитке у урны рядом с салоном Celosa Hair & Nail",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Containers scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-container-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-container-338",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "stockyard",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Containers",
+   "number": 338,
+   "label": "Stockyard",
+   "text": {
+    "en": {
+     "title": "Container 338",
+     "where": "Corner of the Coral Ave – B bus shelter",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Container 338 (канистра)",
+     "where": "Угол автобусного павильона Coral Ave – B",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Containers scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-container-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-container-410",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "decor-district",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Containers",
+   "number": 410,
+   "label": "Decor District",
+   "text": {
+    "en": {
+     "title": "Container 410",
+     "where": "NE 20th St: on an electrical box outside the Vice Decor District Optometrist",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Container 410 (канистра)",
+     "where": "NE 20th St: на электрощитке у оптики Vice Decor District Optometrist",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Containers scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-container-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-container-415",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "little-cuba",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Containers",
+   "number": 415,
+   "label": "Little Cuba",
+   "text": {
+    "en": {
+     "title": "Container 415",
+     "where": "NW 3rd Ave: on a covered bench beside Casa del Sol",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Container 415 (канистра)",
+     "where": "NW 3rd Ave: на скамейке под навесом рядом с Casa del Sol",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Containers scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-container-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-container-451",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "downtown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Containers",
+   "number": 451,
+   "label": "Downtown",
+   "text": {
+    "en": {
+     "title": "Container 451",
+     "where": "Off North Vice Ave: next to the Opulens sign where an alley opens beside the Opulens car park",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Container 451 (канистра)",
+     "where": "У North Vice Ave: рядом с вывеской Opulens у входа в переулок возле парковки Opulens",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Containers scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-container-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-container-453",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "downtown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Containers",
+   "number": 453,
+   "label": "Downtown",
+   "text": {
+    "en": {
+     "title": "Container 453",
+     "where": "North Vice Ave: in the doorway corner of the closed Sloppy Seconds shop",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Container 453 (канистра)",
+     "where": "North Vice Ave: в углу у двери закрытого магазина Sloppy Seconds",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Containers scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-container-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-container-474",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "washington-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Containers",
+   "number": 474,
+   "label": "Washington Beach",
+   "text": {
+    "en": {
+     "title": "Container 474",
+     "where": "Off Barlow St: on the sand by the beach, next to a large blue bin",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Container 474 (канистра)",
+     "where": "У Barlow St: на песке у пляжа, рядом с большим синим баком",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Containers scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-container-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-cone-12",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "downtown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Cones",
+   "number": 12,
+   "label": "Downtown",
+   "text": {
+    "en": {
+     "title": "Cone 12",
+     "where": "NW 4th Ct under the I-97 bridge, at the base of a support post on the Little Cuba side",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Cone 12 (конус)",
+     "where": "NW 4th Ct под мостом I-97, у основания опоры со стороны Little Cuba",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Cones scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-cone-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-cone-29",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "downtown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Cones",
+   "number": 29,
+   "label": "Downtown",
+   "text": {
+    "en": {
+     "title": "Cone 29",
+     "where": "South Vice Ave where the road curves around the BAM1 condominiums, beside a stack of large pipes",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Cone 29 (конус)",
+     "where": "South Vice Ave, где дорога огибает кондоминиум BAM1, у штабеля больших труб",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Cones scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-cone-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-cone-162",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Cones",
+   "number": 162,
+   "label": "Ocean Beach",
+   "text": {
+    "en": {
+     "title": "Cone 162",
+     "where": "Thompson Ct: next to the rear entrance of Accum Tower",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Cone 162 (конус)",
+     "where": "Thompson Ct: у заднего входа Accum Tower",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Cones scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-cone-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-cone-163",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "salton",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Cones",
+   "number": 163,
+   "label": "Salton",
+   "text": {
+    "en": {
+     "title": "Cone 163",
+     "where": "SW 6th Ave: at the foot of a pillar carrying the elevated railway",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Cone 163 (конус)",
+     "where": "SW 6th Ave: у основания опоры надземной железной дороги",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Cones scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-cone-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-cone-183",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "la-perle",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Cones",
+   "number": 183,
+   "label": "La Perle",
+   "text": {
+    "en": {
+     "title": "Cone 183",
+     "where": "NE 4th St: by the brick wall around the Grey Matter Ready-Mix plant",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Cone 183 (конус)",
+     "where": "NE 4th St: у кирпичной стены вокруг завода Grey Matter Ready-Mix",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Cones scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-cone-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-cone-200",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "downtown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Cones",
+   "number": 200,
+   "label": "Downtown",
+   "text": {
+    "en": {
+     "title": "Cone 200",
+     "where": "NE 5th St and NE 1st Ave: under a support column of the elevated railway",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Cone 200 (конус)",
+     "where": "NE 5th St и NE 1st Ave: под опорой надземной железной дороги",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Cones scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-cone-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-cone-246",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "crosstown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Cones",
+   "number": 246,
+   "label": "Crosstown",
+   "text": {
+    "en": {
+     "title": "Cone 246",
+     "where": "NE 14th St and NE 5th Ave: under a power pole, against the Mastodon U.S.A. factory wall",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Cone 246 (конус)",
+     "where": "NE 14th St и NE 5th Ave: под столбом, у стены фабрики Mastodon U.S.A.",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Cones scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-cone-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-cone-293",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "tequesta",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Cones",
+   "number": 293,
+   "label": "Starfish Island",
+   "text": {
+    "en": {
+     "title": "Cone 293",
+     "where": "South Vice Ave and Harbor Sound Dr: beneath a street light outside the Ryder Construction site",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": "In-game label: Starfish Island; the piece actually sits in Tequesta (The Click, GTA6Guides.cc)."
+    },
+    "ru": {
+     "title": "Cone 293 (конус)",
+     "where": "South Vice Ave и Harbor Sound Dr: под фонарём у стройки Ryder Construction",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": "В игре подписан как Starfish Island; на самом деле находится в Tequesta (The Click, GTA6Guides.cc)."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Cones scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-cone-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-cone-344",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Cones",
+   "number": 344,
+   "label": "Ocean Beach",
+   "text": {
+    "en": {
+     "title": "Cone 344",
+     "where": "Thompson Ave: small works area beside the unfinished Climax Condominiums",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Cone 344 (конус)",
+     "where": "Thompson Ave: маленькая рабочая зона рядом с недостроенным Climax Condominiums",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Cones scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-cone-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-cone-395",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "southside",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Cones",
+   "number": 395,
+   "label": "Southside",
+   "text": {
+    "en": {
+     "title": "Cone 395",
+     "where": "SW 10th Ave and SW 11th St: against the fence of a building lot",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Cone 395 (конус)",
+     "where": "SW 10th Ave и SW 11th St: у забора стройплощадки",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Cones scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-cone-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-cone-399",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "rockridge",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Cones",
+   "number": 399,
+   "label": "Rockridge",
+   "text": {
+    "en": {
+     "title": "Cone 399",
+     "where": "NW 5th St: rear parking space of Bailey's Bail Bonds",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Cone 399 (конус)",
+     "where": "NW 5th St: парковочное место позади Bailey's Bail Bonds",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Cones scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-cone-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-cone-435",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "decor-district",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Cones",
+   "number": 435,
+   "label": "Decor District",
+   "text": {
+    "en": {
+     "title": "Cone 435",
+     "where": "Catalan Blvd: at the northern entrance to the Opulence Condominium building site",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Cone 435 (конус)",
+     "where": "Catalan Blvd: у северного въезда на стройку Opulence Condominium",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Cones scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-cone-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-cone-492",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "downtown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Cones",
+   "number": 492,
+   "label": "Downtown",
+   "text": {
+    "en": {
+     "title": "Cone 492",
+     "where": "NW 4th St: along a building site, against a half-built wall",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Cone 492 (конус)",
+     "where": "NW 4th St: вдоль стройки, у недостроенной стены",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Cones scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-cone-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-buckets-129",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "peacock-bay",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Buckets",
+   "number": 129,
+   "label": "Peacock Bay",
+   "text": {
+    "en": {
+     "title": "Buckets 129",
+     "where": "Off SW 5th Ave: by a maintenance room on the access road to the Peacock Bay Playhouse car park",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Buckets 129 (вёдра)",
+     "where": "У SW 5th Ave: у техпомещения на подъезде к парковке Peacock Bay Playhouse",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Buckets scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-bucket-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-buckets-171",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "salton",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Buckets",
+   "number": 171,
+   "label": "Salton",
+   "text": {
+    "en": {
+     "title": "Buckets 171",
+     "where": "SW 8th Ave and SW 4th St: under a folding table on the porch of an old building",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Buckets 171 (вёдра)",
+     "where": "SW 8th Ave и SW 4th St: под складным столом на крыльце старого дома",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Buckets scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-bucket-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-buckets-195",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Buckets",
+   "number": 195,
+   "label": "Ocean Beach",
+   "text": {
+    "en": {
+     "title": "Buckets 195",
+     "where": "Jasmina Blvd: in a ground-floor opening of the Palus Developments building site",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Buckets 195 (вёдра)",
+     "where": "Jasmina Blvd: в проёме первого этажа стройки Palus Developments",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Buckets scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-bucket-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-buckets-212",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "decor-district",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Buckets",
+   "number": 212,
+   "label": "Decor District",
+   "text": {
+    "en": {
+     "title": "Buckets 212",
+     "where": "NE 19th St: on a dumpster outside the unfinished Têtes à Claques shop",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Buckets 212 (вёдра)",
+     "where": "NE 19th St: на контейнере у недостроенного магазина Têtes à Claques",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Buckets scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-bucket-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-buckets-271",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Buckets",
+   "number": 271,
+   "label": "Ocean Beach",
+   "text": {
+    "en": {
+     "title": "Buckets 271",
+     "where": "Huevo St: beside an electrical panel under the overhang of a white-and-teal building",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Buckets 271 (вёдра)",
+     "where": "Huevo St: у электрощита под навесом бело-бирюзового дома",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Buckets scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-bucket-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-buckets-274",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Buckets",
+   "number": 274,
+   "label": "Ocean Beach",
+   "text": {
+    "en": {
+     "title": "Buckets 274",
+     "where": "Atlantic Ct: alley behind Mart Nouveau, on a ledge partway up a flight of stairs",
+     "how": "Climb the alley stairs to reach the ledge. On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Buckets 274 (вёдра)",
+     "where": "Atlantic Ct: переулок за Mart Nouveau, на выступе на середине лестницы",
+     "how": "Поднимитесь по лестнице в переулке до выступа. Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Buckets scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-bucket-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-buckets-304",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "salton",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Buckets",
+   "number": 304,
+   "label": "Salton",
+   "text": {
+    "en": {
+     "title": "Buckets 304",
+     "where": "SW 7th Ave: under a bush next to a low wall in front of a yellow building",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Buckets 304 (вёдра)",
+     "where": "SW 7th Ave: под кустом у низкой стенки перед жёлтым домом",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Buckets scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-bucket-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-buckets-310",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Buckets",
+   "number": 310,
+   "label": "Ocean Beach",
+   "text": {
+    "en": {
+     "title": "Buckets 310",
+     "where": "Off Grape St: alley behind Ava Addair Gallery, tucked between the wall and a staircase",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Buckets 310 (вёдра)",
+     "where": "У Grape St: переулок за Ava Addair Gallery, между стеной и лестницей",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Buckets scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-bucket-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-buckets-314",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "la-perle",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Buckets",
+   "number": 314,
+   "label": "La Perle",
+   "text": {
+    "en": {
+     "title": "Buckets 314",
+     "where": "Saltbank Rd and Del Rio Blvd: on an electrical box outside an abandoned building",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Buckets 314 (вёдра)",
+     "where": "Saltbank Rd и Del Rio Blvd: на электрощитке у заброшенного здания",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Buckets scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-bucket-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-buckets-394",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "tequesta",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Buckets",
+   "number": 394,
+   "label": "Tequesta",
+   "text": {
+    "en": {
+     "title": "Buckets 394",
+     "where": "Bayside Dr: corner of the Xero gas station, between a stepladder and a bucket",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Buckets 394 (вёдра)",
+     "where": "Bayside Dr: угол заправки Xero, между стремянкой и ведром",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Buckets scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-bucket-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-buckets-437",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "washington-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Buckets",
+   "number": 437,
+   "label": "Washington Beach",
+   "text": {
+    "en": {
+     "title": "Buckets 437",
+     "where": "Shorebeach Rd: on the road under a green dumpster beside the Hoopla building site",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Buckets 437 (вёдра)",
+     "where": "Shorebeach Rd: на дороге под зелёным контейнером у стройки Hoopla",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Buckets scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-bucket-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-pallet-50",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "southside",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Pallets",
+   "number": 50,
+   "label": "Southside",
+   "text": {
+    "en": {
+     "title": "Pallet 50",
+     "where": "SW 3rd Ave and SW 11th Way: against Cafeteria Sofia at the north end of Morale's mini mall",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Pallet 50 (поддон)",
+     "where": "SW 3rd Ave и SW 11th Way: у Cafeteria Sofia в северном конце мини-молла Morale's",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Pallets scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-pallet-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-pallet-108",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "salton",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Pallets",
+   "number": 108,
+   "label": "Salton",
+   "text": {
+    "en": {
+     "title": "Pallet 108",
+     "where": "Westbrook Dr: against the metal fence between Lusting Sensations and Waterway Coastal Supply",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Pallet 108 (поддон)",
+     "where": "Westbrook Dr: у металлического забора между Lusting Sensations и Waterway Coastal Supply",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Pallets scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-pallet-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-pallet-113",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Pallets",
+   "number": 113,
+   "label": "Ocean Beach",
+   "text": {
+    "en": {
+     "title": "Pallet 113",
+     "where": "Harborside Ave and Indigo St: against the closed-down 247 store",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Pallet 113 (поддон)",
+     "where": "Harborside Ave и Indigo St: у закрытого магазина 247",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Pallets scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-pallet-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-pallet-134",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Pallets",
+   "number": 134,
+   "label": "Ocean Beach",
+   "text": {
+    "en": {
+     "title": "Pallet 134",
+     "where": "Shore Ct: west wall of the Dominion Hotel, below a utility pole",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Pallet 134 (поддон)",
+     "where": "Shore Ct: западная стена Dominion Hotel, под столбом",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Pallets scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-pallet-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-pallet-154",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "southside",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Pallets",
+   "number": 154,
+   "label": "Southside",
+   "text": {
+    "en": {
+     "title": "Pallet 154",
+     "where": "SW 9th Ave and El Joven Blvd: north wall of the RON gas station",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Pallet 154 (поддон)",
+     "where": "SW 9th Ave и El Joven Blvd: северная стена заправки RON",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Pallets scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-pallet-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-pallet-234",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Pallets",
+   "number": 234,
+   "label": "Ocean Beach",
+   "text": {
+    "en": {
+     "title": "Pallet 234",
+     "where": "Dirt road beside Hummingbird Park baseball stadium: against a blue shipping container",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Pallet 234 (поддон)",
+     "where": "Грунтовка у бейсбольного стадиона Hummingbird Park: у синего морского контейнера",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Pallets scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-pallet-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-pallet-253",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Pallets",
+   "number": 253,
+   "label": "Ocean Beach",
+   "text": {
+    "en": {
+     "title": "Pallet 253",
+     "where": "Huevo St: by the Cruda y Asi customer car park behind a pink building",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Pallet 253 (поддон)",
+     "where": "Huevo St: у клиентской парковки Cruda y Asi за розовым зданием",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Pallets scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-pallet-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-pallet-307",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "downtown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Pallets",
+   "number": 307,
+   "label": "Downtown",
+   "text": {
+    "en": {
+     "title": "Pallet 307",
+     "where": "Catalan Blvd at the Mariner's Hwy ramp: against a wall in the side lot of the MVP Park ramp",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Pallet 307 (поддон)",
+     "where": "Catalan Blvd у съезда Mariner's Hwy: у стены на боковой площадке пандуса MVP Park",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Pallets scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-pallet-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-pallet-328",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Pallets",
+   "number": 328,
+   "label": "Ocean Beach",
+   "text": {
+    "en": {
+     "title": "Pallet 328",
+     "where": "Cul-de-sac off Barlow St next to Aruna Apartments: against a blue shipping container",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Pallet 328 (поддон)",
+     "where": "Тупик у Barlow St рядом с Aruna Apartments: у синего морского контейнера",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Pallets scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-pallet-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-pallet-346",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "crosstown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Pallets",
+   "number": 346,
+   "label": "Crosstown",
+   "text": {
+    "en": {
+     "title": "Pallet 346",
+     "where": "Off NE 1st Ave: against El Gran Salón near the bins",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Pallet 346 (поддон)",
+     "where": "У NE 1st Ave: у стены El Gran Salón возле мусорных баков",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Pallets scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-pallet-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-pallet-353",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "downtown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Pallets",
+   "number": 353,
+   "label": "Downtown",
+   "text": {
+    "en": {
+     "title": "Pallet 353",
+     "where": "South Vice Ave: small alley by the Golden Palms Suites entrance",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Pallet 353 (поддон)",
+     "where": "South Vice Ave: маленький проход у входа в Golden Palms Suites",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Pallets scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-pallet-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-pallet-432",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "peacock-bay",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Pallets",
+   "number": 432,
+   "label": "Peacock Bay",
+   "text": {
+    "en": {
+     "title": "Pallet 432",
+     "where": "SW 5th Ave near Totemica: against Leonida National Bank, under a ladder",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Pallet 432 (поддон)",
+     "where": "SW 5th Ave возле Totemica: у стены Leonida National Bank, под лестницей",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Pallets scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-pallet-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-pallet-434",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Pallets",
+   "number": 434,
+   "label": "Ocean Beach",
+   "text": {
+    "en": {
+     "title": "Pallet 434",
+     "where": "Walkway through the beach park in south Ocean Beach: against the second garage door counted from the left",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Pallet 434 (поддон)",
+     "where": "Дорожка в пляжном парке на юге Ocean Beach: у второй слева гаражной двери",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Pallets scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-pallet-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-chair-98",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "la-perle",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Chairs",
+   "number": 98,
+   "label": "Perle",
+   "text": {
+    "en": {
+     "title": "Chair 98",
+     "where": "NW 11th St, south-west La Perle: at the gated side entrance of a small strip mall",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": "In-game label: Perle; the piece actually sits in La Perle (The Click, GTA6Guides.cc)."
+    },
+    "ru": {
+     "title": "Chair 98 (стул)",
+     "where": "NW 11th St, юго-запад La Perle: у боковой калитки небольшого торгового ряда",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": "В игре подписан как Perle; на самом деле находится в La Perle (The Click, GTA6Guides.cc)."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Chairs scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-chair-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-chair-99",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "oldby-island",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Chairs",
+   "number": 99,
+   "label": "Washington Beach",
+   "text": {
+    "en": {
+     "title": "Chair 99",
+     "where": "SW 4th St: under a green staircase next to Fast Eddie's Pizza",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": "In-game label: Washington Beach; the piece actually sits in Oldby Island (The Click, GTA6Guides.cc)."
+    },
+    "ru": {
+     "title": "Chair 99 (стул)",
+     "where": "SW 4th St: под зелёной лестницей рядом с Fast Eddie's Pizza",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": "В игре подписан как Washington Beach; на самом деле находится в Oldby Island (The Click, GTA6Guides.cc)."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Chairs scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-chair-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-chair-135",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "downtown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Chairs",
+   "number": 135,
+   "label": "Downtown",
+   "text": {
+    "en": {
+     "title": "Chair 135",
+     "where": "East Royale St: by a door in the alley between New Quay Plaza and Petra Apartments",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Chair 135 (стул)",
+     "where": "East Royale St: у двери в проходе между New Quay Plaza и Petra Apartments",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Chairs scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-chair-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-chair-145",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Chairs",
+   "number": 145,
+   "label": "Ocean Beach",
+   "text": {
+    "en": {
+     "title": "Chair 145",
+     "where": "Shorefront Ave: in the walkway leading to Dream Shoes, against the wall of Josefina Perfect Image",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Chair 145 (стул)",
+     "where": "Shorefront Ave: в проходе к Dream Shoes, у стены Josefina Perfect Image",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Chairs scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-chair-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-chair-169",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "downtown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Chairs",
+   "number": 169,
+   "label": "Downtown",
+   "text": {
+    "en": {
+     "title": "Chair 169",
+     "where": "NW 6th St: top of the stairs to The Vault's rear upper exit, against the railing",
+     "how": "Go up the back stairs of The Vault. On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Chair 169 (стул)",
+     "where": "NW 6th St: наверху лестницы к заднему выходу второго этажа The Vault, у перил",
+     "how": "Поднимитесь по задней лестнице The Vault. Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Chairs scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-chair-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-chair-286",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "tequesta",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Chairs",
+   "number": 286,
+   "label": "Tequesta",
+   "text": {
+    "en": {
+     "title": "Chair 286",
+     "where": "Bayside Dr sidewalk: against the wall of the Mine Sweeper",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Chair 286 (стул)",
+     "where": "Тротуар Bayside Dr: у стены Mine Sweeper",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Chairs scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-chair-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-chair-337",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "decor-district",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Chairs",
+   "number": 337,
+   "label": "Decor District",
+   "text": {
+    "en": {
+     "title": "Chair 337",
+     "where": "NE 17th St: at a side door of the Pizzazz building",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Chair 337 (стул)",
+     "where": "NE 17th St: у боковой двери здания Pizzazz",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Chairs scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-chair-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-chair-370",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "peacock-bay",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Chairs",
+   "number": 370,
+   "label": "Peacock Bay",
+   "text": {
+    "en": {
+     "title": "Chair 370",
+     "where": "Off SW 3rd Ave: top of the short stairs to a side door of Banquet Bay Marina",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Chair 370 (стул)",
+     "where": "У SW 3rd Ave: наверху короткой лестницы к боковой двери Banquet Bay Marina",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Chairs scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-chair-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  },
+  {
+   "id": "art-chair-436",
+   "layer": "street-art",
+   "county": "vice-dale",
+   "area": "crosstown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "ahol-street-art",
+   "set": "Chairs",
+   "number": 436,
+   "label": "Crosstown",
+   "text": {
+    "en": {
+     "title": "Chair 436",
+     "where": "NE 4th Ave: behind a tan-and-red apartment building, beside an old couch",
+     "how": "On foot, wait for WAiNK's nearby-scan alert, hold D-pad Up to raise the phone and press R1/RB on the painted object.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Chair 436 (стул)",
+     "where": "NE 4th Ave: за бежево-красным жилым домом, рядом со старым диваном",
+     "how": "Пешком дождитесь сигнала WAiNK о скане поблизости, зажмите «вверх» на крестовине и нажмите R1/RB, наведя телефон на раскрашенный предмет.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx – Ahol Chairs scans",
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-chair-scan-locations/"
+    },
+    {
+     "name": "The Click",
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/"
+    },
+    {
+     "name": "Leonida Hub",
+     "url": "https://leonidahub.org/en/news/ahol-street-art-geographies-of-trash-in-gta-6-all-112-locations-with-map"
+    },
+    {
+     "name": "GTA6Guides.cc",
+     "url": "https://gta6guides.cc/guides/gta-6-ahol-street-art/"
+    }
+   ]
+  }
+ ]
+}

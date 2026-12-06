@@ -24,8 +24,8 @@ A = [
  ('corsair-key','area','mariana',1883,2836,60,('Corsair Key','Корсар-Ки','Corsair Key','海盗岛'),[]),
  ('shoreless-keys','area','mariana',1695,2913,40,('Shoreless Keys','Шорлесс-Кис','Shoreless Keys','无岸群岛'),['shoeless-keys']),
  ('gambit-bay','area','mariana',1574,3023,40,('Gambit Bay','залив Гамбит','Gambit Bay','甘比特湾'),[]),
- ('hamlet','area','mariana',1574,2660,60,('Hamlet','Хамлет','Hamlet','哈姆雷特'),[]),
- ('th-power-station','area','mariana',1768,2730,30,('T.H. Power Station','электростанция T.H.','Central T.H.','T.H. 发电站'),['turtle-head-power-station']),
+ ('hamlet','area','vice-dale',1574,2660,60,('Hamlet','Хамлет','Hamlet','哈姆雷特'),[]),
+ ('th-power-station','area','vice-dale',1768,2730,30,('T.H. Power Station','электростанция T.H.','Central T.H.','T.H. 发电站'),['turtle-head-power-station']),
  ('pelican-valley','area','mariana',1465,2812,60,('Pelican Valley','долина Пеликан','Pelican Valley','鹈鹕谷'),[]),
  ('cottonmouth-lake','area','mariana',1425,2943,35,('Cottonmouth Lake','озеро Коттонмаут','Lago Cottonmouth','棉口湖'),[]),
  ('wetman-bay','area','mariana',1277,2881,45,('Wetman Bay','залив Ветман','Bahía Wetman','韦特曼湾'),[]),
@@ -35,7 +35,7 @@ A = [
  ('big-pine','area','mariana',1109,2388,40,('Big Pine','Биг-Пайн','Big Pine','大松'),[]),
  ('breakwater-quarry','area','vice-dale',1216,2236,45,('Breakwater Quarry','карьер Брейкуотер','Cantera Breakwater','防波堤采石场'),[]),
  ('bluegrass','area','vice-dale',1571,2436,40,('Bluegrass','Блюграсс','Bluegrass','蓝草'),[]),
- ('capri','area','vice-dale',805,2025,55,('Capri','Капри','Capri','卡普里'),[]),
+ ('capri','area','mariana',805,2025,55,('Capri','Капри','Capri','卡普里'),[]),
  # Vice City
  ('vice-city','area','vice-dale',1877,1997,90,('Vice City','Вайс-Сити','Vice City','罪恶都市'),[]),
  ('downtown','area','vice-dale',1969,2052,35,('Downtown Vice City','даунтаун','Downtown','市中心'),['downtown-vice-city']),
@@ -61,11 +61,11 @@ A = [
  ('draper-island','area','kelly',688,1148,45,('Draper Island','остров Дрейпер','Isla Draper','德雷珀岛'),[]),
  ('frogswater','area','kelly',1244,1319,35,('Frogswater','Фрогсуотер','Frogswater','蛙水'),['frogwater']),
  ('emerald-springs','area','kelly',1289,1612,35,('Emerald Springs','Эмералд-Спрингс','Emerald Springs','翡翠泉'),['emerald-river']),
- ('ambrosia','area','leonard',1554,1369,55,('Ambrosia','Амброзия','Ambrosia','安布罗西亚'),[]),
+ ('ambrosia','area','kelly',1554,1369,55,('Ambrosia','Амброзия','Ambrosia','安布罗西亚'),[]),
  ('belville','area','leonard',1843,1520,40,('Belville','Белвилл','Belville','贝尔维尔'),['beiville']),
  ('lake-leonida','area','leonard',1695,1200,60,('Lake Leonida','озеро Леонида','Lago Leonida','莱昂尼达湖'),[]),
  ('waning-sands','area','leonard',2072,1240,40,('Waning Sands','Уэйнинг-Сэндс','Waning Sands','残沙'),[]),
- ('millport','area','leonard',1847,881,45,('Millport','Миллпорт','Millport','米尔波特'),[]),
+ ('millport','area','lummox',1847,881,45,('Millport','Миллпорт','Millport','米尔波特'),[]),
  ('grayson','area','lummox',1064,836,40,('Grayson','Грейсон','Grayson','格雷森'),[]),
  ('bonanza','area','lummox',1343,538,40,('Bonanza','Бонанза','Bonanza','富矿'),[]),
  ('mount-kalaga','area','lummox',1396,864,80,('Mount Kalaga National Park','нацпарк Маунт-Калага','Parque nacional Mount Kalaga','卡拉加山国家公园'),['mount-kalaga-national-park']),
@@ -114,6 +114,9 @@ A = [
  ('gellhorn-raceway','area','kelly',840,1669,25,('Gellhorn Raceway','','',''),[]),
  ('thrillbilly-mud-club','area','kelly',1347,1195,20,('Thrillbilly Mud Club','','',''),[]),
  ('nehrling-river','area','mariana',1034,2125,30,('Nehrling River','','',''),[]),
+ ('south-west-lummox-county','area','lummox',1076,921,45,('South West Lummox County','','',''),[]),
+ ('salton-memorial-island','area','vice-dale',2212,1916,15,('Salton Memorial Island','','',''),[]),
+ ('zephyr-islands','area','kelly',695,978,40,('Zephyr Islands','','',''),[]),
 ]
 # Official names from rockstargames.com/VI/{ru-RU,es-MX,zh-CN}/only-in-leonida (checked 2026-12-06).
 # Everything else stays in English in every language: no official translation exists.
@@ -126,6 +129,8 @@ OFFICIAL = {
  'leonida-keys': {'ru': 'Леонида-Кис', 'es': 'Cayos de Leonida', 'zh': '雷奥奈达礁岛群'},
 }
 # Where the printed label sits when it is not at the anchor, and label size class.
+# Long, thin islands: markers are spread along their spine instead of a circle (reference px).
+LINES = {'key-lento': (1465, 3289, 1681, 3040), 'corsair-key': (1776, 2986, 1964, 2663), 'abismo-key': (1075, 3411, 1354, 3376)}
 LABEL_AT = {'key-lento': (1594, 3199), 'permit-keys': (1022, 3240), 'riquezas-keys': (609, 3186), 'goose-key': (780, 3252),
             'abismo-key': (1261, 3426), 'hamlet': (1574, 2634)}
 NO_LABEL = {'jasons-house'}
@@ -140,6 +145,8 @@ for (i, kind, county, x, y, r, names, aliases) in A:
     extra = {'label': i not in NO_LABEL, 'labelAt': [round(lx / W, 4), round(ly / H, 4)],
              'ls': 'xl' if kind in ('county', 'region') else ('l' if i in BIG else 's'),
              'cover': kind != 'region', 'official': i in OFFICIAL}
+    if i in LINES:
+        x0, y0, x1, y1 = LINES[i]; extra['line'] = [round(x0 / W, 4), round(y0 / H, 4), round(x1 / W, 4), round(y1 / H, 4)]
     out.append({'id': i, 'kind': kind, 'county': county, 'anchor': [round(x / W, 4), round(y / H, 4)], 'r': round(r / W, 4),
                 'name': dict(zip(['en', 'ru', 'es', 'zh'], names)), 'aliases': aliases, **extra})
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

@@ -62,6 +62,10 @@ const GLYPHS = {
     c.save(); c.strokeStyle = 'rgba(12,6,28,.92)'; c.lineWidth = r * .12;
     c.beginPath(); c.moveTo(-r * .65, -r * .35); c.lineTo(0, 0); c.lineTo(r * .65, -r * .35); c.moveTo(0, 0); c.lineTo(0, r * .75); c.stroke(); c.restore();
   },
+  meteor(c, r) { // rock with a trail
+    c.beginPath(); c.arc(r * .2, r * .2, r * .38, 0, 7); c.fill();
+    c.beginPath(); c.moveTo(-r * .1, -r * .05); c.lineTo(-r * .75, -r * .7); c.moveTo(r * .05, -r * .2); c.lineTo(-r * .4, -r * .8); c.moveTo(-r * .2, r * .1); c.lineTo(-r * .8, -r * .35); c.stroke();
+  },
   dot(c, r) { c.beginPath(); c.arc(0, 0, r * .3, 0, 7); c.fill(); }
 };
 

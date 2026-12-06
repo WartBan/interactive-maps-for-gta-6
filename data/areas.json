@@ -160,7 +160,13 @@
    ],
    "ls": "l",
    "cover": true,
-   "official": false
+   "official": false,
+   "line": [
+    0.5223,
+    0.8565,
+    0.5993,
+    0.7917
+   ]
   },
   {
    "id": "jasons-house",
@@ -370,7 +376,13 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": false,
+   "line": [
+    0.3832,
+    0.8883,
+    0.4827,
+    0.8792
+   ]
   },
   {
    "id": "corsair-key",
@@ -395,7 +407,13 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": false,
+   "line": [
+    0.6332,
+    0.7776,
+    0.7002,
+    0.6935
+   ]
   },
   {
    "id": "shoreless-keys",
@@ -452,7 +470,7 @@
   {
    "id": "hamlet",
    "kind": "area",
-   "county": "mariana",
+   "county": "vice-dale",
    "anchor": [
     0.5611,
     0.6927
@@ -477,7 +495,7 @@
   {
    "id": "th-power-station",
    "kind": "area",
-   "county": "mariana",
+   "county": "vice-dale",
    "anchor": [
     0.6303,
     0.7109
@@ -731,7 +749,7 @@
   {
    "id": "capri",
    "kind": "area",
-   "county": "vice-dale",
+   "county": "mariana",
    "anchor": [
     0.287,
     0.5273
@@ -1343,7 +1361,7 @@
   {
    "id": "ambrosia",
    "kind": "area",
-   "county": "leonard",
+   "county": "kelly",
    "anchor": [
     0.554,
     0.3565
@@ -1445,7 +1463,7 @@
   {
    "id": "millport",
    "kind": "area",
-   "county": "leonard",
+   "county": "lummox",
    "anchor": [
     0.6585,
     0.2294
@@ -2637,6 +2655,81 @@
    "labelAt": [
     0.3686,
     0.5534
+   ],
+   "ls": "s",
+   "cover": true,
+   "official": false
+  },
+  {
+   "id": "south-west-lummox-county",
+   "kind": "area",
+   "county": "lummox",
+   "anchor": [
+    0.3836,
+    0.2398
+   ],
+   "r": 0.016,
+   "name": {
+    "en": "South West Lummox County",
+    "ru": "South West Lummox County",
+    "es": "South West Lummox County",
+    "zh": "South West Lummox County"
+   },
+   "aliases": [],
+   "label": true,
+   "labelAt": [
+    0.3836,
+    0.2398
+   ],
+   "ls": "s",
+   "cover": true,
+   "official": false
+  },
+  {
+   "id": "salton-memorial-island",
+   "kind": "area",
+   "county": "vice-dale",
+   "anchor": [
+    0.7886,
+    0.499
+   ],
+   "r": 0.0053,
+   "name": {
+    "en": "Salton Memorial Island",
+    "ru": "Salton Memorial Island",
+    "es": "Salton Memorial Island",
+    "zh": "Salton Memorial Island"
+   },
+   "aliases": [],
+   "label": true,
+   "labelAt": [
+    0.7886,
+    0.499
+   ],
+   "ls": "s",
+   "cover": true,
+   "official": false
+  },
+  {
+   "id": "zephyr-islands",
+   "kind": "area",
+   "county": "kelly",
+   "anchor": [
+    0.2478,
+    0.2547
+   ],
+   "r": 0.0143,
+   "name": {
+    "en": "Zephyr Islands",
+    "ru": "Zephyr Islands",
+    "es": "Zephyr Islands",
+    "zh": "Zephyr Islands"
+   },
+   "aliases": [],
+   "label": true,
+   "labelAt": [
+    0.2478,
+    0.2547
    ],
    "ls": "s",
    "cover": true,

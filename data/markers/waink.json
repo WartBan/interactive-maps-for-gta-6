@@ -1,0 +1,5982 @@
+{
+ "layer": "waink",
+ "version": 1,
+ "items": [
+  {
+   "id": "wnk-landmark-badger-rd-tower",
+   "layer": "waink",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 25,
+   "text": {
+    "en": {
+     "title": "Badger R&D Tower",
+     "where": "Tall concrete tower in the west of central Key Lento, close to Donnie's trailer",
+     "how": "Scan the tower itself; you drive past it on the Chapter 1 drug runs (ActuGaming). WAiNK works from Chapter 1 (after Gone Fishing).",
+     "note": ""
+    },
+    "ru": {
+     "title": "Badger R&D Tower",
+     "where": "Высокая бетонная башня на западе центральной части Key Lento, недалеко от трейлера Донни",
+     "how": "Сканировать саму башню; мимо неё проезжаете во время поездок с товаром в главе 1 (ActuGaming). WAiNK доступен с главы 1 (после Gone Fishing).",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-thicc-herbie",
+   "layer": "waink",
+   "county": "mariana",
+   "area": "abismo-key",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 9,
+   "text": {
+    "en": {
+     "title": "Thicc Herbie",
+     "where": "Huge white blimp parked on Maroon Key; the scan spot is the car park beside Sunbelt Hwy on Abismo Key, just south of it",
+     "how": "Stand in the Abismo Key car park and scan the blimp across the water. WAiNK works from Chapter 1 (after Gone Fishing).",
+     "note": "Placed at the scan spot (Abismo Key); the blimp itself sits on Maroon Key."
+    },
+    "ru": {
+     "title": "Thicc Herbie",
+     "where": "Огромный белый дирижабль на Maroon Key; точка съёмки — парковка у Sunbelt Hwy на Abismo Key, чуть южнее",
+     "how": "Встать на парковке Abismo Key и сканировать дирижабль через воду. WAiNK доступен с главы 1 (после Gone Fishing).",
+     "note": "Метка стоит у точки съёмки (Abismo Key); сам дирижабль находится на Maroon Key."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-riquezas-keys-radome",
+   "layer": "waink",
+   "county": "mariana",
+   "area": "riquezas-keys",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 10,
+   "text": {
+    "en": {
+     "title": "Riquezas Keys Radome",
+     "where": "White radar dome inside a small compound on the south side of the main southern Riquezas Keys island, toward Mile Zero",
+     "how": "Scan the dome from inside the compound. WAiNK works from Chapter 1 (after Gone Fishing).",
+     "note": ""
+    },
+    "ru": {
+     "title": "Riquezas Keys Radome",
+     "where": "Белый радарный купол на небольшой огороженной базе на юге главного (южного) острова Riquezas Keys, в сторону Mile Zero",
+     "how": "Сканировать купол с территории базы. WAiNK доступен с главы 1 (после Gone Fishing).",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-pelican-valley-observation-tower",
+   "layer": "waink",
+   "county": "mariana",
+   "area": "grassrivers",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 15,
+   "text": {
+    "en": {
+     "title": "Pelican Valley Observation Tower",
+     "where": "Observation tower off Sweetbay Rd in eastern Grassrivers, north-west of Hamlet near the visitor office",
+     "how": "Walk up the boardwalk that leads to the tower and scan it from the top of the walkway. WAiNK works from Chapter 1 (after Gone Fishing).",
+     "note": "allthings.how labels the area Hamlet."
+    },
+    "ru": {
+     "title": "Pelican Valley Observation Tower",
+     "where": "Смотровая башня у Sweetbay Rd на востоке Грассриверс, к северо-западу от Hamlet, рядом с туристическим офисом",
+     "how": "Подняться по деревянной дорожке к башне и сканировать её с верхнего конца дорожки. WAiNK доступен с главы 1 (после Gone Fishing).",
+     "note": "allthings.how подписывает район как Hamlet."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "allthings.how",
+     "url": "https://allthings.how/?p=371828"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-bobcat-key-experimental-home",
+   "layer": "waink",
+   "county": "mariana",
+   "area": "bobcat-key",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 4,
+   "text": {
+    "en": {
+     "title": "Bobcat Key Experimental Home",
+     "where": "Half-sunken concrete ruins of a house just off the Bobcat Key shore, near the abandoned stilt houses",
+     "how": "Scan the ruins in the water from the beach or from a boat.",
+     "note": "ActuGaming files it under Grassrivers."
+    },
+    "ru": {
+     "title": "Bobcat Key Experimental Home",
+     "where": "Полузатопленные бетонные руины дома у берега Bobcat Key, рядом с заброшенными домами на сваях",
+     "how": "Сканировать руины в воде с пляжа или с лодки.",
+     "note": "ActuGaming относит его к Грассриверс."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-belpoint-lighthouse",
+   "layer": "waink",
+   "county": "mariana",
+   "area": "belpoint",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 17,
+   "text": {
+    "en": {
+     "title": "Belpoint Lighthouse",
+     "where": "Metal lighthouse at the southern tip of Belpoint, near Capri, in a camp where a party clearly ended badly",
+     "how": "Scan the lighthouse.",
+     "note": "Dexerto's table labels the area Capri."
+    },
+    "ru": {
+     "title": "Belpoint Lighthouse",
+     "where": "Металлический маяк на южной оконечности Belpoint, недалеко от Capri, в лагере, где явно неудачно закончилась вечеринка",
+     "how": "Сканировать маяк.",
+     "note": "В таблице Dexerto район подписан как Capri."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/waink-scan-and-landmark-locations/"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-christmas-house",
+   "layer": "waink",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 14,
+   "text": {
+    "en": {
+     "title": "Christmas House",
+     "where": "House covered in Christmas lights in central Key Lento (Sunset Dr), south-west of Badger R&D Tower near the Fleeca branch",
+     "how": "Scan the house from the street. A poodle in a Santa outfit nearby can be scanned for the Animals list. WAiNK works from Chapter 1 (after Gone Fishing).",
+     "note": "Close to Jason's first safehouse (Gfinity)."
+    },
+    "ru": {
+     "title": "Christmas House",
+     "where": "Дом в рождественских украшениях в центре Key Lento (Sunset Dr), к юго-западу от Badger R&D Tower, рядом с отделением Fleeca",
+     "how": "Сканировать дом с улицы. Пуделя в костюме Санты рядом можно отсканировать для списка животных. WAiNK доступен с главы 1 (после Gone Fishing).",
+     "note": "Недалеко от первого убежища Джейсона (Gfinity)."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "Gfinity Esports (Christmas House)",
+     "url": "https://www.gfinityesports.com/article/gta-6-christmas-house-location-all-collectibles"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-plunge-masters-deep-sea-chalet",
+   "layer": "waink",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 35,
+   "text": {
+    "en": {
+     "title": "Plunge Masters Deep Sea Chalet",
+     "where": "Mural on the back wall of the Plunge-Masters dive centre on Sunset Dr, southern Key Lento, a few metres north of The Wonder Whale shop",
+     "how": "Scan the painted mural on the outside wall; no diving is needed. WAiNK works from Chapter 1 (after Gone Fishing).",
+     "note": ""
+    },
+    "ru": {
+     "title": "Plunge Masters Deep Sea Chalet",
+     "where": "Роспись на задней стене дайв-центра Plunge-Masters на Sunset Dr, юг Key Lento, в нескольких метрах к северу от магазина The Wonder Whale",
+     "how": "Сканировать роспись на наружной стене; нырять не нужно. WAiNK доступен с главы 1 (после Gone Fishing).",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-derelict-spy-vessel",
+   "layer": "waink",
+   "county": "mariana",
+   "area": "permit-keys",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 4,
+   "text": {
+    "en": {
+     "title": "Derelict Spy Vessel",
+     "where": "Ship run aground on the south beach of the south-eastern Permit Keys island",
+     "how": "Get there by boat and scan the hull. While aboard, pick up the Nipper .38 'Assassin' from the deck (ActuGaming). WAiNK works from Chapter 1 (after Gone Fishing).",
+     "note": "FinalBoss lists it among Landmarks. Same wreck as the unique weapon uw-assassin-nipper-38."
+    },
+    "ru": {
+     "title": "Derelict Spy Vessel",
+     "where": "Судно, выброшенное на южный пляж юго-восточного острова Permit Keys",
+     "how": "Доплыть на лодке и сканировать корпус. На палубе можно забрать Nipper .38 «Assassin» (ActuGaming). WAiNK доступен с главы 1 (после Gone Fishing).",
+     "note": "FinalBoss относит его к достопримечательностям. Это тот же корабль, что и у уникального оружия uw-assassin-nipper-38."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-beach-party-site",
+   "layer": "waink",
+   "county": "mariana",
+   "area": "permit-keys",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 8,
+   "text": {
+    "en": {
+     "title": "Beach Party Site",
+     "where": "Small wooden platform on the east beach of the big central Permit Keys island, next to the dock",
+     "how": "Scan the platform. WAiNK works from Chapter 1 (after Gone Fishing).",
+     "note": "Dexerto labels the area Southwind."
+    },
+    "ru": {
+     "title": "Beach Party Site",
+     "where": "Небольшой деревянный помост на восточном пляже большого центрального острова Permit Keys, рядом с причалом",
+     "how": "Сканировать помост. WAiNK доступен с главы 1 (после Gone Fishing).",
+     "note": "Dexerto подписывает район как Southwind."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/waink-scan-and-landmark-locations/"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-fingerpost",
+   "layer": "waink",
+   "county": "mariana",
+   "area": "permit-keys",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 30,
+   "text": {
+    "en": {
+     "title": "Fingerpost",
+     "where": "Wooden signpost in the trees on the west side of the big central Permit Keys island",
+     "how": "Step a little into the bushes and scan the signpost. WAiNK works from Chapter 1 (after Gone Fishing).",
+     "note": "A separate entry from Beach Party Site and Derelict Spy Vessel nearby."
+    },
+    "ru": {
+     "title": "Fingerpost",
+     "where": "Деревянный указатель среди деревьев на западной стороне большого центрального острова Permit Keys",
+     "how": "Зайти немного в кусты и сканировать указатель. WAiNK доступен с главы 1 (после Gone Fishing).",
+     "note": "Отдельная запись, не путать с Beach Party Site и Derelict Spy Vessel рядом."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-abismo-key-carcass",
+   "layer": "waink",
+   "county": "mariana",
+   "area": "abismo-key",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 23,
+   "text": {
+    "en": {
+     "title": "Abismo Key Carcass",
+     "where": "Body of a strange creature on the south shore of Abismo Key",
+     "how": "Scan the carcass on the beach. WAiNK works from Chapter 1 (after Gone Fishing).",
+     "note": "ActuGaming mentions a meteorite lying right beside it."
+    },
+    "ru": {
+     "title": "Abismo Key Carcass",
+     "where": "Туша странного существа на южном берегу Abismo Key",
+     "how": "Сканировать тушу на пляже. WAiNK доступен с главы 1 (после Gone Fishing).",
+     "note": "ActuGaming упоминает метеорит рядом с ней."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-goose-key-carcass",
+   "layer": "waink",
+   "county": "mariana",
+   "area": "mile-zero-air-station",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 25,
+   "text": {
+    "en": {
+     "title": "Goose Key Carcass",
+     "where": "Strange creature carcass on the north shore of the Mile Zero Air Station island (Goose Key); ActuGaming: follow the beach north-east of the base and go a few steps into the trees",
+     "how": "Scan the carcass. WAiNK works from Chapter 1 (after Gone Fishing).",
+     "note": "allthings.how labels the area Southwind."
+    },
+    "ru": {
+     "title": "Goose Key Carcass",
+     "where": "Туша странного существа на северном берегу острова с Mile Zero Air Station (Goose Key); по ActuGaming — идти по пляжу к северо-востоку от базы и чуть углубиться в лес",
+     "how": "Сканировать тушу. WAiNK доступен с главы 1 (после Gone Fishing).",
+     "note": "allthings.how подписывает район как Southwind."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "allthings.how",
+     "url": "https://allthings.how/?p=371828"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-desert-island-piano",
+   "layer": "waink",
+   "county": "mariana",
+   "area": "shoreless-keys",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 20,
+   "text": {
+    "en": {
+     "title": "Desert Island Piano",
+     "where": "Piano standing in the middle of a tiny islet at the far west of the Shoeless Keys",
+     "how": "Go by boat (ActuGaming: leave Brian's warehouse on Key Lento, pass two islands, then reach the cluster of islets) and scan the piano. WAiNK works from Chapter 1 (after Gone Fishing).",
+     "note": "allthings.how labels it Maroon Key; PowerPyx, Gfinity, TheClick and ActuGaming place it in the Shoeless Keys group."
+    },
+    "ru": {
+     "title": "Desert Island Piano",
+     "where": "Пианино посреди крошечного островка на крайнем западе Shoeless Keys",
+     "how": "Плыть на лодке (ActuGaming: от склада Брайана на Key Lento мимо двух островов к группе островков) и сканировать пианино. WAiNK доступен с главы 1 (после Gone Fishing).",
+     "note": "allthings.how подписывает место как Maroon Key; PowerPyx, Gfinity, TheClick и ActuGaming — как Shoeless Keys."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "allthings.how",
+     "url": "https://allthings.how/?p=371828"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-dead-sharks",
+   "layer": "waink",
+   "county": "mariana",
+   "area": "wetman-bay",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 6,
+   "text": {
+    "en": {
+     "title": "Dead Sharks",
+     "where": "Pile of dead sharks on the beach of a long island in Wetman Bay, between two islands on the bay's south-east side",
+     "how": "Go by boat and scan the sharks. WAiNK works from Chapter 1 (after Gone Fishing).",
+     "note": "allthings.how labels the area Pelican Valley; FinalBoss uses Grassrivers."
+    },
+    "ru": {
+     "title": "Dead Sharks",
+     "where": "Груда мёртвых акул на пляже длинного острова в Wetman Bay, между двумя островами на юго-востоке залива",
+     "how": "Доплыть на лодке и сканировать акул. WAiNK доступен с главы 1 (после Gone Fishing).",
+     "note": "allthings.how подписывает район как Pelican Valley; FinalBoss — как Грассриверс."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "allthings.how",
+     "url": "https://allthings.how/?p=371828"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-noflusher-homestead",
+   "layer": "waink",
+   "county": "mariana",
+   "area": "wetman-bay",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 16,
+   "text": {
+    "en": {
+     "title": "NoFlusher Homestead",
+     "where": "Cabin in an inlet of a Y-shaped (forked) island in Wetman Bay; its owner sits dead on his throne",
+     "how": "Go by boat and scan the main building. WAiNK works from Chapter 1 (after Gone Fishing).",
+     "note": "allthings.how labels the area Watson Bay."
+    },
+    "ru": {
+     "title": "NoFlusher Homestead",
+     "where": "Хижина в бухточке Y-образного (раздвоенного) острова в Wetman Bay; хозяин мёртвым сидит на своём троне",
+     "how": "Доплыть на лодке и сканировать главное здание. WAiNK доступен с главы 1 (после Gone Fishing).",
+     "note": "allthings.how подписывает район как Watson Bay."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "allthings.how",
+     "url": "https://allthings.how/?p=371828"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-wetman-bay-carcass",
+   "layer": "waink",
+   "county": "mariana",
+   "area": "wetman-bay",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 24,
+   "text": {
+    "en": {
+     "title": "Wetman Bay Carcass",
+     "where": "Strange creature carcass in the middle of the south beach of a mid-sized central island in Wetman Bay",
+     "how": "Go by boat and scan the carcass. WAiNK works from Chapter 1 (after Gone Fishing).",
+     "note": "allthings.how labels the area Pelican Valley; ActuGaming Watson Bay."
+    },
+    "ru": {
+     "title": "Wetman Bay Carcass",
+     "where": "Туша странного существа посреди южного пляжа среднего острова в центре Wetman Bay",
+     "how": "Доплыть на лодке и сканировать тушу. WAiNK доступен с главы 1 (после Gone Fishing).",
+     "note": "allthings.how подписывает район как Pelican Valley, ActuGaming — как Watson Bay."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "allthings.how",
+     "url": "https://allthings.how/?p=371828"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-vibrant-pond",
+   "layer": "waink",
+   "county": "mariana",
+   "area": "cottonmouth-lake",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 32,
+   "text": {
+    "en": {
+     "title": "Vibrant Pond",
+     "where": "Pond full of dead fish at a road junction south of Cottonmouth Lake (Gfinity and TheClick: the southernmost Gullet Marsh island)",
+     "how": "Scan the advisory sign at the water's edge, not the pond itself. WAiNK works from Chapter 1 (after Gone Fishing).",
+     "note": "Area names differ: PowerPyx and ActuGaming say Cottonmouth Lake, Gfinity and TheClick Gullet Marsh, allthings.how Shoeless Keys."
+    },
+    "ru": {
+     "title": "Vibrant Pond",
+     "where": "Пруд с мёртвой рыбой у развилки дорог к югу от Cottonmouth Lake (по Gfinity и TheClick — самый южный остров Gullet Marsh)",
+     "how": "Сканировать предупреждающую табличку у кромки воды, а не сам пруд. WAiNK доступен с главы 1 (после Gone Fishing).",
+     "note": "Названия района расходятся: PowerPyx и ActuGaming — Cottonmouth Lake, Gfinity и TheClick — Gullet Marsh, allthings.how — Shoeless Keys."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "allthings.how",
+     "url": "https://allthings.how/?p=371828"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-unidentified-animal-pen-uap",
+   "layer": "waink",
+   "county": "mariana",
+   "area": "watson-bay",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 33,
+   "text": {
+    "en": {
+     "title": "Unidentified Animal Pen (UAP)",
+     "where": "UFO-shaped animal shed in the back garden of a light-blue house on Kingston Rd, north Watson Bay",
+     "how": "Walk into the back garden and scan the pen. WAiNK works from Chapter 1 (after Gone Fishing).",
+     "note": ""
+    },
+    "ru": {
+     "title": "Unidentified Animal Pen (UAP)",
+     "where": "Сарай для животных в форме НЛО во дворе голубого дома на Kingston Rd, север Watson Bay",
+     "how": "Зайти во двор за домом и сканировать сарай. WAiNK доступен с главы 1 (после Gone Fishing).",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-halloween-house",
+   "layer": "waink",
+   "county": "mariana",
+   "area": "capri",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 13,
+   "text": {
+    "en": {
+     "title": "Halloween House",
+     "where": "House fully decorated for Halloween in central Capri, near Tortoise Lake",
+     "how": "Scan the house from the street.",
+     "note": "ActuGaming's heading says South Kelly County; PowerPyx and TheClick put Capri in Mariana County."
+    },
+    "ru": {
+     "title": "Halloween House",
+     "where": "Дом, полностью украшенный к Хеллоуину, в центре Capri, рядом с Tortoise Lake",
+     "how": "Сканировать дом с улицы.",
+     "note": "В заголовке ActuGaming указан South Kelly County; PowerPyx и TheClick относят Capri к Mariana County."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-sculpture-the-wonder-whale",
+   "layer": "waink",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "sculpture",
+   "set": "Sculptures",
+   "order": 21,
+   "text": {
+    "en": {
+     "title": "The Wonder Whale",
+     "where": "Big whale statue at Sunbelt Hwy and Lemon St, in front of The Wonder Whale shop, southern Key Lento",
+     "how": "Scan the whale. WAiNK works from Chapter 1 (after Gone Fishing).",
+     "note": ""
+    },
+    "ru": {
+     "title": "The Wonder Whale",
+     "where": "Большая статуя кита на углу Sunbelt Hwy и Lemon St, перед магазином The Wonder Whale, юг Key Lento",
+     "how": "Сканировать кита. WAiNK доступен с главы 1 (после Gone Fishing).",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134783"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834142"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-sculpture-fatal-incursion-plaque",
+   "layer": "waink",
+   "county": "mariana",
+   "area": "key-lento",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "sculpture",
+   "set": "Sculptures",
+   "order": 6,
+   "text": {
+    "en": {
+     "title": "Fatal Incursion Plaque",
+     "where": "Memorial statues and plaques at a roadside lay-by on the south-west shore of Key Lento, west of Barnacle Beauties, just before the bridge",
+     "how": "Scan the statues next to the plaques; reading the plaque is optional. WAiNK works from Chapter 1 (after Gone Fishing).",
+     "note": "allthings.how labels the area Maroon Key. The memorial is for the band Fatal Incursion (xboxplay.games)."
+    },
+    "ru": {
+     "title": "Fatal Incursion Plaque",
+     "where": "Памятные статуи и таблички на придорожной площадке на юго-западном берегу Key Lento, к западу от Barnacle Beauties, прямо перед мостом",
+     "how": "Сканировать статуи рядом с табличками; читать табличку не обязательно. WAiNK доступен с главы 1 (после Gone Fishing).",
+     "note": "allthings.how подписывает район как Maroon Key. Мемориал посвящён группе Fatal Incursion (xboxplay.games)."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134783"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834142"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "allthings.how",
+     "url": "https://allthings.how/?p=371828"
+    },
+    {
+     "name": "xboxplay.games",
+     "url": "https://xboxplay.games/gta-6/gta-6-fatal-incursion-memorial-sculptures-location-77609"
+    }
+   ]
+  },
+  {
+   "id": "wnk-sculpture-triangler-sculpture",
+   "layer": "waink",
+   "county": "mariana",
+   "area": "corsair-key",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "sculpture",
+   "set": "Sculptures",
+   "order": 7,
+   "text": {
+    "en": {
+     "title": "Triangler Sculpture",
+     "where": "Marlin sculpture standing in shallow water off a car park on south Corsair Key, by the road bridge, north-east of Key Lento",
+     "how": "Scan it from the car park or the shore. WAiNK works from Chapter 1 (after Gone Fishing).",
+     "note": ""
+    },
+    "ru": {
+     "title": "Triangler Sculpture",
+     "where": "Скульптура марлина на мелководье у парковки на юге Corsair Key, возле автомобильного моста, к северо-востоку от Key Lento",
+     "how": "Сканировать с парковки или с берега. WAiNK доступен с главы 1 (после Gone Fishing).",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134783"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834142"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "allthings.how",
+     "url": "https://allthings.how/?p=371828"
+    }
+   ]
+  },
+  {
+   "id": "wnk-sculpture-grassrivers-visitor-center-statue",
+   "layer": "waink",
+   "county": "mariana",
+   "area": "shoreless-keys",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": 1,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "sculpture",
+   "set": "Sculptures",
+   "order": 4,
+   "text": {
+    "en": {
+     "title": "Grassrivers Visitor Center Statue",
+     "where": "Animal statue in the median of Old Fort Rd, opposite the Grassrivers Visitor Center in the Shoeless Keys",
+     "how": "Scan the statue; a late Chapter 1 mission takes you here (ActuGaming). WAiNK works from Chapter 1 (after Gone Fishing).",
+     "note": "Gfinity spells it 'Status'."
+    },
+    "ru": {
+     "title": "Grassrivers Visitor Center Statue",
+     "where": "Статуя животного на разделительной полосе Old Fort Rd напротив визит-центра Грассриверс, Shoeless Keys",
+     "how": "Сканировать статую; сюда приводит одна из последних миссий главы 1 (ActuGaming). WAiNK доступен с главы 1 (после Gone Fishing).",
+     "note": "У Gfinity название написано как «Status»."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134783"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834142"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "allthings.how",
+     "url": "https://allthings.how/?p=371828"
+    }
+   ]
+  },
+  {
+   "id": "wnk-sculpture-the-grand-turkey-of-capri",
+   "layer": "waink",
+   "county": "mariana",
+   "area": "capri",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "sculpture",
+   "set": "Sculptures",
+   "order": 18,
+   "text": {
+    "en": {
+     "title": "The Grand Turkey of Capri",
+     "where": "Turkey statue in the waterfront park by the small lake, eastern Capri",
+     "how": "Scan the statue.",
+     "note": ""
+    },
+    "ru": {
+     "title": "The Grand Turkey of Capri",
+     "where": "Статуя индейки в парке у воды возле небольшого озера, восток Capri",
+     "how": "Сканировать статую.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134783"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834142"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-peewees-billboard-mariana-county",
+   "layer": "waink",
+   "county": "mariana",
+   "area": "grassrivers",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "peewees-billboard",
+   "set": "Peewees Billboards",
+   "order": null,
+   "text": {
+    "en": {
+     "title": "Mariana County Billboard",
+     "where": "Billboard in the median of US-82 where Grassrivers meets North Mariana County, by Richardson Hunting Supplies",
+     "how": "Scan the west face. Mr Enigma's sponsored Snapmatic post starts the Chicken Challenge; the Peewees tile appears in Collections after your first billboard.",
+     "note": "Push Square (quoted by The Droid Guy) puts it west of the gun shop, PowerPyx east. Insider Gaming: on a bend opposite the Watson Bay VCI Airport sign. allthings.how labels it Big Pine."
+    },
+    "ru": {
+     "title": "Mariana County Billboard",
+     "where": "Билборд на разделительной полосе US-82 на границе Грассриверс и North Mariana County, у магазина Richardson Hunting Supplies",
+     "how": "Сканировать западную сторону. Спонсорский пост Mr Enigma в Snapmatic запускает Chicken Challenge; плитка Peewees появляется в коллекциях после первого билборда.",
+     "note": "Push Square (по The Droid Guy) ставит его западнее оружейного магазина, PowerPyx — восточнее. Insider Gaming: на повороте напротив указателя Watson Bay VCI Airport. allthings.how подписывает место как Big Pine."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "games.gg",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/all-peewees-billboard-locations-gta-6/"
+    },
+    {
+     "name": "Insider Gaming",
+     "url": "https://insider-gaming.com/peewees-billboards-gta-6/"
+    },
+    {
+     "name": "The Droid Guy",
+     "url": "https://thedroidguy.com/gta-6-peewees-billboards-locations-1303742"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "allthings.how",
+     "url": "https://allthings.how/?p=371828"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-old-goliath",
+   "layer": "waink",
+   "county": "kelly",
+   "area": "ambrosia",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 1,
+   "text": {
+    "en": {
+     "title": "Old Goliath",
+     "where": "Enormous old tree at the Magnolia Rd / Sycamore Ave junction, north-west Ambrosia",
+     "how": "Scan the tree from the junction.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Old Goliath",
+     "where": "Огромное старое дерево на перекрёстке Magnolia Rd и Sycamore Ave, северо-запад Амброзии",
+     "how": "Сканировать дерево с перекрёстка.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-vice-city-sign",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "west-vice-dale-county",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 2,
+   "text": {
+    "en": {
+     "title": "Vice City Sign",
+     "where": "Giant Vice City lettering between Three Toe Lake and the VCIA airport, west of the city",
+     "how": "Scan the sign from the ground in front of it.",
+     "note": "allthings.how labels the area Breakwater Quarry."
+    },
+    "ru": {
+     "title": "Vice City Sign",
+     "where": "Гигантская надпись Vice City между Three Toe Lake и аэропортом VCIA, к западу от Вайс-Сити",
+     "how": "Сканировать надпись с земли перед ней.",
+     "note": "allthings.how подписывает район как Breakwater Quarry."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "allthings.how",
+     "url": "https://allthings.how/?p=371828"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-bonanza-giant",
+   "layer": "waink",
+   "county": "lummox",
+   "area": "bonanza",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 3,
+   "text": {
+    "en": {
+     "title": "Bonanza Giant",
+     "where": "Tall wooden figure on a wooded hill in southern Bonanza; a nearby road runs through a tunnel",
+     "how": "Go in daylight (ActuGaming: hard to see at night) and scan the statue.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Bonanza Giant",
+     "where": "Высокая деревянная фигура на лесистом холме на юге Bonanza; рядом дорога уходит в тоннель",
+     "how": "Идти днём (по ActuGaming, ночью её плохо видно) и сканировать статую.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-lawton-co-paper-mill",
+   "layer": "waink",
+   "county": "lummox",
+   "area": "moreau",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 5,
+   "text": {
+    "en": {
+     "title": "Lawton Co. Paper Mill",
+     "where": "Ruins of the old paper mill by the river, south-west Moreau",
+     "how": "Scan the mill ruins.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Lawton Co. Paper Mill",
+     "where": "Руины старой бумажной фабрики у реки, юго-запад Moreau",
+     "how": "Сканировать руины фабрики.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-farmer-scrumpys-apple-orchard",
+   "layer": "waink",
+   "county": "kelly",
+   "area": "manifest-canyon",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 6,
+   "text": {
+    "en": {
+     "title": "Farmer Scrumpy's Apple Orchard",
+     "where": "Large barn on a hilltop inside an apple orchard, north of Port Gellhorn",
+     "how": "Scan the barn in the middle of the orchard.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Farmer Scrumpy's Apple Orchard",
+     "where": "Большой амбар на вершине холма посреди яблоневого сада, к северу от Порт-Геллхорна",
+     "how": "Сканировать амбар в центре сада.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-iaas-friends-of-freedom",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "downtown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 7,
+   "text": {
+    "en": {
+     "title": "IAA's Friends of Freedom",
+     "where": "Dedication wall beside rows of country names in a small park in central Downtown, south of Sahara Arena",
+     "how": "Scan the inscription on the wall; its lit antenna makes it easy to spot at night.",
+     "note": "ActuGaming labels the area Panos Plaza."
+    },
+    "ru": {
+     "title": "IAA's Friends of Freedom",
+     "where": "Стена с посвящением рядом с рядами названий стран в маленьком парке в центре Downtown, южнее Sahara Arena",
+     "how": "Сканировать надпись на стене; ночью место выдаёт светящаяся антенна.",
+     "note": "ActuGaming подписывает район как Panos Plaza."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-unidentified-building",
+   "layer": "waink",
+   "county": "leonard",
+   "area": "little-hardin-island",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 8,
+   "text": {
+    "en": {
+     "title": "Unidentified Building",
+     "where": "Bunker door to an underground tunnel on the north beach of the southernmost islet of the Little Hardin Island chain",
+     "how": "Reach the islet by boat and scan the door.",
+     "note": "FinalBoss calls the islet Sharktooth Island."
+    },
+    "ru": {
+     "title": "Unidentified Building",
+     "where": "Дверь бункера с подземным тоннелем на северном пляже самого южного островка цепи Little Hardin Island",
+     "how": "Доплыть на лодке и сканировать дверь.",
+     "note": "FinalBoss называет островок Sharktooth Island."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-gellhorn-fun-fair",
+   "layer": "waink",
+   "county": "kelly",
+   "area": "port-gellhorn",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 11,
+   "text": {
+    "en": {
+     "title": "Gellhorn Fun Fair",
+     "where": "Abandoned fairground in southern Port Gellhorn, across from the Kingpin bowling alley",
+     "how": "Scan the hub of the Ferris wheel. A main mission also ends here (ActuGaming).",
+     "note": ""
+    },
+    "ru": {
+     "title": "Gellhorn Fun Fair",
+     "where": "Заброшенный парк аттракционов на юге Порт-Геллхорна, напротив боулинга Kingpin",
+     "how": "Сканировать центр колеса обозрения. Здесь же заканчивается одна из сюжетных миссий (ActuGaming).",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-downtown-periscope",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "downtown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 12,
+   "text": {
+    "en": {
+     "title": "Downtown Periscope",
+     "where": "Tall lookout tower in the park at Mariner's Hwy and Catalan Blvd, south-east Downtown",
+     "how": "Stand at the bottom level by its base and aim up at the top.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Downtown Periscope",
+     "where": "Высокая смотровая башня в парке на углу Mariner's Hwy и Catalan Blvd, юго-восток Downtown",
+     "how": "Встать на нижнем уровне у основания и навести камеру на верх башни.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-st-lucia-lighthouse",
+   "layer": "waink",
+   "county": "leonard",
+   "area": "little-hardin-island",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 13,
+   "text": {
+    "en": {
+     "title": "St. Lucia Lighthouse",
+     "where": "Lighthouse at the northern tip of Little Hardin Island",
+     "how": "Scan the sign at the foot of the lighthouse, not the tower.",
+     "note": ""
+    },
+    "ru": {
+     "title": "St. Lucia Lighthouse",
+     "where": "Маяк на северной оконечности Little Hardin Island",
+     "how": "Сканировать табличку у подножия маяка, а не саму башню.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-sky-ride",
+   "layer": "waink",
+   "county": "kelly",
+   "area": "emerald-springs",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 14,
+   "text": {
+    "en": {
+     "title": "Sky Ride",
+     "where": "Tall pink-and-white ride in the riverside park in the middle of Emerald Springs",
+     "how": "Aim at the top of the ride.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Sky Ride",
+     "where": "Высокий розово-белый аттракцион в парке у реки в центре Emerald Springs",
+     "how": "Навести камеру на верхушку аттракциона.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-outlaws-cabin",
+   "layer": "waink",
+   "county": "lummox",
+   "area": "moreau",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 16,
+   "text": {
+    "en": {
+     "title": "Outlaw's Cabin",
+     "where": "Collapsing cabin on a steep side track off Rockledge Rd in the hills of Moreau",
+     "how": "Scan the cabin; a plaque nearby names its former owners.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Outlaw's Cabin",
+     "where": "Разваливающаяся хижина на крутой боковой дороге от Rockledge Rd в горах Moreau",
+     "how": "Сканировать хижину; рядом табличка с именами бывших хозяев.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-kalaga-lookout",
+   "layer": "waink",
+   "county": "lummox",
+   "area": "mount-kalaga",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 18,
+   "text": {
+    "en": {
+     "title": "Kalaga Lookout",
+     "where": "Graffiti-covered rock below a ledge among old ruins at a cliff edge, Mount Kalaga National Park",
+     "how": "Climb down the ledge and scan the painted rock.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Kalaga Lookout",
+     "where": "Скала с граффити под уступом среди старых руин на краю обрыва, Mount Kalaga National Park",
+     "how": "Спуститься с уступа и сканировать разрисованную скалу.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-grayson-cairns",
+   "layer": "waink",
+   "county": "lummox",
+   "area": "mount-kalaga",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 19,
+   "text": {
+    "en": {
+     "title": "Grayson Cairns",
+     "where": "Stack of stones on a hilltop ringed by four side roads, a little south of Kalaga Lookout",
+     "how": "Scan the stone stack.",
+     "note": "allthings.how labels the area Grayson."
+    },
+    "ru": {
+     "title": "Grayson Cairns",
+     "where": "Пирамида из камней на вершине холма между четырьмя боковыми дорогами, чуть южнее Kalaga Lookout",
+     "how": "Сканировать пирамиду камней.",
+     "note": "allthings.how подписывает район как Grayson."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "allthings.how",
+     "url": "https://allthings.how/?p=371828"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-hoffman-observatory",
+   "layer": "waink",
+   "county": "kelly",
+   "area": "north-kelly-county",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 20,
+   "text": {
+    "en": {
+     "title": "Hoffman Observatory",
+     "where": "Abandoned observatory on a hilltop along a dirt road, western North Kelly County",
+     "how": "Scan the observatory building.",
+     "note": "PowerPyx's county heading says Lummox County; Gfinity and ActuGaming place it in North Kelly County."
+    },
+    "ru": {
+     "title": "Hoffman Observatory",
+     "where": "Заброшенная обсерватория на холме у грунтовой дороги, запад North Kelly County",
+     "how": "Сканировать здание обсерватории.",
+     "note": "В заголовке PowerPyx указан Lummox County; Gfinity и ActuGaming помещают её в North Kelly County."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-dock-ring",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "downtown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 21,
+   "text": {
+    "en": {
+     "title": "Dock Ring",
+     "where": "Ferris wheel over the water at the end of the pier, east Downtown beyond Sahara Arena",
+     "how": "Walk to the base of the wheel and scan it.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Dock Ring",
+     "where": "Колесо обозрения над водой в конце пирса, восток Downtown за Sahara Arena",
+     "how": "Подойти к основанию колеса и сканировать его.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-grayson-assembly",
+   "layer": "waink",
+   "county": "lummox",
+   "area": "grayson",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 22,
+   "text": {
+    "en": {
+     "title": "Grayson Assembly",
+     "where": "Church-like Grayson Assembly hall in the middle of Grayson village",
+     "how": "Scan the front door.",
+     "note": "FinalBoss lists it among Curiosities; PowerPyx, Gfinity, ActuGaming and allthings.how count it as a Landmark."
+    },
+    "ru": {
+     "title": "Grayson Assembly",
+     "where": "Здание Grayson Assembly, похожее на церковь, в центре деревни Grayson",
+     "how": "Сканировать входную дверь.",
+     "note": "FinalBoss относит его к диковинкам; PowerPyx, Gfinity, ActuGaming и allthings.how — к достопримечательностям."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "allthings.how",
+     "url": "https://allthings.how/?p=371828"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-wild-hog-point-radar-base",
+   "layer": "waink",
+   "county": "kelly",
+   "area": "wild-hog-point",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 23,
+   "text": {
+    "en": {
+     "title": "Wild Hog Point Radar Base",
+     "where": "Radar tower at the hilltop base next to the Wild Hog Point airfield, south-west of Port Gellhorn",
+     "how": "Scan the dome on top of the tower. You also pass it during a story mission (ActuGaming).",
+     "note": ""
+    },
+    "ru": {
+     "title": "Wild Hog Point Radar Base",
+     "where": "Радарная вышка на базе на холме у аэродрома Wild Hog Point, к юго-западу от Порт-Геллхорна",
+     "how": "Сканировать купол на вершине вышки. Сюда же заезжаете по сюжету (ActuGaming).",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-howe-dairy-farms-big-udder",
+   "layer": "waink",
+   "county": "kelly",
+   "area": "emerald-springs",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 24,
+   "text": {
+    "en": {
+     "title": "Howe Dairy Farm's Big Udder",
+     "where": "Cow-print silo at Howe Dairy Farm beside CR 62, north-west Emerald Springs, east of Port Gellhorn",
+     "how": "Scan the silo.",
+     "note": "allthings.how labels the area Frogswater."
+    },
+    "ru": {
+     "title": "Howe Dairy Farm's Big Udder",
+     "where": "Силос в коровьих пятнах на ферме Howe Dairy у дороги CR 62, северо-запад Emerald Springs, к востоку от Порт-Геллхорна",
+     "how": "Сканировать силос.",
+     "note": "allthings.how подписывает район как Frogswater."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "allthings.how",
+     "url": "https://allthings.how/?p=371828"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-aqua-stadium",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "gloriana-key",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 26,
+   "text": {
+    "en": {
+     "title": "Aqua Stadium",
+     "where": "Long stadium building on the Catalan Bay shore, southern Gloriana Key",
+     "how": "Drive into the car park and scan from the foot of the stands.",
+     "note": "FinalBoss spells it Aquastadium."
+    },
+    "ru": {
+     "title": "Aqua Stadium",
+     "where": "Длинное здание стадиона на берегу Catalan Bay, юг Gloriana Key",
+     "how": "Заехать на парковку и сканировать от подножия трибун.",
+     "note": "У FinalBoss название написано слитно: Aquastadium."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-tuckers-citrus-farms-water-tower",
+   "layer": "waink",
+   "county": "kelly",
+   "area": "emerald-springs",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 27,
+   "text": {
+    "en": {
+     "title": "Tucker's Citrus Farms Water Tower",
+     "where": "Water tower among the orange groves of Tucker's Citrus Farms, north Emerald Springs",
+     "how": "Go into the farm grounds and scan the tower from there.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Tucker's Citrus Farms Water Tower",
+     "where": "Водонапорная башня среди апельсиновых рощ Tucker's Citrus Farms, север Emerald Springs",
+     "how": "Зайти на территорию фермы и сканировать башню оттуда.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-sahara-arena",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "downtown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 28,
+   "text": {
+    "en": {
+     "title": "Sahara Arena",
+     "where": "Arena on the east waterfront of Downtown",
+     "how": "Scan the Sahara Arena sign on the front of the building.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Sahara Arena",
+     "where": "Арена на восточной набережной Downtown",
+     "how": "Сканировать вывеску Sahara Arena на фасаде.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-fleeca-field",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "rockridge",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 29,
+   "text": {
+    "en": {
+     "title": "Fleeca Field",
+     "where": "Stadium in western Rockridge by the highway, north of central Vice City",
+     "how": "Scan the stadium sign at the main entrance.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Fleeca Field",
+     "where": "Стадион на западе Rockridge у шоссе, к северу от центра Вайс-Сити",
+     "how": "Сканировать вывеску стадиона у главного входа.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-tallaloko-amphitheater",
+   "layer": "waink",
+   "county": "lummox",
+   "area": "lake-tallaloko",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 30,
+   "text": {
+    "en": {
+     "title": "Tallaloko Amphitheater",
+     "where": "Ruined amphitheatre in the forest between Dawson Dam and Tallaloko, eastern Mount Kalaga National Park",
+     "how": "Scan the central building with the bell.",
+     "note": "PowerPyx: East Lummox County > Lake Tallaloko; Gfinity: eastern Mount Kalaga National Park; FinalBoss: Dawson Dam."
+    },
+    "ru": {
+     "title": "Tallaloko Amphitheater",
+     "where": "Руины амфитеатра в лесу между Dawson Dam и Tallaloko, восток Mount Kalaga National Park",
+     "how": "Сканировать центральное здание с колоколом.",
+     "note": "PowerPyx: East Lummox County > Lake Tallaloko; Gfinity: восток Mount Kalaga National Park; FinalBoss: Dawson Dam."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-landmark-courtland-park-stadium",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "catalan-key",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "landmark",
+   "set": "Landmarks",
+   "order": 31,
+   "text": {
+    "en": {
+     "title": "Courtland Park Stadium",
+     "where": "Stadium in the middle of the main Catalan Key island, south of Vice City",
+     "how": "Scan the sign in front of the stadium.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Courtland Park Stadium",
+     "where": "Стадион в середине главного острова Catalan Key, к югу от Вайс-Сити",
+     "how": "Сканировать вывеску перед стадионом.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=835231"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-hovercraft-crash",
+   "layer": "waink",
+   "county": "kelly",
+   "area": "sandbars",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 1,
+   "text": {
+    "en": {
+     "title": "Hovercraft Crash",
+     "where": "Wrecked hovercraft on the north side of the southern Sandbars island, on the Gulf of Leonida at the far west",
+     "how": "Boat only: land on the beach and scan the wreck.",
+     "note": "allthings.how labels the area Crude Islands."
+    },
+    "ru": {
+     "title": "Hovercraft Crash",
+     "where": "Разбитое судно на воздушной подушке на северной стороне южного острова Sandbars, Gulf of Leonida, крайний запад карты",
+     "how": "Только на лодке: высадиться на пляж и сканировать обломки.",
+     "note": "allthings.how подписывает район как Crude Islands."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "allthings.how",
+     "url": "https://allthings.how/?p=371828"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-wreck-of-the-meerwunder",
+   "layer": "waink",
+   "county": "lummox",
+   "area": "featherstone-islands",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 2,
+   "text": {
+    "en": {
+     "title": "Wreck of the Meerwunder",
+     "where": "Capsized cargo ship stranded on small islands in the central Featherstone Islands, north near Bonanza",
+     "how": "Go by boat and scan the hull. The C0-B8 pieces are on nearby islets.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Wreck of the Meerwunder",
+     "where": "Перевёрнутый грузовой корабль на мели у маленьких островов в центре Featherstone Islands, на севере у Bonanza",
+     "how": "Доплыть на лодке и сканировать корпус. Обломки C0-B8 лежат на соседних островках.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-anti-sugar-residence",
+   "layer": "waink",
+   "county": "kelly",
+   "area": "ambrosia",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 3,
+   "text": {
+    "en": {
+     "title": "Anti Sugar Residence",
+     "where": "Lone house in the middle of a construction site just west of Ambrosia",
+     "how": "Scan the house.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Anti Sugar Residence",
+     "where": "Одинокий дом посреди стройплощадки чуть западнее Амброзии",
+     "how": "Сканировать дом.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-camp-moonflower",
+   "layer": "waink",
+   "county": "kelly",
+   "area": "emerald-springs",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 5,
+   "text": {
+    "en": {
+     "title": "Camp Moonflower",
+     "where": "Entrance of a naturist camp on Emerald Springs Dr, between Emerald Springs and Buckskin Swamp near the Emerald River",
+     "how": "Scan the Camp Moonflower sign.",
+     "note": "allthings.how labels the area Buckskin Swamp; PowerPyx's heading says Emerald River."
+    },
+    "ru": {
+     "title": "Camp Moonflower",
+     "where": "Вход в лагерь натуристов на Emerald Springs Dr, между Emerald Springs и Buckskin Swamp, у реки Emerald River",
+     "how": "Сканировать вывеску Camp Moonflower.",
+     "note": "allthings.how подписывает район как Buckskin Swamp; у PowerPyx в заголовке — Emerald River."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "allthings.how",
+     "url": "https://allthings.how/?p=371828"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-fossilized-prints",
+   "layer": "waink",
+   "county": "lummox",
+   "area": "moreau",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 7,
+   "text": {
+    "en": {
+     "title": "Fossilized Prints",
+     "where": "Footprints set in rock in a river valley under a bridge, south-west of Moreau",
+     "how": "Search the rocks along the riverbank and scan the prints.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Fossilized Prints",
+     "where": "Следы, застывшие в камне, в речной долине под мостом, к юго-западу от Moreau",
+     "how": "Осмотреть камни вдоль берега и сканировать следы.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-fairy-lane",
+   "layer": "waink",
+   "county": "lummox",
+   "area": "south-west-lummox-county",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 9,
+   "text": {
+    "en": {
+     "title": "Fairy Lane",
+     "where": "Forest path near a road south-east of Grayson, with little fairy houses fixed to the trees; an arch marks each end",
+     "how": "Halfway between the two arches, scan the red fairy house with its doors open.",
+     "note": "allthings.how labels the area Grayson."
+    },
+    "ru": {
+     "title": "Fairy Lane",
+     "where": "Лесная тропа у дороги к юго-востоку от Grayson, на деревьях висят домики фей; концы тропы отмечены арками",
+     "how": "На полпути между арками сканировать красный домик фей с открытыми дверцами.",
+     "note": "allthings.how подписывает район как Grayson."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "allthings.how",
+     "url": "https://allthings.how/?p=371828"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-mermaid-display",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "catalan-key",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 10,
+   "text": {
+    "en": {
+     "title": "Mermaid Display",
+     "where": "Back room of a warehouse in the Oceanarium loading area by the Catalan Key docks",
+     "how": "Get into the warehouse, go through the plastic strip curtain and scan the mermaid and the 'humanatee' in the tank.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Mermaid Display",
+     "where": "Задняя комната склада в зоне погрузки Oceanarium у доков Catalan Key",
+     "how": "Проникнуть на склад, пройти за пластиковую штору и сканировать русалку и «человеко-ламантина» в аквариуме.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-imperial-spanish-ruins",
+   "layer": "waink",
+   "county": "lummox",
+   "area": "mount-kalaga",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 11,
+   "text": {
+    "en": {
+     "title": "Imperial Spanish Ruins",
+     "where": "Ruined tower in western Mount Kalaga National Park, between Moreau and North Kelly County; hikers walk the paths",
+     "how": "Step inside the base of the tower and aim up at its top.",
+     "note": "PowerPyx files it under Moreau."
+    },
+    "ru": {
+     "title": "Imperial Spanish Ruins",
+     "where": "Разрушенная башня на западе Mount Kalaga National Park, между Moreau и North Kelly County; по тропам ходят туристы",
+     "how": "Зайти внутрь основания башни и навести камеру на её верх.",
+     "note": "PowerPyx относит её к Moreau."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-intriguing-substance",
+   "layer": "waink",
+   "county": "lummox",
+   "area": "lake-tallaloko",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 12,
+   "text": {
+    "en": {
+     "title": "Intriguing Substance",
+     "where": "Green ooze leaking from a wall under the steps down to a sewer access, southern East Lummox County by Lake Tallaloko",
+     "how": "Look under the staircase and scan the ooze.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Intriguing Substance",
+     "where": "Зелёная слизь, сочащаяся из стены под лестницей к люку канализации, юг East Lummox County у Lake Tallaloko",
+     "how": "Заглянуть под лестницу и сканировать слизь.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-dino-golf",
+   "layer": "waink",
+   "county": "kelly",
+   "area": "frogswater",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 15,
+   "text": {
+    "en": {
+     "title": "Dino Golf",
+     "where": "Abandoned Dino Adventure Golf at a road junction in southern Frogswater, east of Port Gellhorn",
+     "how": "Scan the entrance sign. The course can also be played (ActuGaming).",
+     "note": ""
+    },
+    "ru": {
+     "title": "Dino Golf",
+     "where": "Заброшенный мини-гольф Dino Adventure Golf у развилки на юге Frogswater, к востоку от Порт-Геллхорна",
+     "how": "Сканировать вывеску у входа. Поле можно и пройти (ActuGaming).",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-deserted-home",
+   "layer": "waink",
+   "county": "kelly",
+   "area": "emerald-springs",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 17,
+   "text": {
+    "en": {
+     "title": "Deserted Home",
+     "where": "Leaf-covered abandoned house by the swamp in the woods of south-west Emerald Springs, not far from Camp Moonflower",
+     "how": "Scan the house.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Deserted Home",
+     "where": "Заброшенный дом, засыпанный листьями, у болота в лесу на юго-западе Emerald Springs, недалеко от Camp Moonflower",
+     "how": "Сканировать дом.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-lovers-lookout",
+   "layer": "waink",
+   "county": "lummox",
+   "area": "mount-kalaga",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 18,
+   "text": {
+    "en": {
+     "title": "Lovers Lookout",
+     "where": "Wooden arch at a forest cliff edge beside a road, south-west Mount Kalaga National Park",
+     "how": "Scan the arch.",
+     "note": "allthings.how labels the area Manifest Canyon."
+    },
+    "ru": {
+     "title": "Lovers Lookout",
+     "where": "Деревянная арка на краю обрыва в лесу у дороги, юго-запад Mount Kalaga National Park",
+     "how": "Сканировать арку.",
+     "note": "allthings.how подписывает район как Manifest Canyon."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "allthings.how",
+     "url": "https://allthings.how/?p=371828"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-pet-cemetery",
+   "layer": "waink",
+   "county": "lummox",
+   "area": "grayson",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 19,
+   "text": {
+    "en": {
+     "title": "Pet Cemetery",
+     "where": "Small pet cemetery beside SR-73 south of Grayson, among burnt trees",
+     "how": "Scan the gravestones.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Pet Cemetery",
+     "where": "Маленькое кладбище домашних животных у SR-73 к югу от Grayson, среди обгоревших деревьев",
+     "how": "Сканировать надгробия.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-promotional-sand-vehicles",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 21,
+   "text": {
+    "en": {
+     "title": "Promotional Sand Vehicles",
+     "where": "Cars sculpted from sand on the east beach of Ocean Beach, south of Muscle Sands",
+     "how": "Scan the sand cars.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Promotional Sand Vehicles",
+     "where": "Машины из песка на восточном пляже Ocean Beach, южнее Muscle Sands",
+     "how": "Сканировать песчаные машины.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-belville-topiary",
+   "layer": "waink",
+   "county": "leonard",
+   "area": "belville",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 22,
+   "text": {
+    "en": {
+     "title": "Belville Topiary",
+     "where": "Snake-shaped hedge in the back garden of a white house on Harmony Dr, southern Belville",
+     "how": "Walk round the house into the garden and scan the hedge.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Belville Topiary",
+     "where": "Живая изгородь в форме змеи во дворе белого дома на Harmony Dr, юг Belville",
+     "how": "Обойти дом, зайти во двор и сканировать изгородь.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-c0-b8-engine",
+   "layer": "waink",
+   "county": "lummox",
+   "area": "macalister-gold-mine",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 26,
+   "text": {
+    "en": {
+     "title": "C0-B8 Engine",
+     "where": "Rocket engine buried in an impact crater on a hillside in the western mountains of Moreau, near MacAlister Gold Mine",
+     "how": "Scan the engine.",
+     "note": "One of three C0-B8 rocket pieces. The post-story Powdered Sugar cheat asks you to scan all space debris with WAiNK (PowerPyx, KeenGamer); these pieces are probably what it means, but no guide says so."
+    },
+    "ru": {
+     "title": "C0-B8 Engine",
+     "where": "Ракетный двигатель в воронке на склоне холма в западных горах Moreau, рядом с MacAlister Gold Mine",
+     "how": "Сканировать двигатель.",
+     "note": "Один из трёх обломков ракеты C0-B8. Чит Powdered Sugar (после сюжета) требует отсканировать весь космический мусор через WAiNK (PowerPyx, KeenGamer); вероятно, имеются в виду эти обломки, но прямо это нигде не сказано."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "PowerPyx (cheats)",
+     "url": "https://powerpyx.com/gta-6-all-cheats"
+    },
+    {
+     "name": "KeenGamer (cheats)",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-all-cheat-codes-for-ps5-and-xbox-and-how-to-unlock-them/"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-c0-b8-debris",
+   "layer": "waink",
+   "county": "lummox",
+   "area": "featherstone-islands",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 27,
+   "text": {
+    "en": {
+     "title": "C0-B8 Debris",
+     "where": "Rocket debris half buried in the middle of a very small Featherstone island",
+     "how": "Go by boat and scan the debris.",
+     "note": "One of three C0-B8 rocket pieces. The post-story Powdered Sugar cheat asks you to scan all space debris with WAiNK (PowerPyx, KeenGamer); these pieces are probably what it means, but no guide says so."
+    },
+    "ru": {
+     "title": "C0-B8 Debris",
+     "where": "Обломки ракеты, наполовину засыпанные, посреди очень маленького острова Featherstone",
+     "how": "Доплыть на лодке и сканировать обломки.",
+     "note": "Один из трёх обломков ракеты C0-B8. Чит Powdered Sugar (после сюжета) требует отсканировать весь космический мусор через WAiNK (PowerPyx, KeenGamer); вероятно, имеются в виду эти обломки, но прямо это нигде не сказано."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "PowerPyx (cheats)",
+     "url": "https://powerpyx.com/gta-6-all-cheats"
+    },
+    {
+     "name": "KeenGamer (cheats)",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-all-cheat-codes-for-ps5-and-xbox-and-how-to-unlock-them/"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-c0-b8-fairing",
+   "layer": "waink",
+   "county": "lummox",
+   "area": "featherstone-islands",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 28,
+   "text": {
+    "en": {
+     "title": "C0-B8 Fairing",
+     "where": "Rocket fairing stuck in the ground on the west coast of the big eastern Featherstone island, next to the C0-B8 Debris islet",
+     "how": "Go by boat and scan the fairing.",
+     "note": "One of three C0-B8 rocket pieces. The post-story Powdered Sugar cheat asks you to scan all space debris with WAiNK (PowerPyx, KeenGamer); these pieces are probably what it means, but no guide says so."
+    },
+    "ru": {
+     "title": "C0-B8 Fairing",
+     "where": "Головной обтекатель ракеты, воткнутый в землю на западном берегу большого восточного острова Featherstone, рядом с островком C0-B8 Debris",
+     "how": "Доплыть на лодке и сканировать обтекатель.",
+     "note": "Один из трёх обломков ракеты C0-B8. Чит Powdered Sugar (после сюжета) требует отсканировать весь космический мусор через WAiNK (PowerPyx, KeenGamer); вероятно, имеются в виду эти обломки, но прямо это нигде не сказано."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "PowerPyx (cheats)",
+     "url": "https://powerpyx.com/gta-6-all-cheats"
+    },
+    {
+     "name": "KeenGamer (cheats)",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-all-cheat-codes-for-ps5-and-xbox-and-how-to-unlock-them/"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-big-entrance",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "dalton-island",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 29,
+   "text": {
+    "en": {
+     "title": "Big Entrance",
+     "where": "Beneath the big gold Big Entrance artwork in the centre of Dalton Island, south-east of Vice City",
+     "how": "Take the steps down under the sculpture and scan the information plaque by the door.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Big Entrance",
+     "where": "Под большой золотой инсталляцией Big Entrance в центре Dalton Island, к юго-востоку от Вайс-Сити",
+     "how": "Спуститься по ступеням под скульптуру и сканировать информационную табличку у двери.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-spaceship-house",
+   "layer": "waink",
+   "county": "kelly",
+   "area": "ambrosia",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 31,
+   "text": {
+    "en": {
+     "title": "Spaceship House",
+     "where": "House with a lunar lander on the roof at Maple Ln and Cedar St, west Ambrosia",
+     "how": "Scan the lander on the roof.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Spaceship House",
+     "where": "Дом с лунным модулем на крыше на углу Maple Ln и Cedar St, запад Амброзии",
+     "how": "Сканировать модуль на крыше.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-curiosity-selkie-hole",
+   "layer": "waink",
+   "county": "kelly",
+   "area": "emerald-springs",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "curiosity",
+   "set": "Curiosities",
+   "order": 34,
+   "text": {
+    "en": {
+     "title": "Selkie Hole",
+     "where": "Sinkhole in western Emerald Springs, in an area full of hikers",
+     "how": "From the dock inside Selkie Hole, scan the shaft of light; no need to jump in.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Selkie Hole",
+     "where": "Карстовая воронка на западе Emerald Springs, в районе, где много туристов",
+     "how": "С мостков внутри Selkie Hole сканировать луч света; прыгать вниз не нужно.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134781"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834147"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-sculpture-leonida-snow",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "downtown",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "sculpture",
+   "set": "Sculptures",
+   "order": 1,
+   "text": {
+    "en": {
+     "title": "Leonida Snow",
+     "where": "Sculpture in the park at Mariner's Hwy and Catalan Blvd, south-east Downtown, beside Downtown Periscope",
+     "how": "Scan it from the roadside.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Leonida Snow",
+     "where": "Скульптура в парке на углу Mariner's Hwy и Catalan Blvd, юго-восток Downtown, рядом с Downtown Periscope",
+     "how": "Сканировать с обочины.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134783"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834142"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-sculpture-gimme-all-your-oil",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "decor-district",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "sculpture",
+   "set": "Sculptures",
+   "order": 2,
+   "text": {
+    "en": {
+     "title": "Gimme All Your Oil",
+     "where": "Big gun statue aimed at a painted plaza in southern Decor District, on Catalan Blvd near Blanc & Giroux",
+     "how": "Scan the gun statue.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Gimme All Your Oil",
+     "where": "Большая статуя пистолета, направленного на расписанную площадь, юг Decor District, на Catalan Blvd у Blanc & Giroux",
+     "how": "Сканировать статую пистолета.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134783"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834142"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-sculpture-flam-gummies",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "bayside",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "sculpture",
+   "set": "Sculptures",
+   "order": 3,
+   "text": {
+    "en": {
+     "title": "Flam Gummies",
+     "where": "Floating gummy-bear sculpture in Catalan Bay just off Panos Plaza, Bayside, north of the highway bridge",
+     "how": "Scan from the shore (ActuGaming) or from a stopped boat (allthings.how).",
+     "note": "PowerPyx labels the area Panos Plaza."
+    },
+    "ru": {
+     "title": "Flam Gummies",
+     "where": "Плавучая скульптура мармеладных мишек в Catalan Bay у Panos Plaza, Bayside, к северу от автомобильного моста",
+     "how": "Сканировать с берега (ActuGaming) или с остановленной лодки (allthings.how).",
+     "note": "PowerPyx подписывает район как Panos Plaza."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134783"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834142"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "allthings.how",
+     "url": "https://allthings.how/?p=371828"
+    }
+   ]
+  },
+  {
+   "id": "wnk-sculpture-junkyard-t-rex",
+   "layer": "waink",
+   "county": "lummox",
+   "area": "lake-tallaloko",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "sculpture",
+   "set": "Sculptures",
+   "order": 5,
+   "text": {
+    "en": {
+     "title": "Junkyard T-Rex",
+     "where": "Dinosaur made of hubcaps on a side road off Sassafrass Rd, north of Kalaga Reservoir, at a farm entrance",
+     "how": "Scan the T-Rex.",
+     "note": "PowerPyx: Tallaloko; Gfinity: north-east Mount Kalaga National Park; ActuGaming: East Lummox County."
+    },
+    "ru": {
+     "title": "Junkyard T-Rex",
+     "where": "Динозавр из колпаков колёс на боковой дороге от Sassafrass Rd, к северу от Kalaga Reservoir, у въезда на ферму",
+     "how": "Сканировать динозавра.",
+     "note": "PowerPyx: Tallaloko; Gfinity: северо-восток Mount Kalaga National Park; ActuGaming: East Lummox County."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134783"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834142"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-sculpture-chariot-to-valhalla",
+   "layer": "waink",
+   "county": "lummox",
+   "area": "south-west-lummox-county",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "sculpture",
+   "set": "Sculptures",
+   "order": 8,
+   "text": {
+    "en": {
+     "title": "Chariot to Valhalla",
+     "where": "Roadside memorial on Rockledge Rd near Grayson village",
+     "how": "Scan the sculpture.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Chariot to Valhalla",
+     "where": "Мемориал у дороги Rockledge Rd рядом с деревней Grayson",
+     "how": "Сканировать скульптуру.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134783"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834142"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-sculpture-monument-of-leonida",
+   "layer": "waink",
+   "county": "kelly",
+   "area": "port-gellhorn",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "sculpture",
+   "set": "Sculptures",
+   "order": 9,
+   "text": {
+    "en": {
+     "title": "Monument of Leonida",
+     "where": "Stone column at a forest cliff edge overlooking Port Gellhorn",
+     "how": "Scan the column.",
+     "note": "Gfinity and TheClick put it north of town, ActuGaming east of it."
+    },
+    "ru": {
+     "title": "Monument of Leonida",
+     "where": "Каменная колонна на краю обрыва в лесу с видом на Порт-Геллхорн",
+     "how": "Сканировать колонну.",
+     "note": "Gfinity и TheClick ставят её к северу от города, ActuGaming — к востоку."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134783"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834142"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-sculpture-mother-rushwood",
+   "layer": "waink",
+   "county": "lummox",
+   "area": "millport",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "sculpture",
+   "set": "Sculptures",
+   "order": 10,
+   "text": {
+    "en": {
+     "title": "Mother Rushwood",
+     "where": "Wooden statue at the Tallaloko Lake Rd entrance to the goods yard, north-east Millport",
+     "how": "Scan the statue.",
+     "note": "PowerPyx and TheClick place Millport in Lummox County (areas.json lists it under Leonard)."
+    },
+    "ru": {
+     "title": "Mother Rushwood",
+     "where": "Деревянная статуя у въезда на товарный двор с Tallaloko Lake Rd, северо-восток Millport",
+     "how": "Сканировать статую.",
+     "note": "PowerPyx и TheClick относят Millport к Lummox County (в areas.json он в Leonard)."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134783"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834142"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-sculpture-large-lure",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "sculpture",
+   "set": "Sculptures",
+   "order": 11,
+   "text": {
+    "en": {
+     "title": "Large Lure",
+     "where": "Oversized fishing lure in the park at the southern tip of Ocean Beach (Thompson Ave, south of Lucciano's)",
+     "how": "Scan it from the park path.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Large Lure",
+     "where": "Огромная рыболовная приманка в парке на южной оконечности Ocean Beach (Thompson Ave, южнее Lucciano's)",
+     "how": "Сканировать с дорожки парка.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134783"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834142"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-sculpture-catalan-blvd-garden",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "bayside",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "sculpture",
+   "set": "Sculptures",
+   "order": 12,
+   "text": {
+    "en": {
+     "title": "Catalan Blvd Garden",
+     "where": "Waterfront park in Bayside with several colourful sculptures",
+     "how": "Scan the hand sculpture with a bird sitting on one finger.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Catalan Blvd Garden",
+     "where": "Парк на набережной Bayside с несколькими яркими скульптурами",
+     "how": "Сканировать скульптуру руки с птицей на пальце.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134783"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834142"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-sculpture-colossus",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "peacock-bay",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "sculpture",
+   "set": "Sculptures",
+   "order": 13,
+   "text": {
+    "en": {
+     "title": "Colossus",
+     "where": "Bronze statue shaped like a growing rock on the roundabout at Marina Vista Cir and South Vice Ave, Peacock Bay",
+     "how": "Scan the statue.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Colossus",
+     "where": "Бронзовая статуя в виде растущей скалы на кольце Marina Vista Cir и South Vice Ave, Peacock Bay",
+     "how": "Сканировать статую.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134783"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834142"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-sculpture-blanco-memorial",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "salton-memorial-island",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "sculpture",
+   "set": "Sculptures",
+   "order": 14,
+   "text": {
+    "en": {
+     "title": "Blanco Memorial",
+     "where": "Memorial in the middle of Salton Memorial Island, north of Starfish Island",
+     "how": "Swim about 200 m from Starfish Island's north tip or use a boat; scan from the rocks on the south shore (allthings.how).",
+     "note": ""
+    },
+    "ru": {
+     "title": "Blanco Memorial",
+     "where": "Мемориал в центре Salton Memorial Island, к северу от Starfish Island",
+     "how": "Проплыть около 200 м от северной оконечности Starfish Island или взять лодку; сканировать с камней на южном берегу (allthings.how).",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134783"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834142"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "allthings.how",
+     "url": "https://allthings.how/?p=371828"
+    }
+   ]
+  },
+  {
+   "id": "wnk-sculpture-buckskin-swamp-totem",
+   "layer": "waink",
+   "county": "kelly",
+   "area": "buckskin-swamp",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "sculpture",
+   "set": "Sculptures",
+   "order": 15,
+   "text": {
+    "en": {
+     "title": "Buckskin Swamp Totem",
+     "where": "Totem pole on a small island at the edge of Buckskin Swamp, north of the main road, behind a plaque",
+     "how": "Scan the totem behind the sign.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Buckskin Swamp Totem",
+     "where": "Тотемный столб на маленьком острове на краю Buckskin Swamp, к северу от главной дороги, за табличкой",
+     "how": "Сканировать тотем за табличкой.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134783"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834142"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-sculpture-pixel-fountain",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "tequesta",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "sculpture",
+   "set": "Sculptures",
+   "order": 16,
+   "text": {
+    "en": {
+     "title": "Pixel Fountain",
+     "where": "Fountain built of cubes at Catalan Blvd and South Vice Ave, Tequesta, among high-rises",
+     "how": "Scan it from the plaza by the planter.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Pixel Fountain",
+     "where": "Фонтан из кубов на углу Catalan Blvd и South Vice Ave, Tequesta, среди небоскрёбов",
+     "how": "Сканировать с площади у клумбы.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134783"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834142"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-sculpture-thrillbilly-mascot",
+   "layer": "waink",
+   "county": "kelly",
+   "area": "thrillbilly-mud-club",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "sculpture",
+   "set": "Sculptures",
+   "order": 17,
+   "text": {
+    "en": {
+     "title": "Thrillbilly Mascot",
+     "where": "Figure made of tyres at the entrance of the Thrillbilly track, west of Frogswater",
+     "how": "Scan the mascot.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Thrillbilly Mascot",
+     "where": "Фигура из покрышек у въезда на трассу Thrillbilly, к западу от Frogswater",
+     "how": "Сканировать фигуру.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134783"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834142"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-sculpture-neptune-rises",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "washington-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "sculpture",
+   "set": "Sculptures",
+   "order": 19,
+   "text": {
+    "en": {
+     "title": "Neptune Rises",
+     "where": "Large Neptune sculpture on Dominoe St under the Flamingo Island causeway bridge, north Washington Beach",
+     "how": "Scan it from the red-brick plaza across the road.",
+     "note": "allthings.how labels the area Flamingo Island."
+    },
+    "ru": {
+     "title": "Neptune Rises",
+     "where": "Большая скульптура Нептуна на Dominoe St под мостом на Flamingo Island, север Washington Beach",
+     "how": "Сканировать с площади из красного кирпича через дорогу.",
+     "note": "allthings.how подписывает район как Flamingo Island."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134783"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834142"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "allthings.how",
+     "url": "https://allthings.how/?p=371828"
+    }
+   ]
+  },
+  {
+   "id": "wnk-sculpture-vice-museum-of-art-sculpture",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "washington-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "sculpture",
+   "set": "Sculptures",
+   "order": 20,
+   "text": {
+    "en": {
+     "title": "Vice Museum of Art Sculpture",
+     "where": "Stack of giant emoji faces in the round plaza beside the Vice Museum of Art, south Washington Beach near Atlantic Ave",
+     "how": "Scan the sculpture.",
+     "note": "allthings.how labels the area Oldby Island."
+    },
+    "ru": {
+     "title": "Vice Museum of Art Sculpture",
+     "where": "Стопка огромных смайликов на круглой площади у Vice Museum of Art, юг Washington Beach у Atlantic Ave",
+     "how": "Сканировать скульптуру.",
+     "note": "allthings.how подписывает район как Oldby Island."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134783"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834142"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "allthings.how",
+     "url": "https://allthings.how/?p=371828"
+    }
+   ]
+  },
+  {
+   "id": "wnk-sculpture-princess-robot-bubblegum-statue",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "washington-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "sculpture",
+   "set": "Sculptures",
+   "order": 22,
+   "text": {
+    "en": {
+     "title": "Princess Robot Bubblegum Statue",
+     "where": "Three mascot statues by the Y Hotel valet canopy and car park, south-east Washington Beach",
+     "how": "Scan the statues (allthings.how: aim at the large gold girl's head).",
+     "note": "PowerPyx spells it 'Princes'; allthings.how labels the area Oldby Island."
+    },
+    "ru": {
+     "title": "Princess Robot Bubblegum Statue",
+     "where": "Три статуи-маскота у навеса парковщиков отеля Y Hotel и парковки, юго-восток Washington Beach",
+     "how": "Сканировать статуи (allthings.how: навести на большую золотую голову девушки).",
+     "note": "У PowerPyx написано «Princes»; allthings.how подписывает район как Oldby Island."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134783"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834142"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "allthings.how",
+     "url": "https://allthings.how/?p=371828"
+    }
+   ]
+  },
+  {
+   "id": "wnk-sculpture-monument-of-leonidan-supremacy",
+   "layer": "waink",
+   "county": "kelly",
+   "area": "manifest-canyon",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "sculpture",
+   "set": "Sculptures",
+   "order": 23,
+   "text": {
+    "en": {
+     "title": "Monument of Leonidan Supremacy",
+     "where": "Monolith holding up the globe, ringed by horse statues, beside SR-73 in western Manifest Canyon, north of Port Gellhorn",
+     "how": "Scan the monument; it is visible from far away.",
+     "note": "FinalBoss and ActuGaming put it under South West Lummox County."
+    },
+    "ru": {
+     "title": "Monument of Leonidan Supremacy",
+     "where": "Монолит, держащий земной шар, в кольце статуй лошадей, у SR-73 на западе Manifest Canyon, к северу от Порт-Геллхорна",
+     "how": "Сканировать монумент; его видно издалека.",
+     "note": "FinalBoss и ActuGaming относят его к South West Lummox County."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134783"
+    },
+    {
+     "name": "ActuGaming",
+     "url": "https://www.actugaming.net/?p=834142"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-peewees-billboard-vice-dale",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "balsero",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "peewees-billboard",
+   "set": "Peewees Billboards",
+   "order": null,
+   "text": {
+    "en": {
+     "title": "Vice-Dale Billboard",
+     "where": "Billboard just south of the US-35 / US-10 ramp in west Balsero, north-west of Ron Stop'n'Snack and Randy's Leonida Auto World",
+     "how": "Scan the west face. Mr Enigma's sponsored Snapmatic post starts the Chicken Challenge; the Peewees tile appears in Collections after your first billboard.",
+     "note": ""
+    },
+    "ru": {
+     "title": "Vice-Dale Billboard",
+     "where": "Билборд чуть южнее съезда US-35 / US-10 на западе Balsero, к северо-западу от Ron Stop'n'Snack и Randy's Leonida Auto World",
+     "how": "Сканировать западную сторону. Спонсорский пост Mr Enigma в Snapmatic запускает Chicken Challenge; плитка Peewees появляется в коллекциях после первого билборда.",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "games.gg",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/all-peewees-billboard-locations-gta-6/"
+    },
+    {
+     "name": "Insider Gaming",
+     "url": "https://insider-gaming.com/peewees-billboards-gta-6/"
+    },
+    {
+     "name": "The Droid Guy",
+     "url": "https://thedroidguy.com/gta-6-peewees-billboards-locations-1303742"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    }
+   ]
+  },
+  {
+   "id": "wnk-peewees-billboard-leonard-county",
+   "layer": "waink",
+   "county": "leonard",
+   "area": "waning-sands",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "peewees-billboard",
+   "set": "Peewees Billboards",
+   "order": null,
+   "text": {
+    "en": {
+     "title": "Leonard County Billboard",
+     "where": "Billboard on the east side of SR-27, between the road and the railway, north-west Waning Sands on the east shore of Lake Leonida (north-west corner of Mount Hailes Club, just south of One-Eyed Willie's Auto Shop)",
+     "how": "Scan the north face. Mr Enigma's sponsored Snapmatic post starts the Chicken Challenge; the Peewees tile appears in Collections after your first billboard.",
+     "note": "Insider Gaming: next to a 'Citrus Stop!' sign. allthings.how labels the area Millport."
+    },
+    "ru": {
+     "title": "Leonard County Billboard",
+     "where": "Билборд на восточной стороне SR-27, между дорогой и железной дорогой, северо-запад Waning Sands на восточном берегу Lake Leonida (северо-западный угол Mount Hailes Club, чуть южнее One-Eyed Willie's Auto Shop)",
+     "how": "Сканировать северную сторону. Спонсорский пост Mr Enigma в Snapmatic запускает Chicken Challenge; плитка Peewees появляется в коллекциях после первого билборда.",
+     "note": "Insider Gaming: рядом со знаком «Citrus Stop!». allthings.how подписывает район как Millport."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "games.gg",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/all-peewees-billboard-locations-gta-6/"
+    },
+    {
+     "name": "Insider Gaming",
+     "url": "https://insider-gaming.com/peewees-billboards-gta-6/"
+    },
+    {
+     "name": "The Droid Guy",
+     "url": "https://thedroidguy.com/gta-6-peewees-billboards-locations-1303742"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "allthings.how",
+     "url": "https://allthings.how/?p=371828"
+    }
+   ]
+  },
+  {
+   "id": "wnk-peewees-billboard-lummox-county",
+   "layer": "waink",
+   "county": "lummox",
+   "area": "mount-kalaga",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "peewees-billboard",
+   "set": "Peewees Billboards",
+   "order": null,
+   "text": {
+    "en": {
+     "title": "Lummox County Billboard",
+     "where": "Billboard on the west side of US-628 south-east of Grayson, where South West Lummox County meets Mount Kalaga National Park",
+     "how": "Scan the north face; trees can hide it when driving past. Mr Enigma's sponsored Snapmatic post starts the Chicken Challenge; the Peewees tile appears in Collections after your first billboard.",
+     "note": "allthings.how labels the area Grayson."
+    },
+    "ru": {
+     "title": "Lummox County Billboard",
+     "where": "Билборд на западной стороне US-628 к юго-востоку от Grayson, на стыке South West Lummox County и Mount Kalaga National Park",
+     "how": "Сканировать северную сторону; с дороги его могут закрывать деревья. Спонсорский пост Mr Enigma в Snapmatic запускает Chicken Challenge; плитка Peewees появляется в коллекциях после первого билборда.",
+     "note": "allthings.how подписывает район как Grayson."
+    }
+   },
+   "src": [
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/"
+    },
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "games.gg",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/all-peewees-billboard-locations-gta-6/"
+    },
+    {
+     "name": "Insider Gaming",
+     "url": "https://insider-gaming.com/peewees-billboards-gta-6/"
+    },
+    {
+     "name": "The Droid Guy",
+     "url": "https://thedroidguy.com/gta-6-peewees-billboards-locations-1303742"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "allthings.how",
+     "url": "https://allthings.how/?p=371828"
+    }
+   ]
+  },
+  {
+   "id": "wnk-no-flusher-tag-maritime-court-apartments",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "no-flusher-tag",
+   "set": "No Flusher Tags",
+   "order": null,
+   "text": {
+    "en": {
+     "title": "Tag: Maritime Court Luxury Apartments",
+     "where": "Sidewalk at the dead-end off Harborside Ave by the apartment entrance, north-west Ocean Beach",
+     "how": "Scan the chalk mark on the ground. Go on foot and look down for the pale blue chalk toilet symbol. The tag tile appears after your first find and only shows a count; any 10 tags start the No Flushers quest (free Truffade Thrax).",
+     "note": ""
+    },
+    "ru": {
+     "title": "Метка: Maritime Court Luxury Apartments",
+     "where": "Тротуар в тупике у Harborside Ave у входа в жилой комплекс, северо-запад Ocean Beach",
+     "how": "Сканировать меловую метку на земле. Идти пешком и смотреть под ноги: бледно-голубой меловой значок унитаза. Плитка меток появляется после первой находки и показывает только счётчик; любые 10 меток запускают квест No Flushers (бесплатный Truffade Thrax).",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134797"
+    },
+    {
+     "name": "Hold To Reset",
+     "url": "https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+    }
+   ]
+  },
+  {
+   "id": "wnk-no-flusher-tag-portside-lane",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "no-flusher-tag",
+   "set": "No Flusher Tags",
+   "order": null,
+   "text": {
+    "en": {
+     "title": "Tag: Portside Lane",
+     "where": "On the road itself where Portside Ln curves round a blue-and-white apartment block, west Ocean Beach",
+     "how": "Scan the chalk mark on the ground. Go on foot and look down for the pale blue chalk toilet symbol. The tag tile appears after your first find and only shows a count; any 10 tags start the No Flushers quest (free Truffade Thrax).",
+     "note": ""
+    },
+    "ru": {
+     "title": "Метка: Portside Lane",
+     "where": "Прямо на дороге, где Portside Ln огибает бело-синий жилой дом, запад Ocean Beach",
+     "how": "Сканировать меловую метку на земле. Идти пешком и смотреть под ноги: бледно-голубой меловой значок унитаза. Плитка меток появляется после первой находки и показывает только счётчик; любые 10 меток запускают квест No Flushers (бесплатный Truffade Thrax).",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134797"
+    },
+    {
+     "name": "Hold To Reset",
+     "url": "https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+    }
+   ]
+  },
+  {
+   "id": "wnk-no-flusher-tag-the-banana-hole",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "no-flusher-tag",
+   "set": "No Flusher Tags",
+   "order": null,
+   "text": {
+    "en": {
+     "title": "Tag: The Banana Hole",
+     "where": "Sidewalk just east of the bar entrance at Shore Dr and Huevo St, east Ocean Beach",
+     "how": "Scan the chalk mark on the ground. Go on foot and look down for the pale blue chalk toilet symbol. The tag tile appears after your first find and only shows a count; any 10 tags start the No Flushers quest (free Truffade Thrax).",
+     "note": ""
+    },
+    "ru": {
+     "title": "Метка: The Banana Hole",
+     "where": "Тротуар чуть восточнее входа в бар на углу Shore Dr и Huevo St, восток Ocean Beach",
+     "how": "Сканировать меловую метку на земле. Идти пешком и смотреть под ноги: бледно-голубой меловой значок унитаза. Плитка меток появляется после первой находки и показывает только счётчик; любые 10 меток запускают квест No Flushers (бесплатный Truffade Thrax).",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134797"
+    },
+    {
+     "name": "Hold To Reset",
+     "url": "https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+    }
+   ]
+  },
+  {
+   "id": "wnk-no-flusher-tag-fuji-kitchen",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "no-flusher-tag",
+   "set": "No Flusher Tags",
+   "order": null,
+   "text": {
+    "en": {
+     "title": "Tag: Fuji Kitchen",
+     "where": "Sidewalk next to the restaurant at D St and Atlantic Ave, north Ocean Beach",
+     "how": "Scan the chalk mark on the ground. Go on foot and look down for the pale blue chalk toilet symbol. The tag tile appears after your first find and only shows a count; any 10 tags start the No Flushers quest (free Truffade Thrax).",
+     "note": ""
+    },
+    "ru": {
+     "title": "Метка: Fuji Kitchen",
+     "where": "Тротуар у ресторана на углу D St и Atlantic Ave, север Ocean Beach",
+     "how": "Сканировать меловую метку на земле. Идти пешком и смотреть под ноги: бледно-голубой меловой значок унитаза. Плитка меток появляется после первой находки и показывает только счётчик; любые 10 меток запускают квест No Flushers (бесплатный Truffade Thrax).",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134797"
+    },
+    {
+     "name": "Hold To Reset",
+     "url": "https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+    }
+   ]
+  },
+  {
+   "id": "wnk-no-flusher-tag-positano-towers",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "no-flusher-tag",
+   "set": "No Flusher Tags",
+   "order": null,
+   "text": {
+    "en": {
+     "title": "Tag: Positano Towers",
+     "where": "Pavement in front of the towers on Shore Dr, by the planters and scooters, south Ocean Beach; easier to see at night",
+     "how": "Scan the chalk mark on the ground. Go on foot and look down for the pale blue chalk toilet symbol. The tag tile appears after your first find and only shows a count; any 10 tags start the No Flushers quest (free Truffade Thrax).",
+     "note": ""
+    },
+    "ru": {
+     "title": "Метка: Positano Towers",
+     "where": "Тротуар перед башнями на Shore Dr у клумб и самокатов, юг Ocean Beach; ночью заметнее",
+     "how": "Сканировать меловую метку на земле. Идти пешком и смотреть под ноги: бледно-голубой меловой значок унитаза. Плитка меток появляется после первой находки и показывает только счётчик; любые 10 меток запускают квест No Flushers (бесплатный Truffade Thrax).",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134797"
+    },
+    {
+     "name": "Hold To Reset",
+     "url": "https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+    }
+   ]
+  },
+  {
+   "id": "wnk-no-flusher-tag-luxx-artemis-heights",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "no-flusher-tag",
+   "set": "No Flusher Tags",
+   "order": null,
+   "text": {
+    "en": {
+     "title": "Tag: Luxx Artemis Heights",
+     "where": "Around a manhole on the pink sidewalk at Koko Blvd and Admiral Causeway, south-west Ocean Beach",
+     "how": "Scan the chalk mark on the ground. Go on foot and look down for the pale blue chalk toilet symbol. The tag tile appears after your first find and only shows a count; any 10 tags start the No Flushers quest (free Truffade Thrax).",
+     "note": "FinalBoss spells the street Cocoa Blvd."
+    },
+    "ru": {
+     "title": "Метка: Luxx Artemis Heights",
+     "where": "Вокруг люка на розовом тротуаре на углу Koko Blvd и Admiral Causeway, юго-запад Ocean Beach",
+     "how": "Сканировать меловую метку на земле. Идти пешком и смотреть под ноги: бледно-голубой меловой значок унитаза. Плитка меток появляется после первой находки и показывает только счётчик; любые 10 меток запускают квест No Flushers (бесплатный Truffade Thrax).",
+     "note": "У FinalBoss улица названа Cocoa Blvd."
+    }
+   },
+   "src": [
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134797"
+    },
+    {
+     "name": "Hold To Reset",
+     "url": "https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+    }
+   ]
+  },
+  {
+   "id": "wnk-no-flusher-tag-hathaway-apartments",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "no-flusher-tag",
+   "set": "No Flusher Tags",
+   "order": null,
+   "text": {
+    "en": {
+     "title": "Tag: Hathaway Apartments",
+     "where": "Sidewalk by the building at Seaview Blvd and Shore Dr, near the parked bikes; the chalk is faint",
+     "how": "Scan the chalk mark on the ground. Go on foot and look down for the pale blue chalk toilet symbol. The tag tile appears after your first find and only shows a count; any 10 tags start the No Flushers quest (free Truffade Thrax).",
+     "note": ""
+    },
+    "ru": {
+     "title": "Метка: Hathaway Apartments",
+     "where": "Тротуар у здания на углу Seaview Blvd и Shore Dr, рядом с припаркованными велосипедами; мел бледный",
+     "how": "Сканировать меловую метку на земле. Идти пешком и смотреть под ноги: бледно-голубой меловой значок унитаза. Плитка меток появляется после первой находки и показывает только счётчик; любые 10 меток запускают квест No Flushers (бесплатный Truffade Thrax).",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134797"
+    },
+    {
+     "name": "Hold To Reset",
+     "url": "https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+    }
+   ]
+  },
+  {
+   "id": "wnk-no-flusher-tag-jollies",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "no-flusher-tag",
+   "set": "No Flusher Tags",
+   "order": null,
+   "text": {
+    "en": {
+     "title": "Tag: Jollies",
+     "where": "Grape St sidewalk outside Jollies near the corner, by a bike locked to a pole",
+     "how": "Scan the chalk mark on the ground. Go on foot and look down for the pale blue chalk toilet symbol. The tag tile appears after your first find and only shows a count; any 10 tags start the No Flushers quest (free Truffade Thrax).",
+     "note": ""
+    },
+    "ru": {
+     "title": "Метка: Jollies",
+     "where": "Тротуар на Grape St у Jollies возле угла, рядом с велосипедом, пристёгнутым к столбу",
+     "how": "Сканировать меловую метку на земле. Идти пешком и смотреть под ноги: бледно-голубой меловой значок унитаза. Плитка меток появляется после первой находки и показывает только счётчик; любые 10 меток запускают квест No Flushers (бесплатный Truffade Thrax).",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134797"
+    },
+    {
+     "name": "Hold To Reset",
+     "url": "https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+    }
+   ]
+  },
+  {
+   "id": "wnk-no-flusher-tag-tootsie-katz-shrimp-house",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "no-flusher-tag",
+   "set": "No Flusher Tags",
+   "order": null,
+   "text": {
+    "en": {
+     "title": "Tag: Tootsie Katz Shrimp House",
+     "where": "Square utility cover by the outdoor tables on the Cabega St sidewalk, north Ocean Beach",
+     "how": "Scan the chalk mark on the ground. Go on foot and look down for the pale blue chalk toilet symbol. The tag tile appears after your first find and only shows a count; any 10 tags start the No Flushers quest (free Truffade Thrax).",
+     "note": ""
+    },
+    "ru": {
+     "title": "Метка: Tootsie Katz Shrimp House",
+     "where": "Квадратная крышка люка у столиков на улице, тротуар Cabega St, север Ocean Beach",
+     "how": "Сканировать меловую метку на земле. Идти пешком и смотреть под ноги: бледно-голубой меловой значок унитаза. Плитка меток появляется после первой находки и показывает только счётчик; любые 10 меток запускают квест No Flushers (бесплатный Truffade Thrax).",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134797"
+    },
+    {
+     "name": "Hold To Reset",
+     "url": "https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+    }
+   ]
+  },
+  {
+   "id": "wnk-no-flusher-tag-bean-machine-coffee",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "ocean-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "no-flusher-tag",
+   "set": "No Flusher Tags",
+   "order": null,
+   "text": {
+    "en": {
+     "title": "Tag: Bean Machine Coffee",
+     "where": "Round manhole set in a concrete circle on the Huevo St sidewalk by the coffee shop",
+     "how": "Scan the chalk mark on the ground. Go on foot and look down for the pale blue chalk toilet symbol. The tag tile appears after your first find and only shows a count; any 10 tags start the No Flushers quest (free Truffade Thrax).",
+     "note": "FinalBoss spells the street Vavo St."
+    },
+    "ru": {
+     "title": "Метка: Bean Machine Coffee",
+     "where": "Круглый люк в бетонном круге на тротуаре Huevo St у кофейни",
+     "how": "Сканировать меловую метку на земле. Идти пешком и смотреть под ноги: бледно-голубой меловой значок унитаза. Плитка меток появляется после первой находки и показывает только счётчик; любые 10 меток запускают квест No Flushers (бесплатный Truffade Thrax).",
+     "note": "У FinalBoss улица названа Vavo St."
+    }
+   },
+   "src": [
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134797"
+    },
+    {
+     "name": "Hold To Reset",
+     "url": "https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+    }
+   ]
+  },
+  {
+   "id": "wnk-no-flusher-tag-high-tide-hotel",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "washington-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "no-flusher-tag",
+   "set": "No Flusher Tags",
+   "order": null,
+   "text": {
+    "en": {
+     "title": "Tag: High Tide Hotel",
+     "where": "Sidewalk of a side street off Shorebeach Rd by the hotel, east Washington Beach",
+     "how": "Scan the chalk mark on the ground. Go on foot and look down for the pale blue chalk toilet symbol. The tag tile appears after your first find and only shows a count; any 10 tags start the No Flushers quest (free Truffade Thrax).",
+     "note": ""
+    },
+    "ru": {
+     "title": "Метка: High Tide Hotel",
+     "where": "Тротуар на боковой улице от Shorebeach Rd у отеля, восток Washington Beach",
+     "how": "Сканировать меловую метку на земле. Идти пешком и смотреть под ноги: бледно-голубой меловой значок унитаза. Плитка меток появляется после первой находки и показывает только счётчик; любые 10 меток запускают квест No Flushers (бесплатный Truffade Thrax).",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134797"
+    },
+    {
+     "name": "Hold To Reset",
+     "url": "https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+    }
+   ]
+  },
+  {
+   "id": "wnk-no-flusher-tag-mariposa-avenue",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "washington-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "no-flusher-tag",
+   "set": "No Flusher Tags",
+   "order": null,
+   "text": {
+    "en": {
+     "title": "Tag: Mariposa Avenue (tan-and-teal apartments)",
+     "where": "Mariposa Ave sidewalk outside a tan-and-teal apartment block, north Washington Beach",
+     "how": "Scan the chalk mark on the ground. Go on foot and look down for the pale blue chalk toilet symbol. The tag tile appears after your first find and only shows a count; any 10 tags start the No Flushers quest (free Truffade Thrax).",
+     "note": ""
+    },
+    "ru": {
+     "title": "Метка: Mariposa Avenue (tan-and-teal apartments)",
+     "where": "Тротуар на Mariposa Ave у бежево-бирюзового жилого дома, север Washington Beach",
+     "how": "Сканировать меловую метку на земле. Идти пешком и смотреть под ноги: бледно-голубой меловой значок унитаза. Плитка меток появляется после первой находки и показывает только счётчик; любые 10 меток запускают квест No Flushers (бесплатный Truffade Thrax).",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134797"
+    },
+    {
+     "name": "Hold To Reset",
+     "url": "https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+    }
+   ]
+  },
+  {
+   "id": "wnk-no-flusher-tag-sea-scoop-cafe",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "washington-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "no-flusher-tag",
+   "set": "No Flusher Tags",
+   "order": null,
+   "text": {
+    "en": {
+     "title": "Tag: Sea Scoop Cafe",
+     "where": "Square slab next to a manhole by the cafe door on Barlow St near the coast, south-east Washington Beach",
+     "how": "Scan the chalk mark on the ground. Go on foot and look down for the pale blue chalk toilet symbol. The tag tile appears after your first find and only shows a count; any 10 tags start the No Flushers quest (free Truffade Thrax).",
+     "note": ""
+    },
+    "ru": {
+     "title": "Метка: Sea Scoop Cafe",
+     "where": "Квадратная плита рядом с люком у входа в кафе на Barlow St у побережья, юго-восток Washington Beach",
+     "how": "Сканировать меловую метку на земле. Идти пешком и смотреть под ноги: бледно-голубой меловой значок унитаза. Плитка меток появляется после первой находки и показывает только счётчик; любые 10 меток запускают квест No Flushers (бесплатный Truffade Thrax).",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134797"
+    },
+    {
+     "name": "Hold To Reset",
+     "url": "https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+    }
+   ]
+  },
+  {
+   "id": "wnk-no-flusher-tag-wash-haus",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "washington-beach",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "no-flusher-tag",
+   "set": "No Flusher Tags",
+   "order": null,
+   "text": {
+    "en": {
+     "title": "Tag: Wash Haus",
+     "where": "Round manhole on the brick paving in front of the building near Northside Ave",
+     "how": "Scan the chalk mark on the ground. Go on foot and look down for the pale blue chalk toilet symbol. The tag tile appears after your first find and only shows a count; any 10 tags start the No Flushers quest (free Truffade Thrax).",
+     "note": ""
+    },
+    "ru": {
+     "title": "Метка: Wash Haus",
+     "where": "Круглый люк на кирпичной мостовой перед зданием у Northside Ave",
+     "how": "Сканировать меловую метку на земле. Идти пешком и смотреть под ноги: бледно-голубой меловой значок унитаза. Плитка меток появляется после первой находки и показывает только счётчик; любые 10 меток запускают квест No Flushers (бесплатный Truffade Thrax).",
+     "note": ""
+    }
+   },
+   "src": [
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134797"
+    },
+    {
+     "name": "Hold To Reset",
+     "url": "https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+    }
+   ]
+  },
+  {
+   "id": "wnk-no-flusher-tag-hotel-sapphire",
+   "layer": "waink",
+   "county": "vice-dale",
+   "area": "oldby-island",
+   "pos": null,
+   "posQuality": "approx",
+   "game": null,
+   "chapter": {
+    "from": null,
+    "to": null
+   },
+   "missable": false,
+   "status": "confirmed",
+   "char": null,
+   "kind": "no-flusher-tag",
+   "set": "No Flusher Tags",
+   "order": null,
+   "text": {
+    "en": {
+     "title": "Tag: Hotel Sapphire",
+     "where": "Sidewalk by the palms outside the hotel at Oleander Blvd and SW 4th St; the chalk is faint",
+     "how": "Scan the chalk mark on the ground. Go on foot and look down for the pale blue chalk toilet symbol. The tag tile appears after your first find and only shows a count; any 10 tags start the No Flushers quest (free Truffade Thrax).",
+     "note": "FinalBoss calls the island Old Bay Island."
+    },
+    "ru": {
+     "title": "Метка: Hotel Sapphire",
+     "where": "Тротуар у пальм возле отеля на углу Oleander Blvd и SW 4th St; мел бледный",
+     "how": "Сканировать меловую метку на земле. Идти пешком и смотреть под ноги: бледно-голубой меловой значок унитаза. Плитка меток появляется после первой находки и показывает только счётчик; любые 10 меток запускают квест No Flushers (бесплатный Truffade Thrax).",
+     "note": "FinalBoss называет остров Old Bay Island."
+    }
+   },
+   "src": [
+    {
+     "name": "Gfinity Esports",
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags"
+    },
+    {
+     "name": "TheClick",
+     "url": "https://www.theclick.gg/?p=134797"
+    },
+    {
+     "name": "Hold To Reset",
+     "url": "https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/"
+    },
+    {
+     "name": "FinalBoss",
+     "url": "https://finalboss.io/gta-6-waink-scan-locations"
+    },
+    {
+     "name": "PowerPyx",
+     "url": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+    }
+   ]
+  }
+ ]
+}
