@@ -1,5 +1,5 @@
 """Documented, source-backed corrections applied on top of the compiled data.
-Run after rebuilding any data file:  python -I tools/fix_data.py
+Run after rebuilding any data file:  python tools/fix_data.py
 Each fix says why. Keep this list short and sourced.
 """
 import json, os
@@ -7,10 +7,27 @@ import json, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUTPUT_LAG_WEAPONS = {'name': 'Output Lag', 'url': 'https://outputlag.com/guides/gta-6-weapons-keep-guns/'}
 
+PUSH_SQUARE_NOTE = {'en': 'Second source (Push Square) read only from a search excerpt, so this counts as one source.',
+                    'ru': 'Второй источник (Push Square) прочитан только по выдержке из поиска, поэтому засчитан один источник.'}
+KENTON_OPEN_NOTE = {'en': 'Opens after Check in With Kenton (PowerPyx: chapter 1), but no guide says it can be done before Kenton leaves, so the chapter is left unstated.',
+                    'ru': 'Открывается после Check in With Kenton (PowerPyx: 1-я глава), но ни один гайд не говорит, что её можно пройти до отъезда Кентона, поэтому глава не указана.'}
+KENTON_CH3_NOTE = {'en': 'The treasures of this site open from chapter 3 (kenton layer sources).',
+                   'ru': 'Сокровища этого места открываются с 3-й главы (по источникам слоя сокровищ Кентона).'}
 FIXES = {
     'unique-weapons.json': {
         # Output Lag: the W-22 is a free gold gun "in Chapter 1" in the Kingfishers' fishing shack.
         'uw-kingfishers-w-22': {'ch1Reachable': True, 'chapter.from': 1, 'add_src': OUTPUT_LAG_WEAPONS},
+    },
+    # Port Gellhorn flamingos whose second confirmation rests on a Push Square search excerpt
+    # (the page itself returned 403) or on gta6-life, which repeats PowerPyx: one source.
+    'flamingos.json': {i: {'status': 'single', 'add_note': PUSH_SQUARE_NOTE} for i in (
+        'fla-82-port-gellhorn-avery-inn', 'fla-84-port-gellhorn-empty-pool', 'fla-87-port-gellhorn-blue-house', 'fla-88-port-gellhorn-yellow-roof')},
+    # Dive sites aligned with the treasures in kenton.json.
+    'collectibles.json': {
+        'col-kenton-urca-de-cinco-torres': {'chapter.from': None, 'add_note': KENTON_OPEN_NOTE},
+        'col-kenton-nuestra-senora-lujuriosa': {'chapter.from': None, 'add_note': KENTON_OPEN_NOTE},
+        'col-kenton-belpoint-strait': {'chapter.from': 3, 'add_note': KENTON_CH3_NOTE},
+        'col-kenton-bobcat-dive-site': {'chapter.from': 3, 'add_note': KENTON_CH3_NOTE},
     },
 }
 
@@ -32,7 +49,12 @@ PREFIX_FIXES = {
 
 def apply(item, fix):
     for k, v in fix.items():
-        if k == 'add_src':
+        if k == 'add_note':
+            for lang, txt in v.items():
+                t = item.setdefault('text', {}).setdefault(lang, {})
+                if txt not in (t.get('note') or ''):
+                    t['note'] = ((t.get('note') or '').rstrip() + ' ' + txt).strip()
+        elif k == 'add_src':
             if not any(s.get('url') == v['url'] for s in item.get('src', [])):
                 item.setdefault('src', []).insert(0, v)
         elif '.' in k:

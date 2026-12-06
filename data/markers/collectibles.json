@@ -1713,7 +1713,7 @@
    "posQuality": "approx",
    "game": null,
    "chapter": {
-    "from": 1,
+    "from": null,
     "to": null
    },
    "missable": false,
@@ -1725,13 +1725,13 @@
      "title": "Dive site: Urca de Cinco Torres (6 treasures)",
      "where": "Southeast Key Lento, just east of a small hook-shaped island",
      "how": "Shallow dive; treasures are spread around the hull. Lujuriosa is a short swim away",
-     "note": "Kenton's dives open after the Chapter 1 mission Island Dreams; Kenton leaves after Chapter 1 and returns in Chapter 2 or 3. 5 of 7 sets are needed for 100%; Kenton pays for each treasure."
+     "note": "Kenton's dives open after the Chapter 1 mission Island Dreams; Kenton leaves after Chapter 1 and returns in Chapter 2 or 3. 5 of 7 sets are needed for 100%; Kenton pays for each treasure. Opens after Check in With Kenton (PowerPyx: chapter 1), but no guide says it can be done before Kenton leaves, so the chapter is left unstated."
     },
     "ru": {
      "title": "Место погружения: Urca de Cinco Torres (6 сокровищ)",
      "where": "Юго-восток Key Lento, сразу восточнее небольшого крючковидного острова",
      "how": "Неглубокое погружение; сокровища разбросаны вокруг корпуса. До Lujuriosa недалеко плыть",
-     "note": "Погружения Кентона открываются после миссии главы 1 Island Dreams; после главы 1 Кентон пропадает и возвращается в главе 2 или 3. Для 100% нужно 5 из 7 наборов; Кентон платит за каждое сокровище."
+     "note": "Погружения Кентона открываются после миссии главы 1 Island Dreams; после главы 1 Кентон пропадает и возвращается в главе 2 или 3. Для 100% нужно 5 из 7 наборов; Кентон платит за каждое сокровище. Открывается после Check in With Kenton (PowerPyx: 1-я глава), но ни один гайд не говорит, что её можно пройти до отъезда Кентона, поэтому глава не указана."
     }
    },
    "src": [
@@ -1758,7 +1758,7 @@
    "posQuality": "approx",
    "game": null,
    "chapter": {
-    "from": 1,
+    "from": null,
     "to": null
    },
    "missable": false,
@@ -1770,13 +1770,13 @@
      "title": "Dive site: Nuestra Señora Lujuriosa (6 treasures)",
      "where": "Southwest of the same hook-shaped island, between it and a longer island to the south",
      "how": "Search this wreck separately; easiest right after Cinco Torres",
-     "note": "Kenton's dives open after the Chapter 1 mission Island Dreams; Kenton leaves after Chapter 1 and returns in Chapter 2 or 3. 5 of 7 sets are needed for 100%; Kenton pays for each treasure."
+     "note": "Kenton's dives open after the Chapter 1 mission Island Dreams; Kenton leaves after Chapter 1 and returns in Chapter 2 or 3. 5 of 7 sets are needed for 100%; Kenton pays for each treasure. Opens after Check in With Kenton (PowerPyx: chapter 1), but no guide says it can be done before Kenton leaves, so the chapter is left unstated."
     },
     "ru": {
      "title": "Место погружения: Nuestra Señora Lujuriosa (6 сокровищ)",
      "where": "Юго-западнее того же крючковидного острова, между ним и более длинным островом на юге",
      "how": "Обыскивать отдельно; удобнее сразу после Cinco Torres",
-     "note": "Погружения Кентона открываются после миссии главы 1 Island Dreams; после главы 1 Кентон пропадает и возвращается в главе 2 или 3. Для 100% нужно 5 из 7 наборов; Кентон платит за каждое сокровище."
+     "note": "Погружения Кентона открываются после миссии главы 1 Island Dreams; после главы 1 Кентон пропадает и возвращается в главе 2 или 3. Для 100% нужно 5 из 7 наборов; Кентон платит за каждое сокровище. Открывается после Check in With Kenton (PowerPyx: 1-я глава), но ни один гайд не говорит, что её можно пройти до отъезда Кентона, поэтому глава не указана."
     }
    },
    "src": [
@@ -1848,7 +1848,7 @@
    "posQuality": "approx",
    "game": null,
    "chapter": {
-    "from": null,
+    "from": 3,
     "to": null
    },
    "missable": false,
@@ -1860,13 +1860,13 @@
      "title": "Dive site: Belpoint Strait (5 treasures)",
      "where": "Open water off the southern tip of Belpoint, west of Bobcat Bight (no wreck)",
      "how": "Deep seabed dive; start with a full oxygen bar",
-     "note": "Kenton's dives open after the Chapter 1 mission Island Dreams; Kenton leaves after Chapter 1 and returns in Chapter 2 or 3. 5 of 7 sets are needed for 100%; Kenton pays for each treasure."
+     "note": "Kenton's dives open after the Chapter 1 mission Island Dreams; Kenton leaves after Chapter 1 and returns in Chapter 2 or 3. 5 of 7 sets are needed for 100%; Kenton pays for each treasure. The treasures of this site open from chapter 3 (kenton layer sources)."
     },
     "ru": {
      "title": "Место погружения: Belpoint Strait (5 сокровищ)",
      "where": "Открытое море у южной оконечности Belpoint, западнее Bobcat Bight (без корабля)",
      "how": "Глубокое погружение ко дну; начинать с полным запасом кислорода",
-     "note": "Погружения Кентона открываются после миссии главы 1 Island Dreams; после главы 1 Кентон пропадает и возвращается в главе 2 или 3. Для 100% нужно 5 из 7 наборов; Кентон платит за каждое сокровище."
+     "note": "Погружения Кентона открываются после миссии главы 1 Island Dreams; после главы 1 Кентон пропадает и возвращается в главе 2 или 3. Для 100% нужно 5 из 7 наборов; Кентон платит за каждое сокровище. Сокровища этого места открываются с 3-й главы (по источникам слоя сокровищ Кентона)."
     }
    },
    "src": [
@@ -1889,7 +1889,7 @@
    "posQuality": "approx",
    "game": null,
    "chapter": {
-    "from": null,
+    "from": 3,
     "to": null
    },
    "missable": false,
@@ -1901,13 +1901,13 @@
      "title": "Dive site: Bobcat (6 treasures)",
      "where": "Open water west of Bobcat Key, southwest part of the map (no wreck)",
      "how": "Collect the treasures scattered on the seabed around the dive marker",
-     "note": "KeenGamer: does not count toward Underwater Discoveries. Kenton's dives open after the Chapter 1 mission Island Dreams; Kenton leaves after Chapter 1 and returns in Chapter 2 or 3. 5 of 7 sets are needed for 100%; Kenton pays for each treasure."
+     "note": "KeenGamer: does not count toward Underwater Discoveries. Kenton's dives open after the Chapter 1 mission Island Dreams; Kenton leaves after Chapter 1 and returns in Chapter 2 or 3. 5 of 7 sets are needed for 100%; Kenton pays for each treasure. The treasures of this site open from chapter 3 (kenton layer sources)."
     },
     "ru": {
      "title": "Место погружения: Bobcat (6 сокровищ)",
      "where": "Открытое море западнее Bobcat Key, юго-запад карты (без корабля)",
      "how": "Собрать сокровища, разбросанные по дну вокруг метки",
-     "note": "По KeenGamer не идёт в счёт Underwater Discoveries. Погружения Кентона открываются после миссии главы 1 Island Dreams; после главы 1 Кентон пропадает и возвращается в главе 2 или 3. Для 100% нужно 5 из 7 наборов; Кентон платит за каждое сокровище."
+     "note": "По KeenGamer не идёт в счёт Underwater Discoveries. Погружения Кентона открываются после миссии главы 1 Island Dreams; после главы 1 Кентон пропадает и возвращается в главе 2 или 3. Для 100% нужно 5 из 7 наборов; Кентон платит за каждое сокровище. Сокровища этого места открываются с 3-й главы (по источникам слоя сокровищ Кентона)."
     }
    },
    "src": [
