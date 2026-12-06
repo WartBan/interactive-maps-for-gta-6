@@ -170,5 +170,14 @@
   "ch.only": "chapter {n} only",
   "pos.county": "Very approximate: the area is not on the map, so the marker sits in {c}.",
   "pos.basis": "Approximate, placed by hand from the description: \"{b}\".",
-  "filter.labels": "Map labels in my language"
+  "filter.labels": "Map labels in my language",
+  "localmap.pick": "Map from disk: pick the tiles folder",
+  "localmap.noMeta": "No meta.json in that folder: pick the tiles folder made by tools/make_tiles.py.",
+  "localmap.ok": "Your full-resolution copy of the map is connected.",
+  "localmap.fail": "Could not read the map from that folder.",
+  "localmap.dir": "Tiles folder on disk",
+  "localmap.connect": "Connect the map from disk",
+  "localmap.denied": "Without file access the app cannot read the map from disk. You can pick the folder with the button above.",
+  "map.src.desktop-tiles": "Map: your copy of Rockstar's official map, from disk.",
+  "map.src.picked-tiles": "Map: your copy of Rockstar's official map, from the picked folder."
 }

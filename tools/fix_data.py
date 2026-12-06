@@ -20,7 +20,7 @@ DROP = {
     'collectibles.json': ['col-meditation-jasons-house', 'col-magazine-ashes-of-glory-jasons-house', 'col-magazine-lethal-by-design-jasons-house',
                           'col-magazine-orca-jasons-house', 'col-magazine-off-the-hook-jasons-house', 'col-magazine-body-copy-jasons-house'],
     # Kenton's treasure sites: kept in collectibles (one item per dive site).
-    'secrets.json': ['sec-kenton-la-noche', 'sec-kenton-etica-laxa', 'sec-kenton-cinco-torres', 'sec-kenton-lujuriosa', 'sec-kenton-santa-sierra',
+    'easter-eggs.json': ['sec-kenton-la-noche', 'sec-kenton-etica-laxa', 'sec-kenton-cinco-torres', 'sec-kenton-lujuriosa', 'sec-kenton-santa-sierra',
                      'sec-kenton-belpoint-strait', 'sec-kenton-bobcat-dive-site', 'sec-kenton-ocio-doubloons'],
     # One aggregate entry for the 1010 murals: the five murals are separate items in collectibles.
     'missables.json': ['mis-ch3-1010-murals'],

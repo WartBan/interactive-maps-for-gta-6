@@ -126,6 +126,7 @@ body.overlay #stage{background:transparent}
 .card .acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .card .acts .on{background:var(--ok);color:#10261c;border-color:transparent}
 .gc{display:flex;gap:6px;margin-top:4px}
+.gcpath{min-height:36px;background:#120a24;border:1px solid var(--line);border-radius:8px;padding:4px 8px;font-size:13px;color:inherit}
 .gc input{width:100%;min-height:34px;background:#120a24;border:1px solid var(--line);border-radius:8px;padding:4px 8px;font-size:13px}
 .spoil{padding:10px;border-radius:10px;background:#120a24;border:1px dashed rgba(255,255,255,.25);font-size:13.5px}
 .ptoggle{display:none}

@@ -170,5 +170,14 @@
   "ch.only": "仅第 {n} 章",
   "pos.county": "非常粗略：地图上没有该区域，标记放在{c}内。",
   "pos.basis": "大致位置，根据描述手动放置：“{b}”。",
-  "filter.labels": "地图地名使用我的语言"
+  "filter.labels": "地图地名使用我的语言",
+  "localmap.pick": "从磁盘加载地图：选择瓦片文件夹",
+  "localmap.noMeta": "该文件夹中没有 meta.json：请选择 tools/make_tiles.py 生成的 tiles 文件夹。",
+  "localmap.ok": "已连接你的高清地图副本。",
+  "localmap.fail": "无法从该文件夹读取地图。",
+  "localmap.dir": "磁盘上的瓦片文件夹",
+  "localmap.connect": "从磁盘连接地图",
+  "localmap.denied": "没有文件访问权限，应用无法从磁盘读取地图。可以用上面的按钮选择文件夹。",
+  "map.src.desktop-tiles": "地图：你磁盘上的 Rockstar 官方地图副本。",
+  "map.src.picked-tiles": "地图：所选文件夹中的 Rockstar 官方地图副本。"
 }

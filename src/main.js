@@ -7,6 +7,7 @@ import { iconURL } from './icons.js';
 import { VList } from './vlist.js';
 import { planRoute, costFor, routeLength } from './route.js';
 import { setupOverlay } from './overlay.js';
+import { setupLocalMap } from './localmap.js';
 
 const $ = id => document.getElementById(id);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
@@ -39,6 +40,7 @@ let map, mask = null, results, checkList, pickingStart = false, mapSourceId = nu
   if (h.r) { await loadAll(); activateRoute(h.r); } else if (S().activeRoute) { await loadAll(); activateRoute(S().activeRoute, true); }
   store.connectAccount(() => { applyAll(); }).then(where => { if (where === 'account') $('ioMsg').textContent = t('sync.account'); });
   setupOverlay($('overlayBox'), store, t);
+  setupLocalMap($('localMap'), store, t, useLocalTiles);
   registerSW();
   $('perf').textContent = '';
 })();
@@ -52,6 +54,11 @@ function registerSW() {
 }
 
 // ---------------- base map ----------------
+// A local map the page reads itself: from disk in the desktop app, or a folder the player picks.
+async function useLocalTiles(metaPath, io, id) {
+  await map.setBaseTiles(metaPath, io);
+  mapSourceId = id; showMapNote(); mask = await buildMask(); if (active) drawRoute();
+}
 async function setupBase() {
   for (const src of CONFIG.map.sources) {
     try {
@@ -83,7 +90,8 @@ async function buildMask() {
       const jobs = [];
       for (let ty = 0; ty < Math.ceil(lh / T); ty++) for (let tx = 0; tx < Math.ceil(lw / T); tx++) jobs.push(new Promise(res => {
         const im = new Image(); im.onload = () => { x.drawImage(im, tx * T, ty * T); res(); }; im.onerror = res;
-        im.src = b.dir + `${z}/${tx}_${ty}.${m.ext || 'jpg'}`;
+        const path = b.dir + `${z}/${tx}_${ty}.${m.ext || 'jpg'}`;
+        if (b.urlFor) b.urlFor(path).then(u => { im.src = u; }).catch(res); else im.src = path;
       }));
       await Promise.all(jobs); src = c;
     }

@@ -170,5 +170,14 @@
   "ch.only": "solo capítulo {n}",
   "pos.county": "Muy aproximado: la zona no está en el mapa, así que el marcador está en {c}.",
   "pos.basis": "Aproximado, colocado a mano según la descripción: «{b}».",
-  "filter.labels": "Nombres del mapa en mi idioma"
+  "filter.labels": "Nombres del mapa en mi idioma",
+  "localmap.pick": "Mapa del disco: elegir la carpeta de teselas",
+  "localmap.noMeta": "No hay meta.json en esa carpeta: elige la carpeta tiles creada por tools/make_tiles.py.",
+  "localmap.ok": "Tu copia del mapa en alta resolución está conectada.",
+  "localmap.fail": "No se pudo leer el mapa de esa carpeta.",
+  "localmap.dir": "Carpeta de teselas en el disco",
+  "localmap.connect": "Conectar el mapa del disco",
+  "localmap.denied": "Sin acceso a archivos la app no puede leer el mapa del disco. Puedes elegir la carpeta con el botón de arriba.",
+  "map.src.desktop-tiles": "Mapa: tu copia del mapa oficial de Rockstar, desde el disco.",
+  "map.src.picked-tiles": "Mapa: tu copia del mapa oficial de Rockstar, de la carpeta elegida."
 }

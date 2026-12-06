@@ -54,10 +54,14 @@ export class MapView {
     this.base = { kind: 'image', img, rect: this.rectFor(img.naturalWidth, img.naturalHeight, fit) };
     this.needs = true;
   }
-  async setBaseTiles(metaUrl) {
-    const meta = await (await fetch(metaUrl)).json();
+  // io (optional): { readText(path), urlFor(path) } to read tiles from disk or a picked folder.
+  async setBaseTiles(metaUrl, io) {
+    const readText = io && io.readText ? io.readText : u => fetch(u).then(r => { if (!r.ok) throw new Error(u + ' ' + r.status); return r.text(); });
+    const meta = JSON.parse(await readText(metaUrl));
     const dir = metaUrl.replace(/meta\.json$/, '');
-    this.base = { kind: 'tiles', meta, dir, rect: this.rectFor(meta.w, meta.h, meta.fit) };
+    for (const t of this.tiles.values()) if (t.img.src.startsWith('blob:')) URL.revokeObjectURL(t.img.src);
+    this.tiles.clear();
+    this.base = { kind: 'tiles', meta, dir, rect: this.rectFor(meta.w, meta.h, meta.fit), urlFor: io && io.urlFor };
     // keep the coarsest level always loaded as an underlay
     for (let y = 0; y < Math.ceil(meta.h / (meta.tile << meta.maxZoom)); y++)
       for (let x = 0; x < Math.ceil(meta.w / (meta.tile << meta.maxZoom)); x++) this.tile(0, x, y);
@@ -74,7 +78,9 @@ export class MapView {
     if (!t) {
       t = { img: new Image(), ok: false, last: 0 };
       t.img.onload = () => { t.ok = true; this.needs = true; };
-      t.img.src = this.base.dir + `${z}/${x}_${y}.${this.base.meta.ext || 'jpg'}`;
+      const path = this.base.dir + `${z}/${x}_${y}.${this.base.meta.ext || 'jpg'}`;
+      if (this.base.urlFor) this.base.urlFor(path).then(u => { t.img.src = u; }).catch(() => {});
+      else t.img.src = path;
       this.tiles.set(key, t);
       if (this.tiles.size > 400) this.evict();
     }
@@ -83,7 +89,10 @@ export class MapView {
   }
   evict() {
     const arr = [...this.tiles.entries()].filter(([k]) => !k.startsWith('0/')).sort((a, b) => a[1].last - b[1].last);
-    for (let i = 0; i < arr.length - 300; i++) this.tiles.delete(arr[i][0]);
+    for (let i = 0; i < arr.length - 300; i++) {
+      const src = arr[i][1].img.src; if (src.startsWith('blob:')) URL.revokeObjectURL(src);
+      this.tiles.delete(arr[i][0]);
+    }
   }
 
   // ---------- camera ----------
