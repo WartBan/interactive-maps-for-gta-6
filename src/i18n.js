@@ -29,9 +29,19 @@ export async function setLang(l) {
 
 export function getLang() { return lang; }
 
+// Plural forms in strings: {n:one|few|many} (forms in Intl.PluralRules order one, few, many, other).
+const ORDER = ['one', 'two', 'few', 'many', 'other'];
 export function t(key, vars) {
   let s = dict[key] ?? fallback[key] ?? key;
-  if (vars) s = s.replace(/\{(\w+)\}/g, (_, k) => (vars[k] ?? ''));
+  if (vars) {
+    s = s.replace(/\{(\w+):([^}]+)\}/g, (_, k, forms) => {
+      const f = forms.split('|'), n = Number(vars[k]);
+      const cats = new Intl.PluralRules(lang === 'zh' ? 'zh' : lang).resolvedOptions().pluralCategories.sort((p, q) => ORDER.indexOf(p) - ORDER.indexOf(q));
+      const i = cats.indexOf(new Intl.PluralRules(lang === 'zh' ? 'zh' : lang).select(n));
+      return f[Math.min(i < 0 ? f.length - 1 : i, f.length - 1)];
+    });
+    s = s.replace(/\{(\w+)\}/g, (_, k) => (vars[k] ?? ''));
+  }
   return s;
 }
 
