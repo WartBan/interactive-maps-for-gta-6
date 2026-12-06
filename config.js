@@ -7,9 +7,12 @@
 // full-resolution file, your own tiles) is lined up with `fit`: the pixel box in
 // that image where the reference frame's corners (0,0) and (1,1) fall.
 export const CONFIG = {
-  version: '0.2.2',
+  version: '0.3.0',
   map: {
     ref: { w: 2805, h: 3840 },
+    // About how many metres one reference pixel covers on the poster (map ~10.9 x 16 km per PowerPyx).
+    // A base with real geometry (the in-game map) sets its own metersPerRef and colour palette.
+    metersPerRef: 5.2,
     // Tried in order; the first one that loads is used.
     sources: [
       // Tiles you cut yourself from the official printable map: tools/make_tiles.py

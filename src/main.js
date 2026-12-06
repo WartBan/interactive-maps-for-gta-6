@@ -5,7 +5,8 @@ import { store, readHash, writeHash } from './store.js';
 import { t, setLang, getLang, pickLang, mtext, applyStatic, setMissionResolver } from './i18n.js';
 import { iconURL } from './icons.js';
 import { VList } from './vlist.js';
-import { planRoute, costFor, routeLength } from './route.js';
+import { planRoute, routeLength } from './route.js';
+import { buildGrid, Router } from './roadgrid.js';
 import { setupOverlay } from './overlay.js';
 import { setupLocalMap } from './localmap.js';
 
@@ -59,7 +60,7 @@ function registerSW() {
 // A local map the page reads itself: from disk in the desktop app, or a folder the player picks.
 async function useLocalTiles(metaPath, io, id) {
   await map.setBaseTiles(metaPath, io);
-  mapSourceId = id; showMapNote(); mask = await buildMask(); if (active) drawRoute();
+  mapSourceId = id; showMapNote(); mask = await buildMask(); if (active) replan(true);
 }
 async function setupBase() {
   for (const src of CONFIG.map.sources) {
@@ -71,45 +72,22 @@ async function setupBase() {
   }
   showMapNote();
   mask = await buildMask();
-  if (active) drawRoute();
+  if (active) replan(true, true);
 }
 function showMapNote() {
   const k = mapSourceId ? 'map.src.' + mapSourceId : 'map.src.none';
   $('mapnote').textContent = t(k);
   $('mapInfo').textContent = t(k) + ' ' + t('map.how');
 }
-// Land/water grid read from a same-origin base map (your local copy only; a
-// cross-origin image cannot be read). Used to weigh routes by transport.
+// Road/land/water grid from the loaded base map, for routes along roads.
+// Rebuilt whenever the base changes, so a new base needs no code changes.
+const router = new Router();
+let grid = null;
 async function buildMask() {
-  const b = map.base; if (!b) return null;
-  try {
-    const RW = CONFIG.map.ref.w, RH = CONFIG.map.ref.h;
-    let src = b.kind === 'image' ? b.img : null;
-    if (b.kind === 'tiles') {
-      const m = b.meta, z = Math.min(2, m.maxZoom), sc = 2 ** (m.maxZoom - z), T = m.tile;
-      const lw = Math.ceil(m.w / sc), lh = Math.ceil(m.h / sc);
-      const c = document.createElement('canvas'); c.width = lw; c.height = lh; const x = c.getContext('2d');
-      const jobs = [];
-      for (let ty = 0; ty < Math.ceil(lh / T); ty++) for (let tx = 0; tx < Math.ceil(lw / T); tx++) jobs.push(new Promise(res => {
-        const im = new Image(); im.onload = () => { x.drawImage(im, tx * T, ty * T); res(); }; im.onerror = res;
-        const path = b.dir + `${z}/${tx}_${ty}.${m.ext || 'jpg'}`;
-        if (b.urlFor) b.urlFor(path).then(u => { im.src = u; }).catch(res); else im.src = path;
-      }));
-      await Promise.all(jobs); src = c;
-    }
-    if (!src) return null;
-    const W = 561, H = Math.round(W * RH / RW), R = b.rect;
-    const c = document.createElement('canvas'); c.width = W; c.height = H;
-    const x = c.getContext('2d', { willReadFrequently: true });
-    x.drawImage(src, R.x0 / RW * W, R.y0 / RH * H, (R.x1 - R.x0) / RW * W, (R.y1 - R.y0) / RH * H);
-    const d = x.getImageData(0, 0, W, H).data, land = new Uint8Array(W * H);
-    for (let i = 0; i < W * H; i++) {
-      const r = d[i * 4], g = d[i * 4 + 1], bl = d[i * 4 + 2];
-      land[i] = (bl >= g - 15 && bl > r + 50 && bl > 150) ? 0 : 1; // turquoise sea vs everything else
-    }
-    const sx = W / RW, sy = H / RH;
-    return { step: RW / W, land: (px, py) => land[Math.min(H - 1, Math.max(0, (py * sy) | 0)) * W + Math.min(W - 1, Math.max(0, (px * sx) | 0))] === 1 };
-  } catch (e) { return null; }
+  const src = CONFIG.map.sources.find(x => x.id === mapSourceId) || {};
+  grid = await buildGrid(map.base, CONFIG.map.ref.w, CONFIG.map.ref.h, src.palette);
+  router.init(grid, src.metersPerRef || CONFIG.map.metersPerRef || 5.2);
+  return grid;
 }
 
 // ---------------- points & filters ----------------
@@ -173,6 +151,7 @@ function wireUI() {
     if (io.hidden || !io.value.trim() || io.dataset.mode !== 'import') { io.hidden = false; io.value = ''; io.dataset.mode = 'import'; io.focus(); $('ioMsg').textContent = t('more.pasteHint'); return; }
     try { store.importJSON(io.value); applyAll(); $('ioMsg').textContent = t('more.imported'); } catch (e) { $('ioMsg').textContent = t('more.importBad'); }
   };
+  if (!['car', 'boat'].includes(S().transport)) S().transport = 'car';
   $('transport').onchange = e => { store.set({ transport: e.target.value }); replan(); };
   $('replan').onclick = () => replan();
   $('pickStart').onclick = () => { pickingStart = true; $('pickHint').hidden = false; };
@@ -585,17 +564,29 @@ function activateRoute(id, keepOrder) {
   if (!cand && !saved) return;
   active = { id, name: cand ? cand.name : saved.name, ids: (keepOrder && saved ? saved.ids : cand ? cand.ids : saved.ids).filter(x => db.byId.has(x)) };
   $('routeActive').hidden = false; $('routeName').textContent = active.name;
-  if (!(keepOrder && saved)) replan(true); else { store.set({ activeRoute: id }, true); drawRoute(); renderStops(); }
+  if (!(keepOrder && saved)) replan(true); else { store.set({ activeRoute: id }, true); replan(true, true); }
   showTabIfHidden();
 }
 function showTabIfHidden() { if ($('pane-routes').hidden) showTab('routes'); }
-function replan(silent) {
+// Visiting order by travel time along roads (car, or car + boat), computed in a worker.
+// keep = only lay the legs for the current order (after a manual reorder or a reload).
+let roadRes = null, planSeq = 0;
+async function replan(silent, keep) {
   if (!active) return;
   const items = active.ids.map(id => db.byId.get(id)).filter(it => it && db.placed[it._i]);
   const pts = items.map(it => [db.xs[it._i], db.ys[it._i]]);
-  const st = startPoint();
-  const order = planRoute(pts, st, costFor(S().transport, mask));
-  active.ids = order.map(k => items[k].id);
+  const st = startPoint(), mode = S().transport === 'boat' ? 'boat' : 'car', my = ++planSeq;
+  roadRes = null;
+  if (router.ready && items.length) {
+    $('routeInfo').textContent = t('route.computing');
+    try {
+      const res = await router.plan(pts, st, mode, p => { if (my === planSeq) $('routeInfo').textContent = t('route.computingP', { p: Math.round(p * 100) }); }, keep);
+      if (my !== planSeq || res.error) throw new Error(res.error || 'stale');
+      active.ids = res.order.map(k => items[k].id);
+      roadRes = { ids: active.ids.slice(), legs: res.legs, stops: res.order.map(k => res.stops[k]), km: res.km, mode };
+    } catch (e) { if (my !== planSeq) return; }
+  }
+  if (!roadRes && !keep) active.ids = planRoute(pts, st).map(k => items[k].id);
   store.set({ routes: { ...S().routes, [active.id]: { name: active.name, ids: active.ids } }, activeRoute: active.id }, true);
   drawRoute(); renderStops();
   if (!silent) saveHash();
@@ -612,9 +603,16 @@ function drawRoute() {
   const its = active.ids.map(id => db.byId.get(id)).filter(it => it && db.placed[it._i]);
   const st = startPoint();
   const pts = its.map(it => [db.xs[it._i], db.ys[it._i]]);
-  map.setRoute({ pts: st ? [st, ...pts] : pts, start: st, done: (st ? [false] : []).concat(its.map(it => !!S().found[it.id])) });
-  const len = routeLength(st ? [st, ...pts] : pts) / CONFIG.map.ref.w;
-  $('routeInfo').textContent = t('route.info', { n: its.length, len: len.toFixed(2), tr: t('tr.' + S().transport) }) + (mask ? '' : ' ' + t('route.noMask'));
+  const road = roadRes && roadRes.ids.join() === its.map(it => it.id).join() ? roadRes : null;
+  map.setRoute({ pts: st ? [st, ...pts] : pts, legs: road ? road.legs : null, start: st, done: (st ? [false] : []).concat(its.map(it => !!S().found[it.id])) });
+  const tr = t('tr.' + (S().transport === 'boat' ? 'boat' : 'car'));
+  if (road) {
+    const boat = road.stops.filter(x => !x.reach).length;
+    $('routeInfo').textContent = t('route.infoRoad', { n: its.length, km: road.km.toFixed(1), tr }) + (boat ? ' ' + t('route.boatCount', { n: boat }) : '');
+  } else {
+    const len = routeLength(st ? [st, ...pts] : pts) / CONFIG.map.ref.w;
+    $('routeInfo').textContent = t('route.info', { n: its.length, len: len.toFixed(2), tr }) + ' ' + t('route.noMask');
+  }
   saveHash();
 }
 function renderStops() {
@@ -626,7 +624,9 @@ function renderStops() {
     const ck = el('input', 'ck'); ck.type = 'checkbox'; ck.checked = !!S().found[id]; ck.setAttribute('aria-label', mtext(it).title);
     ck.onchange = () => setFound(it, ck.checked);
     const tt = el('div', 't', itemState(it) === 2 ? t('spoiler.title', { n: it.chapter.from }) : mtext(it).title);
-    tt.append(el('small', null, areaName(it.area, getLang()) || areaName(it.county, getLang())));
+    const rs = roadRes && roadRes.ids[k] === id ? roadRes.stops[k] : null;
+    const note = rs ? (!rs.reach ? t('route.needBoat') : rs.off > 25 ? t('route.lastMeters', { m: rs.off }) : '') : '';
+    tt.append(el('small', null, [areaName(it.area, getLang()) || areaName(it.county, getLang()), note].filter(Boolean).join(' · ')));
     tt.onclick = () => openCard(it);
     const mv = el('div', 'mv');
     const btn = (txt, title, fn) => { const b = el('button', null, txt); b.title = title; b.setAttribute('aria-label', title); b.onclick = fn; mv.append(b); };
@@ -635,7 +635,7 @@ function renderStops() {
   });
 }
 function move(k, d) { const j = k + d; if (j < 0 || j >= active.ids.length) return; [active.ids[k], active.ids[j]] = [active.ids[j], active.ids[k]]; saveActive(); }
-function saveActive() { store.set({ routes: { ...S().routes, [active.id]: { name: active.name, ids: active.ids } } }, true); drawRoute(); renderStops(); }
+function saveActive() { store.set({ routes: { ...S().routes, [active.id]: { name: active.name, ids: active.ids } } }, true); replan(true, true); }
 function addToMyRoute(it) {
   const my = S().routes.my || { name: t('route.mine'), ids: [] };
   if (!my.ids.includes(it.id)) my.ids.push(it.id);

@@ -143,6 +143,7 @@ body.overlay #panel{border-right-color:rgba(255,79,163,.35)}
 .foundlist{height:min(40vh,320px);border:1px solid var(--line);border-radius:12px;background:#120a24}
 .resetconfirm{margin-top:10px;padding:10px;border-radius:10px;border:1px solid rgba(255,90,90,.5);background:rgba(255,90,90,.08)}
 .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:20;display:flex;align-items:center;gap:12px;max-width:min(560px,calc(100vw - 24px));background:#1d1236;border:1px solid rgba(46,230,214,.55);border-radius:14px;padding:10px 12px 10px 16px;box-shadow:0 14px 40px rgba(0,0,0,.5);font-size:14px}
+.toast[hidden]{display:none}
 .toast span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .toast button{flex:none;border:0;border-radius:10px;background:var(--sunset);color:#1a0b22;font-weight:800;padding:8px 14px;min-height:38px;cursor:pointer}
 @media (max-width:760px){

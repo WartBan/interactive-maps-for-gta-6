@@ -27,8 +27,7 @@
   "routes.replan": "重新计算顺序",
   "routes.pickHint": "点击地图上的起点",
   "tr.car": "汽车",
-  "tr.boat": "船",
-  "tr.heli": "直升机",
+  "tr.boat": "汽车 + 船",
   "more.progress": "各类别进度",
   "more.overlay": "游戏上方悬浮窗",
   "more.backup": "备份",
@@ -115,7 +114,7 @@
   "route.count": "{n} 个点，剩余 {left}",
   "route.none": "本章暂无路线：请开启图层或等待数据。",
   "route.info": "{n} 个点 · 直线长度约 {len} 个地图宽度 · {tr}",
-  "route.noMask": "没有本地地图时不考虑水域：按直线排序。",
+  "route.noMask": "没有道路网格：顺序和线路按直线。",
   "route.up": "上移",
   "route.down": "下移",
   "route.remove": "移除",
@@ -213,5 +212,11 @@
   "reset.chapterNote": "按章节重置只影响注明了章节的项目。",
   "card.when": "时间",
   "card.ifMissed": "如果错过",
-  "map.src.hosted-tiles": "地图：Rockstar 官方地图全分辨率（项目瓦片）。"
+  "map.src.hosted-tiles": "地图：Rockstar 官方地图全分辨率（项目瓦片）。",
+  "route.computing": "正在按道路计算路线…",
+  "route.computingP": "正在按道路计算路线… {p}%",
+  "route.infoRoad": "{n} 个点 · 道路距离约 {km} 公里（按海报估算）· {tr}",
+  "route.boatCount": "· {n} 个需要船",
+  "route.needBoat": "需要船",
+  "route.lastMeters": "最后约 {m} 米步行或游泳"
 }

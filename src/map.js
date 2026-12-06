@@ -306,10 +306,16 @@ export class MapView {
     const { ctx } = this;
     ctx.save();
     ctx.lineJoin = ctx.lineCap = 'round';
-    ctx.beginPath();
-    r.pts.forEach(([x, y], k) => { const [sx, sy] = this.toScreen(x, y); k ? ctx.lineTo(sx, sy) : ctx.moveTo(sx, sy); });
-    ctx.strokeStyle = 'rgba(12,6,28,.75)'; ctx.lineWidth = 7; ctx.stroke();
-    ctx.strokeStyle = '#ff4fa3'; ctx.lineWidth = 3.5; ctx.setLineDash([10, 7]); ctx.stroke(); ctx.setLineDash([]);
+    // legs along roads are solid; legs a car cannot drive (boat, or no road grid) are dashed
+    const legs = r.legs && r.legs.length ? r.legs : [{ pts: r.pts, ok: false }];
+    for (const solid of [true, false]) {
+      ctx.beginPath();
+      for (const leg of legs) if (!!leg.ok === solid) leg.pts.forEach(([x, y], k) => { const [sx, sy] = this.toScreen(x, y); k ? ctx.lineTo(sx, sy) : ctx.moveTo(sx, sy); });
+      ctx.setLineDash([]); ctx.strokeStyle = 'rgba(12,6,28,.75)'; ctx.lineWidth = 7; ctx.stroke();
+      ctx.strokeStyle = solid ? '#ff4fa3' : '#2ee6d6'; ctx.lineWidth = 3.5;
+      if (!solid) ctx.setLineDash([9, 8]);
+      ctx.stroke(); ctx.setLineDash([]);
+    }
     if (r.start) {
       const [sx, sy] = this.toScreen(r.start[0], r.start[1]);
       ctx.fillStyle = '#2ee6d6'; ctx.strokeStyle = '#0c061c'; ctx.lineWidth = 3;

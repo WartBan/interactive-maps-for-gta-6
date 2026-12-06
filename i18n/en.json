@@ -27,8 +27,7 @@
   "routes.replan": "Recompute order",
   "routes.pickHint": "Tap the map where you start",
   "tr.car": "car",
-  "tr.boat": "boat",
-  "tr.heli": "helicopter",
+  "tr.boat": "car + boat",
   "more.progress": "Progress by category",
   "more.overlay": "Overlay on top of the game",
   "more.backup": "Backup",
@@ -115,7 +114,7 @@
   "route.count": "{n} {n:stop|stops}, {left} left",
   "route.none": "No routes for this chapter yet: turn layers on or wait for data.",
   "route.info": "{n} {n:stop|stops} · straight-line length ≈ {len} map widths · {tr}",
-  "route.noMask": "Without a local map, water is ignored: straight-line order.",
+  "route.noMask": "No road grid: order and lines are straight.",
   "route.up": "Up",
   "route.down": "Down",
   "route.remove": "Remove",
@@ -213,5 +212,11 @@
   "reset.chapterNote": "A chapter reset only touches items with a stated chapter.",
   "card.when": "When",
   "card.ifMissed": "If you miss it",
-  "map.src.hosted-tiles": "Map: Rockstar's official map in full resolution (project tiles)."
+  "map.src.hosted-tiles": "Map: Rockstar's official map in full resolution (project tiles).",
+  "route.computing": "Working out the road route…",
+  "route.computingP": "Working out the road route… {p}%",
+  "route.infoRoad": "{n} {n:stop|stops} · ≈ {km} km by road (estimated on the poster) · {tr}",
+  "route.boatCount": "· {n} need a boat",
+  "route.needBoat": "needs a boat",
+  "route.lastMeters": "last ~{m} m on foot or swimming"
 }

@@ -27,8 +27,7 @@
   "routes.replan": "Recalcular orden",
   "routes.pickHint": "Toca el mapa donde empiezas",
   "tr.car": "coche",
-  "tr.boat": "barco",
-  "tr.heli": "helicóptero",
+  "tr.boat": "coche + barco",
   "more.progress": "Progreso por categoría",
   "more.overlay": "Superposición sobre el juego",
   "more.backup": "Copia de seguridad",
@@ -115,7 +114,7 @@
   "route.count": "{n} {n:parada|paradas}, quedan {left}",
   "route.none": "Aún no hay rutas para este capítulo: activa capas o espera los datos.",
   "route.info": "{n} {n:parada|paradas} · longitud en línea recta ≈ {len} anchos de mapa · {tr}",
-  "route.noMask": "Sin mapa local no se tiene en cuenta el agua: orden en línea recta.",
+  "route.noMask": "Sin red de carreteras: orden y líneas en línea recta.",
   "route.up": "Subir",
   "route.down": "Bajar",
   "route.remove": "Quitar",
@@ -213,5 +212,11 @@
   "reset.chapterNote": "Por capítulo solo se reinicia lo que tiene capítulo indicado.",
   "card.when": "Cuándo",
   "card.ifMissed": "Si te lo pierdes",
-  "map.src.hosted-tiles": "Mapa: el mapa oficial de Rockstar a resolución completa (teselas del proyecto)."
+  "map.src.hosted-tiles": "Mapa: el mapa oficial de Rockstar a resolución completa (teselas del proyecto).",
+  "route.computing": "Calculando la ruta por carretera…",
+  "route.computingP": "Calculando la ruta por carretera… {p}%",
+  "route.infoRoad": "{n} {n:parada|paradas} · ≈ {km} km por carretera (estimado sobre el póster) · {tr}",
+  "route.boatCount": "· {n} necesitan barco",
+  "route.needBoat": "hace falta barco",
+  "route.lastMeters": "últimos ~{m} m a pie o nadando"
 }
