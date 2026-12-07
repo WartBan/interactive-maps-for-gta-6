@@ -1,10 +1,18 @@
 {
  "version": 1,
  "note": {
-  "en": "Story mission titles as the Russian version of GTA VI shows them (pause menu or the mission blip on the map; the game prints them in capitals, ruShown), each with where it was read. ruStatus official = read in the game; likely = read in the game but matched to the mission by its content. Missions not listed show their English title.",
-  "ru": "Названия сюжетных миссий так, как их показывает русская версия GTA VI (меню паузы или метка миссии на карте; игра пишет их заглавными — ruShown), с указанием, где прочитано. ruStatus official — прочитано в игре; likely — прочитано в игре, но с миссией сопоставлено по содержанию. Миссии, которых нет в списке, показываются по-английски."
+  "en": "Story mission titles as the Russian version of GTA VI shows them (the game prints them in capitals, ruShown). ruStatus official = read by us in the game's pause menu; likely = read in the game, matched to the mission by its content; guides = not read by us, but given alike by at least two independent Russian guide sites, checked against the titles we did read; where the sites differ, the one that matched the game every time (crazyheads.ru) decides, else the English title stays. Missions not listed show their English title.",
+  "ru": "Названия сюжетных миссий так, как их показывает русская версия GTA VI (игра пишет их заглавными — ruShown). ruStatus official — прочитано нами в меню паузы игры; likely — прочитано в игре, с миссией сопоставлено по содержанию; guides — нами в игре не прочитано, но одинаково дано минимум двумя независимыми русскими гайдами, сверенными с прочитанными нами названиями; где гайды расходятся, решает тот, что каждый раз совпадал с игрой (crazyheads.ru), иначе остаётся английское название. Миссии, которых нет в списке, показываются по-английски."
  },
  "missions": [
+  {
+   "slug": "prologue",
+   "en": "Prologue",
+   "ru": "Пролог",
+   "ruStatus": "official",
+   "ruShown": "ПРОЛОГ",
+   "seen": "gameplay video Hq8EJvLvNM8 at 4490 s (story recap screen)"
+  },
   {
    "slug": "gone-fishing",
    "en": "Gone Fishing",
@@ -20,6 +28,65 @@
    "ruStatus": "likely",
    "ruShown": "ПРИОБРЕСТИ ДОПОЛНИТЕЛЬНОЕ ОРУЖИЕ",
    "seen": "gameplay video OQ1ChQdQ48M at 4669 s (map mission blip tooltip (Brian's mission icon; text: buy weapons at «Снасти Чака»))"
+  },
+  {
+   "slug": "unwanted-attention",
+   "en": "Unwanted Attention",
+   "ru": "Ненужное внимание",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 6 independent Russian guide sites (battlepass, crazyheads, gamers-life, infernal-duck, inyoureyes, vgtimes), checked against the titles we did read",
+   "src": [
+    "https://vgtimes.ru/guides/175775-prohozhdenie-gta-6-vse-missii-pobochnye-zadaniya-i-koncovki.html",
+    "https://gtals.ru/gta-6/guides/walkthrough",
+    "https://battlepass.ru/gta6/prohozhdenie/glava-1"
+   ]
+  },
+  {
+   "slug": "pipework",
+   "en": "Pipework",
+   "ru": "Прочистка труб",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 6 independent Russian guide sites (battlepass, crazyheads, gamers-life, infernal-duck, inyoureyes, vgtimes), checked against the titles we did read",
+   "src": [
+    "https://vgtimes.ru/guides/175775-prohozhdenie-gta-6-vse-missii-pobochnye-zadaniya-i-koncovki.html",
+    "https://gtals.ru/gta-6/guides/walkthrough",
+    "https://battlepass.ru/gta6/prohozhdenie/glava-1"
+   ]
+  },
+  {
+   "slug": "lab-fees",
+   "en": "Lab Fees",
+   "ru": "Плата за лабораторию",
+   "ruStatus": "official",
+   "ruShown": "ПЛАТА ЗА ЛАБОРАТОРИЮ",
+   "seen": "gameplay video j2nAJU2qlT0 at 6656 s (pause menu)"
+  },
+  {
+   "slug": "just-a-scratch",
+   "en": "Just a Scratch",
+   "ru": "Починить машину",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 2 independent Russian guide sites (crazyheads, gamers-life), checked against the titles we did read",
+   "src": [
+    "https://gamers-life.ru/gajdy/pervaya-glava-gta-6-marshrut-i-prohozhdenie-22-poruchenij/",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/"
+   ]
+  },
+  {
+   "slug": "hey-arnold",
+   "en": "Hey Arnold!",
+   "ru": "Эй, Арнольд!",
+   "ruStatus": "official",
+   "ruShown": "ЭЙ, АРНОЛЬД!",
+   "seen": "gameplay video W-FFBjArMy0 at 12150 s (pause menu (mission header under 'ГЛАВА 1', shown in upper case))"
+  },
+  {
+   "slug": "island-dreams",
+   "en": "Island Dreams",
+   "ru": "Острова мечты",
+   "ruStatus": "official",
+   "ruShown": "ОСТРОВА МЕЧТЫ",
+   "seen": "gameplay video R5uA2srZJtA at 3320 s (pause menu)"
   },
   {
    "slug": "feng-shui",
@@ -38,28 +105,28 @@
    "seen": "gameplay video Y6dlN2iLjLo at 2940 s (pause menu (mission header under 'ГЛАВА 1', shown in upper case))"
   },
   {
-   "slug": "swamped",
-   "en": "Swamped",
-   "ru": "По уши в болоте",
-   "ruStatus": "official",
-   "ruShown": "ПО УШИ В БОЛОТЕ",
-   "seen": "gameplay video 6W6QaPlsy6k at 2710 s (pause menu (mission header under 'ГЛАВА 1', shown in upper case))"
+   "slug": "clean-up-after-donnie",
+   "en": "Clean Up After Donnie",
+   "ru": "Найти груз Донни",
+   "ruStatus": "likely",
+   "ruShown": "НАЙТИ ГРУЗ ДОННИ",
+   "seen": "gameplay video R5uA2srZJtA at 12236 s (pause menu)"
   },
   {
-   "slug": "hey-arnold",
-   "en": "Hey Arnold!",
-   "ru": "Эй, Арнольд!",
+   "slug": "buck-me",
+   "en": "Buck Me",
+   "ru": "BuckMe",
    "ruStatus": "official",
-   "ruShown": "ЭЙ, АРНОЛЬД!",
-   "seen": "gameplay video W-FFBjArMy0 at 12150 s (pause menu (mission header under 'ГЛАВА 1', shown in upper case))"
+   "ruShown": "BUCKME",
+   "seen": "gameplay video kuwrGd9BEBY at 10429 s (save menu, slot name)"
   },
   {
-   "slug": "don-gone",
-   "en": "Don Gone",
-   "ru": "Исчезновение Дона",
+   "slug": "down-to-earth",
+   "en": "Down to Earth",
+   "ru": "С небес на землю",
    "ruStatus": "official",
-   "ruShown": "ИСЧЕЗНОВЕНИЕ ДОНА",
-   "seen": "gameplay video E3Pm4D7eD0Y at 320 s (pause menu (mission header under 'ГЛАВА 1', shown in upper case))"
+   "ruShown": "С НЕБЕС НА ЗЕМЛЮ",
+   "seen": "gameplay video R5uA2srZJtA at 14516 s (pause menu)"
   },
   {
    "slug": "day-release",
@@ -70,20 +137,156 @@
    "seen": "gameplay video EAmvM-Ix1_I at 9610 s (pause menu (mission header under 'ГЛАВА 1', shown in upper case))"
   },
   {
+   "slug": "clear-skies",
+   "en": "Clear Skies",
+   "ru": "Чистое небо",
+   "ruStatus": "official",
+   "ruShown": "ЧИСТОЕ НЕБО",
+   "seen": "gameplay video R5uA2srZJtA at 18064 s (pause menu)"
+  },
+  {
+   "slug": "building-a-life",
+   "en": "Building a Life",
+   "ru": "Строим свою жизнь",
+   "ruStatus": "official",
+   "ruShown": "СТРОИМ СВОЮ ЖИЗНЬ",
+   "seen": "gameplay video R5uA2srZJtA at 19263 s (pause menu)"
+  },
+  {
+   "slug": "swamped",
+   "en": "Swamped",
+   "ru": "По уши в болоте",
+   "ruStatus": "official",
+   "ruShown": "ПО УШИ В БОЛОТЕ",
+   "seen": "gameplay video 6W6QaPlsy6k at 2710 s (pause menu (mission header under 'ГЛАВА 1', shown in upper case))"
+  },
+  {
+   "slug": "don-gone",
+   "en": "Don Gone",
+   "ru": "Исчезновение Дона",
+   "ruStatus": "official",
+   "ruShown": "ИСЧЕЗНОВЕНИЕ ДОНА",
+   "seen": "gameplay video E3Pm4D7eD0Y at 320 s (pause menu (mission header under 'ГЛАВА 1', shown in upper case))"
+  },
+  {
+   "slug": "recalibration",
+   "en": "Recalibration",
+   "ru": "Плавник помощи",
+   "ruStatus": "official",
+   "ruShown": "ПЛАВНИК ПОМОЩИ",
+   "seen": "gameplay video 836rxE38VYs at 3053 s (pause menu)"
+  },
+  {
+   "slug": "tourist-trap",
+   "en": "Tourist Trap",
+   "ru": "Экстремальный туризм",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 5 independent Russian guide sites (battlepass, crazyheads, gamers-life, inyoureyes, vgtimes), checked against the titles we did read",
+   "src": [
+    "https://vgtimes.ru/guides/175775-prohozhdenie-gta-6-vse-missii-pobochnye-zadaniya-i-koncovki.html",
+    "https://gtals.ru/gta-6/guides/walkthrough",
+    "https://battlepass.ru/gta6/prohozhdenie/glava-1"
+   ]
+  },
+  {
+   "slug": "home-sweet-home",
+   "en": "Home Sweet Home",
+   "ru": "Дом, милый дом",
+   "ruStatus": "official",
+   "ruShown": "ДОМ, МИЛЫЙ ДОМ",
+   "seen": "gameplay video 836rxE38VYs at 4925 s (pause menu)"
+  },
+  {
+   "slug": "discharge-time",
+   "en": "Discharge Time",
+   "ru": "Время выписываться",
+   "ruStatus": "official",
+   "ruShown": "ВРЕМЯ ВЫПИСЫВАТЬСЯ",
+   "seen": "gameplay video 836rxE38VYs at 5727 s (pause menu)"
+  },
+  {
+   "slug": "what-s-in-the-bag",
+   "en": "What's in the Bag?",
+   "ru": "Что в сумке?",
+   "ruStatus": "official",
+   "ruShown": "ЧТО В СУМКЕ?",
+   "seen": "gameplay video G3UFW9DTyQ8 at 19529 s (save menu, slot name)"
+  },
+  {
+   "slug": "ambulance-chaser",
+   "en": "Ambulance Chaser",
+   "ru": "Скорейшая помощь",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 5 independent Russian guide sites (battlepass, crazyheads, gamers-life, inyoureyes, vgtimes), checked against the titles we did read",
+   "src": [
+    "https://vgtimes.ru/guides/175775-prohozhdenie-gta-6-vse-missii-pobochnye-zadaniya-i-koncovki.html?page=2",
+    "https://battlepass.ru/gta6/prohozhdenie/glava-2",
+    "https://gamers-life.ru/gajdy/glava-2-gta-6-prohozhdenie-poteryannogo-raya-i-vse-porucheniya/"
+   ]
+  },
+  {
+   "slug": "just-moved-in",
+   "en": "Just Moved In",
+   "ru": "Только заселились",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 5 independent Russian guide sites (battlepass, crazyheads, gamers-life, inyoureyes, vgtimes), checked against the titles we did read",
+   "src": [
+    "https://vgtimes.ru/guides/175775-prohozhdenie-gta-6-vse-missii-pobochnye-zadaniya-i-koncovki.html?page=2",
+    "https://battlepass.ru/gta6/prohozhdenie/glava-2",
+    "https://gamers-life.ru/gajdy/glava-2-gta-6-prohozhdenie-poteryannogo-raya-i-vse-porucheniya/"
+   ]
+  },
+  {
    "slug": "girls-trip",
    "en": "Girls' Trip",
    "ru": "Девчачьи дела",
-   "ruStatus": "likely",
+   "ruStatus": "official",
    "ruShown": "ДЕВЧАЧЬИ ДЕЛА",
-   "seen": "gameplay video a6Zv6FgVPPE at 1585 s (pause menu (mission header under 'ГЛАВА 2', with 'Начать с контрольной точки' / 'Начать задание заново', i.e. mission active))"
+   "seen": "gameplay video 836rxE38VYs at 6932 s (pause menu)"
+  },
+  {
+   "slug": "moses",
+   "en": "Moses",
+   "ru": "Мозес",
+   "ruStatus": "official",
+   "ruShown": "МОЗЕС",
+   "seen": "gameplay video G3UFW9DTyQ8 at 19527 s (save menu, slot name)"
+  },
+  {
+   "slug": "slam-dunk",
+   "en": "Slam Dunk",
+   "ru": "Слэм-данк",
+   "ruStatus": "official",
+   "ruShown": "СЛЭМ-ДАНК",
+   "seen": "gameplay video 836rxE38VYs at 17715 s (pause menu)"
+  },
+  {
+   "slug": "breakfast-run",
+   "en": "Breakfast Run",
+   "ru": "Утренний моцион",
+   "ruStatus": "official",
+   "ruShown": "УТРЕННИЙ МОЦИОН",
+   "seen": "gameplay video 836rxE38VYs at 20204 s (pause menu)"
+  },
+  {
+   "slug": "coffee-break",
+   "en": "Coffee Break",
+   "ru": "Перерыв на кофе",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 5 independent Russian guide sites (battlepass, crazyheads, gamers-life, inyoureyes, vgtimes), checked against the titles we did read",
+   "src": [
+    "https://vgtimes.ru/guides/175775-prohozhdenie-gta-6-vse-missii-pobochnye-zadaniya-i-koncovki.html?page=2",
+    "https://battlepass.ru/gta6/prohozhdenie/glava-2",
+    "https://gamers-life.ru/gajdy/glava-2-gta-6-prohozhdenie-poteryannogo-raya-i-vse-porucheniya/"
+   ]
   },
   {
    "slug": "afternoon-delight",
    "en": "Afternoon Delight",
    "ru": "Неописуемый восторг",
-   "ruStatus": "likely",
+   "ruStatus": "official",
    "ruShown": "НЕОПИСУЕМЫЙ ВОСТОРГ",
-   "seen": "gameplay video SBI_fq6Ywyo at 25690 s (pause menu (mission header under 'ГЛАВА 2', shown in upper case))"
+   "seen": "gameplay video 836rxE38VYs at 27832 s (pause menu)"
   },
   {
    "slug": "checking-out",
@@ -97,33 +300,625 @@
    "slug": "welcome-to-vice-city",
    "en": "Welcome to Vice City",
    "ru": "Добро пожаловать в Вайс-Сити",
-   "ruStatus": "likely",
+   "ruStatus": "official",
    "ruShown": "ДОБРО ПОЖАЛОВАТЬ В ВАЙС-СИТИ",
-   "seen": "gameplay video SBI_fq6Ywyo at 31450 s (pause menu)"
+   "seen": "gameplay video SBI_fq6Ywyo at 31450 s (pause menu); tied to this mission by Russian guides (battlepass, crazyheads, inyoureyes)"
   },
   {
    "slug": "dealer-s-choice",
    "en": "Dealer's Choice",
    "ru": "Дилемма дилера",
-   "ruStatus": "likely",
+   "ruStatus": "official",
    "ruShown": "ДИЛЕММА ДИЛЕРА",
-   "seen": "gameplay video SBI_fq6Ywyo at 35420 s (pause menu)"
+   "seen": "gameplay video SBI_fq6Ywyo at 35420 s (pause menu); tied to this mission by Russian guides (battlepass, crazyheads, inyoureyes)"
+  },
+  {
+   "slug": "meet-the-heders",
+   "en": "Meet the Heders",
+   "ru": "Встреча с Хедерами",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-3",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1780-gta-6-walkthrough-chapter-3.html"
+   ]
   },
   {
    "slug": "dubious-provenance",
    "en": "Dubious Provenance",
    "ru": "Сомнительное происхождение",
-   "ruStatus": "likely",
+   "ruStatus": "official",
    "ruShown": "СОМНИТЕЛЬНОЕ ПРОИСХОЖДЕНИЕ",
-   "seen": "gameplay video SBI_fq6Ywyo at 37330 s (pause menu)"
+   "seen": "gameplay video SBI_fq6Ywyo at 37330 s (pause menu); tied to this mission by Russian guides (battlepass, crazyheads, inyoureyes)"
   },
   {
    "slug": "mami-knows-best",
    "en": "Mami Knows Best",
    "ru": "Мами лучше знает",
-   "ruStatus": "likely",
+   "ruStatus": "official",
    "ruShown": "МАМИ ЛУЧШЕ ЗНАЕТ",
-   "seen": "gameplay video sPrUpd33tOE at 3955 s (pause menu)"
+   "seen": "gameplay video sPrUpd33tOE at 3955 s (pause menu); tied to this mission by Russian guides (battlepass, crazyheads, inyoureyes)"
+  },
+  {
+   "slug": "tyrone",
+   "en": "Tyrone",
+   "ru": "Тайрон",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-3",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://inyoureyes.ru/guide/vse-missii-i-glavy-v-grand-theft-auto-6-polnyy-spisok-zadaniy-i-vremya-prohozhdeniya"
+   ]
+  },
+  {
+   "slug": "here-kitty-kitty",
+   "en": "Here, Kitty Kitty",
+   "ru": "Кис-кис-кис",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-3",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1780-gta-6-walkthrough-chapter-3.html"
+   ]
+  },
+  {
+   "slug": "car-service",
+   "en": "Car Service",
+   "ru": "Услуги шофёра",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-3",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1780-gta-6-walkthrough-chapter-3.html"
+   ]
+  },
+  {
+   "slug": "top-billing",
+   "en": "Top Billing",
+   "ru": "Аншлаг",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-3",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1780-gta-6-walkthrough-chapter-3.html"
+   ]
+  },
+  {
+   "slug": "boobie-time",
+   "en": "Boobie Time",
+   "ru": "Время Буби",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-3",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1780-gta-6-walkthrough-chapter-3.html"
+   ]
+  },
+  {
+   "slug": "first-impressions",
+   "en": "First Impressions",
+   "ru": "Первые впечатления",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-3",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1780-gta-6-walkthrough-chapter-3.html"
+   ]
+  },
+  {
+   "slug": "crosstown-traffic",
+   "en": "Crosstown Traffic",
+   "ru": "Сплетение путей",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-3",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1780-gta-6-walkthrough-chapter-3.html"
+   ]
+  },
+  {
+   "slug": "credit-check",
+   "en": "Credit Check",
+   "ru": "Проверка кредитоспособности",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-3",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1780-gta-6-walkthrough-chapter-3.html"
+   ]
+  },
+  {
+   "slug": "steal-the-zorrusso-for-randy",
+   "en": "Steal the Zorrusso for Randy",
+   "ru": "Угнать Zorrusso для Рэнди",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 2 independent Russian guide sites (crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1780-gta-6-walkthrough-chapter-3.html"
+   ]
+  },
+  {
+   "slug": "sinfrontera-national-bank",
+   "en": "Sinfrontera National Bank",
+   "ru": "Национальный банк Sinfrontera",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-3",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://inyoureyes.ru/guide/vse-missii-i-glavy-v-grand-theft-auto-6-polnyy-spisok-zadaniy-i-vremya-prohozhdeniya"
+   ]
+  },
+  {
+   "slug": "security-expert",
+   "en": "Security Expert",
+   "ru": "Эксперт по безопасности",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-3",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://inyoureyes.ru/guide/vse-missii-i-glavy-v-grand-theft-auto-6-polnyy-spisok-zadaniy-i-vremya-prohozhdeniya"
+   ]
+  },
+  {
+   "slug": "ride-or-die",
+   "en": "Ride or Die",
+   "ru": "Гони или сдохни",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-3",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1780-gta-6-walkthrough-chapter-3.html"
+   ]
+  },
+  {
+   "slug": "company-property",
+   "en": "Company Property",
+   "ru": "Имущество компании",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-3",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://inyoureyes.ru/guide/vse-missii-i-glavy-v-grand-theft-auto-6-polnyy-spisok-zadaniy-i-vremya-prohozhdeniya"
+   ]
+  },
+  {
+   "slug": "the-missing-link",
+   "en": "The Missing Link",
+   "ru": "Недостающее звено",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-3",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://inyoureyes.ru/guide/vse-missii-i-glavy-v-grand-theft-auto-6-polnyy-spisok-zadaniy-i-vremya-prohozhdeniya"
+   ]
+  },
+  {
+   "slug": "safe-word",
+   "en": "Safe Word",
+   "ru": "Взлом без смазки",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-3",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://inyoureyes.ru/guide/vse-missii-i-glavy-v-grand-theft-auto-6-polnyy-spisok-zadaniy-i-vremya-prohozhdeniya"
+   ]
+  },
+  {
+   "slug": "bricked-up",
+   "en": "Bricked Up",
+   "ru": "Отоваривание",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-3",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1780-gta-6-walkthrough-chapter-3.html"
+   ]
+  },
+  {
+   "slug": "hidden-charges",
+   "en": "Hidden Charges",
+   "ru": "Заряд на успех",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-3",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://inyoureyes.ru/guide/vse-missii-i-glavy-v-grand-theft-auto-6-polnyy-spisok-zadaniy-i-vremya-prohozhdeniya"
+   ]
+  },
+  {
+   "slug": "the-cartel-heist",
+   "en": "The Cartel Heist",
+   "ru": "Ограбление картеля",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-3",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1780-gta-6-walkthrough-chapter-3.html"
+   ]
+  },
+  {
+   "slug": "ocean-beach",
+   "en": "Ocean Beach",
+   "ru": "Оушен-Бич",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 2 independent Russian guide sites (battlepass, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-4",
+    "https://ggrealm.ru/guides/1781-gta-6-walkthrough-chapter-4.html",
+    "https://inyoureyes.ru/guide/vse-missii-i-glavy-v-grand-theft-auto-6-polnyy-spisok-zadaniy-i-vremya-prohozhdeniya"
+   ]
+  },
+  {
+   "slug": "another-life",
+   "en": "Another Life",
+   "ru": "Другая жизнь",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-4",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1781-gta-6-walkthrough-chapter-4.html"
+   ]
+  },
+  {
+   "slug": "company-cars",
+   "en": "Company Cars",
+   "ru": "Служебные машины",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-4",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1781-gta-6-walkthrough-chapter-4.html"
+   ]
+  },
+  {
+   "slug": "lawyer-up",
+   "en": "Lawyer Up",
+   "ru": "Услуги адвоката",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-4",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1781-gta-6-walkthrough-chapter-4.html"
+   ]
+  },
+  {
+   "slug": "party-hard",
+   "en": "Party Hard",
+   "ru": "Захват аудитории",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-4",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1781-gta-6-walkthrough-chapter-4.html"
+   ]
+  },
+  {
+   "slug": "heavy-lifting",
+   "en": "Heavy Lifting",
+   "ru": "Разминка",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-4",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1781-gta-6-walkthrough-chapter-4.html"
+   ]
+  },
+  {
+   "slug": "photo-shoot",
+   "en": "Photo/Shoot",
+   "ru": "Фото/ловушка",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-4",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1781-gta-6-walkthrough-chapter-4.html"
+   ]
+  },
+  {
+   "slug": "making-gainz",
+   "en": "Making Gainz",
+   "ru": "Набор массы",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-4",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1781-gta-6-walkthrough-chapter-4.html"
+   ]
+  },
+  {
+   "slug": "watch-it",
+   "en": "Watch It",
+   "ru": "Часы ожидания",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-4",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1781-gta-6-walkthrough-chapter-4.html"
+   ]
+  },
+  {
+   "slug": "cash-injections",
+   "en": "Cash Injections",
+   "ru": "Капитал на стероидах",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 2 independent Russian guide sites (crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1781-gta-6-walkthrough-chapter-4.html"
+   ]
+  },
+  {
+   "slug": "amateur-hour",
+   "en": "Amateur Hour",
+   "ru": "Любительская съемка",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 2 independent Russian guide sites (crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1781-gta-6-walkthrough-chapter-4.html"
+   ]
+  },
+  {
+   "slug": "dirty-work",
+   "en": "Dirty Work",
+   "ru": "Интимное дело",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 2 independent Russian guide sites (crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1781-gta-6-walkthrough-chapter-4.html"
+   ]
+  },
+  {
+   "slug": "too-much-baggage",
+   "en": "Too Much Baggage",
+   "ru": "Проверка багажа",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-4",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1781-gta-6-walkthrough-chapter-4.html"
+   ]
+  },
+  {
+   "slug": "fresh-evidence",
+   "en": "Fresh Evidence",
+   "ru": "Улики аль-данте",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-4",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1781-gta-6-walkthrough-chapter-4.html"
+   ]
+  },
+  {
+   "slug": "power-play",
+   "en": "Power Play",
+   "ru": "Демонстрация силы",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-4",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1781-gta-6-walkthrough-chapter-4.html"
+   ]
+  },
+  {
+   "slug": "child-s-play",
+   "en": "Child's Play",
+   "ru": "Недетские забавы",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-4",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1781-gta-6-walkthrough-chapter-4.html"
+   ]
+  },
+  {
+   "slug": "headliners",
+   "en": "Headliners",
+   "ru": "Гвоздь программы",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-4",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1781-gta-6-walkthrough-chapter-4.html"
+   ]
+  },
+  {
+   "slug": "close-surveillance",
+   "en": "Close Surveillance",
+   "ru": "Под наблюдением",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-4",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1781-gta-6-walkthrough-chapter-4.html"
+   ]
+  },
+  {
+   "slug": "delivery-method",
+   "en": "Delivery Method",
+   "ru": "Способ доставки",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 2 independent Russian guide sites (crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1781-gta-6-walkthrough-chapter-4.html"
+   ]
+  },
+  {
+   "slug": "team-building",
+   "en": "Team Building",
+   "ru": "Сплочение коллектива",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 2 independent Russian guide sites (crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1781-gta-6-walkthrough-chapter-4.html"
+   ]
+  },
+  {
+   "slug": "fully-catered",
+   "en": "Fully Catered",
+   "ru": "Полное обслуживание",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 2 independent Russian guide sites (crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1781-gta-6-walkthrough-chapter-4.html"
+   ]
+  },
+  {
+   "slug": "vcia-takedown",
+   "en": "VCIA Takedown",
+   "ru": "Разборка в МАВС",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-4",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1781-gta-6-walkthrough-chapter-4.html"
+   ]
+  },
+  {
+   "slug": "sunset",
+   "en": "Sunset",
+   "ru": "Закат",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-4",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1781-gta-6-walkthrough-chapter-4.html"
+   ]
+  },
+  {
+   "slug": "starting-from-zero",
+   "en": "Starting From Zero",
+   "ru": "По нулям",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 2 independent Russian guide sites (crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1781-gta-6-walkthrough-chapter-4.html"
+   ]
+  },
+  {
+   "slug": "bird-in-the-hand",
+   "en": "Bird in the Hand",
+   "ru": "Синица в руке",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-5",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1782-gta-6-walkthrough-chapter-5.html"
+   ]
+  },
+  {
+   "slug": "taking-liberties",
+   "en": "Taking Liberties",
+   "ru": "Либеральное воспитание",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-5",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1782-gta-6-walkthrough-chapter-5.html"
+   ]
+  },
+  {
+   "slug": "vc-baby",
+   "en": "VC Baby",
+   "ru": "Дитя Вайс-Сити",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-5",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1782-gta-6-walkthrough-chapter-5.html"
+   ]
+  },
+  {
+   "slug": "doggie-bag",
+   "en": "Doggie Bag",
+   "ru": "Собачья жизнь",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-5",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1782-gta-6-walkthrough-chapter-5.html"
+   ]
+  },
+  {
+   "slug": "operation-savage-glory",
+   "en": "Operation Savage Glory",
+   "ru": "Операция «Звериная ярость»",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-5",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1782-gta-6-walkthrough-chapter-5.html"
+   ]
+  },
+  {
+   "slug": "protective-custody",
+   "en": "Protective Custody",
+   "ru": "Обеспечение безопасности",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-5",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1782-gta-6-walkthrough-chapter-5.html"
+   ]
+  },
+  {
+   "slug": "the-end-of-the-road",
+   "en": "The End of the Road",
+   "ru": "Конец пути",
+   "ruStatus": "guides",
+   "seen": "not read by us in the game; given by 3 independent Russian guide sites (battlepass, crazyheads, inyoureyes), checked against the titles we did read",
+   "src": [
+    "https://battlepass.ru/gta6/prohozhdenie/glava-5",
+    "https://crazyheads.ru/guides/gta-6-walkthrough/",
+    "https://ggrealm.ru/guides/1782-gta-6-walkthrough-chapter-5.html"
+   ]
   }
  ]
 }

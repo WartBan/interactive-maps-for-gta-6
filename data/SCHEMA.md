@@ -55,4 +55,5 @@ Rules
   (`seen`; `shown` keeps the game's capitals). `names-ours.json` — our Russian rendering in the game's style for places
   whose game name has not been read yet. `tools/build_areas.py` builds `areas.json` from both (`nameFrom: game | ours`).
 - `missions.json` — story mission titles as the game shows them per language (`ruStatus: official` = read in the game,
-  `likely` = read in the game and matched to the mission by its content), with `seen`.
+  `likely` = read in the game and matched to the mission by its content, `guides` = not read by us, but given alike by at
+  least two independent Russian guide sites checked against the titles we did read), with `seen` and, for `guides`, `src`.

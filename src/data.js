@@ -170,8 +170,10 @@ export function missionName(key, lang) {
   const m = db.missions.get(String(key || '').toLowerCase()) || db.missions.get(String(key || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''));
   const slugTitle = String(key || '').replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
   if (!m) return /^[a-z0-9-]+$/.test(String(key || '')) ? slugTitle : String(key || ''); // a title as given stays as given
-  const ok = st => st === 'official' || st === 'likely';
-  if (lang === 'ru' && m.ru && ok(m.ruStatus)) return `${m.ru} (${m.en})`;
+  // official / likely: read off the game; guides: not seen by us, but Russian guides that get every title we read right agree on it
+  const ok = st => st === 'official' || st === 'likely' || st === 'guides';
+  const same = (a, b) => a.replace(/\s+/g, '').toLowerCase() === b.replace(/\s+/g, '').toLowerCase(); // BuckMe / Buck Me
+  if (lang === 'ru' && m.ru && ok(m.ruStatus)) return same(m.ru, m.en) ? m.ru : `${m.ru} (${m.en})`;
   if (lang === 'es' && m.es && ok(m.esStatus)) return `${m.es} (${m.en})`;
   if (lang === 'zh' && m.zh && ok(m.zhStatus)) return `${m.zh}（${m.en}）`;
   return m.en;
