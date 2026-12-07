@@ -44,3 +44,5 @@ python -I tools/serve.py 8137
 Сделано с помощью Claude (Anthropic).
 
 Основа карты по умолчанию — игровая карта: **GTA VI Map Tiles (CC BY 4.0) — https://map.gtadb.org**, без изменений, копия в [WartBan/gta6-map-tiles](https://github.com/WartBan/gta6-map-tiles) (`gtadb/day/`). Постер Rockstar с названиями районов можно выбрать в настройках («Основа карты»).
+
+Места меток: большая часть — из открытых данных **Open GTA 6 Map (fbritoferreira), CC BY 4.0** — https://github.com/fbritoferreira/gta6 (пересчитаны в игровые метры, сопоставлены с нашими метками по названию и району и сверены с нашими замерами по кадрам видеогайдов), метки «на здании» — из **GTA VI Landmarks Data (CC BY 4.0) — https://map.gtadb.org**. В каждой карточке есть ссылка на точную запись источника. Русские названия мест — те, что игра пишет на своей карте (прочитаны с записей русской версии; `data/names-game.json`, с указанием, где прочитано).

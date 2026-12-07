@@ -36,3 +36,5 @@ Canvas 绘制、按缩放级别聚合、空间网格裁剪、虚拟化长列表�
 代码采用 MIT；我们自己撰写的标记文字采用 CC BY 4.0。地图图片、名称和商标归其所有者所有。
 
 默认底图为游戏内地图：**GTA VI Map Tiles (CC BY 4.0) — https://map.gtadb.org**，未作修改，副本位于 [WartBan/gta6-map-tiles](https://github.com/WartBan/gta6-map-tiles)（`gtadb/day/`）。带区名的 Rockstar 海报仍可在设置中选择（“底图”）。
+
+标记位置：大部分来自开放数据 **Open GTA 6 Map（fbritoferreira），CC BY 4.0** — https://github.com/fbritoferreira/gta6；建筑级位置来自 **GTA VI Landmarks Data（CC BY 4.0）— https://map.gtadb.org**。每张卡片都链接到具体来源条目。

@@ -51,4 +51,6 @@ Code: MIT ([LICENSE](LICENSE)). Our own marker texts: CC BY 4.0 ([DATA-LICENSE.m
 
 The default base map is the in-game map: **GTA VI Map Tiles (CC BY 4.0) — https://map.gtadb.org**, used unchanged from a copy in [WartBan/gta6-map-tiles](https://github.com/WartBan/gta6-map-tiles) (`gtadb/day/`). Rockstar's poster with district names stays available as the other base (settings → Base map).
 
+Marker positions: most spots come from open data — **Map data from Open GTA 6 Map (fbritoferreira), CC BY 4.0** — https://github.com/fbritoferreira/gta6 (converted to game metres, matched to our items by name and area, and checked against our own readings of guide-video frames), and building-level spots from **GTA VI Landmarks Data (CC BY 4.0) — https://map.gtadb.org**. Each card links to the exact source entry. Russian place names are the ones the game shows on its own map (read off gameplay of the Russian version; `data/names-game.json`, with where each was read).
+
 Built with Claude (Anthropic) as an experiment in what an AI assistant can make end to end.

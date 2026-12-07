@@ -1,0 +1,84 @@
+{
+ "version": 1,
+ "note": {
+  "en": "Russian names we wrote ourselves, in the style the game uses for its other names (-Ки, -Кис, -Бэй, Остров …), for places whose own Russian name nobody has read in the game yet. Replaced as soon as the game name is seen (data/names-game.json wins). Partly seen in the game: Sandbars (\"…чаные косы\"); Thrillbilly Mud Club is the game's own text from an activity popup written in capitals.",
+  "ru": "Русские названия, написанные нами в стиле остальных игровых названий (-Ки, -Кис, -Бэй, Остров …), для мест, чьё русское название в игре ещё никто не прочитал. Заменяются, как только название увидят в игре (data/names-game.json важнее). Частично видно в игре: Sandbars («…чаные косы»); Thrillbilly Mud Club — собственный текст игры из окна активности, написанный заглавными."
+ },
+ "names": {
+  "jasons-house": {
+   "ru": "Дом Джейсона (Ки-Ленто)"
+  },
+  "goose-key": {
+   "ru": "Гус-Ки"
+  },
+  "th-power-station": {
+   "ru": "Электростанция T.H."
+  },
+  "pelican-valley": {
+   "ru": "Пеликан-Вэлли"
+  },
+  "big-pine": {
+   "ru": "Биг-Пайн"
+  },
+  "breakwater-quarry": {
+   "ru": "Карьер Брейкуотер"
+  },
+  "bluegrass": {
+   "ru": "Блюграсс"
+  },
+  "grayson": {
+   "ru": "Грейсон"
+  },
+  "leonida-state-prison": {
+   "ru": "Тюрьма штата Леонида"
+  },
+  "featherstone-islands": {
+   "ru": "Острова Фезерстоун"
+  },
+  "peacock-estates": {
+   "ru": "Пикок-Эстейтс"
+  },
+  "gloriana-key": {
+   "ru": "Глориана-Ки"
+  },
+  "dalton-island": {
+   "ru": "Остров Далтон"
+  },
+  "sandbars": {
+   "ru": "Песчаные косы"
+  },
+  "thrillbilly-mud-club": {
+   "ru": "Клуб «Князи грязи»"
+  },
+  "saputka-river": {
+   "ru": "Река Сапутка"
+  },
+  "camp-moonflower": {
+   "ru": "Лагерь «Мунфлауэр» (Camp Moonflower)"
+  },
+  "hoffman-observatory": {
+   "ru": "Обсерватория Хоффман"
+  },
+  "southpoint-airfield": {
+   "ru": "Аэродром Саутпойнт"
+  },
+  "big-house-storage": {
+   "ru": "Склад Big House Storage"
+  },
+  "sharktooth-island": {
+   "ru": "Остров Шарктут"
+  },
+  "sundown-private-airfield": {
+   "ru": "Частный аэродром Сандаун"
+  },
+  "heathcliff-heights": {
+   "ru": "Хитклифф-Хайтс"
+  },
+  "club-vyb": {
+   "ru": "Клуб Vyb"
+  },
+  "rodgers-ranch": {
+   "ru": "Ранчо Роджерс"
+  }
+ }
+}

@@ -24,6 +24,8 @@ export async function loadRegistry() {
     json('data/positions.json').catch(() => ({ items: {} }))
   ]);
   db.positions = positions.items || {};
+  // spots from the open Open GTA 6 Map data (CC BY 4.0) need its credit on the map
+  db.openData = Object.values(db.positions).some(p => p && (p.quality === 'data' || p.quality === 'landmark'));
   const [missions, details, stages] = await Promise.all([json('data/missions.json').catch(() => ({ missions: [] })), json('data/details.json').catch(() => ({ items: {} })), json('data/stages.json').catch(() => ({ items: {} }))]);
   db.stages = stages.items || {};
   for (const m of missions.missions || []) { db.missions.set(m.slug, m); if (m.en) db.missions.set(m.en.toLowerCase(), m); }
@@ -55,7 +57,11 @@ export async function loadLayer(id) {
           for (const sx of dt.src || []) if (!(it.src || []).some(o => o.url === sx.url)) (it.src = it.src || []).push(sx);
         }
         const ov = db.positions[it.id];
-        if (ov && !Array.isArray(it.pos)) { it.pos = ov.pos; it.posQuality = ov.quality === 'shot' ? 'shot' : 'approx'; it._basis = ov.basis; it._basisMap = ov.map || 'poster'; }
+        if (ov && !Array.isArray(it.pos)) {
+          it.pos = ov.pos; it.posQuality = ['shot', 'data', 'landmark'].includes(ov.quality) ? ov.quality : 'approx'; it._basis = ov.basis; it._basisMap = ov.map || 'poster';
+          // where the spot comes from (a guide frame or an open-data entry) is listed first among the sources
+          for (const sx of [...(ov.src || [])].reverse()) { it.src = (it.src || []).filter(o => o.url !== sx.url); it.src.unshift(sx); }
+        }
         if (db.stages[it.id]) it.stage = db.stages[it.id];
         if (!it.county || it.county === 'unknown') { const a = db.areas.get(it.area); if (a && a.county) it.county = a.county; }
         it._layer = db.layerIndex.get(id);
@@ -87,7 +93,7 @@ export function rebuildPoints(mine, moved) {
     if (!hasXY(mine[it.id]) && mv && Array.isArray(mv.pos)) { db.xs[it._i] = mv.pos[0] * w; db.ys[it._i] = mv.pos[1] * h; db.placed[it._i] = 1; it._approx = false; it._byPlayer = true; continue; }
     const g = hasXY(mine[it.id]) ? mine[it.id] : hasXY(it.game) ? it.game : null;
     if (g) { const [u, v] = frame.toUV(g.x, g.y); db.xs[it._i] = u * w; db.ys[it._i] = v * h; db.placed[it._i] = 1; it._approx = false; it._byGame = g === it.game ? 'data' : 'mine'; continue; }
-    if (Array.isArray(it.pos)) { db.xs[it._i] = it.pos[0] * w; db.ys[it._i] = it.pos[1] * h; db.placed[it._i] = 1; it._approx = it.posQuality !== 'exact'; continue; }
+    if (Array.isArray(it.pos)) { db.xs[it._i] = it.pos[0] * w; db.ys[it._i] = it.pos[1] * h; db.placed[it._i] = 1; it._approx = !['exact', 'data', 'shot'].includes(it.posQuality); continue; } // landmark: the building, not the spot inside
     const ar = db.areas.get(it.area), a = (ar && ar.anchor) ? ar : db.counties.get(it.county);
     if (!a || !a.anchor) { db.placed[it._i] = 0; it._approx = true; continue; }
     it._anchor = a === ar ? 'area' : 'county';
@@ -162,8 +168,8 @@ export function areaName(id, lang) {
 // title is confirmed, else the English title. Same rule for es / zh when known.
 export function missionName(key, lang) {
   const m = db.missions.get(String(key || '').toLowerCase()) || db.missions.get(String(key || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''));
-  const slugTitle = String(key || '').replace(/-/g, ' ').replace(/\w/g, c => c.toUpperCase());
-  if (!m) return slugTitle;
+  const slugTitle = String(key || '').replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+  if (!m) return /^[a-z0-9-]+$/.test(String(key || '')) ? slugTitle : String(key || ''); // a title as given stays as given
   const ok = st => st === 'official' || st === 'likely';
   if (lang === 'ru' && m.ru && ok(m.ruStatus)) return `${m.ru} (${m.en})`;
   if (lang === 'es' && m.es && ok(m.esStatus)) return `${m.es} (${m.en})`;

@@ -1,0 +1,590 @@
+{
+ "version": 1,
+ "note": {
+  "en": "Place names exactly as GTA VI prints them on its own map (or HUD), per language, each with where it was read: the player's own game or a frame of gameplay footage (YouTube video id and second). County labels are drawn in capitals in the game; \"shown\" keeps that form.",
+  "ru": "Названия мест ровно так, как их пишет сама GTA VI на своей карте (или в интерфейсе), с указанием, где прочитано: в игре игрока или на кадре видеозаписи игры (id ролика на YouTube и секунда). Названия округов игра пишет заглавными; поле \"shown\" хранит этот вид."
+ },
+ "names": {
+  "mariana": {
+   "ru": {
+    "name": "Округ Мариана",
+    "seen": "gameplay video -7GuG5gmsKc at 2584 s",
+    "shown": "ОКРУГ МАРИАНА"
+   }
+  },
+  "vice-dale": {
+   "ru": {
+    "name": "Округ Вайс-Дейл",
+    "seen": "gameplay video -7GuG5gmsKc at 2584 s",
+    "shown": "ОКРУГ ВАЙС-ДЕЙЛ"
+   }
+  },
+  "kelly": {
+   "ru": {
+    "name": "Округ Келли",
+    "seen": "gameplay video 8Pua6Zj70dg at 1664 s",
+    "shown": "ОКРУГ КЕЛЛИ"
+   }
+  },
+  "leonard": {
+   "ru": {
+    "name": "Округ Леонард",
+    "seen": "gameplay video 8Pua6Zj70dg at 1664 s",
+    "shown": "ОКРУГ ЛЕОНАРД"
+   }
+  },
+  "tola-bay": {
+   "ru": {
+    "name": "Залив Тола",
+    "seen": "gameplay video 8Pua6Zj70dg at 2690 s"
+   }
+  },
+  "mile-zero-air-station": {
+   "ru": {
+    "name": "Авиационная база «Нулевая миля»",
+    "seen": "gameplay video 8Pua6Zj70dg at 180 s"
+   }
+  },
+  "lummox": {
+   "ru": {
+    "name": "Округ Ламмокс",
+    "seen": "gameplay video 8Pua6Zj70dg at 1372 s",
+    "shown": "ОКРУГ ЛАММОКС"
+   }
+  },
+  "key-lento": {
+   "ru": {
+    "name": "Ки-Ленто",
+    "seen": "gameplay video 8Pua6Zj70dg at 3160 s"
+   }
+  },
+  "permit-keys": {
+   "ru": {
+    "name": "Пермит-Кис",
+    "seen": "gameplay video 8Pua6Zj70dg at 3115 s"
+   }
+  },
+  "riquezas-keys": {
+   "ru": {
+    "name": "Рикесас-Кис",
+    "seen": "gameplay video 8Pua6Zj70dg at 3117 s"
+   }
+  },
+  "southwind": {
+   "ru": {
+    "name": "Саутвинд",
+    "seen": "gameplay video 8Pua6Zj70dg at 3115 s"
+   }
+  },
+  "maroon-key": {
+   "ru": {
+    "name": "Марун-Ки",
+    "seen": "gameplay video 8Pua6Zj70dg at 2944 s"
+   }
+  },
+  "abismo-key": {
+   "ru": {
+    "name": "Абисмо-Ки",
+    "seen": "gameplay video 8Pua6Zj70dg at 2944 s"
+   }
+  },
+  "corsair-key": {
+   "ru": {
+    "name": "Корсар-Ки",
+    "seen": "gameplay video AEkO7QKbXps at 8820 s"
+   }
+  },
+  "shoreless-keys": {
+   "ru": {
+    "name": "Шулесс-Кис",
+    "seen": "gameplay video 8Pua6Zj70dg at 2940 s"
+   }
+  },
+  "gambit-bay": {
+   "ru": {
+    "name": "Залив Гамбит",
+    "seen": "gameplay video 8Pua6Zj70dg at 180 s"
+   }
+  },
+  "hamlet": {
+   "ru": {
+    "name": "Хэмлет",
+    "seen": "gameplay video 8Pua6Zj70dg at 2863 s"
+   }
+  },
+  "cottonmouth-lake": {
+   "ru": {
+    "name": "Озеро Коттонмаут",
+    "seen": "gameplay video AEkO7QKbXps at 1700 s"
+   }
+  },
+  "wetman-bay": {
+   "ru": {
+    "name": "Залив Уэтмен",
+    "seen": "gameplay video 8Pua6Zj70dg at 2694 s"
+   }
+  },
+  "watson-bay": {
+   "ru": {
+    "name": "Уотсон-Бэй",
+    "seen": "gameplay video 8Pua6Zj70dg at 2692 s"
+   }
+  },
+  "grassrivers": {
+   "ru": {
+    "name": "Грассриверс",
+    "seen": "gameplay video 8Pua6Zj70dg at 2692 s"
+   }
+  },
+  "bobcat-key": {
+   "ru": {
+    "name": "Бобкэт-Ки",
+    "seen": "gameplay video 8Pua6Zj70dg at 2690 s"
+   }
+  },
+  "capri": {
+   "ru": {
+    "name": "Капри",
+    "seen": "gameplay video 8Pua6Zj70dg at 2345 s"
+   }
+  },
+  "vice-city": {
+   "ru": {
+    "name": "Вайс-Сити",
+    "seen": "gameplay video AASAVGrduqk at 2737 s"
+   }
+  },
+  "downtown": {
+   "ru": {
+    "name": "Деловой район",
+    "seen": "gameplay video -7GuG5gmsKc at 312 s"
+   }
+  },
+  "little-cuba": {
+   "ru": {
+    "name": "Маленькая Куба",
+    "seen": "gameplay video -7GuG5gmsKc at 312 s"
+   }
+  },
+  "salton": {
+   "ru": {
+    "name": "Салтон",
+    "seen": "gameplay video -7GuG5gmsKc at 312 s"
+   }
+  },
+  "rockridge": {
+   "ru": {
+    "name": "Рокридж",
+    "seen": "gameplay video -7GuG5gmsKc at 312 s"
+   }
+  },
+  "crosstown": {
+   "ru": {
+    "name": "Кросстаун",
+    "seen": "gameplay video -7GuG5gmsKc at 312 s"
+   }
+  },
+  "balsero": {
+   "ru": {
+    "name": "Бальсеро",
+    "seen": "gameplay video AASAVGrduqk at 3384 s"
+   }
+  },
+  "la-perle": {
+   "ru": {
+    "name": "Ла-Перль",
+    "seen": "gameplay video AASAVGrduqk at 3384 s"
+   }
+  },
+  "bayside": {
+   "ru": {
+    "name": "Бэйсайд",
+    "seen": "gameplay video -7GuG5gmsKc at 315 s"
+   }
+  },
+  "stockyard": {
+   "ru": {
+    "name": "Сток-ярд",
+    "seen": "gameplay video AASAVGrduqk at 3384 s"
+   }
+  },
+  "decor-district": {
+   "ru": {
+    "name": "Декор",
+    "seen": "gameplay video YYcvzM1yzpc at 4057 s"
+   }
+  },
+  "leaf-links": {
+   "ru": {
+    "name": "Лиф-Линкс",
+    "seen": "gameplay video SjAVnmoen2s at 2142 s"
+   }
+  },
+  "vice-beach": {
+   "ru": {
+    "name": "Вайс-Бич",
+    "seen": "gameplay video 8Pua6Zj70dg at 575 s"
+   }
+  },
+  "washington-beach": {
+   "ru": {
+    "name": "Вашингтон-Бич",
+    "seen": "gameplay video 8Pua6Zj70dg at 881 s"
+   }
+  },
+  "ocean-beach": {
+   "ru": {
+    "name": "Оушен-Бич",
+    "seen": "gameplay video SjAVnmoen2s at 2142 s"
+   }
+  },
+  "starfish-island": {
+   "ru": {
+    "name": "Остров Старфиш",
+    "seen": "gameplay video -7GuG5gmsKc at 312 s"
+   }
+  },
+  "vcia": {
+   "ru": {
+    "name": "МАВС",
+    "seen": "gameplay video AASAVGrduqk at 2757 s"
+   }
+  },
+  "port-gellhorn": {
+   "ru": {
+    "name": "Порт-Геллхорн",
+    "seen": "gameplay video -7GuG5gmsKc at 261 s"
+   }
+  },
+  "draper-island": {
+   "ru": {
+    "name": "Остров Дрейпер",
+    "seen": "gameplay video -7GuG5gmsKc at 261 s"
+   }
+  },
+  "frogswater": {
+   "ru": {
+    "name": "Фрогсуотер",
+    "seen": "gameplay video ByPxaIf7W-Y at 1806 s"
+   }
+  },
+  "emerald-springs": {
+   "ru": {
+    "name": "Эмеральд-Спрингз",
+    "seen": "gameplay video ByPxaIf7W-Y at 1828 s"
+   }
+  },
+  "ambrosia": {
+   "ru": {
+    "name": "Амброзия",
+    "seen": "gameplay video tuRZIkvdYsI at 663 s"
+   }
+  },
+  "lake-leonida": {
+   "ru": {
+    "name": "Озеро Леонида",
+    "seen": "gameplay video 8Pua6Zj70dg at 1372 s"
+   }
+  },
+  "millport": {
+   "ru": {
+    "name": "Миллпорт",
+    "seen": "gameplay video 8Pua6Zj70dg at 1055 s"
+   }
+  },
+  "bonanza": {
+   "ru": {
+    "name": "Бонанса",
+    "seen": "gameplay video 8Pua6Zj70dg at 1380 s"
+   }
+  },
+  "north-kelly-county": {
+   "ru": {
+    "name": "Север округа Келли",
+    "seen": "gameplay video 8Pua6Zj70dg at 1372 s"
+   }
+  },
+  "south-kelly-county": {
+   "ru": {
+    "name": "Юг округа Келли",
+    "seen": "gameplay video 8Pua6Zj70dg at 2345 s"
+   }
+  },
+  "gellhorn": {
+   "ru": {
+    "name": "Геллхорн",
+    "seen": "gameplay video 8Pua6Zj70dg at 2345 s"
+   }
+  },
+  "buckskin-swamp": {
+   "ru": {
+    "name": "Болото Бакскин",
+    "seen": "gameplay video SjAVnmoen2s at 3048 s"
+   }
+  },
+  "wild-hog-point": {
+   "ru": {
+    "name": "Уайлд-Хог-Пойнт",
+    "seen": "gameplay video ByPxaIf7W-Y at 1806 s"
+   }
+  },
+  "manifest-canyon": {
+   "ru": {
+    "name": "Каньон Манифест",
+    "seen": "gameplay video ByPxaIf7W-Y at 1818 s"
+   }
+  },
+  "north-leonard-county": {
+   "ru": {
+    "name": "Север округа Леонард",
+    "seen": "gameplay video 8Pua6Zj70dg at 1055 s"
+   }
+  },
+  "little-hardin-island": {
+   "ru": {
+    "name": "Остров Литл-Хардин",
+    "seen": "gameplay video 8Pua6Zj70dg at 1055 s"
+   }
+  },
+  "lake-tallaloko": {
+   "ru": {
+    "name": "Озеро Таллалоко",
+    "seen": "gameplay video 8Pua6Zj70dg at 1137 s"
+   }
+  },
+  "east-lummox-county": {
+   "ru": {
+    "name": "Восток округа Ламмокс",
+    "seen": "gameplay video 8Pua6Zj70dg at 1372 s"
+   }
+  },
+  "moreau": {
+   "ru": {
+    "name": "Моро",
+    "seen": "gameplay video 8Pua6Zj70dg at 1380 s"
+   }
+  },
+  "macalister-gold-mine": {
+   "ru": {
+    "name": "Золотой рудник «Макалистер»",
+    "seen": "gameplay video 8Pua6Zj70dg at 1444 s"
+   }
+  },
+  "hyde-island": {
+   "ru": {
+    "name": "Остров Хайд",
+    "seen": "gameplay video 8Pua6Zj70dg at 1380 s"
+   }
+  },
+  "saint-attaway-islands": {
+   "ru": {
+    "name": "Острова Сент-Аттавей",
+    "seen": "gameplay video 8Pua6Zj70dg at 1380 s"
+   }
+  },
+  "frampton-islands": {
+   "ru": {
+    "name": "Острова Фрэмптон",
+    "seen": "gameplay video 8Pua6Zj70dg at 1377 s"
+   }
+  },
+  "belpoint": {
+   "ru": {
+    "name": "Белпойнт",
+    "seen": "gameplay video 8Pua6Zj70dg at 2690 s"
+   }
+  },
+  "bobcat-bight": {
+   "ru": {
+    "name": "Бухта Бобкэт",
+    "seen": "gameplay video 8Pua6Zj70dg at 2690 s"
+   }
+  },
+  "leonida-straits": {
+   "ru": {
+    "name": "Леонидский пролив",
+    "seen": "gameplay video 8Pua6Zj70dg at 180 s"
+   }
+  },
+  "west-vice-dale-county": {
+   "ru": {
+    "name": "Запад округа Вайс-Дейл",
+    "seen": "gameplay video AASAVGrduqk at 2757 s"
+   }
+  },
+  "vespucci-island": {
+   "ru": {
+    "name": "Остров Веспуччи",
+    "seen": "gameplay video SjAVnmoen2s at 2294 s"
+   }
+  },
+  "waxman-island": {
+   "ru": {
+    "name": "Остров Уэксмэн",
+    "seen": "gameplay video -7GuG5gmsKc at 312 s"
+   }
+  },
+  "washington-island": {
+   "ru": {
+    "name": "Остров Вашингтон",
+    "seen": "gameplay video SjAVnmoen2s at 2293 s"
+   }
+  },
+  "casanova-island": {
+   "ru": {
+    "name": "Остров Казанова",
+    "seen": "gameplay video SjAVnmoen2s at 2294 s"
+   }
+  },
+  "south-vice-dale": {
+   "ru": {
+    "name": "Юг округа Вайс-Дейл",
+    "seen": "gameplay video 8Pua6Zj70dg at 2863 s"
+   }
+  },
+  "oldby-island": {
+   "ru": {
+    "name": "Остров Олдби",
+    "seen": "gameplay video SjAVnmoen2s at 2293 s"
+   }
+  },
+  "penmarch-isle": {
+   "ru": {
+    "name": "Остров Пенмарч",
+    "seen": "gameplay video SjAVnmoen2s at 2293 s"
+   }
+  },
+  "catalan-island": {
+   "ru": {
+    "name": "Остров Каталан",
+    "seen": "gameplay video -7GuG5gmsKc at 297 s"
+   }
+  },
+  "south-leonard-county": {
+   "ru": {
+    "name": "Юг округа Леонард",
+    "seen": "gameplay video AASAVGrduqk at 2757 s"
+   }
+  },
+  "richard-barebone-state-park": {
+   "ru": {
+    "name": "Национальный парк имени Ричарда Бербоуна",
+    "seen": "gameplay video 8Pua6Zj70dg at 1055 s"
+   }
+  },
+  "gellhorn-raceway": {
+   "ru": {
+    "name": "Автодром «Геллхорн»",
+    "seen": "gameplay video 8Pua6Zj70dg at 2341 s"
+   }
+  },
+  "nehrling-river": {
+   "ru": {
+    "name": "Река Нерлинг",
+    "seen": "gameplay video 8Pua6Zj70dg at 2690 s"
+   }
+  },
+  "south-west-lummox-county": {
+   "ru": {
+    "name": "Юго-запад округа Ламмокс",
+    "seen": "gameplay video 8Pua6Zj70dg at 1372 s"
+   }
+  },
+  "salton-memorial-island": {
+   "ru": {
+    "name": "Мемориальный остров Салтон",
+    "seen": "gameplay video SjAVnmoen2s at 2296 s"
+   }
+  },
+  "zephyr-islands": {
+   "ru": {
+    "name": "Острова Зефир",
+    "seen": "gameplay video 8Pua6Zj70dg at 2098 s"
+   }
+  },
+  "rialto-islands": {
+   "ru": {
+    "name": "Острова Риальто",
+    "seen": "gameplay video -7GuG5gmsKc at 315 s"
+   }
+  },
+  "mount-kalaga": {
+   "ru": {
+    "name": "Национальный парк «Гора Калага»",
+    "seen": "gameplay video tuRZIkvdYsI at 714 s"
+   }
+  },
+  "belville": {
+   "ru": {
+    "name": "Бельвиль",
+    "seen": "gameplay video tuRZIkvdYsI at 670 s"
+   }
+  },
+  "catalan-key": {
+   "ru": {
+    "name": "Каталан-Ки",
+    "seen": "gameplay video -7GuG5gmsKc at 3828 s"
+   }
+  },
+  "peacock-bay": {
+   "ru": {
+    "name": "Пикок-Бэй",
+    "seen": "gameplay video -7GuG5gmsKc at 3828 s"
+   }
+  },
+  "port-vice-city": {
+   "ru": {
+    "name": "Порт Вайс-Сити",
+    "seen": "gameplay video -7GuG5gmsKc at 3831 s"
+   }
+  },
+  "southside": {
+   "ru": {
+    "name": "Саутсайд",
+    "seen": "gameplay video -7GuG5gmsKc at 3828 s"
+   }
+  },
+  "tequesta": {
+   "ru": {
+    "name": "Текеста",
+    "seen": "gameplay video -7GuG5gmsKc at 3828 s"
+   }
+  },
+  "tequesta-retreat": {
+   "ru": {
+    "name": "Текеста-Ритрит",
+    "seen": "gameplay video -7GuG5gmsKc at 3828 s"
+   }
+  },
+  "waning-sands": {
+   "ru": {
+    "name": "Уэйнинг-Сэндс",
+    "seen": "gameplay video tuRZIkvdYsI at 876 s"
+   }
+  },
+  "pelican-river": {
+   "ru": {
+    "name": "Река Пеликан",
+    "seen": "gameplay video 8Pua6Zj70dg at 2694 s"
+   }
+  },
+  "north-mariana": {
+   "ru": {
+    "name": "Север округа Мариана",
+    "seen": "gameplay video 8Pua6Zj70dg at 2692 s"
+   }
+  },
+  "kalaga-reservoir": {
+   "ru": {
+    "name": "Водохранилище Калага",
+    "seen": "gameplay video ByPxaIf7W-Y at 4836 s"
+   }
+  },
+  "gullet-marsh": {
+   "ru": {
+    "name": "Болото Галлет",
+    "seen": "gameplay video 8Pua6Zj70dg at 2694 s"
+   }
+  }
+ }
+}

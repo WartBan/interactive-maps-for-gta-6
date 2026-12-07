@@ -42,4 +42,17 @@ Rules
 - `char`: "jason" or "lucia" if only one character can get it, else null.
 - `text`: write in your own words. Never copy sentences from a guide. Short: title, where (location), how (what to do), note (conflicts, conditions).
 - `src`: every source you used for this item, with the exact page URL.
-- Never take coordinates or pin data from MapGenie, GTABase, GTABoss or any other map site. Facts in words only.
+- Never take coordinates or pin data from proprietary map sites (MapGenie, GTABase, GTABoss and the like): facts from them in words only.
+  The one exception is openly licensed data, used with credit: Open GTA 6 Map and GTADB landmarks, both CC BY 4.0 (see DATA-LICENSE.md).
+
+## Other data files
+
+- `positions.json` — spots per item id: `pos` ([u, v] in the reference frame), `world` (game metres, x east, y north),
+  `quality` (`data`: open data, Open GTA 6 Map, CC BY 4.0; `landmark`: on the building the text names, GTADB landmarks,
+  CC BY 4.0; `shot`: read by us off a guide-video frame; `approx`: placed by hand from the guides' words), `basis`
+  (per language), `src` (the spot's own source, shown first on the card), `from` (source entry id).
+- `names-game.json` — place names exactly as the game prints them on its map, per language, with where each was read
+  (`seen`; `shown` keeps the game's capitals). `names-ours.json` — our Russian rendering in the game's style for places
+  whose game name has not been read yet. `tools/build_areas.py` builds `areas.json` from both (`nameFrom: game | ours`).
+- `missions.json` — story mission titles as the game shows them per language (`ruStatus: official` = read in the game,
+  `likely` = read in the game and matched to the mission by its content), with `seen`.

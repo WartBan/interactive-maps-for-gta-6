@@ -129,16 +129,15 @@ OFFICIAL = {
  'mount-kalaga': {'ru': 'парк «Гора Калага»', 'es': 'Mount Kalaga', 'zh': '卡拉加山'},
  'leonida-keys': {'ru': 'Леонида-Кис', 'es': 'Cayos de Leonida', 'zh': '雷奥奈达礁岛群'},
 }
-# Names as the game itself shows them on its Russian map, read by the player in game
-# (2026-12-06). The game wins over the website where both exist.
-IN_GAME = {
- 'mariana': {'ru': 'округ Мариана'},
- 'vice-dale': {'ru': 'округ Вайс-Дейл'},
- 'kelly': {'ru': 'округ Келли'},
- 'leonard': {'ru': 'округ Леонард'},
- 'tola-bay': {'ru': 'залив Тола'},
- 'mile-zero-air-station': {'ru': 'авиационная база Нулевая миля'},
-}
+# Names as the game itself shows them on its map, per language, with where each was read
+# (the player's own game, or a frame of gameplay footage): data/names-game.json. The game wins
+# over the website where both exist.
+_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+IN_GAME = {k: {lg: v['name'] for lg, v in langs.items()} for k, langs in json.load(open(os.path.join(_root, 'data', 'names-game.json'), encoding='utf-8'))['names'].items()}
+# Places whose game name nobody has read yet: our own rendering in the game's style (data/names-ours.json),
+# used until the game's own name is seen; marked nameFrom: ours.
+_ours = os.path.join(_root, 'data', 'names-ours.json')
+OURS = {k: {lg: v for lg, v in langs.items()} for k, langs in (json.load(open(_ours, encoding='utf-8'))['names'].items() if os.path.exists(_ours) else [])}
 # Where the printed label sits when it is not at the anchor, and label size class.
 # Long, thin islands: markers are spread along their spine instead of a circle (reference px).
 LINES = {'key-lento': (1465, 3289, 1681, 3040), 'corsair-key': (1776, 2986, 1964, 2663), 'abismo-key': (1075, 3411, 1354, 3376)}
@@ -151,18 +150,34 @@ A.append(('leonida-keys', 'region', 'mariana', 1030, 3120, 0, ('Leonida Keys', '
 out = []
 for (i, kind, county, x, y, r, names, aliases) in A:
     en = names[0]
-    nm = {**OFFICIAL.get(i, {}), **IN_GAME.get(i, {})}
+    ours = {lg: v for lg, v in OURS.get(i, {}).items() if lg not in IN_GAME.get(i, {}) and lg not in OFFICIAL.get(i, {})}
+    nm = {**ours, **OFFICIAL.get(i, {}), **IN_GAME.get(i, {})}
     names = (en, nm.get('ru', en), nm.get('es', en), nm.get('zh', en))
     lx, ly = LABEL_AT.get(i, (x, y))
     extra = {'label': i not in NO_LABEL, 'labelAt': [round(lx / W, 4), round(ly / H, 4)],
              'ls': 'xl' if kind in ('county', 'region') else ('l' if i in BIG else 's'),
              'cover': kind != 'region', 'official': i in OFFICIAL or i in IN_GAME}
-    if i in IN_GAME: extra['nameFrom'] = {lang: 'game' for lang in IN_GAME[i]}
+    nf = {**{lang: 'ours' for lang in ours}, **{lang: 'game' for lang in IN_GAME.get(i, {})}}
+    if nf: extra['nameFrom'] = nf
     if i in LINES:
         x0, y0, x1, y1 = LINES[i]; extra['line'] = [round(x0 / W, 4), round(y0 / H, 4), round(x1 / W, 4), round(y1 / H, 4)]
     out.append({'id': i, 'kind': kind, 'county': county, 'anchor': [round(x / W, 4), round(y / H, 4)], 'r': round(r / W, 4),
                 'name': dict(zip(['en', 'ru', 'es', 'zh'], names)), 'aliases': aliases, **extra})
+# Smaller places items refer to, with a name but no anchor or map label (the items there have exact spots).
+EXTRA = [('pelican-river', 'mariana', 'Pelican River'), ('north-mariana', 'mariana', 'North Mariana County'),
+         ('kalaga-reservoir', 'lummox', 'Kalaga Reservoir'), ('gullet-marsh', 'mariana', 'Gullet Marsh'),
+         ('saputka-river', 'unknown', 'Saputka River'), ('camp-moonflower', 'kelly', 'Camp Moonflower'),
+         ('hoffman-observatory', 'kelly', 'Hoffman Observatory'), ('southpoint-airfield', 'mariana', 'Southpoint Airfield'),
+         ('big-house-storage', 'vice-dale', 'Big House Storage'), ('sharktooth-island', 'leonard', 'Sharktooth Island'),
+         ('sundown-private-airfield', 'leonard', 'Sundown Private Airfield'), ('heathcliff-heights', 'unknown', 'Heathcliff Heights'),
+         ('club-vyb', 'unknown', 'Club Vyb'), ('rodgers-ranch', 'kelly', 'Rodgers Ranch')]
+for (i, county, en) in EXTRA:
+    ours = {lg: v for lg, v in OURS.get(i, {}).items() if lg not in IN_GAME.get(i, {})}
+    nm = {**ours, **IN_GAME.get(i, {})}
+    nf = {**{lang: 'ours' for lang in ours}, **{lang: 'game' for lang in IN_GAME.get(i, {})}}
+    out.append({'id': i, 'kind': 'poi', 'county': county, 'name': {'en': en, 'ru': nm.get('ru', en), 'es': en, 'zh': en},
+                'aliases': [], 'label': False, 'official': i in IN_GAME, **({'nameFrom': nf} if nf else {})})
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 with open(os.path.join(root, 'data', 'areas.json'), 'w', encoding='utf-8') as f:
-    json.dump({'version': 1, 'source': 'Read by eye from the official Leonida map poster (rockstargames.com/VI/media). Approximate. Names: as the game shows them where a player has read them on the in-game map (nameFrom: game), else the official translation by Rockstar (rockstargames.com/VI/<locale>/only-in-leonida), else English.', 'areas': out}, f, ensure_ascii=False, indent=1)
+    json.dump({'version': 1, 'source': 'Read by eye from the official Leonida map poster (rockstargames.com/VI/media). Approximate. Names: as the game shows them on its own map, read by a player or off gameplay footage (nameFrom: game; data/names-game.json), else the official translation by Rockstar (rockstargames.com/VI/<locale>/only-in-leonida), else our own rendering in the style of the game until its own name is seen (nameFrom: ours; data/names-ours.json), else English.', 'areas': out}, f, ensure_ascii=False, indent=1)
 print(len(out), 'areas')

@@ -1,0 +1,129 @@
+{
+ "version": 1,
+ "note": {
+  "en": "Story mission titles as the Russian version of GTA VI shows them (pause menu or the mission blip on the map; the game prints them in capitals, ruShown), each with where it was read. ruStatus official = read in the game; likely = read in the game but matched to the mission by its content. Missions not listed show their English title.",
+  "ru": "Названия сюжетных миссий так, как их показывает русская версия GTA VI (меню паузы или метка миссии на карте; игра пишет их заглавными — ruShown), с указанием, где прочитано. ruStatus official — прочитано в игре; likely — прочитано в игре, но с миссией сопоставлено по содержанию. Миссии, которых нет в списке, показываются по-английски."
+ },
+ "missions": [
+  {
+   "slug": "gone-fishing",
+   "en": "Gone Fishing",
+   "ru": "Крупный улов",
+   "ruStatus": "official",
+   "ruShown": "КРУПНЫЙ УЛОВ",
+   "seen": "gameplay video OQ1ChQdQ48M at 2540 s (pause menu (mission header under 'ГЛАВА 1', shown in upper case))"
+  },
+  {
+   "slug": "gear-up",
+   "en": "Gear Up",
+   "ru": "Приобрести дополнительное оружие",
+   "ruStatus": "likely",
+   "ruShown": "ПРИОБРЕСТИ ДОПОЛНИТЕЛЬНОЕ ОРУЖИЕ",
+   "seen": "gameplay video OQ1ChQdQ48M at 4669 s (map mission blip tooltip (Brian's mission icon; text: buy weapons at «Снасти Чака»))"
+  },
+  {
+   "slug": "feng-shui",
+   "en": "Feng Shui",
+   "ru": "Фэншуй",
+   "ruStatus": "official",
+   "ruShown": "ФЭНШУЙ",
+   "seen": "gameplay video OQ1ChQdQ48M at 13208 s (pause menu (mission header under 'ГЛАВА 1', shown in upper case))"
+  },
+  {
+   "slug": "coming-home",
+   "en": "Coming Home",
+   "ru": "Пора домой",
+   "ruStatus": "official",
+   "ruShown": "ПОРА ДОМОЙ",
+   "seen": "gameplay video Y6dlN2iLjLo at 2940 s (pause menu (mission header under 'ГЛАВА 1', shown in upper case))"
+  },
+  {
+   "slug": "swamped",
+   "en": "Swamped",
+   "ru": "По уши в болоте",
+   "ruStatus": "official",
+   "ruShown": "ПО УШИ В БОЛОТЕ",
+   "seen": "gameplay video 6W6QaPlsy6k at 2710 s (pause menu (mission header under 'ГЛАВА 1', shown in upper case))"
+  },
+  {
+   "slug": "hey-arnold",
+   "en": "Hey Arnold!",
+   "ru": "Эй, Арнольд!",
+   "ruStatus": "official",
+   "ruShown": "ЭЙ, АРНОЛЬД!",
+   "seen": "gameplay video W-FFBjArMy0 at 12150 s (pause menu (mission header under 'ГЛАВА 1', shown in upper case))"
+  },
+  {
+   "slug": "don-gone",
+   "en": "Don Gone",
+   "ru": "Исчезновение Дона",
+   "ruStatus": "official",
+   "ruShown": "ИСЧЕЗНОВЕНИЕ ДОНА",
+   "seen": "gameplay video E3Pm4D7eD0Y at 320 s (pause menu (mission header under 'ГЛАВА 1', shown in upper case))"
+  },
+  {
+   "slug": "day-release",
+   "en": "Day Release",
+   "ru": "Однодневный отпуск",
+   "ruStatus": "official",
+   "ruShown": "ОДНОДНЕВНЫЙ ОТПУСК",
+   "seen": "gameplay video EAmvM-Ix1_I at 9610 s (pause menu (mission header under 'ГЛАВА 1', shown in upper case))"
+  },
+  {
+   "slug": "girls-trip",
+   "en": "Girls' Trip",
+   "ru": "Девчачьи дела",
+   "ruStatus": "likely",
+   "ruShown": "ДЕВЧАЧЬИ ДЕЛА",
+   "seen": "gameplay video a6Zv6FgVPPE at 1585 s (pause menu (mission header under 'ГЛАВА 2', with 'Начать с контрольной точки' / 'Начать задание заново', i.e. mission active))"
+  },
+  {
+   "slug": "afternoon-delight",
+   "en": "Afternoon Delight",
+   "ru": "Неописуемый восторг",
+   "ruStatus": "likely",
+   "ruShown": "НЕОПИСУЕМЫЙ ВОСТОРГ",
+   "seen": "gameplay video SBI_fq6Ywyo at 25690 s (pause menu (mission header under 'ГЛАВА 2', shown in upper case))"
+  },
+  {
+   "slug": "checking-out",
+   "en": "Checking Out",
+   "ru": "Выезд из номера",
+   "ruStatus": "official",
+   "ruShown": "ВЫЕЗД ИЗ НОМЕРА",
+   "seen": "gameplay video SBI_fq6Ywyo at 30470 s (pause menu (mission header under 'ГЛАВА 2', shown in upper case))"
+  },
+  {
+   "slug": "welcome-to-vice-city",
+   "en": "Welcome to Vice City",
+   "ru": "Добро пожаловать в Вайс-Сити",
+   "ruStatus": "likely",
+   "ruShown": "ДОБРО ПОЖАЛОВАТЬ В ВАЙС-СИТИ",
+   "seen": "gameplay video SBI_fq6Ywyo at 31450 s (pause menu)"
+  },
+  {
+   "slug": "dealer-s-choice",
+   "en": "Dealer's Choice",
+   "ru": "Дилемма дилера",
+   "ruStatus": "likely",
+   "ruShown": "ДИЛЕММА ДИЛЕРА",
+   "seen": "gameplay video SBI_fq6Ywyo at 35420 s (pause menu)"
+  },
+  {
+   "slug": "dubious-provenance",
+   "en": "Dubious Provenance",
+   "ru": "Сомнительное происхождение",
+   "ruStatus": "likely",
+   "ruShown": "СОМНИТЕЛЬНОЕ ПРОИСХОЖДЕНИЕ",
+   "seen": "gameplay video SBI_fq6Ywyo at 37330 s (pause menu)"
+  },
+  {
+   "slug": "mami-knows-best",
+   "en": "Mami Knows Best",
+   "ru": "Мами лучше знает",
+   "ruStatus": "likely",
+   "ruShown": "МАМИ ЛУЧШЕ ЗНАЕТ",
+   "seen": "gameplay video sPrUpd33tOE at 3955 s (pause menu)"
+  }
+ ]
+}

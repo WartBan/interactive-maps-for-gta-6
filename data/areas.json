@@ -1,6 +1,6 @@
 {
  "version": 1,
- "source": "Read by eye from the official Leonida map poster (rockstargames.com/VI/media). Approximate. Names: as the game shows them where a player has read them on the in-game map (nameFrom: game), else the official translation by Rockstar (rockstargames.com/VI/<locale>/only-in-leonida), else English.",
+ "source": "Read by eye from the official Leonida map poster (rockstargames.com/VI/media). Approximate. Names: as the game shows them on its own map, read by a player or off gameplay footage (nameFrom: game; data/names-game.json), else the official translation by Rockstar (rockstargames.com/VI/<locale>/only-in-leonida), else our own rendering in the style of the game until its own name is seen (nameFrom: ours; data/names-ours.json), else English.",
  "areas": [
   {
    "id": "mariana",
@@ -13,7 +13,7 @@
    "r": 0.0927,
    "name": {
     "en": "Mariana County",
-    "ru": "округ Мариана",
+    "ru": "Округ Мариана",
     "es": "Mariana County",
     "zh": "Mariana County"
    },
@@ -41,7 +41,7 @@
    "r": 0.0713,
    "name": {
     "en": "Vice-Dale County",
-    "ru": "округ Вайс-Дейл",
+    "ru": "Округ Вайс-Дейл",
     "es": "Vice-Dale County",
     "zh": "Vice-Dale County"
    },
@@ -71,7 +71,7 @@
    "r": 0.0927,
    "name": {
     "en": "Kelly County",
-    "ru": "округ Келли",
+    "ru": "Округ Келли",
     "es": "Kelly County",
     "zh": "Kelly County"
    },
@@ -101,7 +101,7 @@
    "r": 0.0784,
    "name": {
     "en": "Leonard County",
-    "ru": "округ Леонард",
+    "ru": "Округ Леонард",
     "es": "Leonard County",
     "zh": "Leonard County"
    },
@@ -131,7 +131,7 @@
    "r": 0.0927,
    "name": {
     "en": "Lummox County",
-    "ru": "Lummox County",
+    "ru": "Округ Ламмокс",
     "es": "Lummox County",
     "zh": "Lummox County"
    },
@@ -145,7 +145,10 @@
    ],
    "ls": "xl",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "key-lento",
@@ -158,7 +161,7 @@
    "r": 0.0339,
    "name": {
     "en": "Key Lento",
-    "ru": "Key Lento",
+    "ru": "Ки-Ленто",
     "es": "Key Lento",
     "zh": "Key Lento"
    },
@@ -172,7 +175,10 @@
    ],
    "ls": "l",
    "cover": true,
-   "official": false,
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   },
    "line": [
     0.5223,
     0.8565,
@@ -191,7 +197,7 @@
    "r": 0.0078,
    "name": {
     "en": "Jason's house (Key Lento)",
-    "ru": "Jason's house (Key Lento)",
+    "ru": "Дом Джейсона (Ки-Ленто)",
     "es": "Jason's house (Key Lento)",
     "zh": "Jason's house (Key Lento)"
    },
@@ -206,7 +212,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": false,
+   "nameFrom": {
+    "ru": "ours"
+   }
   },
   {
    "id": "permit-keys",
@@ -219,7 +228,7 @@
    "r": 0.025,
    "name": {
     "en": "Permit Keys",
-    "ru": "Permit Keys",
+    "ru": "Пермит-Кис",
     "es": "Permit Keys",
     "zh": "Permit Keys"
    },
@@ -233,7 +242,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "riquezas-keys",
@@ -246,7 +258,7 @@
    "r": 0.0339,
    "name": {
     "en": "Riquezas Keys",
-    "ru": "Riquezas Keys",
+    "ru": "Рикесас-Кис",
     "es": "Riquezas Keys",
     "zh": "Riquezas Keys"
    },
@@ -260,7 +272,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "goose-key",
@@ -273,7 +288,7 @@
    "r": 0.025,
    "name": {
     "en": "Goose Key",
-    "ru": "Goose Key",
+    "ru": "Гус-Ки",
     "es": "Goose Key",
     "zh": "Goose Key"
    },
@@ -285,7 +300,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": false,
+   "nameFrom": {
+    "ru": "ours"
+   }
   },
   {
    "id": "mile-zero-air-station",
@@ -298,7 +316,7 @@
    "r": 0.0143,
    "name": {
     "en": "Mile Zero Air Station",
-    "ru": "авиационная база Нулевая миля",
+    "ru": "Авиационная база «Нулевая миля»",
     "es": "Mile Zero Air Station",
     "zh": "Mile Zero Air Station"
    },
@@ -329,7 +347,7 @@
    "r": 0.0107,
    "name": {
     "en": "Southwind",
-    "ru": "Southwind",
+    "ru": "Саутвинд",
     "es": "Southwind",
     "zh": "Southwind"
    },
@@ -341,7 +359,10 @@
    ],
    "ls": "l",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "maroon-key",
@@ -354,7 +375,7 @@
    "r": 0.0107,
    "name": {
     "en": "Maroon Key",
-    "ru": "Maroon Key",
+    "ru": "Марун-Ки",
     "es": "Maroon Key",
     "zh": "Maroon Key"
    },
@@ -366,7 +387,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "abismo-key",
@@ -379,7 +403,7 @@
    "r": 0.0196,
    "name": {
     "en": "Abismo Key",
-    "ru": "Abismo Key",
+    "ru": "Абисмо-Ки",
     "es": "Abismo Key",
     "zh": "Abismo Key"
    },
@@ -391,7 +415,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false,
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   },
    "line": [
     0.3832,
     0.8883,
@@ -410,7 +437,7 @@
    "r": 0.0214,
    "name": {
     "en": "Corsair Key",
-    "ru": "Corsair Key",
+    "ru": "Корсар-Ки",
     "es": "Corsair Key",
     "zh": "Corsair Key"
    },
@@ -422,7 +449,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false,
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   },
    "line": [
     0.6332,
     0.7776,
@@ -441,7 +471,7 @@
    "r": 0.0143,
    "name": {
     "en": "Shoreless Keys",
-    "ru": "Shoreless Keys",
+    "ru": "Шулесс-Кис",
     "es": "Shoreless Keys",
     "zh": "Shoreless Keys"
    },
@@ -455,7 +485,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "gambit-bay",
@@ -468,7 +501,7 @@
    "r": 0.0143,
    "name": {
     "en": "Gambit Bay",
-    "ru": "Gambit Bay",
+    "ru": "Залив Гамбит",
     "es": "Gambit Bay",
     "zh": "Gambit Bay"
    },
@@ -480,7 +513,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "hamlet",
@@ -493,7 +529,7 @@
    "r": 0.0214,
    "name": {
     "en": "Hamlet",
-    "ru": "Hamlet",
+    "ru": "Хэмлет",
     "es": "Hamlet",
     "zh": "Hamlet"
    },
@@ -505,7 +541,10 @@
    ],
    "ls": "l",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "th-power-station",
@@ -518,7 +557,7 @@
    "r": 0.0107,
    "name": {
     "en": "T.H. Power Station",
-    "ru": "T.H. Power Station",
+    "ru": "Электростанция T.H.",
     "es": "T.H. Power Station",
     "zh": "T.H. Power Station"
    },
@@ -532,7 +571,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": false,
+   "nameFrom": {
+    "ru": "ours"
+   }
   },
   {
    "id": "pelican-valley",
@@ -545,7 +587,7 @@
    "r": 0.0214,
    "name": {
     "en": "Pelican Valley",
-    "ru": "Pelican Valley",
+    "ru": "Пеликан-Вэлли",
     "es": "Pelican Valley",
     "zh": "Pelican Valley"
    },
@@ -557,7 +599,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": false,
+   "nameFrom": {
+    "ru": "ours"
+   }
   },
   {
    "id": "cottonmouth-lake",
@@ -570,7 +615,7 @@
    "r": 0.0125,
    "name": {
     "en": "Cottonmouth Lake",
-    "ru": "Cottonmouth Lake",
+    "ru": "Озеро Коттонмаут",
     "es": "Cottonmouth Lake",
     "zh": "Cottonmouth Lake"
    },
@@ -582,7 +627,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "wetman-bay",
@@ -595,7 +643,7 @@
    "r": 0.016,
    "name": {
     "en": "Wetman Bay",
-    "ru": "Wetman Bay",
+    "ru": "Залив Уэтмен",
     "es": "Wetman Bay",
     "zh": "Wetman Bay"
    },
@@ -607,7 +655,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "watson-bay",
@@ -620,7 +671,7 @@
    "r": 0.0196,
    "name": {
     "en": "Watson Bay",
-    "ru": "Watson Bay",
+    "ru": "Уотсон-Бэй",
     "es": "Watson Bay",
     "zh": "Watson Bay"
    },
@@ -632,7 +683,10 @@
    ],
    "ls": "l",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "grassrivers",
@@ -659,7 +713,10 @@
    ],
    "ls": "l",
    "cover": true,
-   "official": true
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "bobcat-key",
@@ -672,7 +729,7 @@
    "r": 0.0107,
    "name": {
     "en": "Bobcat Key",
-    "ru": "Bobcat Key",
+    "ru": "Бобкэт-Ки",
     "es": "Bobcat Key",
     "zh": "Bobcat Key"
    },
@@ -684,7 +741,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "big-pine",
@@ -697,7 +757,7 @@
    "r": 0.0143,
    "name": {
     "en": "Big Pine",
-    "ru": "Big Pine",
+    "ru": "Биг-Пайн",
     "es": "Big Pine",
     "zh": "Big Pine"
    },
@@ -709,7 +769,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": false,
+   "nameFrom": {
+    "ru": "ours"
+   }
   },
   {
    "id": "breakwater-quarry",
@@ -722,7 +785,7 @@
    "r": 0.016,
    "name": {
     "en": "Breakwater Quarry",
-    "ru": "Breakwater Quarry",
+    "ru": "Карьер Брейкуотер",
     "es": "Breakwater Quarry",
     "zh": "Breakwater Quarry"
    },
@@ -734,7 +797,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": false,
+   "nameFrom": {
+    "ru": "ours"
+   }
   },
   {
    "id": "bluegrass",
@@ -747,7 +813,7 @@
    "r": 0.0143,
    "name": {
     "en": "Bluegrass",
-    "ru": "Bluegrass",
+    "ru": "Блюграсс",
     "es": "Bluegrass",
     "zh": "Bluegrass"
    },
@@ -759,7 +825,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": false,
+   "nameFrom": {
+    "ru": "ours"
+   }
   },
   {
    "id": "capri",
@@ -772,7 +841,7 @@
    "r": 0.0196,
    "name": {
     "en": "Capri",
-    "ru": "Capri",
+    "ru": "Капри",
     "es": "Capri",
     "zh": "Capri"
    },
@@ -784,7 +853,10 @@
    ],
    "ls": "l",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "vice-city",
@@ -809,7 +881,10 @@
    ],
    "ls": "l",
    "cover": true,
-   "official": true
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "downtown",
@@ -822,7 +897,7 @@
    "r": 0.0125,
    "name": {
     "en": "Downtown Vice City",
-    "ru": "Downtown Vice City",
+    "ru": "Деловой район",
     "es": "Downtown Vice City",
     "zh": "Downtown Vice City"
    },
@@ -836,7 +911,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "little-cuba",
@@ -849,7 +927,7 @@
    "r": 0.0107,
    "name": {
     "en": "Little Cuba",
-    "ru": "Little Cuba",
+    "ru": "Маленькая Куба",
     "es": "Little Cuba",
     "zh": "Little Cuba"
    },
@@ -861,7 +939,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "salton",
@@ -874,7 +955,7 @@
    "r": 0.0107,
    "name": {
     "en": "Salton",
-    "ru": "Salton",
+    "ru": "Салтон",
     "es": "Salton",
     "zh": "Salton"
    },
@@ -886,7 +967,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "rockridge",
@@ -899,7 +983,7 @@
    "r": 0.0107,
    "name": {
     "en": "Rockridge",
-    "ru": "Rockridge",
+    "ru": "Рокридж",
     "es": "Rockridge",
     "zh": "Rockridge"
    },
@@ -911,7 +995,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "crosstown",
@@ -924,7 +1011,7 @@
    "r": 0.0107,
    "name": {
     "en": "Crosstown",
-    "ru": "Crosstown",
+    "ru": "Кросстаун",
     "es": "Crosstown",
     "zh": "Crosstown"
    },
@@ -936,7 +1023,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "balsero",
@@ -949,7 +1039,7 @@
    "r": 0.0125,
    "name": {
     "en": "Balsero",
-    "ru": "Balsero",
+    "ru": "Бальсеро",
     "es": "Balsero",
     "zh": "Balsero"
    },
@@ -961,7 +1051,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "la-perle",
@@ -974,7 +1067,7 @@
    "r": 0.0107,
    "name": {
     "en": "La Perle",
-    "ru": "La Perle",
+    "ru": "Ла-Перль",
     "es": "La Perle",
     "zh": "La Perle"
    },
@@ -986,7 +1079,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "bayside",
@@ -999,7 +1095,7 @@
    "r": 0.0107,
    "name": {
     "en": "Bayside",
-    "ru": "Bayside",
+    "ru": "Бэйсайд",
     "es": "Bayside",
     "zh": "Bayside"
    },
@@ -1011,7 +1107,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "stockyard",
@@ -1024,7 +1123,7 @@
    "r": 0.0089,
    "name": {
     "en": "Stockyard",
-    "ru": "Stockyard",
+    "ru": "Сток-ярд",
     "es": "Stockyard",
     "zh": "Stockyard"
    },
@@ -1036,7 +1135,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "decor-district",
@@ -1049,7 +1151,7 @@
    "r": 0.0089,
    "name": {
     "en": "Decor District",
-    "ru": "Decor District",
+    "ru": "Декор",
     "es": "Decor District",
     "zh": "Decor District"
    },
@@ -1061,7 +1163,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "leaf-links",
@@ -1074,7 +1179,7 @@
    "r": 0.0125,
    "name": {
     "en": "Leaf Links",
-    "ru": "Leaf Links",
+    "ru": "Лиф-Линкс",
     "es": "Leaf Links",
     "zh": "Leaf Links"
    },
@@ -1086,7 +1191,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "vice-beach",
@@ -1099,7 +1207,7 @@
    "r": 0.0214,
    "name": {
     "en": "Vice Beach",
-    "ru": "Vice Beach",
+    "ru": "Вайс-Бич",
     "es": "Vice Beach",
     "zh": "Vice Beach"
    },
@@ -1111,7 +1219,10 @@
    ],
    "ls": "l",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "washington-beach",
@@ -1124,7 +1235,7 @@
    "r": 0.0125,
    "name": {
     "en": "Washington Beach",
-    "ru": "Washington Beach",
+    "ru": "Вашингтон-Бич",
     "es": "Washington Beach",
     "zh": "Washington Beach"
    },
@@ -1136,7 +1247,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "ocean-beach",
@@ -1149,7 +1263,7 @@
    "r": 0.0125,
    "name": {
     "en": "Ocean Beach",
-    "ru": "Ocean Beach",
+    "ru": "Оушен-Бич",
     "es": "Ocean Beach",
     "zh": "Ocean Beach"
    },
@@ -1161,7 +1275,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "starfish-island",
@@ -1174,7 +1291,7 @@
    "r": 0.0107,
    "name": {
     "en": "Starfish Island",
-    "ru": "Starfish Island",
+    "ru": "Остров Старфиш",
     "es": "Starfish Island",
     "zh": "Starfish Island"
    },
@@ -1186,7 +1303,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "port-vice-city",
@@ -1199,7 +1319,7 @@
    "r": 0.0143,
    "name": {
     "en": "Port Vice City",
-    "ru": "Port Vice City",
+    "ru": "Порт Вайс-Сити",
     "es": "Port Vice City",
     "zh": "Port Vice City"
    },
@@ -1213,7 +1333,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "tequesta",
@@ -1226,7 +1349,7 @@
    "r": 0.0125,
    "name": {
     "en": "Tequesta",
-    "ru": "Tequesta",
+    "ru": "Текеста",
     "es": "Tequesta",
     "zh": "Tequesta"
    },
@@ -1238,7 +1361,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "vcia",
@@ -1251,7 +1377,7 @@
    "r": 0.0214,
    "name": {
     "en": "Vice City International Airport",
-    "ru": "Vice City International Airport",
+    "ru": "МАВС",
     "es": "Vice City International Airport",
     "zh": "Vice City International Airport"
    },
@@ -1265,7 +1391,10 @@
    ],
    "ls": "l",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "port-gellhorn",
@@ -1292,7 +1421,10 @@
    ],
    "ls": "l",
    "cover": true,
-   "official": true
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "draper-island",
@@ -1305,7 +1437,7 @@
    "r": 0.016,
    "name": {
     "en": "Draper Island",
-    "ru": "Draper Island",
+    "ru": "Остров Дрейпер",
     "es": "Draper Island",
     "zh": "Draper Island"
    },
@@ -1317,7 +1449,10 @@
    ],
    "ls": "l",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "frogswater",
@@ -1330,7 +1465,7 @@
    "r": 0.0125,
    "name": {
     "en": "Frogswater",
-    "ru": "Frogswater",
+    "ru": "Фрогсуотер",
     "es": "Frogswater",
     "zh": "Frogswater"
    },
@@ -1344,7 +1479,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "emerald-springs",
@@ -1357,7 +1495,7 @@
    "r": 0.0125,
    "name": {
     "en": "Emerald Springs",
-    "ru": "Emerald Springs",
+    "ru": "Эмеральд-Спрингз",
     "es": "Emerald Springs",
     "zh": "Emerald Springs"
    },
@@ -1371,7 +1509,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "ambrosia",
@@ -1396,7 +1537,10 @@
    ],
    "ls": "l",
    "cover": true,
-   "official": true
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "belville",
@@ -1409,7 +1553,7 @@
    "r": 0.0143,
    "name": {
     "en": "Belville",
-    "ru": "Belville",
+    "ru": "Бельвиль",
     "es": "Belville",
     "zh": "Belville"
    },
@@ -1423,7 +1567,10 @@
    ],
    "ls": "l",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "lake-leonida",
@@ -1436,7 +1583,7 @@
    "r": 0.0214,
    "name": {
     "en": "Lake Leonida",
-    "ru": "Lake Leonida",
+    "ru": "Озеро Леонида",
     "es": "Lake Leonida",
     "zh": "Lake Leonida"
    },
@@ -1448,7 +1595,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "waning-sands",
@@ -1461,7 +1611,7 @@
    "r": 0.0143,
    "name": {
     "en": "Waning Sands",
-    "ru": "Waning Sands",
+    "ru": "Уэйнинг-Сэндс",
     "es": "Waning Sands",
     "zh": "Waning Sands"
    },
@@ -1473,7 +1623,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "millport",
@@ -1486,7 +1639,7 @@
    "r": 0.016,
    "name": {
     "en": "Millport",
-    "ru": "Millport",
+    "ru": "Миллпорт",
     "es": "Millport",
     "zh": "Millport"
    },
@@ -1498,7 +1651,10 @@
    ],
    "ls": "l",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "grayson",
@@ -1511,7 +1667,7 @@
    "r": 0.0143,
    "name": {
     "en": "Grayson",
-    "ru": "Grayson",
+    "ru": "Грейсон",
     "es": "Grayson",
     "zh": "Grayson"
    },
@@ -1523,7 +1679,10 @@
    ],
    "ls": "l",
    "cover": true,
-   "official": false
+   "official": false,
+   "nameFrom": {
+    "ru": "ours"
+   }
   },
   {
    "id": "bonanza",
@@ -1536,7 +1695,7 @@
    "r": 0.0143,
    "name": {
     "en": "Bonanza",
-    "ru": "Bonanza",
+    "ru": "Бонанса",
     "es": "Bonanza",
     "zh": "Bonanza"
    },
@@ -1548,7 +1707,10 @@
    ],
    "ls": "l",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "mount-kalaga",
@@ -1561,7 +1723,7 @@
    "r": 0.0285,
    "name": {
     "en": "Mount Kalaga National Park",
-    "ru": "парк «Гора Калага»",
+    "ru": "Национальный парк «Гора Калага»",
     "es": "Mount Kalaga",
     "zh": "卡拉加山"
    },
@@ -1575,7 +1737,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": true
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "north-kelly-county",
@@ -1588,7 +1753,7 @@
    "r": 0.0178,
    "name": {
     "en": "North Kelly County",
-    "ru": "North Kelly County",
+    "ru": "Север округа Келли",
     "es": "North Kelly County",
     "zh": "North Kelly County"
    },
@@ -1602,7 +1767,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "south-kelly-county",
@@ -1615,7 +1783,7 @@
    "r": 0.0178,
    "name": {
     "en": "South Kelly County",
-    "ru": "South Kelly County",
+    "ru": "Юг округа Келли",
     "es": "South Kelly County",
     "zh": "South Kelly County"
    },
@@ -1629,7 +1797,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "gellhorn",
@@ -1642,7 +1813,7 @@
    "r": 0.0143,
    "name": {
     "en": "Gellhorn",
-    "ru": "Gellhorn",
+    "ru": "Геллхорн",
     "es": "Gellhorn",
     "zh": "Gellhorn"
    },
@@ -1654,7 +1825,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "leonida-state-prison",
@@ -1667,7 +1841,7 @@
    "r": 0.0089,
    "name": {
     "en": "Leonida State Prison",
-    "ru": "Leonida State Prison",
+    "ru": "Тюрьма штата Леонида",
     "es": "Leonida State Prison",
     "zh": "Leonida State Prison"
    },
@@ -1681,7 +1855,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": false,
+   "nameFrom": {
+    "ru": "ours"
+   }
   },
   {
    "id": "buckskin-swamp",
@@ -1694,7 +1871,7 @@
    "r": 0.0178,
    "name": {
     "en": "Buckskin Swamp",
-    "ru": "Buckskin Swamp",
+    "ru": "Болото Бакскин",
     "es": "Buckskin Swamp",
     "zh": "Buckskin Swamp"
    },
@@ -1706,7 +1883,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "wild-hog-point",
@@ -1719,7 +1899,7 @@
    "r": 0.0125,
    "name": {
     "en": "Wild Hog Point",
-    "ru": "Wild Hog Point",
+    "ru": "Уайлд-Хог-Пойнт",
     "es": "Wild Hog Point",
     "zh": "Wild Hog Point"
    },
@@ -1733,7 +1913,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "manifest-canyon",
@@ -1746,7 +1929,7 @@
    "r": 0.0125,
    "name": {
     "en": "Manifest Canyon",
-    "ru": "Manifest Canyon",
+    "ru": "Каньон Манифест",
     "es": "Manifest Canyon",
     "zh": "Manifest Canyon"
    },
@@ -1758,7 +1941,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "north-leonard-county",
@@ -1771,7 +1957,7 @@
    "r": 0.016,
    "name": {
     "en": "North Leonard County",
-    "ru": "North Leonard County",
+    "ru": "Север округа Леонард",
     "es": "North Leonard County",
     "zh": "North Leonard County"
    },
@@ -1785,7 +1971,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "little-hardin-island",
@@ -1798,7 +1987,7 @@
    "r": 0.0107,
    "name": {
     "en": "Little Hardin Island",
-    "ru": "Little Hardin Island",
+    "ru": "Остров Литл-Хардин",
     "es": "Little Hardin Island",
     "zh": "Little Hardin Island"
    },
@@ -1810,7 +1999,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "lake-tallaloko",
@@ -1823,7 +2015,7 @@
    "r": 0.0143,
    "name": {
     "en": "Lake Tallaloko",
-    "ru": "Lake Tallaloko",
+    "ru": "Озеро Таллалоко",
     "es": "Lake Tallaloko",
     "zh": "Lake Tallaloko"
    },
@@ -1838,7 +2030,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "east-lummox-county",
@@ -1851,7 +2046,7 @@
    "r": 0.016,
    "name": {
     "en": "East Lummox County",
-    "ru": "East Lummox County",
+    "ru": "Восток округа Ламмокс",
     "es": "East Lummox County",
     "zh": "East Lummox County"
    },
@@ -1865,7 +2060,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "moreau",
@@ -1878,7 +2076,7 @@
    "r": 0.0125,
    "name": {
     "en": "Moreau",
-    "ru": "Moreau",
+    "ru": "Моро",
     "es": "Moreau",
     "zh": "Moreau"
    },
@@ -1890,7 +2088,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "macalister-gold-mine",
@@ -1903,7 +2104,7 @@
    "r": 0.0089,
    "name": {
     "en": "MacAlister Gold Mine",
-    "ru": "MacAlister Gold Mine",
+    "ru": "Золотой рудник «Макалистер»",
     "es": "MacAlister Gold Mine",
     "zh": "MacAlister Gold Mine"
    },
@@ -1915,7 +2116,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "hyde-island",
@@ -1928,7 +2132,7 @@
    "r": 0.0143,
    "name": {
     "en": "Hyde Island",
-    "ru": "Hyde Island",
+    "ru": "Остров Хайд",
     "es": "Hyde Island",
     "zh": "Hyde Island"
    },
@@ -1940,7 +2144,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "saint-attaway-islands",
@@ -1953,7 +2160,7 @@
    "r": 0.0107,
    "name": {
     "en": "Saint Attaway Islands",
-    "ru": "Saint Attaway Islands",
+    "ru": "Острова Сент-Аттавей",
     "es": "Saint Attaway Islands",
     "zh": "Saint Attaway Islands"
    },
@@ -1965,7 +2172,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "frampton-islands",
@@ -1978,7 +2188,7 @@
    "r": 0.0143,
    "name": {
     "en": "Frampton Islands",
-    "ru": "Frampton Islands",
+    "ru": "Острова Фрэмптон",
     "es": "Frampton Islands",
     "zh": "Frampton Islands"
    },
@@ -1990,7 +2200,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "featherstone-islands",
@@ -2003,7 +2216,7 @@
    "r": 0.016,
    "name": {
     "en": "Featherstone Islands",
-    "ru": "Featherstone Islands",
+    "ru": "Острова Фезерстоун",
     "es": "Featherstone Islands",
     "zh": "Featherstone Islands"
    },
@@ -2015,7 +2228,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": false,
+   "nameFrom": {
+    "ru": "ours"
+   }
   },
   {
    "id": "belpoint",
@@ -2028,7 +2244,7 @@
    "r": 0.016,
    "name": {
     "en": "Belpoint",
-    "ru": "Belpoint",
+    "ru": "Белпойнт",
     "es": "Belpoint",
     "zh": "Belpoint"
    },
@@ -2042,7 +2258,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "bobcat-bight",
@@ -2055,7 +2274,7 @@
    "r": 0.0143,
    "name": {
     "en": "Bobcat Bight",
-    "ru": "Bobcat Bight",
+    "ru": "Бухта Бобкэт",
     "es": "Bobcat Bight",
     "zh": "Bobcat Bight"
    },
@@ -2067,7 +2286,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "tola-bay",
@@ -2080,7 +2302,7 @@
    "r": 0.0107,
    "name": {
     "en": "Tola Bay",
-    "ru": "залив Тола",
+    "ru": "Залив Тола",
     "es": "Tola Bay",
     "zh": "Tola Bay"
    },
@@ -2108,7 +2330,7 @@
    "r": 0.0285,
    "name": {
     "en": "Leonida Straits",
-    "ru": "Leonida Straits",
+    "ru": "Леонидский пролив",
     "es": "Leonida Straits",
     "zh": "Leonida Straits"
    },
@@ -2120,7 +2342,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "west-vice-dale-county",
@@ -2133,7 +2358,7 @@
    "r": 0.0178,
    "name": {
     "en": "West Vice-Dale County",
-    "ru": "West Vice-Dale County",
+    "ru": "Запад округа Вайс-Дейл",
     "es": "West Vice-Dale County",
     "zh": "West Vice-Dale County"
    },
@@ -2147,7 +2372,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "vespucci-island",
@@ -2160,7 +2388,7 @@
    "r": 0.0071,
    "name": {
     "en": "Vespucci Island",
-    "ru": "Vespucci Island",
+    "ru": "Остров Веспуччи",
     "es": "Vespucci Island",
     "zh": "Vespucci Island"
    },
@@ -2174,7 +2402,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "waxman-island",
@@ -2187,7 +2418,7 @@
    "r": 0.0071,
    "name": {
     "en": "Waxman Island",
-    "ru": "Waxman Island",
+    "ru": "Остров Уэксмэн",
     "es": "Waxman Island",
     "zh": "Waxman Island"
    },
@@ -2199,7 +2430,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "washington-island",
@@ -2212,7 +2446,7 @@
    "r": 0.0071,
    "name": {
     "en": "Washington Island",
-    "ru": "Washington Island",
+    "ru": "Остров Вашингтон",
     "es": "Washington Island",
     "zh": "Washington Island"
    },
@@ -2224,7 +2458,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "casanova-island",
@@ -2237,7 +2474,7 @@
    "r": 0.0071,
    "name": {
     "en": "Casanova Island",
-    "ru": "Casanova Island",
+    "ru": "Остров Казанова",
     "es": "Casanova Island",
     "zh": "Casanova Island"
    },
@@ -2249,7 +2486,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "southside",
@@ -2262,7 +2502,7 @@
    "r": 0.0125,
    "name": {
     "en": "Southside",
-    "ru": "Southside",
+    "ru": "Саутсайд",
     "es": "Southside",
     "zh": "Southside"
    },
@@ -2274,7 +2514,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "peacock-bay",
@@ -2287,7 +2530,7 @@
    "r": 0.0107,
    "name": {
     "en": "Peacock Bay",
-    "ru": "Peacock Bay",
+    "ru": "Пикок-Бэй",
     "es": "Peacock Bay",
     "zh": "Peacock Bay"
    },
@@ -2299,7 +2542,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "peacock-estates",
@@ -2312,7 +2558,7 @@
    "r": 0.0089,
    "name": {
     "en": "Peacock Estates",
-    "ru": "Peacock Estates",
+    "ru": "Пикок-Эстейтс",
     "es": "Peacock Estates",
     "zh": "Peacock Estates"
    },
@@ -2324,7 +2570,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": false,
+   "nameFrom": {
+    "ru": "ours"
+   }
   },
   {
    "id": "catalan-key",
@@ -2337,7 +2586,7 @@
    "r": 0.0125,
    "name": {
     "en": "Catalan Key",
-    "ru": "Catalan Key",
+    "ru": "Каталан-Ки",
     "es": "Catalan Key",
     "zh": "Catalan Key"
    },
@@ -2349,7 +2598,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "gloriana-key",
@@ -2362,7 +2614,7 @@
    "r": 0.0143,
    "name": {
     "en": "Gloriana Key",
-    "ru": "Gloriana Key",
+    "ru": "Глориана-Ки",
     "es": "Gloriana Key",
     "zh": "Gloriana Key"
    },
@@ -2374,7 +2626,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": false,
+   "nameFrom": {
+    "ru": "ours"
+   }
   },
   {
    "id": "tequesta-retreat",
@@ -2387,7 +2642,7 @@
    "r": 0.0071,
    "name": {
     "en": "Tequesta Retreat",
-    "ru": "Tequesta Retreat",
+    "ru": "Текеста-Ритрит",
     "es": "Tequesta Retreat",
     "zh": "Tequesta Retreat"
    },
@@ -2399,7 +2654,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "dalton-island",
@@ -2412,7 +2670,7 @@
    "r": 0.0125,
    "name": {
     "en": "Dalton Island",
-    "ru": "Dalton Island",
+    "ru": "Остров Далтон",
     "es": "Dalton Island",
     "zh": "Dalton Island"
    },
@@ -2424,7 +2682,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": false,
+   "nameFrom": {
+    "ru": "ours"
+   }
   },
   {
    "id": "south-vice-dale",
@@ -2437,7 +2698,7 @@
    "r": 0.0107,
    "name": {
     "en": "South Vice-Dale",
-    "ru": "South Vice-Dale",
+    "ru": "Юг округа Вайс-Дейл",
     "es": "South Vice-Dale",
     "zh": "South Vice-Dale"
    },
@@ -2449,7 +2710,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "oldby-island",
@@ -2462,7 +2726,7 @@
    "r": 0.0071,
    "name": {
     "en": "Oldby Island",
-    "ru": "Oldby Island",
+    "ru": "Остров Олдби",
     "es": "Oldby Island",
     "zh": "Oldby Island"
    },
@@ -2474,7 +2738,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "penmarch-isle",
@@ -2487,7 +2754,7 @@
    "r": 0.0071,
    "name": {
     "en": "Penmarch Isle",
-    "ru": "Penmarch Isle",
+    "ru": "Остров Пенмарч",
     "es": "Penmarch Isle",
     "zh": "Penmarch Isle"
    },
@@ -2499,7 +2766,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "catalan-island",
@@ -2512,7 +2782,7 @@
    "r": 0.0071,
    "name": {
     "en": "Catalan Island",
-    "ru": "Catalan Island",
+    "ru": "Остров Каталан",
     "es": "Catalan Island",
     "zh": "Catalan Island"
    },
@@ -2524,7 +2794,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "south-leonard-county",
@@ -2537,7 +2810,7 @@
    "r": 0.0143,
    "name": {
     "en": "South Leonard County",
-    "ru": "South Leonard County",
+    "ru": "Юг округа Леонард",
     "es": "South Leonard County",
     "zh": "South Leonard County"
    },
@@ -2551,7 +2824,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "richard-barebone-state-park",
@@ -2564,7 +2840,7 @@
    "r": 0.0125,
    "name": {
     "en": "Richard Barebone State Park",
-    "ru": "Richard Barebone State Park",
+    "ru": "Национальный парк имени Ричарда Бербоуна",
     "es": "Richard Barebone State Park",
     "zh": "Richard Barebone State Park"
    },
@@ -2576,7 +2852,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "sandbars",
@@ -2589,7 +2868,7 @@
    "r": 0.0125,
    "name": {
     "en": "Sandbars",
-    "ru": "Sandbars",
+    "ru": "Песчаные косы",
     "es": "Sandbars",
     "zh": "Sandbars"
    },
@@ -2601,7 +2880,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": false,
+   "nameFrom": {
+    "ru": "ours"
+   }
   },
   {
    "id": "gellhorn-raceway",
@@ -2614,7 +2896,7 @@
    "r": 0.0089,
    "name": {
     "en": "Gellhorn Raceway",
-    "ru": "Gellhorn Raceway",
+    "ru": "Автодром «Геллхорн»",
     "es": "Gellhorn Raceway",
     "zh": "Gellhorn Raceway"
    },
@@ -2626,7 +2908,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "thrillbilly-mud-club",
@@ -2639,7 +2924,7 @@
    "r": 0.0071,
    "name": {
     "en": "Thrillbilly Mud Club",
-    "ru": "Thrillbilly Mud Club",
+    "ru": "Клуб «Князи грязи»",
     "es": "Thrillbilly Mud Club",
     "zh": "Thrillbilly Mud Club"
    },
@@ -2651,7 +2936,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": false,
+   "nameFrom": {
+    "ru": "ours"
+   }
   },
   {
    "id": "nehrling-river",
@@ -2664,7 +2952,7 @@
    "r": 0.0107,
    "name": {
     "en": "Nehrling River",
-    "ru": "Nehrling River",
+    "ru": "Река Нерлинг",
     "es": "Nehrling River",
     "zh": "Nehrling River"
    },
@@ -2676,7 +2964,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "south-west-lummox-county",
@@ -2689,7 +2980,7 @@
    "r": 0.016,
    "name": {
     "en": "South West Lummox County",
-    "ru": "South West Lummox County",
+    "ru": "Юго-запад округа Ламмокс",
     "es": "South West Lummox County",
     "zh": "South West Lummox County"
    },
@@ -2701,7 +2992,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "salton-memorial-island",
@@ -2714,7 +3008,7 @@
    "r": 0.0053,
    "name": {
     "en": "Salton Memorial Island",
-    "ru": "Salton Memorial Island",
+    "ru": "Мемориальный остров Салтон",
     "es": "Salton Memorial Island",
     "zh": "Salton Memorial Island"
    },
@@ -2726,7 +3020,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "zephyr-islands",
@@ -2739,7 +3036,7 @@
    "r": 0.0143,
    "name": {
     "en": "Zephyr Islands",
-    "ru": "Zephyr Islands",
+    "ru": "Острова Зефир",
     "es": "Zephyr Islands",
     "zh": "Zephyr Islands"
    },
@@ -2751,7 +3048,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "rialto-islands",
@@ -2764,7 +3064,7 @@
    "r": 0.0071,
    "name": {
     "en": "Rialto Islands",
-    "ru": "Rialto Islands",
+    "ru": "Острова Риальто",
     "es": "Rialto Islands",
     "zh": "Rialto Islands"
    },
@@ -2776,7 +3076,10 @@
    ],
    "ls": "s",
    "cover": true,
-   "official": false
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
   },
   {
    "id": "leonida-keys",
@@ -2805,6 +3108,244 @@
    "ls": "xl",
    "cover": false,
    "official": true
+  },
+  {
+   "id": "pelican-river",
+   "kind": "poi",
+   "county": "mariana",
+   "name": {
+    "en": "Pelican River",
+    "ru": "Река Пеликан",
+    "es": "Pelican River",
+    "zh": "Pelican River"
+   },
+   "aliases": [],
+   "label": false,
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
+  },
+  {
+   "id": "north-mariana",
+   "kind": "poi",
+   "county": "mariana",
+   "name": {
+    "en": "North Mariana County",
+    "ru": "Север округа Мариана",
+    "es": "North Mariana County",
+    "zh": "North Mariana County"
+   },
+   "aliases": [],
+   "label": false,
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
+  },
+  {
+   "id": "kalaga-reservoir",
+   "kind": "poi",
+   "county": "lummox",
+   "name": {
+    "en": "Kalaga Reservoir",
+    "ru": "Водохранилище Калага",
+    "es": "Kalaga Reservoir",
+    "zh": "Kalaga Reservoir"
+   },
+   "aliases": [],
+   "label": false,
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
+  },
+  {
+   "id": "gullet-marsh",
+   "kind": "poi",
+   "county": "mariana",
+   "name": {
+    "en": "Gullet Marsh",
+    "ru": "Болото Галлет",
+    "es": "Gullet Marsh",
+    "zh": "Gullet Marsh"
+   },
+   "aliases": [],
+   "label": false,
+   "official": true,
+   "nameFrom": {
+    "ru": "game"
+   }
+  },
+  {
+   "id": "saputka-river",
+   "kind": "poi",
+   "county": "unknown",
+   "name": {
+    "en": "Saputka River",
+    "ru": "Река Сапутка",
+    "es": "Saputka River",
+    "zh": "Saputka River"
+   },
+   "aliases": [],
+   "label": false,
+   "official": false,
+   "nameFrom": {
+    "ru": "ours"
+   }
+  },
+  {
+   "id": "camp-moonflower",
+   "kind": "poi",
+   "county": "kelly",
+   "name": {
+    "en": "Camp Moonflower",
+    "ru": "Лагерь «Мунфлауэр» (Camp Moonflower)",
+    "es": "Camp Moonflower",
+    "zh": "Camp Moonflower"
+   },
+   "aliases": [],
+   "label": false,
+   "official": false,
+   "nameFrom": {
+    "ru": "ours"
+   }
+  },
+  {
+   "id": "hoffman-observatory",
+   "kind": "poi",
+   "county": "kelly",
+   "name": {
+    "en": "Hoffman Observatory",
+    "ru": "Обсерватория Хоффман",
+    "es": "Hoffman Observatory",
+    "zh": "Hoffman Observatory"
+   },
+   "aliases": [],
+   "label": false,
+   "official": false,
+   "nameFrom": {
+    "ru": "ours"
+   }
+  },
+  {
+   "id": "southpoint-airfield",
+   "kind": "poi",
+   "county": "mariana",
+   "name": {
+    "en": "Southpoint Airfield",
+    "ru": "Аэродром Саутпойнт",
+    "es": "Southpoint Airfield",
+    "zh": "Southpoint Airfield"
+   },
+   "aliases": [],
+   "label": false,
+   "official": false,
+   "nameFrom": {
+    "ru": "ours"
+   }
+  },
+  {
+   "id": "big-house-storage",
+   "kind": "poi",
+   "county": "vice-dale",
+   "name": {
+    "en": "Big House Storage",
+    "ru": "Склад Big House Storage",
+    "es": "Big House Storage",
+    "zh": "Big House Storage"
+   },
+   "aliases": [],
+   "label": false,
+   "official": false,
+   "nameFrom": {
+    "ru": "ours"
+   }
+  },
+  {
+   "id": "sharktooth-island",
+   "kind": "poi",
+   "county": "leonard",
+   "name": {
+    "en": "Sharktooth Island",
+    "ru": "Остров Шарктут",
+    "es": "Sharktooth Island",
+    "zh": "Sharktooth Island"
+   },
+   "aliases": [],
+   "label": false,
+   "official": false,
+   "nameFrom": {
+    "ru": "ours"
+   }
+  },
+  {
+   "id": "sundown-private-airfield",
+   "kind": "poi",
+   "county": "leonard",
+   "name": {
+    "en": "Sundown Private Airfield",
+    "ru": "Частный аэродром Сандаун",
+    "es": "Sundown Private Airfield",
+    "zh": "Sundown Private Airfield"
+   },
+   "aliases": [],
+   "label": false,
+   "official": false,
+   "nameFrom": {
+    "ru": "ours"
+   }
+  },
+  {
+   "id": "heathcliff-heights",
+   "kind": "poi",
+   "county": "unknown",
+   "name": {
+    "en": "Heathcliff Heights",
+    "ru": "Хитклифф-Хайтс",
+    "es": "Heathcliff Heights",
+    "zh": "Heathcliff Heights"
+   },
+   "aliases": [],
+   "label": false,
+   "official": false,
+   "nameFrom": {
+    "ru": "ours"
+   }
+  },
+  {
+   "id": "club-vyb",
+   "kind": "poi",
+   "county": "unknown",
+   "name": {
+    "en": "Club Vyb",
+    "ru": "Клуб Vyb",
+    "es": "Club Vyb",
+    "zh": "Club Vyb"
+   },
+   "aliases": [],
+   "label": false,
+   "official": false,
+   "nameFrom": {
+    "ru": "ours"
+   }
+  },
+  {
+   "id": "rodgers-ranch",
+   "kind": "poi",
+   "county": "kelly",
+   "name": {
+    "en": "Rodgers Ranch",
+    "ru": "Ранчо Роджерс",
+    "es": "Rodgers Ranch",
+    "zh": "Rodgers Ranch"
+   },
+   "aliases": [],
+   "label": false,
+   "official": false,
+   "nameFrom": {
+    "ru": "ours"
+   }
   }
  ]
 }

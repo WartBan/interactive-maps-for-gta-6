@@ -22,7 +22,7 @@ const lastDone = () => (S().lastMission || {})[S().chapter] || null;
 const stage = it => stageOf(it, S().chapter, lastDone());
 const mName = m => missionName(m, getLang());
 // a placement note: plain text, or one per language
-const basisText = b => (b && typeof b === 'object' ? (b[getLang()] || b.en || '') : (b || ''));
+const basisText = b => (b && typeof b === 'object' ? (b[getLang()] || b.en || '') : (b || '')).replace(/[.\s]+$/, '');
 let map, mask = null, results, checkList, pickingStart = false, mapSourceId = null, movingId = null;
 
 // ---------------- boot ----------------
@@ -84,7 +84,7 @@ async function setupBase() {
 }
 function showMapNote() {
   const k = mapSourceId ? 'map.src.' + mapSourceId : 'map.src.none';
-  $('mapnote').textContent = t(k);
+  $('mapnote').textContent = t(k) + (db.openData ? ' ' + t('map.credit.open') : '');
   $('mapInfo').textContent = t(k) + ' ' + t('map.how');
 }
 // Road/land/water grid from the loaded base map, for routes along roads.
@@ -142,7 +142,7 @@ function refilter() {
   map.setSubset(Uint32Array.from(idx));
   updateLayerCounts(); updatePonr(); renderChecklist(); renderProgress(); saveHash();
   for (const k of document.querySelectorAll('.kinds:not([hidden])')) renderKinds(k.dataset.id, k);
-  if (results && $('q').value.trim()) runSearch();
+  if ($('q').value.trim()) runSearch(); // also the first search, which waited for every layer to load
 }
 function applyAll() {
   $('lang').value = getLang();
@@ -179,7 +179,7 @@ function wireUI() {
   $('transport').onchange = e => { store.set({ transport: e.target.value }); replan(); };
   $('replan').onclick = () => replan();
   $('pickStart').onclick = () => { pickingStart = true; movingId = null; $('pickHint').textContent = t('routes.pickHint'); $('pickHint').hidden = false; };
-  $('routeClose').onclick = () => { store.set({ activeRoute: null }); map.setRoute(null); $('routeActive').hidden = true; saveHash(); };
+  $('routeClose').onclick = () => { active = null; store.set({ activeRoute: null }); map.setRoute(null); $('routeActive').hidden = true; saveHash(); };
   addEventListener('keydown', e => { if (e.key === 'Escape') { closeCard(); pickingStart = false; movingId = null; $('pickHint').hidden = true; } });
 }
 async function showIO(text, msgKey) {
@@ -245,11 +245,11 @@ function buildLayerList() {
   }
   updateLayerCounts();
 }
-function kindLabel(it) { return it.set || kindName(it.kind || 'other'); }
+function kindLabel(it) { const k = it.kind || 'other', s = kindName(k); return s !== k ? s : (it.set || s); }
 // Sub-filters inside a layer: one chip per kind (card set, collection set, weapon type...).
 function renderKinds(lid, box) {
   const li = db.layerIndex.get(lid), by = new Map();
-  for (const it of db.items) if (it._layer === li) { const k = it.kind || ''; if (!by.has(k)) by.set(k, { label: kindLabel(it), n: 0, f: 0 }); const o = by.get(k); o.n++; if (S().found[it.id]) o.f++; }
+  for (const it of db.items) if (it._layer === li) { const k = it.kind || ''; if (!by.has(k)) by.set(k, { label: kindLabel(it), n: 0, f: 0 }); const o = by.get(k); if (o.label !== kindLabel(it)) o.label = kindName(k); o.n++; if (S().found[it.id]) o.f++; }
   box.replaceChildren();
   const hidden = new Set((S().hiddenKinds || {})[lid] || []);
   for (const [k, o] of [...by].sort((a, b) => b[1].n - a[1].n)) {
@@ -306,18 +306,20 @@ function runSearch() {
   const q = $('q').value.trim().toLowerCase();
   const box = $('results');
   if (!q) { box.hidden = true; return; }
-  loadAll().then(() => {
+  // every layer has to be in first; when that load ends, syncPoints -> refilter calls back here
+  if (!db.layers.every(L => db.loaded.has(L.id))) { loadAll(); return; }
+  {
     const hits = [];
     for (const it of db.items) {
       const tx = mtext(it);
-      const hay = ((tx.title || '') + ' ' + (tx.where || '') + ' ' + (it.area || '') + ' ' + (it.kind || '') + ' ' + (it.text?.en?.title || '')).toLowerCase();
+      const hay = ((tx.title || '') + ' ' + (tx.where || '') + ' ' + (it.area || '') + ' ' + areaName(it.area, getLang()) + ' ' + (it.kind || '') + ' ' + kindLabel(it) + ' ' + (it.text?.en?.title || '')).toLowerCase();
       if (hay.includes(q)) hits.push(it);
       if (hits.length > 5000) break;
     }
     box.hidden = false;
     if (!results) results = new VList(box, 48, (it) => itemRow(it, 'ritem'));
     results.set(hits.length ? hits : [null]);
-  });
+  }
 }
 function itemRow(it, cls) {
   if (!it) { const e = el('div', 'hint', t('search.none')); e.style.padding = '12px'; return e; }
@@ -376,7 +378,7 @@ function openCard(it, noFly) {
   const fut = availability(it, s.chapter) === 'future', masked = fut && s.spoiler !== 'off' && !revealed.has(it.id);
   card.replaceChildren();
   const top = el('div', 'top'); const img = el('img'); img.src = icon(L); img.alt = '';
-  const hd = el('div'); hd.append(el('div', 'lay', t('layer.' + L.id) + (it.kind && !masked ? ' · ' + kindName(it.kind) : '')), el('h2', null, masked ? t('spoiler.title', { n: it.chapter.from }) : tx.title));
+  const hd = el('div'); hd.append(el('div', 'lay', t('layer.' + L.id) + (it.kind && !masked && kindLabel(it).toLowerCase() !== t('layer.' + L.id).toLowerCase() ? ' · ' + kindLabel(it) : '')), el('h2', null, masked ? t('spoiler.title', { n: it.chapter.from }) : tx.title));
   const x = el('button', 'x', '×'); x.title = t('card.close'); x.onclick = closeCard;
   top.append(img, hd, x); card.append(top);
   const chips = el('div', 'chips');
@@ -406,7 +408,7 @@ function openCard(it, noFly) {
     const add = (k, v) => { if (v) dl.append(el('dt', null, t(k)), el('dd', null, v)); };
     add('card.where', [areaName(it.area, getLang()), tx.where].filter(Boolean).join(' — '));
     add('card.when', tx.when); add('card.stage', it.stage && it.stage.note ? (it.stage.note[getLang()] || it.stage.note.en) : ''); add('card.how', tx.how); add('card.deadline', tx.deadline || deadlineText(it)); add('card.ifMissed', tx.ifMissed); add('card.note', tx.note);
-    add('card.pos', !db.placed[it._i] ? t('pos.none') : it._byPlayer ? t('pos.moved') : it._byGame ? t(it._byGame === 'mine' ? 'pos.mine' : 'pos.game') : it.posQuality === 'shot' ? t('pos.shot', { b: basisText(it._basis) }) : it._byArea ? (it._anchor === 'county' ? t('pos.county', { c: areaName(it.county, getLang()) }) : t('pos.area', { a: areaName(it.area, getLang()) })) : it.posQuality === 'exact' ? t('pos.exact') : it._basis ? t(it._basisMap === 'game' ? 'pos.basisGame' : 'pos.basis', { b: basisText(it._basis) }) : t('pos.approx'));
+    add('card.pos', !db.placed[it._i] ? t('pos.none') : it._byPlayer ? t('pos.moved') : it._byGame ? t(it._byGame === 'mine' ? 'pos.mine' : 'pos.game') : it.posQuality === 'data' ? t('pos.data', { b: basisText(it._basis) || 'Open GTA 6 Map' }) : it.posQuality === 'landmark' ? t('pos.landmark', { b: basisText(it._basis) }) : it.posQuality === 'shot' ? t('pos.shot', { b: basisText(it._basis) }) : it._byArea ? (it._anchor === 'county' ? t('pos.county', { c: areaName(it.county, getLang()) }) : t('pos.area', { a: areaName(it.area, getLang()) })) : it.posQuality === 'exact' ? t('pos.exact') : it._basis ? t(it._basisMap === 'game' ? 'pos.basisGame' : 'pos.basis', { b: basisText(it._basis) }) : t('pos.approx'));
     if (tx.fallback) add('card.lang', t('card.fallback'));
     card.append(dl);
     const src = el('div', 'src'); src.append(el('div', 'lay', t('card.sources')));
