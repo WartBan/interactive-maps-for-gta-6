@@ -256,12 +256,12 @@ function keepText(it) {
   const v = it.vehicle; if (!v) return '';
   const k = v.keep || 'unknown', ch = S().chapter;
   const ch1 = ch <= 1 && (it.chapter?.from ?? 1) <= 1;
-  const base = k === 'kept' ? t('keep.kept') : k === 'lost-after-mission' ? t('keep.mission') : k === 'unknown' ? t('keep.unknown')
-    : ch1 ? t('keep.ch1') : t('keep.moses');
+  const base = k === 'kept' ? t('keep.kept') : k === 'lost-after-mission' ? t('keep.mission') : k === 'stays' ? t('keep.stays')
+    : k === 'lost-ch1' ? t('keep.ch1') : k === 'unknown' ? t('keep.unknown') : ch1 ? t('keep.ch1') + ' ' + t('keep.moses') : t('keep.moses');
   const n = v.keepNote && (v.keepNote[getLang()] || v.keepNote.en);
   return n ? base + ' ' + n : base;
 }
-function kindLabel(it) { const k = it.kind || 'other', s = kindName(k); return s !== k ? s : (it.set || s); }
+function kindLabel(it) { const k = it.kind || 'other', s = kindName(k); return s !== k ? (k === 'set' && it.set ? `${t('kind.setOne')}: ${it.set}` : s) : (it.set || s); }
 // Sub-filters inside a layer: one chip per kind (card set, collection set, weapon type...).
 function renderKinds(lid, box) {
   const li = db.layerIndex.get(lid), by = new Map();
@@ -333,7 +333,7 @@ function runSearch() {
     const hits = [];
     for (const it of db.items) {
       const tx = mtext(it);
-      const hay = ((tx.title || '') + ' ' + (tx.where || '') + ' ' + (it.area || '') + ' ' + areaName(it.area, getLang()) + ' ' + (it.kind || '') + ' ' + kindLabel(it) + ' ' + (it.text?.en?.title || '')).toLowerCase();
+      const hay = ((tx.title || '') + ' ' + (tx.where || '') + ' ' + (it.area || '') + ' ' + areaName(it.area, getLang()) + ' ' + (it.kind || '') + ' ' + kindLabel(it) + ' ' + (it.text?.en?.title || '') + ' ' + (it.vehicle?.name || '')).toLowerCase();
       if (hay.includes(q)) hits.push(it);
       if (hits.length > 5000) break;
     }
@@ -418,6 +418,7 @@ function openCard(it, noFly) {
     if (sg.unknown) chips.append(el('span', 'chip c-unk', t('stage.unknown')));
   }
   if (it.char) chips.append(el('span', 'chip c-ch', t('char.' + it.char)));
+  if (it.vehicle && it.vehicle.class) chips.append(el('span', 'chip c-ch', t('vclass.' + it.vehicle.class)));
   card.append(chips);
   if (masked) {
     const sp = el('div', 'spoil', t('spoiler.text', { n: it.chapter.from }));
@@ -427,7 +428,7 @@ function openCard(it, noFly) {
   } else {
     const dl = el('dl');
     const add = (k, v) => { if (v) dl.append(el('dt', null, t(k)), el('dd', null, v)); };
-    add('card.where', [areaName(it.area, getLang()), tx.where].filter(Boolean).join(' — '));
+    { const an = areaName(it.area, getLang()), w = tx.where || ''; add('card.where', an && w.toLowerCase().startsWith(an.toLowerCase()) ? w : [an, w].filter(Boolean).join(' — ')); }
     add('card.when', tx.when); add('card.stage', it.stage && it.stage.note ? (it.stage.note[getLang()] || it.stage.note.en) : ''); add('card.how', tx.how); add('card.deadline', tx.deadline || deadlineText(it)); add('card.ifMissed', tx.ifMissed); add('card.note', tx.note); add('card.keep', keepText(it));
     add('card.pos', (it._pending && it._byArea ? t('pos.pending') + ' ' : '') + (!db.placed[it._i] ? t('pos.none') : it._byPlayer ? t('pos.moved') : it._byGame ? t(it._byGame === 'mine' ? 'pos.mine' : 'pos.game') : it.posQuality === 'data' ? t('pos.data', { b: basisText(it._basis) || 'Open GTA 6 Map' }) : it.posQuality === 'landmark' ? t('pos.landmark', { b: basisText(it._basis) }) : it.posQuality === 'shot' ? t('pos.shot', { b: basisText(it._basis) }) : it._byArea ? (it._anchor === 'county' ? t('pos.county', { c: areaName(it.county, getLang()) }) : t('pos.area', { a: areaName(it.area, getLang()) })) : it.posQuality === 'exact' ? t('pos.exact') : it._basis ? t(it._basisMap === 'game' ? 'pos.basisGame' : 'pos.basis', { b: basisText(it._basis) }) : t('pos.approx')));
     if (tx.fallback) add('card.lang', t('card.fallback'));
@@ -473,7 +474,7 @@ function setFound(it, on, quiet) {
   map.setState(it._i, itemState(it)); refilter();
   if (active) { drawRoute(); renderStops(); }
   if (current === it) openCard(it, true);
-  renderFoundList();
+  renderFoundList(); if (!$('pane-routes').hidden) renderRoutes();
   if (!quiet) toast(t(on ? 'toast.found' : 'toast.unfound', { x: mtext(it).title }), t(on ? 'toast.undo' : 'toast.redo'), () => setFound(it, !on, true));
 }
 let toastTimer = 0;
@@ -506,7 +507,7 @@ function renderFoundList() {
 function resetTargets() {
   const scope = $('resetScope').value, f = S().found;
   let ids = Object.keys(f).filter(id => db.byId.has(id));
-  if (scope === 'layer') ids = ids.filter(id => layerOf(db.byId.get(id)).id === $('resetLayer').value);
+  if (scope === 'layer') { const li = db.layerIndex.get($('resetLayer').value); ids = ids.filter(id => inLayer(db.byId.get(id), li)); }
   if (scope === 'chapter') { const ch = +$('resetChapter').value; ids = ids.filter(id => { const c = db.byId.get(id).chapter || {}; return c.from === ch || (c.from == null && c.to === ch); }); }
   return ids;
 }
@@ -620,7 +621,7 @@ function renderProgress() {
 }
 
 // ---------------- routes ----------------
-const ROUTE_LAYERS = ['unique-weapons', 'cards', 'kenton', 'flamingos', 'waink', 'street-art', 'packages', 'collectibles', 'secrets', 'animals', 'missables'];
+const ROUTE_LAYERS = ['unique-weapons', 'cards', 'kenton', 'flamingos', 'waink', 'street-art', 'packages', 'collectibles', 'secrets', 'animals', 'vehicles', 'missables'];
 const REGION_LAYERS = ['unique-weapons', 'cards', 'kenton', 'flamingos', 'waink', 'street-art', 'packages', 'collectibles', 'secrets', 'missables'];
 // Chapter 1 region: the Leonida Keys, Key Lento and the Hamlet / Pelican Valley marshes.
 const CH1_AREAS = new Set(['key-lento', 'jasons-house', 'permit-keys', 'riquezas-keys', 'goose-key', 'mile-zero-air-station', 'southwind', 'maroon-key', 'abismo-key', 'corsair-key', 'shoreless-keys', 'shoeless-keys', 'gambit-bay', 'hamlet', 'th-power-station', 'turtle-head-power-station', 'pelican-valley', 'cottonmouth-lake', 'wetman-bay', 'watson-bay', 'grassrivers', 'gullet-marsh', 'southpoint-airfield', 'leonida-straits', 'pelican-river', 'gloriana-key']);

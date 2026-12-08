@@ -11,6 +11,7 @@
     { "id": "packages", "file": "markers/packages.json", "color": "#c9b38a", "glyph": "meteor" },
     { "id": "collectibles", "file": "markers/collectibles.json", "color": "#2ee6d6", "glyph": "star" },
     { "id": "secrets", "files": ["markers/easter-eggs.json", "markers/easter-eggs-2.json"], "color": "#b48cff", "glyph": "eye" },
-    { "id": "animals", "file": "markers/animals.json", "color": "#8fe36b", "glyph": "paw" }
+    { "id": "animals", "file": "markers/animals.json", "color": "#8fe36b", "glyph": "paw" },
+    { "id": "vehicles", "file": "markers/vehicles.json", "color": "#6f9bff", "glyph": "car" }
   ]
 }

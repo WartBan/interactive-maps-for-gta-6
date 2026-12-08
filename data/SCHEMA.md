@@ -54,6 +54,13 @@ Rules
 - `names-game.json` — place names exactly as the game prints them on its map, per language, with where each was read
   (`seen`; `shown` keeps the game's capitals). `names-ours.json` — our Russian rendering in the game's style for places
   whose game name has not been read yet. `tools/build_areas.py` builds `areas.json` from both (`nameFrom: game | ours`).
+- `markers/vehicles.json` — the "Unique vehicles" layer. Items as in the other layers, plus `set` (themed set name) and
+  `vehicle`: `class` (car | bike | boat | plane | heli | other), `keep` (lost-ch1 | register-moses | kept |
+  lost-after-mission | stays = cannot be registered | unknown) and `keepNote` per language; the card turns `keep` into
+  "will it stay yours" for the chosen chapter (Chapter 1: lost at the switch; later: register with Moses or at a
+  Pay 'n' Spray). `refs`: `{item, layer, kind, vehicle?}` — an item of another layer that this layer shows too, with
+  its own sub-filter kind, never as a second point.
+- `positions.json` `pending` — item ids whose exact spot is found but still being checked; their cards say so.
 - `missions.json` — story mission titles as the game shows them per language (`ruStatus: official` = read in the game,
   `likely` = read in the game and matched to the mission by its content, `guides` = not read by us, but given alike by at
   least two independent Russian guide sites checked against the titles we did read), with `seen` and, for `guides`, `src`.

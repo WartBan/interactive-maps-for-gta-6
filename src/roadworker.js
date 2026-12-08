@@ -157,8 +157,14 @@ function plan({ id, points, start, mode, fixed }) {
     }
     if (N > 40 && i % 10 === 0) self.postMessage({ id, progress: i / N });
   }
-  // reachable from the start (or from the first point) by this transport
-  const root = 0;
+  // reachable from the start, or else from the drivable piece that holds most of the stops
+  // (not simply the first stop, which may sit on an island of its own)
+  let root = 0;
+  if (!start && cp) {
+    const cnt = new Map(); for (let j = 0; j < N; j++) cnt.set(part(j), (cnt.get(part(j)) || 0) + 1);
+    let best = part(0); for (const [p, c] of cnt) if (c > cnt.get(best)) best = p;
+    root = Math.max(0, snaps.findIndex((_, j) => part(j) === best));
+  }
   const reach = all.map((_, j) => D[root * N + j] < UNREACH);
   const idx = all.map((_, i) => [i]);
   // fixed: keep the player's own order and only lay the legs along roads

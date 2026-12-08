@@ -8,7 +8,7 @@ Mapa de fans no oficial de Leonida para Grand Theft Auto VI: armas únicas, cart
 
 ## Funciones
 
-- **Capas:** armas únicas, perdibles (capítulos 1–5), cartas, colecciones, secretos y easter eggs, animales, cada una con su progreso.
+- **Capas:** armas únicas, perdibles (capítulos 1–5), cartas, colecciones, secretos y easter eggs, animales, vehículos únicos, cada una con su progreso.
 - **Capítulos:** elige en qué capítulo vas; «solo lo disponible en mi capítulo» oculta el resto y el modo spoiler difumina u oculta lo de capítulos posteriores.
 - **Avisos de punto sin retorno** con la lista de perdibles pendientes y sus plazos.
 - **Ficha de cada marcador:** fuentes con enlace, estado, capítulos, si es perdible, precisión de la posición, botones *Recogido*, *Lo encontré aquí*, *Aquí no está*, *+ A la ruta* y campo para coordenadas exactas del juego.

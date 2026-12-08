@@ -8,7 +8,7 @@ An unofficial fan map of Leonida for Grand Theft Auto VI: unique weapons, collec
 
 ## What it does
 
-- **Layers:** unique weapons, missables (chapters 1–5), collectible cards, Kenton's treasures, cocaine flamingos, WAiNK scans, Ahol street art, hidden packages, collections (meditation, murals, watches, magazines, Wyman's cars…), secrets & easter eggs, animals. Each layer has sub-filters by kind (card set, collection set, weapon type) and its own progress.
+- **Layers:** unique weapons, missables (chapters 1–5), collectible cards, Kenton's treasures, cocaine flamingos, WAiNK scans, Ahol street art, hidden packages, collections (meditation, murals, watches, magazines, Wyman's cars…), secrets & easter eggs, animals, unique vehicles (rare spawns, themed sets, requests, rewards; whether each stays yours). Each layer has sub-filters by kind (card set, collection set, weapon type) and its own progress.
 - **Chapters:** pick the chapter you are in. "Only what my chapter allows" hides the rest; spoiler mode blurs or hides markers from later chapters.
 - **Point-of-no-return warnings:** the panel shows the chapter's lock mission and how many missables you have not collected yet; the *Missables* tab lists them with deadlines.
 - **Marker passport:** sources with links, status (confirmed by two or more sources / one source / sources disagree / unconfirmed), chapter range, missable flag, how exact the position is, buttons *Collected*, *Found it here*, *Not here*, *+ To route*, and a field for exact in-game coordinates.
