@@ -55,7 +55,7 @@
   "status": "confirmed",
   "note": {
    "en": "Counties follow the guides' grouping: Capri and Belpoint are counted in Mariana, Hamlet in Vice-Dale and Ambrosia in Kelly. gta6-life files the river mud bank (#89) under Manifest Canyon instead of Port Gellhorn; the county total is the same.",
-   "ru": "Округа — по группировке гайдов: Capri и Belpoint считаются в Mariana, Hamlet — в Vice-Dale, Амброзия — в Kelly. gta6-life относит отмель на реке (№89) к Manifest Canyon, а не к Порт-Геллхорну; итог по округу тот же."
+   "ru": "Округа — по группировке гайдов: Капри и Белпойнт считаются в округе Мариана, Хэмлет — в округе Вайс-Дейл, Амброзия — в округе Келли. gta6-life относит отмель на реке (№89) к каньону Манифест, а не к Порт-Геллхорну; итог по округу тот же."
   },
   "src": [
    {
@@ -424,7 +424,7 @@
     "area": "key-lento",
     "text": {
      "en": "Lawn between palm trunks at the end of Key Lento toward Gambit Bay",
-     "ru": "Газон между пальмами в конце Key Lento в сторону Gambit Bay"
+     "ru": "Газон между пальмами в конце Ки-Ленто в сторону залива Гамбит"
     }
    },
    {
@@ -456,7 +456,7 @@
     "area": "key-lento",
     "text": {
      "en": "Between two trees by a fire hydrant in north Key Lento",
-     "ru": "Между двумя деревьями у пожарного гидранта на севере Key Lento"
+     "ru": "Между двумя деревьями у пожарного гидранта на севере Ки-Ленто"
     }
    },
    {
@@ -488,7 +488,7 @@
     "area": "capri",
     "text": {
      "en": "Group of pink flamingos by a curved front path on Clovis Way, north-west Capri",
-     "ru": "Группа розовых фламинго у изогнутой дорожки на Clovis Way, северо-запад Capri"
+     "ru": "Группа розовых фламинго у изогнутой дорожки на Clovis Way, северо-запад Капри"
     }
    },
    {

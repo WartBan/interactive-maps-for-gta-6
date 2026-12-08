@@ -116,7 +116,7 @@
         "any": true,
         "note": {
           "en": "Some are tied to story missions, e.g. Donnie's H&L .38 must be taken from his car trunk during the Chapter 1 mission Don Gone.",
-          "ru": "Часть привязана к миссиям: например, Donnie's H&L .38 нужно забрать из багажника его машины в миссии главы 1 Don Gone."
+          "ru": "Часть привязана к миссиям: например, Donnie's H&L .38 нужно забрать из багажника его машины в миссии главы 1 «Исчезновение Дона»."
         }
       },
       "unlock": null,
@@ -658,7 +658,7 @@
       },
       "unlock": {
         "en": "After the Chapter 1 mission Island Dreams",
-        "ru": "После миссии главы 1 Island Dreams"
+        "ru": "После миссии главы 1 «Острова мечты»"
       },
       "maps": [
         {
@@ -863,7 +863,7 @@
         "any": null,
         "note": {
           "en": "Not stated. Opening them needs the Cut-Off Tool, which guides say comes from the Chapter 3 mission Meet the Heders.",
-          "ru": "Не указано. Для вскрытия нужен Cut-Off Tool, который, по гайдам, выдают в миссии главы 3 Meet the Heders."
+          "ru": "Не указано. Для вскрытия нужен Cut-Off Tool, который, по гайдам, выдают в миссии главы 3 «Встреча с Хедерами»."
         }
       },
       "unlock": null,
@@ -993,7 +993,7 @@
       },
       "unlock": {
         "en": "Most spots after the Chapter 2 mission Coffee Break (both characters)",
-        "ru": "Большинство точек — после миссии главы 2 Coffee Break (обоими персонажами)"
+        "ru": "Большинство точек — после миссии главы 2 «Перерыв на кофе» (обоими персонажами)"
       },
       "maps": [
         {
@@ -1222,7 +1222,7 @@
         "any": true,
         "note": {
           "en": "Some copies are lost with story locations (Jason's house after Chapter 1, Starlet Motel after Chapter 2, Bayside apartment after Chapter 3), but every title has another copy that stays available.",
-          "ru": "Часть экземпляров пропадает вместе с сюжетными локациями (дом Джейсона после главы 1, Starlet Motel после главы 2, квартира в Bayside после главы 3), но у каждого названия есть другой экземпляр, доступный всегда."
+          "ru": "Часть экземпляров пропадает вместе с сюжетными локациями (дом Джейсона после главы 1, Starlet Motel после главы 2, квартира в Бэйсайде после главы 3), но у каждого названия есть другой экземпляр, доступный всегда."
         }
       },
       "unlock": null,
@@ -2163,7 +2163,7 @@
       },
       "unlock": {
         "en": "Chapter 3 mission Here, Kitty Kitty",
-        "ru": "Миссия главы 3 Here, Kitty Kitty"
+        "ru": "Миссия главы 3 «Кис-кис-кис»"
       },
       "maps": [
         {
@@ -2302,7 +2302,7 @@
       },
       "unlock": {
         "en": "Pawn shops after Coffee Break (Ch. 2); jewelry stores after Yasmani's Jewelry Jobs (Ch. 3)",
-        "ru": "Ломбарды — после Coffee Break (гл. 2); ювелирные — после Yasmani's Jewelry Jobs (гл. 3)"
+        "ru": "Ломбарды — после миссии «Перерыв на кофе» (гл. 2); ювелирные — после Yasmani's Jewelry Jobs (гл. 3)"
       },
       "maps": [
         {
@@ -2441,7 +2441,7 @@
       },
       "unlock": {
         "en": "Chapter 3 mission Credit Check; vaults need the Chapter 4 optional mission That's Where The Money Is...",
-        "ru": "Миссия главы 3 Credit Check; хранилища — после необязательной миссии главы 4 That's Where The Money Is..."
+        "ru": "Миссия главы 3 «Проверка кредитоспособности»; хранилища — после необязательной миссии главы 4 That's Where The Money Is..."
       },
       "maps": [
         {
@@ -2514,7 +2514,7 @@
       },
       "unlock": {
         "en": "Chapter 3 mission Credit Check",
-        "ru": "Миссия главы 3 Credit Check"
+        "ru": "Миссия главы 3 «Проверка кредитоспособности»"
       },
       "maps": [
         {

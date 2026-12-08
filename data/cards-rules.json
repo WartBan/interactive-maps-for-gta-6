@@ -274,7 +274,7 @@
     },
     "missable": true,
     "en": "Starlet Motel copy only in Chapter 2 (before Checking Out). Gfinity: missable after Chapter 2. ConquestCapped: a Southside roof copy remains, so not lost for 100%.",
-    "ru": "Копия в мотеле Starlet есть только в главе 2 (до Checking Out). Gfinity: пропускается после главы 2. ConquestCapped: копия на крыше в Southside остаётся, для 100% не теряется.",
+    "ru": "Копия в мотеле Starlet есть только в главе 2 (до миссии «Выезд из номера»). Gfinity: пропускается после главы 2. ConquestCapped: копия на крыше в Саутсайде остаётся, для 100% не теряется.",
     "src": [
      {
       "name": "Gfinity Esports",
@@ -302,7 +302,7 @@
     },
     "missable": false,
     "en": "Appears in the Delights restroom only from Chapter 3, after the club reopens (Afternoon Delight).",
-    "ru": "Появляется в туалете Delights только с главы 3, после повторного открытия клуба (Afternoon Delight).",
+    "ru": "Появляется в туалете Delights только с главы 3, после повторного открытия клуба («Неописуемый восторг»).",
     "src": [
      {
       "name": "Gfinity Esports",
@@ -330,7 +330,7 @@
     },
     "missable": false,
     "en": "Starlet Motel copy is Chapter 2 only (before Checking Out), but the Ambrosia dugout copy stays.",
-    "ru": "Копия в мотеле Starlet только в главе 2 (до Checking Out), но копия в дагауте Ambrosia остаётся.",
+    "ru": "Копия в мотеле Starlet только в главе 2 (до миссии «Выезд из номера»), но копия в дагауте в Амброзии остаётся.",
     "src": [
      {
       "name": "ConquestCapped",
@@ -389,7 +389,7 @@
    {
     "area": "key-lento",
     "en": "Some Key Lento cards only spawn after you return there in Chapter 2 (not named).",
-    "ru": "Часть карт на Key Lento появляется только после возвращения туда в главе 2 (какие — не указано).",
+    "ru": "Часть карт на Ки-Ленто появляется только после возвращения туда в главе 2 (какие — не указано).",
     "src": [
      {
       "name": "ConquestCapped",
@@ -458,7 +458,7 @@
  "countyNotes": {
   "note": {
    "en": "County per area follows ConquestCapped's town table and GTABoss labels. Gfinity disagrees for some areas: it puts Watson Bay in Vice-Dale, Hamlet in Lummox, Mount Kalaga and Manifest Canyon in Mariana, Wild Hog Point in Vice-Dale, and Ambrosia/Grassrivers in an 'Ambrosia County' not in the schema.",
-   "ru": "Округ для района взят из таблицы ConquestCapped и подписей GTABoss. Gfinity для части районов пишет иначе: Watson Bay — Vice-Dale, Hamlet — Lummox, Mount Kalaga и Manifest Canyon — Mariana, Wild Hog Point — Vice-Dale, а Ambrosia/Grassrivers — «Ambrosia County», которого нет в схеме."
+   "ru": "Округ для района взят из таблицы ConquestCapped и подписей GTABoss. Gfinity для части районов пишет иначе: Уотсон-Бэй — округ Вайс-Дейл, Хэмлет — округ Ламмокс, гора Калага и каньон Манифест — округ Мариана, Уайлд-Хог-Пойнт — округ Вайс-Дейл, а Амброзия и Грассриверс — «округ Амброзия», которого нет в схеме."
   },
   "src": [
    {

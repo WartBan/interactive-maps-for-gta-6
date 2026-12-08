@@ -40,14 +40,14 @@
         "status": "confirmed",
         "note": {
           "en": "All 23 names appear in the sources. KeenGamer and FandomWire list 22 (no Building a Life, which some guides treat as a side activity) and give a different order for a few early missions: Just a Scratch and Lab Fees before Unwanted Attention, Buck Me before Clean Up After Donnie, Clear Skies before Day Release. Several of these unlock in parallel, so the order varies between playthroughs.",
-          "ru": "Все 23 названия есть в источниках. KeenGamer и FandomWire дают 22 миссии (без Building a Life, которую часть гайдов считает побочным занятием) и другой порядок нескольких ранних миссий: Just a Scratch и Lab Fees до Unwanted Attention, Buck Me до Clean Up After Donnie, Clear Skies до Day Release. Часть миссий открывается параллельно, поэтому порядок может отличаться."
+          "ru": "Все 23 названия есть в источниках. KeenGamer и FandomWire дают 22 миссии (без «Строим свою жизнь», которую часть гайдов считает побочным занятием) и другой порядок нескольких ранних миссий: «Починить машину» и «Плата за лабораторию» до «Ненужное внимание», «BuckMe» до «Найти груз Донни», «Чистое небо» до «Однодневный отпуск». Часть миссий открывается параллельно, поэтому порядок может отличаться."
         },
         "src": ["KG", "FWL"]
       },
       "optional": { "list": ["Get Shirley's Rum", "Steal the Scooter", "Clock Out", "Find the Lost Drugs", "Ring the Bell!"], "status": "confirmed", "src": ["KG", "CQ", "FB", "CB"] },
       "ponr": {
         "mission": "Tourist Trap",
-        "trigger": { "en": "Accepting Mattia's offer after Recalibration starts Tourist Trap, which runs straight into Home Sweet Home and Discharge Time with no free roam in between.", "ru": "Принятие предложения Маттии после Recalibration запускает Tourist Trap, за которой без свободной игры сразу идут Home Sweet Home и Discharge Time." },
+        "trigger": { "en": "Accepting Mattia's offer after Recalibration starts Tourist Trap, which runs straight into Home Sweet Home and Discharge Time with no free roam in between.", "ru": "Принятие предложения Маттии после миссии «Плавник помощи» запускает «Экстремальный туризм», за которым без свободной игры сразу идут «Дом, милый дом» и «Время выписываться»." },
         "locks": [
           { "en": "Jason's house in Key Lento as a home", "ru": "Дом Джейсона на Ки-Ленто как жильё" },
           { "en": "Pocket cash and the BuckMe checking balance", "ru": "Наличные и баланс расчётного счёта BuckMe" },
@@ -59,7 +59,7 @@
         "src": ["CQ", "NX", "GTM", "LH", "FW", "GR", "GG", "KG", "CB", "BR", "FB"]
       },
       "softCutoffs": [
-        { "mission": "Swamped", "locks": { "en": "Donnie stops buying drugs; only Brian's lower-paying drop-off remains.", "ru": "Донни перестаёт скупать наркотики; остаётся только менее выгодная точка Брайана." }, "status": "disputed", "note": { "en": "ConquestCapped and Nexzy say after Swamped; ComicBook says after Clear Skies.", "ru": "ConquestCapped и Nexzy: после Swamped; ComicBook: после Clear Skies." }, "src": ["CQ", "NX", "CB", "BR"] },
+        { "mission": "Swamped", "locks": { "en": "Donnie stops buying drugs; only Brian's lower-paying drop-off remains.", "ru": "Донни перестаёт скупать наркотики; остаётся только менее выгодная точка Брайана." }, "status": "disputed", "note": { "en": "ConquestCapped and Nexzy say after Swamped; ComicBook says after Clear Skies.", "ru": "ConquestCapped и Nexzy: после миссии «По уши в болоте»; ComicBook: после миссии «Чистое небо»." }, "src": ["CQ", "NX", "CB", "BR"] },
         { "mission": "Coming Home", "locks": { "en": "Lucia's homecoming errands and house repairs.", "ru": "Дела к возвращению Лусии и ремонт дома." }, "status": "confirmed", "src": ["CQ", "CB", "GG", "BR"] }
       ],
       "base": {
@@ -91,7 +91,7 @@
       "optional": { "list": ["Check Out McKittrick Farm", "Thrillbillies", "Twist Wrist, Smash, Grab", "Veteran Hunted", "Capri Cops (secret, after Coffee Break)"], "status": "confirmed", "src": ["KG", "KG2", "CQ", "NX"] },
       "ponr": {
         "mission": "Checking Out",
-        "trigger": { "en": "Shown on the map as Move to Vice City. It appears after the other Chapter 2 story missions (including Afternoon Delight) once you hold $15,000; it starts when you use the bathroom door in the motel room.", "ru": "На карте отмечена как Move to Vice City. Появляется после остальных сюжетных миссий главы 2 (включая Afternoon Delight), когда у вас есть $15,000; стартует при взаимодействии с дверью ванной в номере мотеля." },
+        "trigger": { "en": "Shown on the map as Move to Vice City. It appears after the other Chapter 2 story missions (including Afternoon Delight) once you hold $15,000; it starts when you use the bathroom door in the motel room.", "ru": "На карте отмечена как Move to Vice City. Появляется после остальных сюжетных миссий главы 2 (включая «Неописуемый восторг»), когда у вас есть $15,000; стартует при взаимодействии с дверью ванной в номере мотеля." },
         "requirement": { "money": 15000, "status": "confirmed", "src": ["KG2", "BB2", "GG", "BR", "CQ", "GTM", "KG"] },
         "locks": [
           { "en": "The Starlet Motel room, bed, wardrobe and save point", "ru": "Номер в мотеле Starlet, кровать, гардероб и точка сохранения" },
@@ -99,7 +99,7 @@
           { "en": "Wyman's Dominator favour and paying Linda to get Lucia's necklace back", "ru": "Помощь Уайману с Dominator и выкуп ожерелья Лусии у Линды" }
         ],
         "status": "confirmed",
-        "note": { "en": "ConquestCapped says the $15,000 must be in BuckMe checking. KeenGamer suggests waiting a day after Afternoon Delight for Vicki's $10,000 and selling cars to Moses for the rest.", "ru": "По ConquestCapped $15,000 должны лежать на расчётном счёте BuckMe. KeenGamer советует подождать день после Afternoon Delight ради $10,000 от Вики, а остаток добрать продажей машин Мозесу." },
+        "note": { "en": "ConquestCapped says the $15,000 must be in BuckMe checking. KeenGamer suggests waiting a day after Afternoon Delight for Vicki's $10,000 and selling cars to Moses for the rest.", "ru": "По ConquestCapped $15,000 должны лежать на расчётном счёте BuckMe. KeenGamer советует подождать день после миссии «Неописуемый восторг» ради $10,000 от Вики, а остаток добрать продажей машин Мозесу." },
         "src": ["KG2", "BB2", "LH", "GG", "GR", "CQ", "FW", "BR", "GTM"]
       },
       "softCutoffs": [
@@ -118,7 +118,7 @@
         "money": { "text": { "en": "Pocket cash and bank balance carry over; no cap is reported.", "ru": "Наличные и банковский баланс переносятся; ограничений не сообщается." }, "cap": null, "status": "confirmed", "src": ["KG2", "CQ"] },
         "weapons": { "text": { "en": "Owned weapons carry over.", "ru": "Купленное оружие переносится." }, "status": "confirmed", "src": ["CQ", "BR"] },
         "clothes": { "text": { "en": "Owned items, clothes included, carry over.", "ru": "Купленные вещи, включая одежду, переносятся." }, "status": "single", "src": ["CQ"] },
-        "vehicles": { "text": { "en": "Registered vehicles are kept; impounded cars stay at the Port Gellhorn impound.", "ru": "Зарегистрированный транспорт сохраняется; машины со штрафстоянки остаются в Порт-Геллхорне." }, "status": "disputed", "note": { "en": "GTA6 Briefing advises collecting impounded cars before Checking Out; Leonida Hub says the free first registration with Moses is lost.", "ru": "GTA6 Briefing советует забрать машины со штрафстоянки до Checking Out; Leonida Hub пишет, что бесплатная первая регистрация у Мозеса теряется." }, "src": ["KG2", "CQ", "BR", "LH"] }
+        "vehicles": { "text": { "en": "Registered vehicles are kept; impounded cars stay at the Port Gellhorn impound.", "ru": "Зарегистрированный транспорт сохраняется; машины со штрафстоянки остаются в Порт-Геллхорне." }, "status": "disputed", "note": { "en": "GTA6 Briefing advises collecting impounded cars before Checking Out; Leonida Hub says the free first registration with Moses is lost.", "ru": "GTA6 Briefing советует забрать машины со штрафстоянки до миссии «Выезд из номера»; Leonida Hub пишет, что бесплатная первая регистрация у Мозеса теряется." }, "src": ["KG2", "CQ", "BR", "LH"] }
       }
     },
     {
@@ -128,19 +128,19 @@
       "missions": {
         "list": ["Welcome to Vice City", "Dealer's Choice", "Meet the Heders", "Dubious Provenance", "Mami Knows Best", "South Leonida Real Estate", "Tyrone", "Here, Kitty Kitty", "Car Service", "Top Billing", "Boobie Time", "First Impressions", "Caught Slipping", "Crosstown Traffic", "Credit Check", "Steal the Zorrusso for Randy", "Sinfrontera National Bank", "Security Expert", "Ride or Die", "Company Property", "The Missing Link", "Safe Word", "Cooties", "Bricked Up", "Hidden Charges", "The Cartel Heist"],
         "status": "confirmed",
-        "note": { "en": "Spelling varies (Car Service / Car Services, Zorrusso / Zorruso). PowerPyx names a mission Makin' GS with the objective Steal the Zorrusso for Randy, lists Here, Kitty Kitty with the objective Speak with Tyrone, and also names Clonin' Keys, which is not in these lists. Some entries may be map objectives rather than mission titles.", "ru": "Написание различается (Car Service / Car Services, Zorrusso / Zorruso). PowerPyx называет миссию Makin' GS с целью Steal the Zorrusso for Randy, даёт Here, Kitty Kitty с целью Speak with Tyrone и упоминает Clonin' Keys, которой нет в этих списках. Часть пунктов может быть целями на карте, а не названиями миссий." },
+        "note": { "en": "Spelling varies (Car Service / Car Services, Zorrusso / Zorruso). PowerPyx names a mission Makin' GS with the objective Steal the Zorrusso for Randy, lists Here, Kitty Kitty with the objective Speak with Tyrone, and also names Clonin' Keys, which is not in these lists. Some entries may be map objectives rather than mission titles.", "ru": "Написание различается (Car Service / Car Services, Zorrusso / Zorruso). PowerPyx называет миссию Makin' GS с целью «Угнать Zorrusso для Рэнди», даёт «Кис-кис-кис» с целью Speak with Tyrone и упоминает Clonin' Keys, которой нет в этих списках. Часть пунктов может быть целями на карте, а не названиями миссий." },
         "src": ["KG", "FWL", "PP"]
       },
       "optional": { "list": ["Join a Street Race", "Race Against Yago (timed)", "Brother to Brother", "Dubious Provenance parts 2-3 (Halifax)", "Collect Chemicals for Kyle", "Buddy?"], "status": "confirmed", "src": ["KG", "KG2", "CB", "BB3"] },
       "ponr": {
         "mission": "The Cartel Heist",
-        "trigger": { "en": "No forced lock is announced. At the end of The Cartel Heist, Go Now moves straight on; Hang Out leaves a short free-roam window. The Bayside flat is finally lost when Ocean Beach (first Chapter 4 mission) starts.", "ru": "Принудительной блокировки нет. В конце The Cartel Heist вариант Go Now сразу ведёт дальше, а Hang Out оставляет короткое окно свободной игры. Квартира в Бэйсайде окончательно теряется при старте Ocean Beach (первая миссия главы 4)." },
+        "trigger": { "en": "No forced lock is announced. At the end of The Cartel Heist, Go Now moves straight on; Hang Out leaves a short free-roam window. The Bayside flat is finally lost when Ocean Beach (first Chapter 4 mission) starts.", "ru": "Принудительной блокировки нет. В конце миссии «Ограбление картеля» вариант Go Now сразу ведёт дальше, а Hang Out оставляет короткое окно свободной игры. Квартира в Бэйсайде окончательно теряется при старте миссии «Оушен-Бич» (первая миссия главы 4)." },
         "locks": [
           { "en": "Boobie's Bayside flat, its laptop puzzle (free Del Rio Boulevard garage and Vanessa's Growler) and its two magazines", "ru": "Квартира Буби в Бэйсайде, загадка с ноутбуком (бесплатный гараж на Del Rio Boulevard и Growler Ванессы) и два журнала" },
-          { "en": "Halifax follow-ups, Race Against Yago, Bricked Up bag, Chapter 3 mission weapons, the Y Hotel driveway cars", "ru": "Продолжения истории Галифакса, Race Against Yago, сумка в Bricked Up, оружие из миссий главы 3, машины у отеля Y" }
+          { "en": "Halifax follow-ups, Race Against Yago, Bricked Up bag, Chapter 3 mission weapons, the Y Hotel driveway cars", "ru": "Продолжения истории Галифакса, Race Against Yago, сумка в миссии «Отоваривание», оружие из миссий главы 3, машины у отеля Y" }
         ],
         "status": "disputed",
-        "note": { "en": "ConquestCapped, FinalBoss, GameRiv and KeenGamer treat The Cartel Heist as the cut-off; Beebom, Gamertag Mythras and Leonida Hub say there is no hard lock; Nexzy, games.gg, GuruGamer and FandomWire tie the flat to Ocean Beach. Safe advice: finish everything before starting The Cartel Heist.", "ru": "ConquestCapped, FinalBoss, GameRiv и KeenGamer считают рубежом The Cartel Heist; Beebom, Gamertag Mythras и Leonida Hub — что жёсткой блокировки нет; Nexzy, games.gg, GuruGamer и FandomWire связывают потерю квартиры с Ocean Beach. Безопасно: всё закончить до старта The Cartel Heist." },
+        "note": { "en": "ConquestCapped, FinalBoss, GameRiv and KeenGamer treat The Cartel Heist as the cut-off; Beebom, Gamertag Mythras and Leonida Hub say there is no hard lock; Nexzy, games.gg, GuruGamer and FandomWire tie the flat to Ocean Beach. Safe advice: finish everything before starting The Cartel Heist.", "ru": "ConquestCapped, FinalBoss, GameRiv и KeenGamer считают рубежом «Ограбление картеля»; Beebom, Gamertag Mythras и Leonida Hub — что жёсткой блокировки нет; Nexzy, games.gg, GuruGamer и FandomWire связывают потерю квартиры с миссией «Оушен-Бич». Безопасно: всё закончить до старта миссии «Ограбление картеля»." },
         "src": ["CQ", "FB", "GR", "GR3", "KG", "BB3", "GTM", "LH", "NX", "GGS4", "GG4", "FW", "GG"]
       },
       "softCutoffs": [
@@ -168,16 +168,16 @@
       "missions": {
         "list": ["Ocean Beach", "Another Life", "Company Cars", "Lawyer Up", "Party Hard", "Heavy Lifting", "Photo/Shoot", "Making Gainz", "Watch It", "Cash Injections", "Amateur Hour", "Dirty Work", "Too Much Baggage", "Adventures in Babysitting", "Fresh Evidence", "Power Play", "Child's Play", "Headliners", "Close Surveillance", "Delivery Method", "Team Building", "Fully Catered", "VCIA Takedown", "Sunset", "Starting From Zero"],
         "status": "confirmed",
-        "note": { "en": "FandomWire hides the last title as a spoiler; PowerPyx's trophy text confirms Starting From Zero closes Chapter 4. ConquestCapped and GuruGamer also refer to a Pool Day step that is not in these lists. Beebom and games.gg mention a $75,000 payment to Abe's law firm that is required in this chapter.", "ru": "FandomWire скрывает последнее название как спойлер; текст трофея у PowerPyx подтверждает, что глава 4 заканчивается Starting From Zero. ConquestCapped и GuruGamer упоминают также этап Pool Day, которого нет в списках. Beebom и games.gg пишут об обязательном в этой главе платеже $75,000 юристам Эйба." },
+        "note": { "en": "FandomWire hides the last title as a spoiler; PowerPyx's trophy text confirms Starting From Zero closes Chapter 4. ConquestCapped and GuruGamer also refer to a Pool Day step that is not in these lists. Beebom and games.gg mention a $75,000 payment to Abe's law firm that is required in this chapter.", "ru": "FandomWire скрывает последнее название как спойлер; текст трофея у PowerPyx подтверждает, что глава 4 заканчивается миссией «По нулям». ConquestCapped и GuruGamer упоминают также этап Pool Day, которого нет в списках. Beebom и games.gg пишут об обязательном в этой главе платеже $75,000 юристам Эйба." },
         "src": ["KG", "FWL", "PP", "BB4"]
       },
       "optional": { "list": ["Bad Driver!", "Collect Felipe's Gift", "This Is a Free Call From... (Lucia, timed)", "That's Where The Money Is...", "The Last Mile: Passing the Torch (Pilot Pete)", "Eddie Acosta's party"], "status": "confirmed", "src": ["KG", "BB4", "GG4", "CQ", "CB"] },
       "ponr": {
         "mission": "Sunset",
-        "trigger": { "en": "Picking up the note at the Y Hotel front desk starts Sunset.", "ru": "Сюжетная миссия Sunset начинается, когда вы берёте записку на стойке регистрации отеля Y." },
+        "trigger": { "en": "Picking up the note at the Y Hotel front desk starts Sunset.", "ru": "Сюжетная миссия «Закат» начинается, когда вы берёте записку на стойке регистрации отеля Y." },
         "locks": [
           { "en": "The Y Hotel suite (Chapter 4 home)", "ru": "Номер в отеле Y (жильё главы 4)" },
-          { "en": "Free roam until Operation Savage Glory in Chapter 5, under a fixed 5-star wanted level", "ru": "Свободная игра до Operation Savage Glory в главе 5, с постоянным розыском 5 звёзд" },
+          { "en": "Free roam until Operation Savage Glory in Chapter 5, under a fixed 5-star wanted level", "ru": "Свободная игра до миссии «Операция „Звериная ярость“» в главе 5, с постоянным розыском 5 звёзд" },
           { "en": "Remaining Chapter 4 timed side jobs and the Ultimate Edition boat", "ru": "Оставшиеся ограниченные по времени побочки главы 4 и лодка Ultimate Edition" }
         ],
         "status": "confirmed",
@@ -185,7 +185,7 @@
       },
       "softCutoffs": [
         { "mission": "Company Cars", "locks": { "en": "Ask the Y Hotel concierge about hotel services here to hear about the free Status Auto Imports cars.", "ru": "Спросите здесь консьержа отеля Y об услугах отеля, чтобы узнать о бесплатных машинах Status Auto Imports." }, "status": "single", "src": ["GG4"] },
-        { "mission": "Power Play", "locks": { "en": "Bad Driver! (Felipe) disappears when Power Play starts.", "ru": "Bad Driver! (Фелипе) исчезает с началом Power Play." }, "status": "confirmed", "src": ["CQ", "GG4", "BB4", "CB", "FW", "GR", "FB"] },
+        { "mission": "Power Play", "locks": { "en": "Bad Driver! (Felipe) disappears when Power Play starts.", "ru": "Bad Driver! (Фелипе) исчезает с началом миссии «Демонстрация силы»." }, "status": "confirmed", "src": ["CQ", "GG4", "BB4", "CB", "FW", "GR", "FB"] },
         { "mission": "VCIA Takedown", "locks": { "en": "Kordell's Three Plate Club area at Ajax Gym closes (other gyms stay open).", "ru": "Зона Three Plate Club Корделла в Ajax Gym закрывается (другие спортзалы работают)." }, "status": "confirmed", "src": ["CQ", "NX", "GGS4"] }
       ],
       "base": {
@@ -210,12 +210,12 @@
       "missions": {
         "list": ["Bird in the Hand", "Taking Liberties", "VC Baby", "Doggie Bag", "Operation Savage Glory", "Protective Custody", "The End of the Road"],
         "status": "confirmed",
-        "note": { "en": "Gamertag Mythras reports that the order of VC Baby and Doggie Bag differs between guides, and adds free-roam steps between Operation Savage Glory and Protective Custody: Honest Abe, Unfinished Business and Pay Abe's Fee. FandomWire hides the last title as a spoiler.", "ru": "Gamertag Mythras отмечает, что порядок VC Baby и Doggie Bag в гайдах разный, и добавляет этапы свободной игры между Operation Savage Glory и Protective Custody: Honest Abe, Unfinished Business и Pay Abe's Fee. FandomWire скрывает последнее название как спойлер." },
+        "note": { "en": "Gamertag Mythras reports that the order of VC Baby and Doggie Bag differs between guides, and adds free-roam steps between Operation Savage Glory and Protective Custody: Honest Abe, Unfinished Business and Pay Abe's Fee. FandomWire hides the last title as a spoiler.", "ru": "Gamertag Mythras отмечает, что порядок миссий «Дитя Вайс-Сити» и «Собачья жизнь» в гайдах разный, и добавляет этапы свободной игры между миссиями «Операция „Звериная ярость“» и «Обеспечение безопасности»: Honest Abe, Unfinished Business и Pay Abe's Fee. FandomWire скрывает последнее название как спойлер." },
         "src": ["KG", "FWL", "GTM5"]
       },
       "ponr": {
         "mission": "Protective Custody",
-        "trigger": { "en": "After Honest Abe and Unfinished Business, pay Abe's $150,000 fee to his law firm through BuckMe, then go to Abe's office (Meet Abe). Choosing Proceed starts Protective Custody and The End of the Road back to back; Postpone keeps the marker. Paying alone does not lock anything.", "ru": "После Honest Abe и Unfinished Business оплатите через BuckMe гонорар Эйба $150,000 его юридической фирме и придите в его офис (Meet Abe). Выбор Proceed запускает подряд Protective Custody и The End of the Road; Postpone оставляет метку. Сама оплата ничего не блокирует." },
+        "trigger": { "en": "After Honest Abe and Unfinished Business, pay Abe's $150,000 fee to his law firm through BuckMe, then go to Abe's office (Meet Abe). Choosing Proceed starts Protective Custody and The End of the Road back to back; Postpone keeps the marker. Paying alone does not lock anything.", "ru": "После Honest Abe и Unfinished Business оплатите через BuckMe гонорар Эйба $150,000 его юридической фирме и придите в его офис (Meet Abe). Выбор Proceed запускает подряд «Обеспечение безопасности» и «Конец пути»; Postpone оставляет метку. Сама оплата ничего не блокирует." },
         "requirement": { "money": 150000, "status": "confirmed", "note": { "en": "Gamertag Mythras traces the $150,000 figure to PowerPyx alone; GuruGamer and GameRiv state the same amount.", "ru": "Gamertag Mythras считает, что сумма $150,000 известна только от PowerPyx; GuruGamer и GameRiv называют ту же сумму." }, "src": ["GG", "GR", "GTM5"] },
         "locks": [
           { "en": "Relationship level, both Criminal Profiles and Family Savings are read for the ending at this moment", "ru": "В этот момент для концовки фиксируются уровень отношений, оба криминальных профиля и семейные сбережения" },
