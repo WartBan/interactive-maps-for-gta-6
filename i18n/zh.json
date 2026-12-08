@@ -276,5 +276,14 @@
   "kind.landmark": "地标",
   "kind.no-flusher-tag": "No Flusher 涂鸦",
   "kind.peewees-billboard": "Peewees 广告牌",
-  "kind.sculpture": "雕塑"
+  "kind.sculpture": "雕塑",
+  "layer.vehicles": "独特载具",
+  "layerd.vehicles": "稀有与独特的汽车、摩托、船只和飞机",
+  "card.keep": "能否保留",
+  "keep.ch1": "第 1 章无法保留：进入第 2 章时，个人载具及其改装都会消失。",
+  "keep.moses": "在 Moses 处登记后，载具会保留到后续章节。",
+  "keep.kept": "会一直归你所有。",
+  "keep.mission": "任务结束后消失。",
+  "keep.unknown": "攻略未提及。",
+  "pos.pending": "核实中：已找到精确位置，正在核对；在此之前标记仍放在所属区域附近。"
 }

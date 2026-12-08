@@ -276,5 +276,14 @@
   "kind.landmark": "lugar emblemático",
   "kind.no-flusher-tag": "firma de No Flusher",
   "kind.peewees-billboard": "valla de Peewees",
-  "kind.sculpture": "escultura"
+  "kind.sculpture": "escultura",
+  "layer.vehicles": "Vehículos únicos",
+  "layerd.vehicles": "coches, motos, barcos y aeronaves raros y únicos",
+  "card.keep": "¿Se conserva?",
+  "keep.ch1": "No se conserva en el capítulo 1: los vehículos personales y sus mejoras se pierden al empezar el capítulo 2.",
+  "keep.moses": "Regístralo con Moses y pasará a los capítulos siguientes.",
+  "keep.kept": "Se queda contigo.",
+  "keep.mission": "Desaparece al terminar la misión.",
+  "keep.unknown": "Las guías no lo dicen.",
+  "pos.pending": "En revisión: se ha encontrado el lugar exacto y se está comprobando; hasta entonces el marcador queda cerca de su zona."
 }

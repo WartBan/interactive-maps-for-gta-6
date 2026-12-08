@@ -6,6 +6,11 @@ const GLYPHS = {
     c.moveTo(-r * .85, 0); c.lineTo(-r * .25, 0); c.moveTo(r * .25, 0); c.lineTo(r * .85, 0);
     c.moveTo(0, -r * .85); c.lineTo(0, -r * .25); c.moveTo(0, r * .25); c.lineTo(0, r * .85); c.stroke();
   },
+  car(c, r) { // side view: body, cabin, two wheels
+    c.beginPath(); c.roundRect(-r * .78, -r * .08, r * 1.56, r * .4, r * .12); c.fill();
+    c.beginPath(); c.moveTo(-r * .42, -r * .08); c.lineTo(-r * .24, -r * .42); c.lineTo(r * .3, -r * .42); c.lineTo(r * .5, -r * .08); c.closePath(); c.fill();
+    for (const x of [-.44, .44]) { c.beginPath(); c.arc(x * r, r * .34, r * .17, 0, 7); c.fill(); }
+  },
   card(c, r) {
     c.save(); c.rotate(-.22); c.beginPath(); c.roundRect(-r * .42, -r * .6, r * .84, r * 1.2, r * .14); c.fill(); c.restore();
   },

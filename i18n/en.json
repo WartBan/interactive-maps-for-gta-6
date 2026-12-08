@@ -276,5 +276,14 @@
   "kind.landmark": "landmark",
   "kind.no-flusher-tag": "No Flusher tag",
   "kind.peewees-billboard": "Peewees billboard",
-  "kind.sculpture": "sculpture"
+  "kind.sculpture": "sculpture",
+  "layer.vehicles": "Unique vehicles",
+  "layerd.vehicles": "rare and unique cars, bikes, boats and aircraft",
+  "card.keep": "Will it stay yours",
+  "keep.ch1": "Not kept in Chapter 1: personal vehicles and their mods are lost when Chapter 2 starts.",
+  "keep.moses": "Register it with Moses and it carries over to later chapters.",
+  "keep.kept": "It stays yours.",
+  "keep.mission": "Gone when the mission ends.",
+  "keep.unknown": "The guides do not say.",
+  "pos.pending": "Being checked: an exact spot has been found and is being verified; until then the marker stays near its area."
 }

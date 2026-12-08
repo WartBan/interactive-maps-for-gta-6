@@ -24,6 +24,7 @@ export async function loadRegistry() {
     json('data/positions.json').catch(() => ({ items: {} }))
   ]);
   db.positions = positions.items || {};
+  db.pending = new Set(positions.pending || []); // exact spot found, still being checked: stays near its area for now
   // spots from the open Open GTA 6 Map data (CC BY 4.0) need its credit on the map
   db.openData = Object.values(db.positions).some(p => p && (p.quality === 'data' || p.quality === 'landmark'));
   const [missions, details, stages] = await Promise.all([json('data/missions.json').catch(() => ({ missions: [] })), json('data/details.json').catch(() => ({ items: {} })), json('data/stages.json').catch(() => ({ items: {} }))]);
@@ -62,6 +63,7 @@ export async function loadLayer(id) {
           // where the spot comes from (a guide frame or an open-data entry) is listed first among the sources
           for (const sx of [...(ov.src || [])].reverse()) { it.src = (it.src || []).filter(o => o.url !== sx.url); it.src.unshift(sx); }
         }
+        if (db.pending.has(it.id)) it._pending = true;
         if (db.stages[it.id]) it.stage = db.stages[it.id];
         if (!it.county || it.county === 'unknown') { const a = db.areas.get(it.area); if (a && a.county) it.county = a.county; }
         it._layer = db.layerIndex.get(id);
@@ -69,7 +71,19 @@ export async function loadLayer(id) {
         db.items.push(it); db.byId.set(it.id, it);
       }
       rebuildPoints();
-      return items;
+      // items that live in another layer but belong here too (e.g. Wyman's cars in "Unique vehicles"):
+      // shown when either layer is on, never as a second point
+      const refs = parts.flatMap(p => p.refs || []);
+      if (!refs.length) return items;
+      const li = db.layerIndex.get(id);
+      return Promise.all([...new Set(refs.map(r => r.layer))].map(loadLayer)).then(() => {
+        for (const r of refs) {
+          const it = db.byId.get(r.item); if (!it) continue;
+          it._also = (it._also || []).filter(a => a.li !== li).concat({ li, kind: r.kind || '' });
+          if (r.vehicle && !it.vehicle) it.vehicle = r.vehicle;
+        }
+        return items;
+      });
     });
   db.loaded.set(id, p);
   return p;
@@ -173,7 +187,7 @@ export function missionName(key, lang) {
   // official / likely: read off the game; guides: not seen by us, but Russian guides that get every title we read right agree on it
   const ok = st => st === 'official' || st === 'likely' || st === 'guides';
   const same = (a, b) => a.replace(/\s+/g, '').toLowerCase() === b.replace(/\s+/g, '').toLowerCase(); // BuckMe / Buck Me
-  if (lang === 'ru' && m.ru && ok(m.ruStatus)) return same(m.ru, m.en) ? m.ru : `${m.ru} (${m.en})`;
+  if (lang === 'ru' && m.ru && ok(m.ruStatus)) return same(m.ru, m.en) ? `«${m.ru}»` : `«${m.ru.replace(/«/g, '„').replace(/»/g, '“')}» (${m.en})`; // titles in Russian take «»
   if (lang === 'es' && m.es && ok(m.esStatus)) return `${m.es} (${m.en})`;
   if (lang === 'zh' && m.zh && ok(m.zhStatus)) return `${m.zh}（${m.en}）`;
   return m.en;

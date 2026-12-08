@@ -123,11 +123,16 @@ function itemState(it) {
   if (sg === 'mission') return 4;
   return 0;
 }
+// On through its own layer, or through a layer that lists it as a reference (it._also), each with its kind chips.
+function layerOn(it) {
+  const s = S(), hk = s.hiddenKinds || {};
+  const on = (lid, kind) => s.layers.includes(lid) && !(hk[lid] || []).includes(kind || '');
+  return on(layerOf(it).id, it.kind) || (it._also || []).some(a => on(db.layers[a.li].id, a.kind));
+}
+const inLayer = (it, li) => it._layer === li || (it._also || []).some(a => a.li === li);
 function visible(it) {
   const s = S(), av = availability(it, s.chapter);
-  const lid = layerOf(it).id;
-  if (!s.layers.includes(lid)) return false;
-  if (s.hiddenKinds && s.hiddenKinds[lid] && s.hiddenKinds[lid].includes(it.kind || '')) return false;
+  if (!layerOn(it)) return false;
   if (av === 'future' && s.spoiler === 'hide') return false;
   if (s.onlyAvail && !['now', 'mission'].includes(stage(it).state)) return false;
   if (s.hideFound && s.found[it.id]) return false;
@@ -245,11 +250,27 @@ function buildLayerList() {
   }
   updateLayerCounts();
 }
+// Will a vehicle stay yours? Chapter 1 loses personal vehicles at the switch to Chapter 2 (data/chapters.json carryOver);
+// from Chapter 2 on, a car registered with Moses carries over. Vehicle-specific notes from the guides follow.
+function keepText(it) {
+  const v = it.vehicle; if (!v) return '';
+  const k = v.keep || 'unknown', ch = S().chapter;
+  const ch1 = ch <= 1 && (it.chapter?.from ?? 1) <= 1;
+  const base = k === 'kept' ? t('keep.kept') : k === 'lost-after-mission' ? t('keep.mission') : k === 'unknown' ? t('keep.unknown')
+    : ch1 ? t('keep.ch1') : t('keep.moses');
+  const n = v.keepNote && (v.keepNote[getLang()] || v.keepNote.en);
+  return n ? base + ' ' + n : base;
+}
 function kindLabel(it) { const k = it.kind || 'other', s = kindName(k); return s !== k ? s : (it.set || s); }
 // Sub-filters inside a layer: one chip per kind (card set, collection set, weapon type...).
 function renderKinds(lid, box) {
   const li = db.layerIndex.get(lid), by = new Map();
-  for (const it of db.items) if (it._layer === li) { const k = it.kind || ''; if (!by.has(k)) by.set(k, { label: kindLabel(it), n: 0, f: 0 }); const o = by.get(k); if (o.label !== kindLabel(it)) o.label = kindName(k); o.n++; if (S().found[it.id]) o.f++; }
+  for (const it of db.items) {
+    const ref = it._layer === li ? null : (it._also || []).find(a => a.li === li);
+    if (it._layer !== li && !ref) continue;
+    const k = ref ? ref.kind : it.kind || '', lb = ref ? kindName(k) : kindLabel(it);
+    if (!by.has(k)) by.set(k, { label: lb, n: 0, f: 0 }); const o = by.get(k); if (o.label !== lb) o.label = kindName(k); o.n++; if (S().found[it.id]) o.f++;
+  }
   box.replaceChildren();
   const hidden = new Set((S().hiddenKinds || {})[lid] || []);
   for (const [k, o] of [...by].sort((a, b) => b[1].n - a[1].n)) {
@@ -268,7 +289,7 @@ function updateLayerCounts() {
   for (const r of $('layerList').querySelectorAll('.lrow')) {
     const L = db.layers[db.layerIndex.get(r.dataset.id)];
     if (!db.loaded.has(L.id)) { r.querySelector('.num').textContent = ''; continue; }
-    const its = db.items.filter(it => it._layer === db.layerIndex.get(L.id));
+    const its = db.items.filter(it => inLayer(it, db.layerIndex.get(L.id)));
     const found = its.filter(it => S().found[it.id]).length;
     const now = its.filter(it => stage(it).state === 'now').length;
     r.querySelector('.num').textContent = `${found}/${its.length}`;
@@ -407,8 +428,8 @@ function openCard(it, noFly) {
     const dl = el('dl');
     const add = (k, v) => { if (v) dl.append(el('dt', null, t(k)), el('dd', null, v)); };
     add('card.where', [areaName(it.area, getLang()), tx.where].filter(Boolean).join(' — '));
-    add('card.when', tx.when); add('card.stage', it.stage && it.stage.note ? (it.stage.note[getLang()] || it.stage.note.en) : ''); add('card.how', tx.how); add('card.deadline', tx.deadline || deadlineText(it)); add('card.ifMissed', tx.ifMissed); add('card.note', tx.note);
-    add('card.pos', !db.placed[it._i] ? t('pos.none') : it._byPlayer ? t('pos.moved') : it._byGame ? t(it._byGame === 'mine' ? 'pos.mine' : 'pos.game') : it.posQuality === 'data' ? t('pos.data', { b: basisText(it._basis) || 'Open GTA 6 Map' }) : it.posQuality === 'landmark' ? t('pos.landmark', { b: basisText(it._basis) }) : it.posQuality === 'shot' ? t('pos.shot', { b: basisText(it._basis) }) : it._byArea ? (it._anchor === 'county' ? t('pos.county', { c: areaName(it.county, getLang()) }) : t('pos.area', { a: areaName(it.area, getLang()) })) : it.posQuality === 'exact' ? t('pos.exact') : it._basis ? t(it._basisMap === 'game' ? 'pos.basisGame' : 'pos.basis', { b: basisText(it._basis) }) : t('pos.approx'));
+    add('card.when', tx.when); add('card.stage', it.stage && it.stage.note ? (it.stage.note[getLang()] || it.stage.note.en) : ''); add('card.how', tx.how); add('card.deadline', tx.deadline || deadlineText(it)); add('card.ifMissed', tx.ifMissed); add('card.note', tx.note); add('card.keep', keepText(it));
+    add('card.pos', (it._pending && it._byArea ? t('pos.pending') + ' ' : '') + (!db.placed[it._i] ? t('pos.none') : it._byPlayer ? t('pos.moved') : it._byGame ? t(it._byGame === 'mine' ? 'pos.mine' : 'pos.game') : it.posQuality === 'data' ? t('pos.data', { b: basisText(it._basis) || 'Open GTA 6 Map' }) : it.posQuality === 'landmark' ? t('pos.landmark', { b: basisText(it._basis) }) : it.posQuality === 'shot' ? t('pos.shot', { b: basisText(it._basis) }) : it._byArea ? (it._anchor === 'county' ? t('pos.county', { c: areaName(it.county, getLang()) }) : t('pos.area', { a: areaName(it.area, getLang()) })) : it.posQuality === 'exact' ? t('pos.exact') : it._basis ? t(it._basisMap === 'game' ? 'pos.basisGame' : 'pos.basis', { b: basisText(it._basis) }) : t('pos.approx')));
     if (tx.fallback) add('card.lang', t('card.fallback'));
     card.append(dl);
     const src = el('div', 'src'); src.append(el('div', 'lay', t('card.sources')));
@@ -588,7 +609,7 @@ function renderProgress() {
   const box = $('progress'); if ($('pane-more').hidden) return;
   box.replaceChildren();
   for (const L of db.layers) {
-    const its = db.items.filter(it => it._layer === db.layerIndex.get(L.id));
+    const its = db.items.filter(it => inLayer(it, db.layerIndex.get(L.id)));
     if (!its.length) continue;
     const f = its.filter(it => S().found[it.id]).length;
     const r = el('div', 'prow'); const bar = el('div', 'bar'); const i = el('i'); i.style.width = (f / its.length * 100) + '%'; bar.append(i);
